@@ -1346,27 +1346,27 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
 
     [MOVE_DISABLE] =
     {
-        .name = COMPOUND_STRING("Disable"),
+        .name = COMPOUND_STRING("定身法"),
         #if B_DISABLE_TURNS == GEN_1
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "a random move for 0-7 turns."),
+            "阻碍对手行动，随机的招式\n"
+            "将在0-7回合内无法使用。"),
         #elif B_DISABLE_TURNS == GEN_2
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 1-7 turns."),
+            "阻碍对手行动，之前的招式\n"
+            "将在1-7回合内无法使用。"),
         #elif B_DISABLE_TURNS == GEN_3
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 2-5 turns."),
+            "阻碍对手行动，之前的招式\n"
+            "将在2-5回合内无法使用。"),
         #elif B_DISABLE_TURNS == GEN_4
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 4-7 turns."),
+            "阻碍对手行动，之前的招式\n"
+            "将在4-7回合内无法使用。"),
         #else
         .description = COMPOUND_STRING(
-            "Prevents the foe from using\n"
-            "its last move for 4 turns."),
+            "阻碍对手行动，之前的招式\n"
+            "将在4回合内无法使用。"),
         #endif
         #if B_UPDATED_MOVE_DATA >= GEN_5
             .accuracy = 100,
@@ -23874,7 +23874,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .category = DAMAGE_CATEGORY_PHYSICAL,
         .battleAnimScript = gBattleAnimMove_GMaxTartness,
         .additionalEffects = ADDITIONAL_EFFECTS({
-            .moveEffect = STAT_CHANGE_EFFECT_MINUS,
+            .moveEffect = MOVE_EFFECT_STAT_MINUS,
             .evasion = 1,
             .onSide = TRUE,
         }),

@@ -270,7 +270,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_ILLUMINATE] =
     {
         .name = _("发光"),
-        .description = COMPOUND_STRING("命中率不会被降低"),
+        .description =
+        #if B_ILLUMINATE_EFFECT >= GEN_9
+            COMPOUND_STRING("命中率不会被降低"),
+        #else
+            COMPOUND_STRING("容易遇到野生宝可梦"),
+        #endif
         .aiRating = 0,
         .breakable = TRUE,
     },

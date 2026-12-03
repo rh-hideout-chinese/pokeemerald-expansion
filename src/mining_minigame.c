@@ -1262,7 +1262,7 @@ static void Task_MiningWaitFadeIn(u8 taskId)
         return;
 
     ConvertIntToDecimalStringN(gStringVar1, GetTotalNumberOfBuriedItems(), STR_CONV_MODE_LEFT_ALIGN, 2);
-    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("Something pinged in the wall!\n{STR_VAR_1} confirmed!"));
+    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("确认到墙壁中有\n{STR_VAR_1}个大型反应！"));
     PrintMessage(gStringVar2);
     gTasks[taskId].func = Task_WaitButtonPressOpening;
 }
@@ -2222,7 +2222,7 @@ static void GetItemOrPrintError(u8 taskId, u32 itemIndex, enum Item itemId)
     if (AddBagItem(itemId, 1))
         return;
 
-    PrintMessage(COMPOUND_STRING("Too bad!\nYour Bag is full!"));
+    PrintMessage(COMPOUND_STRING("真遗憾！\n袋子已满！"));
     gTasks[taskId].func = Task_WaitButtonPressOpening;
 }
 
@@ -2253,7 +2253,7 @@ static void Task_WallCollapseDelay(u8 taskId)
     {
         DestroyTask(taskId);
         sMiningUiState->isCollapseAnimActive = FALSE;
-        PrintMessage(COMPOUND_STRING("The wall collapsed!"));
+        PrintMessage(COMPOUND_STRING("墙壁崩塌了！"));
     }
     else
     {
@@ -2286,7 +2286,7 @@ static void HandleGameFinish(u8 taskId)
         // Here, we only set the Shake Duration. The Task, which handles the shake effect, is created by the input handler.
         sMiningUiState->shakeDuration = 6;
     else
-        PrintMessage(COMPOUND_STRING("Everything was dug up!"));
+        PrintMessage(COMPOUND_STRING("挖出了所有化石！"));
 
     sMiningUiState->loadGameState++;
     gTasks[taskId].func = Task_WaitButtonPressOpening;
@@ -2295,7 +2295,7 @@ static void HandleGameFinish(u8 taskId)
 static void PrintItemSuccess(enum Item itemId)
 {
     CopyItemName(itemId,gStringVar1);
-    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("{STR_VAR_1}\nwas obtained!"));
+    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("得到了\n{STR_VAR_1}！"));
     PrintMessage(gStringVar2);
 }
 
