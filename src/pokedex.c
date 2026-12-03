@@ -2395,10 +2395,11 @@ u8 CreateMonName(enum NationalDexOrder num, u8 left, u8 top)
 void ClearMonListEntry(u8 x, u8 y, u16 unused)
 {
     u32 xMultiplier = 8;
-    if (POKEDEX_PLUS_HGSS)
-        xMultiplier = 6;
+    // if (POKEDEX_PLUS_HGSS)
+    //     xMultiplier = 6;
 
-    FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, 0x62, 16);
+    //FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, 0x60, 16);
+    FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, 0x62, 16); //修改，修正清空函数，避免精灵列表右侧显示错误
 }
 
 // u16 ignored is passed but never used
