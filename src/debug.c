@@ -605,7 +605,7 @@ static const struct DebugMenuOption sDebugMenu_Actions_Utilities[] =
     { COMPOUND_STRING("NPC跟随…"),             DebugAction_OpenSubMenu, sDebugMenu_Actions_FollowerNPCMenu },
     { COMPOUND_STRING("测试宝可梦随机"),        DebugAction_Selection_Init, &sSpeciesGeneratorSelection },
     { COMPOUND_STRING("测试道具随机"),         DebugAction_Selection_Init, &sItemGeneratorSelection },
-    { COMPOUND_STRING("挖掘小游戏"),           DebugAction_ExecuteScript, Debug_EventScript_Mining_Minigame },
+    { COMPOUND_STRING("挖矿小游戏"),           DebugAction_ExecuteScript, Debug_EventScript_Mining_Minigame },
     { COMPOUND_STRING("满充教程"),            DebugAction_ExecuteScript, Debug_EventScript_WallyTutorial },
     { COMPOUND_STRING("大吾双打"),              DebugAction_ExecuteScript, Debug_EventScript_Steven_Multi },
     { NULL }
