@@ -209,6 +209,11 @@ override CFLAGS := $(filter-out -O1 -Og -O2,$(CFLAGS))
 override CFLAGS += -O0
 endif
 
+# This warning is spurious at low optimization levels
+ifneq ($(filter -O0 -O1 -Og,$(CFLAGS)),)
+override CFLAGS += -Wno-error=maybe-uninitialized
+endif
+
 # Variable filled out in other make files
 AUTO_GEN_TARGETS :=
 include make_tools.mk
@@ -443,10 +448,7 @@ generated: $(AUTO_GEN_TARGETS)
 %.rl:       %      ; $(GFX) $< $@
 
 clean-teachables_intermediates:
-	rm -f $(DATA_SRC_SUBDIR)/tutor_moves.h
-	rm -f $(DATA_SRC_SUBDIR)/pokemon/teachable_learnsets.h
-	@rm -Rf $(LEARNSET_HELPERS_BUILD_DIR)
-	@echo "rm -Rf <LEARNSET_HELPERS_BUILD_DIR>"
+	@python3 $(LEARNSET_HELPERS_DIR)/clean_teachable_intermediates.py
 
 clean-generated: clean-teachables_intermediates
 	@rm -f $(AUTO_GEN_TARGETS)
