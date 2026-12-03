@@ -51,6 +51,7 @@ SINGLE_BATTLE_TEST("Assisted move triggers correct weakness berry")
         } else {
             NOT ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_BERRY, opponent);
         }
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_SURF, player);
     }
 }
 
