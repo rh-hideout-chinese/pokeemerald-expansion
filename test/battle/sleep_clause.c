@@ -161,7 +161,7 @@ DOUBLE_BATTLE_TEST("Sleep Clause: Rest does not activate sleep clause (Doubles)"
         TURN { MOVE(opponentLeft, MOVE_REST); MOVE(playerLeft, MOVE_SPORE, target: opponentRight); }
     } SCENE {
         STATUS_ICON(opponentLeft, sleep: TRUE);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, opponentLeft);
+        ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, opponentLeft);
         ANIMATION(ANIM_TYPE_MOVE, MOVE_SPORE, playerLeft);
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, opponentRight);
         MESSAGE("The opposing Wobbuffet fell asleep!");
@@ -190,7 +190,7 @@ SINGLE_BATTLE_TEST("Sleep Clause: Rest can still be used when sleep clause is ac
         STATUS_ICON(opponent, sleep: TRUE);
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, opponent);
         STATUS_ICON(opponent, sleep: TRUE);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, opponent);
+        ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, opponent);
     }
 }
 
@@ -213,7 +213,7 @@ DOUBLE_BATTLE_TEST("Sleep Clause: Rest can still be used when sleep clause is ac
         MESSAGE("The opposing Wobbuffet fell asleep!");
         STATUS_ICON(opponentRight, sleep: TRUE);
         STATUS_ICON(opponentLeft, sleep: TRUE);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, opponentLeft);
+        ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, opponentLeft);
     }
 }
 
@@ -272,6 +272,31 @@ SINGLE_BATTLE_TEST("Sleep Clause: Psycho Shift'ing sleep will activate sleep cla
             STATUS_ICON(opponent, sleep: TRUE);
         }
         MESSAGE("Sleep Clause kept Zigzagoon awake!");
+    }
+}
+
+SINGLE_BATTLE_TEST("Sleep Clause: Transferring burn with Psycho Shift does not prevent sleep")
+{
+    GIVEN {
+        FLAG_SET(B_FLAG_SLEEP_CLAUSE);
+        ASSUME(GetMoveEffect(MOVE_PSYCHO_SHIFT) == EFFECT_PSYCHO_SHIFT);
+        ASSUME(GetMoveEffect(MOVE_SPORE) == EFFECT_NON_VOLATILE_STATUS);
+        ASSUME(GetMoveNonVolatileStatus(MOVE_SPORE) == MOVE_EFFECT_SLEEP);
+        PLAYER(SPECIES_WOBBUFFET) { Status1(STATUS1_BURN); }
+        OPPONENT(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_PSYCHO_SHIFT); }
+        TURN { SWITCH(opponent, 1); MOVE(player, MOVE_SPORE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_PSYCHO_SHIFT, player);
+        STATUS_ICON(opponent, burn: TRUE);
+        STATUS_ICON(player, none: TRUE);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_SPORE, player);
+        STATUS_ICON(opponent, sleep: TRUE);
+    } THEN {
+        EXPECT_EQ(player->status1, STATUS1_NONE);
+        EXPECT_NE(opponent->status1 & STATUS1_SLEEP, 0);
     }
 }
 
@@ -541,7 +566,8 @@ DOUBLE_BATTLE_TEST("Sleep Clause: G-Max Befuddle can only sleep one opposing mon
 {
     GIVEN {
         FLAG_SET(B_FLAG_SLEEP_CLAUSE);
-        ASSUME(MoveHasAdditionalEffect(MOVE_G_MAX_BEFUDDLE, MOVE_EFFECT_EFFECT_SPORE_SIDE));
+        ASSUME(MoveHasAdditionalEffect(MOVE_G_MAX_BEFUDDLE, MOVE_EFFECT_RANDOM_FROM_LIST));
+        ASSUME(MoveHasAdditionalEffectOnSide(MOVE_G_MAX_BEFUDDLE, MOVE_EFFECT_RANDOM_FROM_LIST));
         PLAYER(SPECIES_BUTTERFREE) { GigantamaxFactor(TRUE); }
         PLAYER(SPECIES_CATERPIE);
         OPPONENT(SPECIES_WOBBUFFET);
@@ -1365,7 +1391,6 @@ SINGLE_BATTLE_TEST("Sleep Clause: Waking up after Rest doesn't deactivate sleep 
     } SCENE {
         MESSAGE("Zigzagoon slept and restored its HP!");
         STATUS_ICON(player, sleep: TRUE);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, player);
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, player);
         MESSAGE("Zigzagoon woke up!");
         ANIMATION(ANIM_TYPE_MOVE, MOVE_SPORE, opponent);
@@ -1403,7 +1428,7 @@ DOUBLE_BATTLE_TEST("Sleep Clause: Waking up after Rest doesn't deactivate sleep 
     } SCENE {
         MESSAGE("Zigzagoon slept and restored its HP!");
         STATUS_ICON(playerLeft, sleep: TRUE);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, playerLeft);
+        ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, playerLeft);
         MESSAGE("The opposing Zigzagoon used Spore!");
         ANIMATION(ANIM_TYPE_MOVE, MOVE_SPORE, opponentRight);
         MESSAGE("Zigzagoon fell asleep!");
@@ -1909,7 +1934,7 @@ MULTI_BATTLE_TEST("Sleep Clause remains active when a partner's Chesto Berry cur
         STATUS_ICON(playerLeft, sleep: TRUE);
 
         STATUS_ICON(playerRight, sleep: TRUE);
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, playerRight);
+        ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, playerRight);
         ANIMATION(ANIM_TYPE_GENERAL, B_ANIM_HELD_ITEM_BERRY, playerRight);
         STATUS_ICON(playerRight, sleep: FALSE);
 
@@ -1939,5 +1964,39 @@ SINGLE_BATTLE_TEST("Sleep Clause: Poke Flute allows a Pokemon to be put to sleep
         MESSAGE("The Pokémon hearing the flute awoke!");
         ANIMATION(ANIM_TYPE_MOVE, MOVE_SPORE, player);
         ANIMATION(ANIM_TYPE_STATUS, B_ANIM_STATUS_SLP, opponent);
+    }
+}
+
+SINGLE_BATTLE_TEST("Sleep Clause: Healing Wish and Lunar Dance curing sleep allow another mon to be put to sleep")
+{
+    enum Move move;
+
+    PARAMETRIZE { move = MOVE_HEALING_WISH; }
+    PARAMETRIZE { move = MOVE_LUNAR_DANCE; }
+
+    GIVEN {
+        FLAG_SET(B_FLAG_SLEEP_CLAUSE);
+        ASSUME(GetMoveEffect(MOVE_HEALING_WISH) == EFFECT_HEALING_WISH);
+        ASSUME(GetMoveEffect(MOVE_LUNAR_DANCE) == EFFECT_LUNAR_DANCE);
+        ASSUME(GetMoveEffect(MOVE_SPORE) == EFFECT_NON_VOLATILE_STATUS);
+        ASSUME(GetMoveNonVolatileStatus(MOVE_SPORE) == MOVE_EFFECT_SLEEP);
+        PLAYER(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_WOBBUFFET);
+        PLAYER(SPECIES_WOBBUFFET);
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(opponent, MOVE_SPORE); }
+        TURN { SWITCH(player, 1); }
+        TURN { MOVE(player, move); SEND_OUT(player, 0); }
+        TURN { SWITCH(player, 2); MOVE(opponent, MOVE_SPORE); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_SPORE, opponent);
+        STATUS_ICON(player, sleep: TRUE);
+        ANIMATION(ANIM_TYPE_MOVE, move, player);
+        STATUS_ICON(player, none: TRUE);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_SPORE, opponent);
+        STATUS_ICON(player, sleep: TRUE);
+    } THEN {
+        EXPECT_NE(player->status1 & STATUS1_SLEEP, 0);
     }
 }
