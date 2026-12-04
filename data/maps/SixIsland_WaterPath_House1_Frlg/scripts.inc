@@ -85,7 +85,7 @@ SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
     .string "我能量量它有多大吗……$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward::
-    .string "哎呦它居然有{STR_VAR_2}英寸！\n"
+    .string "哎呦它居然有{STR_VAR_2}！\n"
     .string "我从来没见过这样大的！\l"
     .string "这是你应得的奖励。$"
 
@@ -96,13 +96,13 @@ SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
     .string "巨大的赫拉克罗斯！$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
-    .string "哼？这只{STR_VAR_2}英寸的……\n"
+    .string "哼？这只{STR_VAR_2}的……\n"
     .string "不是和原来那只一样吗！$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest::
-    .string "哦，它只有{STR_VAR_2}英寸。\n"
+    .string "哦，它只有{STR_VAR_2}。\n"
     .string "原来那只赫拉克罗斯比它更大。\p"
-    .string "它有{STR_VAR_3}英寸，\n"
+    .string "它有{STR_VAR_3}，\n"
     .string "那是我见过的最大的赫拉克罗斯。$"
 
 SixIsland_WaterPath_House1_Text_ThisWontDo::
@@ -117,7 +117,7 @@ SixIsland_WaterPath_House1_Text_YourBagIsFull::
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize::
     .string "目前为止，我看过的最大的赫拉克罗斯，\n"
     .string "尺寸为：\p"
-    .string "{STR_VAR_3}英寸！$"
+    .string "{STR_VAR_3}！$"
 
 SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
     .string "那差不多是一张空白的图表。\p"

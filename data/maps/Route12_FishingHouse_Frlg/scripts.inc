@@ -145,7 +145,7 @@ Route12_FishingHouse_Text_OhMagikarpAllowMeToSee::
 
 Route12_FishingHouse_Text_WhoaXSizeTakeThis::
     .string "……哇！\n"
-    .string "{STR_VAR_2}英寸！\p"
+    .string "{STR_VAR_2}！\p"
     .string "在捕鱼方面\n"
     .string "你的技能好棒啊！\p"
     .string "我坚信，\n"
@@ -157,15 +157,15 @@ Route12_FishingHouse_Text_LookForwardToGreaterRecords::
 
 Route12_FishingHouse_Text_HuhXSizeSameSizeAsLast::
     .string "哼？\n"
-    .string "{STR_VAR_2}英寸？\p"
+    .string "{STR_VAR_2}？\p"
     .string "这和我以前看到过的\n"
     .string "是一个尺寸。$"
 
 Route12_FishingHouse_Text_HmmXSizeDoesntMeasureUp::
     .string "呃……\n"
-    .string "这条只有{STR_VAR_2}英寸。\p"
-    .string "它和你以前买的那条\n"
-    .string "{STR_VAR_3}英寸的，完全比不了……$"
+    .string "这条只有{STR_VAR_2}。\p"
+    .string "它和你以前带来的那条\n"
+    .string "{STR_VAR_3}的，完全比不了……$"
 
 Route12_FishingHouse_Text_DoesntLookLikeMagikarp::
     .string "呃……这看起来不像是\n"
@@ -178,8 +178,8 @@ Route12_FishingHouse_Text_NoRoomForGift::
 
 Route12_FishingHouse_Text_MostGiganticMagikarpXSize::
     .string "我曾见过的\n"
-    .string "最大的鲤鱼王它有……\p"
-    .string "{STR_VAR_3}英尺！$"
+    .string "最大的鲤鱼王……\p"
+    .string "{STR_VAR_3}！$"
 
 Route12_FishingHouse_Text_BlankChartOfSomeSort::
     .string "一张空白的图表。\p"
