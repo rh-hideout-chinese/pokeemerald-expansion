@@ -99,7 +99,7 @@ SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
     .string "哼？这只{STR_VAR_2}英寸的……\n"
     .string "不是和原来那只一样吗！$"
 
-SixIsland_WaterPath_House1_Text_ItsXSizeYInchesWasBiggest::
+SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest::
     .string "哦，它只有{STR_VAR_2}英寸。\n"
     .string "原来那只赫拉克罗斯比它更大。\p"
     .string "它有{STR_VAR_3}英寸，\n"
