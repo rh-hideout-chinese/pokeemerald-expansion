@@ -153,8 +153,8 @@ Debug_VarsNotSetBattleConfigMessage::
 	goto Debug_MessageEnd
 
 Debug_VarsNotSetBattleConfigMessage_Text:
-	.string "Feature unavailable!\n"
-	.string "Please define a usable var in:\l"
+	.string "功能不可用！\n"
+	.string "请在这里定义一个可用标志：\l"
 	.string "'include/config/battle.h'!$"
 
 Debug_BoxFilledMessage::
