@@ -4271,7 +4271,7 @@ static void PrintUnknownMonMeasurements(void)
 static u8* GetUnknownMonHeightString(void)
 {
     //if (UNITS == UNITS_IMPERIAL)
-        //return ReplaceDecimalSeparator(gText_UnkHeight);
+        //return ReplaceDecimalSeparator(sText_UnkHeight);
     //else
         return ReplaceDecimalSeparator(sText_UnkHeightMetric);
 }
@@ -4279,7 +4279,7 @@ static u8* GetUnknownMonHeightString(void)
 static u8* GetUnknownMonWeightString(void)
 {
     //if (UNITS == UNITS_IMPERIAL)
-        //return ReplaceDecimalSeparator(gText_UnkWeight);
+        //return ReplaceDecimalSeparator(sText_UnkWeight);
     //else
         return ReplaceDecimalSeparator(sText_UnkWeightMetric);
 }
