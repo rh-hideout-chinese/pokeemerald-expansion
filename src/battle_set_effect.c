@@ -1634,7 +1634,7 @@ static void HandleSetEffectSpite(struct BattleCalcValues *cv, struct SetEffect *
     u32 moveSlot = MAX_MON_MOVES;
     enum Move lastMove = gLastMoves[se->effectBattler];
 
-    if (!IsMoveValid(gLastMoves[se->effectBattler]) 
+    if (!IsMoveValid(gLastMoves[se->effectBattler])
      || !HasValidMoveToReducePP(se->effectBattler, &moveSlot, lastMove))
     {
         SetEffectFail(BattleScript_ButItFailedRet, cv->isStatusMove);
@@ -2140,7 +2140,7 @@ static void HandleSetEffectEncore(struct BattleCalcValues *cv, struct SetEffect 
 {
     enum BattlerId aromaVeilBattler = B_BATTLER_0;
     enum Move lastMove = gLastMoves[se->effectBattler];
-    s32 moveIndex;
+    enum MoveSlot moveIndex;
 
     if (IsMaxMove(lastMove) && GetActiveGimmick(se->effectBattler) != GIMMICK_DYNAMAX)
     {
@@ -2320,7 +2320,7 @@ static void TrySubstitute(struct BattleCalcValues *cv, struct SetEffect *se)
 
     if (se->moveEffect == MOVE_EFFECT_SUBSTITUTE)
     {
-        hp = GetNonDynamaxMaxHP(se->effectBattler) / factor;
+        hp = max(1, GetNonDynamaxMaxHP(se->effectBattler) / factor);
     }
     else // Shed Tail
     {
@@ -3547,12 +3547,12 @@ static void HandleSetEffectAfterYou(struct BattleCalcValues *cv, struct SetEffec
 
 static void HandleSetEffectReflectType(struct BattleCalcValues *cv, struct SetEffect *se)
 {
-    enum Species targetBaseSpecies = GetBaseSpecies(gBattleMons[se->effectBattler].species);
+    enum Species userBaseSpecies = GetBaseSpecies(gBattleMons[cv->battlerAtk].species);
     enum Type targetTypes[3];
     GetBattlerTypes(se->effectBattler, FALSE, targetTypes);
 
-    bool32 speciesTypeImmutable = targetBaseSpecies == SPECIES_ARCEUS
-                               || targetBaseSpecies == SPECIES_SILVALLY;
+    bool32 speciesTypeImmutable = userBaseSpecies == SPECIES_ARCEUS
+                               || userBaseSpecies == SPECIES_SILVALLY;
 
     bool32 isTeraActive = GetActiveGimmick(cv->battlerAtk) == GIMMICK_TERA;
 

@@ -2479,4 +2479,10 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("波导防护"),
         .description = COMPOUND_STRING("受接触类招式的伤害减半"),
     },
+
+    [ABILITY_SPECIAL_ORDER] =
+    {
+        .name = _("Special Order"),
+        .description = COMPOUND_STRING("Unimplemented."),
+    },
 };
