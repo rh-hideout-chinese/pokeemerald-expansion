@@ -190,6 +190,7 @@ static const u8 sText_TerrainReturnedToNormal[] = _("场地恢复了正常！");
 
 const u8 *const gBattleStringsTable[STRINGID_COUNT] =
 {
+    [STRINGID_NONE]                                 = COMPOUND_STRING(""),
     [STRINGID_TRAINER1LOSETEXT]                     = COMPOUND_STRING("{B_TRAINER1_LOSE_TEXT}"),
     [STRINGID_PKMNGAINEDEXP]                        = COMPOUND_STRING("{B_BUFF1}获得了{B_BUFF2}\n{B_BUFF3}经验值！\p"),
     [STRINGID_PKMNGREWTOLV]                         = COMPOUND_STRING("{B_BUFF1}\n上升到了等级{B_BUFF2}！{WAIT_SE}\p"),
