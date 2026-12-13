@@ -178,7 +178,7 @@ ALIGNED(4) static const u8 sText_HiDoSomethingFemale[] = _("你好！\n要做点
 ALIGNED(4) static const u8 sText_HiDoSomethingAgainMale[] = _("{STR_VAR_1}：嘿，我们又见面了！\n这次打算做什么？");
 ALIGNED(4) static const u8 sText_HiDoSomethingAgainFemale[] = _("{STR_VAR_1}：哦！{PLAYER}，你好！\n要做点什么呢？");
 
-static const u8 *const sHiDoSomethingTexts[][GENDER_COUNT] = {
+static const u8 *const sHiDoSomethingTexts[][TRAINER_GENDER_COUNT] = {
     {
         sText_HiDoSomethingMale,
         sText_HiDoSomethingFemale
@@ -194,7 +194,7 @@ ALIGNED(4) static const u8 sText_DoSomethingAgainMale[] = _("{STR_VAR_1}：现�
 ALIGNED(4) static const u8 sText_DoSomethingAgainFemale[] = _("{STR_VAR_1}：想做点其他的不？"); // Unused
 
 // Unused
-static const u8 *const sDoSomethingTexts[][GENDER_COUNT] = {
+static const u8 *const sDoSomethingTexts[][TRAINER_GENDER_COUNT] = {
     {
         sText_DoSomethingMale,
         sText_DoSomethingFemale
@@ -243,7 +243,7 @@ ALIGNED(4) static const u8 sText_PlayerJoinChatMale[] = _("{STR_VAR_1}：嘿，{
 ALIGNED(4) static const u8 sText_JoinChatFemale[] = _(" 哦，你好！我们正在聊天。\n要加入我们吗？");
 ALIGNED(4) static const u8 sText_PlayerJoinChatFemale[] = _("{STR_VAR_1}：你好，{PLAYER}！\n我们在聊天。\l要加入我们吗？");
 
-static const u8 *const sJoinChatTexts[][GENDER_COUNT] = {
+static const u8 *const sJoinChatTexts[][TRAINER_GENDER_COUNT] = {
     {
         sText_JoinChatMale,
         sText_JoinChatFemale
@@ -261,7 +261,7 @@ ALIGNED(4) static const u8 sText_WaitForBattleFemale[] = _("你想对战啊！\n
 ALIGNED(4) static const u8 sText_WaitForChatFemale[] = _("你想聊天吗？\n好的，请稍等一下！");
 ALIGNED(4) static const u8 sText_ShowTrainerCardFemale[] = _("那作为见面问候，\n就给你看一下我的训练家卡吧。");
 
-static const u8 *const sText_WaitOrShowCardTexts[GENDER_COUNT][4] = {
+static const u8 *const sText_WaitOrShowCardTexts[TRAINER_GENDER_COUNT][4] = {
     {
         sText_WaitForBattleMale,
         sText_WaitForChatMale,
@@ -284,7 +284,7 @@ ALIGNED(4) static const u8 sText_TradeWillBeStarted[] = _("即将开始交换。
 ALIGNED(4) static const u8 sText_BattleWillBeStarted[] = _("即将开始对战。{PAUSE 60}");
 ALIGNED(4) static const u8 sText_EnteringChat[] = _("正在进入聊天……{PAUSE 60}");
 
-static const u8 *const sStartActivityTexts[][GENDER_COUNT][3] = {
+static const u8 *const sStartActivityTexts[][TRAINER_GENDER_COUNT][3] = {
     {
         {
             sText_BattleWillBeStarted,
@@ -311,7 +311,7 @@ static const u8 *const sStartActivityTexts[][GENDER_COUNT][3] = {
 ALIGNED(4) static const u8 sText_BattleDeclinedMale[] = _("对不起！我的宝可梦\n好像有点不在状态。\l我们下次再对战吧。\p");
 ALIGNED(4) static const u8 sText_BattleDeclinedFemale[] = _("对不起！我的宝可梦\n好像状态不是很好。\l我们下次再对战吧！\p");
 
-static const u8 *const sBattleDeclinedTexts[GENDER_COUNT] = {
+static const u8 *const sBattleDeclinedTexts[TRAINER_GENDER_COUNT] = {
     sText_BattleDeclinedMale,
     sText_BattleDeclinedFemale
 };
@@ -319,7 +319,7 @@ static const u8 *const sBattleDeclinedTexts[GENDER_COUNT] = {
 ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedMale[] = _("奇怪！？我怎么找不到\n自己的训练家卡了。\p对不起！下次再看吧。\p");
 ALIGNED(4) static const u8 sText_ShowTrainerCardDeclinedFemale[] = _("奇怪！？我到底把\n训练家卡放到哪里去了？\p对不起！下次再看吧。\p");
 
-static const u8 *const sShowTrainerCardDeclinedTexts[GENDER_COUNT] = {
+static const u8 *const sShowTrainerCardDeclinedTexts[TRAINER_GENDER_COUNT] = {
     sText_ShowTrainerCardDeclinedMale,
     sText_ShowTrainerCardDeclinedFemale
 };
@@ -327,7 +327,7 @@ static const u8 *const sShowTrainerCardDeclinedTexts[GENDER_COUNT] = {
 ALIGNED(4) static const u8 sText_IfYouWantToDoSomethingMale[] = _("如果还想到什么事，\n就尽管找我。\p");
 ALIGNED(4) static const u8 sText_IfYouWantToDoSomethingFemale[] = _("如果还有什么事的话，\n就再来找我吧！\p");
 
-static const u8 *const sIfYouWantToDoSomethingTexts[GENDER_COUNT] = {
+static const u8 *const sIfYouWantToDoSomethingTexts[TRAINER_GENDER_COUNT] = {
     sText_IfYouWantToDoSomethingMale,
     sText_IfYouWantToDoSomethingFemale
 };
@@ -340,7 +340,7 @@ ALIGNED(4) static const u8 sText_DeclineChatMale[] = _("好吧，\n但随时欢�
 ALIGNED(4) static const u8 stext_DeclineChatFemale[] = _("好吧……\n但随时欢迎你来！\p");
 
 // Response from partner when player declines chat
-static const u8 *const sDeclineChatTexts[GENDER_COUNT] = {
+static const u8 *const sDeclineChatTexts[TRAINER_GENDER_COUNT] = {
     sText_DeclineChatMale,
     stext_DeclineChatFemale
 };
@@ -349,7 +349,7 @@ ALIGNED(4) static const u8 sText_ChatDeclinedMale[] = _("对不起！\n我现在
 ALIGNED(4) static const u8 sText_ChatDeclinedFemale[] = _("对不起！\n我们下次再说吧！\p");
 
 // Response from partner when they decline chat
-static const u8 *const sChatDeclinedTexts[GENDER_COUNT] = {
+static const u8 *const sChatDeclinedTexts[TRAINER_GENDER_COUNT] = {
     sText_ChatDeclinedMale,
     sText_ChatDeclinedFemale
 };
@@ -363,7 +363,7 @@ ALIGNED(4) static const u8 sText_UsedGoodMoveFemale[] = _("这就对了！\n这�
 ALIGNED(4) static const u8 sText_BattleSurpriseFemale[] = _("好厉害！\n原来还有这种战法啊！\p");
 ALIGNED(4) static const u8 sText_SwitchedMonsFemale[] = _("替换宝可梦的时机\n可谓绝妙啊！\p");
 
-static const u8 *const sBattleReactionTexts[GENDER_COUNT][4] = {
+static const u8 *const sBattleReactionTexts[TRAINER_GENDER_COUNT][4] = {
     {
         sText_YoureToughMale,
         sText_UsedGoodMoveMale,
@@ -387,7 +387,7 @@ ALIGNED(4) static const u8 sText_ThatsFunnyFemale[] = _("啊哈哈！\n是那样
 ALIGNED(4) static const u8 sText_RandomChatFemale1[] = _("对，就是这个意思！\n我就是想说这个。\p");
 ALIGNED(4) static const u8 sText_RandomChatFemale2[] = _("也就是说……\n对！就是这样！\p");
 
-static const u8 *const sChatReactionTexts[GENDER_COUNT][4] = {
+static const u8 *const sChatReactionTexts[TRAINER_GENDER_COUNT][4] = {
     {
         sText_LearnedSomethingMale,
         sText_ThatsFunnyMale,
@@ -407,7 +407,7 @@ ALIGNED(4) static const u8 sText_ShowedTrainerCardMale2[] = _("今后也请多�
 ALIGNED(4) static const u8 sText_ShowedTrainerCardFemale1[] = _("我正在给对方看训练家卡\n以示问候呢。\p");
 ALIGNED(4) static const u8 sText_ShowedTrainerCardFemale2[] = _("今后也请多指教！\p");
 
-static const u8 *const sTrainerCardReactionTexts[GENDER_COUNT][2] = {
+static const u8 *const sTrainerCardReactionTexts[TRAINER_GENDER_COUNT][2] = {
     {
         sText_ShowedTrainerCardMale1,
         sText_ShowedTrainerCardMale2
@@ -423,7 +423,7 @@ ALIGNED(4) static const u8 sText_MaleTraded2[] = _("这只宝可梦我找了好�
 ALIGNED(4) static const u8 sText_FemaleTraded1[] = _("我现在正在交换宝可梦呢！\p");
 ALIGNED(4) static const u8 sText_FemaleTraded2[] = _("终于换到我想要的宝可梦了！\p");
 
-static const u8 *const sTradeReactionTexts[GENDER_COUNT][4] = {
+static const u8 *const sTradeReactionTexts[TRAINER_GENDER_COUNT][4] = {
     {
         sText_MaleTraded1,
         sText_MaleTraded2
@@ -573,7 +573,7 @@ ALIGNED(4) static const u8 sText_TrainerCardInfoPage2[] = _(" 对战：胜：{DY
 ALIGNED(4) static const u8 sText_GladToMeetYouMale[] = _("{DYNAMIC 1}：很高兴认识你！{PAUSE 60}");
 ALIGNED(4) static const u8 sText_GladToMeetYouFemale[] = _("{DYNAMIC 1}：很高兴认识你！{PAUSE 60}");
 
-static const u8 *const sGladToMeetYouTexts[GENDER_COUNT] = {
+static const u8 *const sGladToMeetYouTexts[TRAINER_GENDER_COUNT] = {
     sText_GladToMeetYouMale,
     sText_GladToMeetYouFemale
 };
