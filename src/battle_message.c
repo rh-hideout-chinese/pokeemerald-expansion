@@ -906,6 +906,7 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_S]                                    = COMPOUND_STRING(""),
     [STRINGID_LOSTSOMEOFITSHP]                      = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX}的生命\n被少量削减了！"),
     [STRINGID_BELCHCANTUSE]                         = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX}\n因没有吃树果而无法使出招式！\p"),
+    [STRINGID_ITEMHADNOEFFECT]                      = COMPOUND_STRING("但是没有效果！"),
 };
 
 const u16 gTrainerUsedItemStringIds[] =
