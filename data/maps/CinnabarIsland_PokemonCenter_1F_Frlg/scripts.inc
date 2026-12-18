@@ -140,40 +140,39 @@ CinnabarIsland_PokemonCenter_1F_Movement_PlayerExitWest::
 	step_end
 
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-    .string "我是特地来拜访红莲道馆的，\n"
-    .string "但是这里的门却锁得很紧。\p"
-    .string "这附近某个地方\n"
-    .string "一定有一把能开门的钥匙。\p"
-    .string "它该不会在\n"
-    .string "那幢被烧毁的房子里吧？\p"
-    .string "我听说这岛上的道馆馆主的朋友\n"
-    .string "曾经住在那里。$"
+	.string "I came to visit the [Cinnabar Gym],\n"
+	.string "but the door is locked tight.\p"
+	.string "There should be a key for it\n"
+	.string "somewhere.\p"
+	.string "Could it be in that burned-out\n"
+	.string "mansion?\p"
+	.string "The [Gym Leader]'s friend used to\n"
+	.string "live there, they say.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
-    .string "你有那么一些朋友吗？\p"
-    .string "毫无疑问，\n"
-    .string "和他们联机是很有趣的。\p"
-    .string "既然如此何不去\n"
-    .string "联合房间看看呢？\p"
-    .string "谁知道呢，\n"
-    .string "你会交到新的朋友也说不定呢。\p"
-    .string "我想联合房间\n"
-    .string "一定值得一去。$"
+	.string "Do you have lots of friends?\p"
+	.string "Linking up with the usual friends\n"
+	.string "is fun, of course.\p"
+	.string "But how about visiting the\n"
+	.string "[Union Room] every so often?\p"
+	.string "Who knows, you may end up making\n"
+	.string "new friends.\p"
+	.string "I think it would be worth your time\n"
+	.string "to check the [Union Room].$"
 
 CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
-    .string "宝可梦在取消进化之后\n"
-    .string "仍然可以学会新技能。\p"
-    .string "可以等新技能学会了\n"
-    .string "之后再进化。$"
+	.string "[Pokémon] can still learn techniques\n"
+	.string "after canceling evolution.\p"
+	.string "Evolution can wait until new moves\n"
+	.string "have been learned.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_ReadyToSailToOneIsland::
-    .string "正辉：嘿，让我好等！\n"
-    .string "准备好乘船去一之岛了吗？$"
+	.string "[Bill]: Hey, you kept me waiting!\n"
+	.string "Ready to set sail to [One Island]?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::
-    .string "噢，你还是没准备好？$"
+	.string "Oh, you're still not done yet?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_LetsGo::
-    .string "好，就是这样。\n"
-    .string "出发了！$"
-
+	.string "Well, that's it.\n"
+	.string "Let's go!$"

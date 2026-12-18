@@ -12,5 +12,4 @@ MtEmber_RubyPath_B5F_EventScript_Ruby::
 	end
 
 MtEmber_RubyPath_B3F_Text_FoundARuby::
-    .string "{PLAYER}发现一个红宝石！$"
-
+	.string "{PLAYER} found a [Ruby]!$"

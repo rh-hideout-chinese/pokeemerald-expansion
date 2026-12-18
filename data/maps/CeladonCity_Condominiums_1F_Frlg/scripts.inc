@@ -62,36 +62,38 @@ CeladonCity_Condominiums_1F_EventScript_SuiteSign::
 	end
 
 CeladonCity_Condominiums_1F_Text_Meowth::
-    .string "喵喵：喵！$"
+	.string "[Meowth]: Meow!$"
 
 CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
-    .string "你不该把钱都花在饮料上。\p"
-    .string "试试这个。$"
+	.string "You shouldn't spend all your money\n"
+	.string "on drinks.\p"
+	.string "Try this instead.$"
 
 CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
-    .string "没有什么能比热茶更解渴了。\p"
-    .string "茶是最好的饮品。$"
+	.string "Nothing beats thirst like some hot\n"
+	.string "[Tea].\p"
+	.string "It really is the best.$"
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
-    .string "我亲爱的宝可梦一直陪伴着我。\n"
-    .string "喵喵还会拾钱回来呢！$"
+	.string "My dear [Pokémon] keep me company.\n"
+	.string "[Meowth] even brings money home!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
-    .string "你好哦，甜心。\n"
-    .string "我的茶好喝吗？\p"
-    .string "对了亲爱的。你是不是从\n"
-    .string "真新镇来的吗？\p"
-    .string "一个从真新镇来的小女孩，叫奈奈美，\n"
-    .string "她每天都要喝茶。\p"
-    .string "她经常去玉虹百货大楼买茶叶。$"
+	.string "Oh, hello, dearie.\n"
+	.string "Did you enjoy my [Tea]?\p"
+	.string "By the way, dear. Are you, by any\n"
+	.string "chance, from [Pallet Town]?\p"
+	.string "A girl from [Pallet Town], [Daisy],\n"
+	.string "she enjoys [Tea] every day.\p"
+	.string "She visits the [Celadon Dept. Store]\n"
+	.string "to buy some [Tea].$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
-    .string "皮皮：皮 皮皮皮！$"
+	.string "[Clefairy]: Pi pippippi!$"
 
 CeladonCity_Condominiums_1F_Text_Nidoran::
-    .string "尼多兰：咔 咔呜！$"
+	.string "[Nidoran]♀: Kya kyaoo!$"
 
 CeladonCity_Condominiums_1F_Text_ManagersSuite::
-    .string "玉虹大厦\n"
-    .string "经理套间$"
-
+	.string "[Celadon Mansion]\n"
+	.string "Manager's Suite$"

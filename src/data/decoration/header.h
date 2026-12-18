@@ -3,13 +3,14 @@ const struct Decoration gDecorations[] =
     [DECOR_NONE] =
     {
         .id = DECOR_NONE,
-        .name = _("小型桌子"),
+        .name = _("[Small Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DESK,
         .price = 0,
         .description = COMPOUND_STRING(
-            "无"),
+            "A small desk built\n"
+            "for one."),
         .tiles = DecorGfx_SMALL_DESK,
         .icon = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     },
@@ -17,13 +18,14 @@ const struct Decoration gDecorations[] =
     [DECOR_SMALL_DESK] =
     {
         .id = DECOR_SMALL_DESK,
-        .name = _("小型桌子"),
+        .name = _("[Small Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DESK,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "单人尺寸的小型\n桌子"),
+            "A small desk built\n"
+            "for one."),
         .tiles = DecorGfx_SMALL_DESK,
         .icon = {NULL, NULL},
     },
@@ -31,13 +33,15 @@ const struct Decoration gDecorations[] =
     [DECOR_POKEMON_DESK] =
     {
         .id = DECOR_POKEMON_DESK,
-        .name = _("精灵球桌子"),
+        .name = _("[Pokémon Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DESK,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "有著精灵球外形的\n小型桌子"),
+            "A small desk built in\n"
+            "the shape of a [Poké]\n"
+            "[Ball]."),
         .tiles = DecorGfx_POKEMON_DESK,
         .icon = {NULL, NULL},
     },
@@ -45,13 +49,15 @@ const struct Decoration gDecorations[] =
     [DECOR_HEAVY_DESK] =
     {
         .id = DECOR_HEAVY_DESK,
-        .name = _("沉重桌子"),
+        .name = _("[Heavy Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_3x2,
         .category = DECORCAT_DESK,
         .price = 6000,
         .description = COMPOUND_STRING(
-            "用铁做成的大型\n桌子，上面可放置\n东西"),
+            "A large desk made\n"
+            "of steel. Put some\n"
+            "decorations on it."),
         .tiles = DecorGfx_HEAVY_DESK,
         .icon = {gDecorIcon_HeavyDesk, gDecorIconPalette_HeavyDesk},
     },
@@ -59,13 +65,15 @@ const struct Decoration gDecorations[] =
     [DECOR_RAGGED_DESK] =
     {
         .id = DECOR_RAGGED_DESK,
-        .name = _("粗糙桌子"),
+        .name = _("[Ragged Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_3x2,
         .category = DECORCAT_DESK,
         .price = 6000,
         .description = COMPOUND_STRING(
-            "用木头做成的大型\n桌子，上面可放置\n东西"),
+            "A large desk made\n"
+            "of wood. Put some\n"
+            "decorations on it."),
         .tiles = DecorGfx_RAGGED_DESK,
         .icon = {gDecorIcon_RaggedDesk, gDecorIconPalette_RaggedDesk},
     },
@@ -73,13 +81,15 @@ const struct Decoration gDecorations[] =
     [DECOR_COMFORT_DESK] =
     {
         .id = DECOR_COMFORT_DESK,
-        .name = _("松软桌子"),
+        .name = _("[Comfort Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_3x2,
         .category = DECORCAT_DESK,
         .price = 6000,
         .description = COMPOUND_STRING(
-            "用叶子做成的大型\n桌子，上面可放置\n东西"),
+            "A large desk made\n"
+            "of leaves. Put some\n"
+            "decorations on it."),
         .tiles = DecorGfx_COMFORT_DESK,
         .icon = {gDecorIcon_ComfortDesk, gDecorIconPalette_ComfortDesk},
     },
@@ -87,13 +97,15 @@ const struct Decoration gDecorations[] =
     [DECOR_PRETTY_DESK] =
     {
         .id = DECOR_PRETTY_DESK,
-        .name = _("漂亮桌子"),
+        .name = _("[Pretty Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
         .description = COMPOUND_STRING(
-            "用玻璃做成的巨大\n桌子，可放置许多\n东西"),
+            "A huge desk made\n"
+            "of glass. Holds lots\n"
+            "of decorations."),
         .tiles = DecorGfx_PRETTY_DESK,
         .icon = {gDecorIcon_PrettyDesk, gDecorIconPalette_PrettyDesk},
     },
@@ -101,13 +113,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BRICK_DESK] =
     {
         .id = DECOR_BRICK_DESK,
-        .name = _("砖块桌子"),
+        .name = _("[Brick Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
         .description = COMPOUND_STRING(
-            "用砖块做成的巨大\n桌子，可放置许多\n东西"),
+            "A huge desk made\n"
+            "of brick. Holds lots\n"
+            "of decorations."),
         .tiles = DecorGfx_BRICK_DESK,
         .icon = {gDecorIcon_BrickDesk, gDecorIconPalette_BrickDesk},
     },
@@ -115,13 +129,15 @@ const struct Decoration gDecorations[] =
     [DECOR_CAMP_DESK] =
     {
         .id = DECOR_CAMP_DESK,
-        .name = _("露营桌子"),
+        .name = _("[Camp Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
         .description = COMPOUND_STRING(
-            "用圆木做成的巨大\n桌子，可放置许多\n东西"),
+            "A huge desk made\n"
+            "of logs. Put lots of\n"
+            "decorations on it."),
         .tiles = DecorGfx_CAMP_DESK,
         .icon = {gDecorIcon_CampDesk, gDecorIconPalette_CampDesk},
     },
@@ -129,13 +145,15 @@ const struct Decoration gDecorations[] =
     [DECOR_HARD_DESK] =
     {
         .id = DECOR_HARD_DESK,
-        .name = _("坚硬桌子"),
+        .name = _("[Hard Desk]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_DESK,
         .price = 9000,
         .description = COMPOUND_STRING(
-            "用石头做成的巨大\n桌子，可放置许多\n东西"),
+            "A huge desk made\n"
+            "of rocks. Holds\n"
+            "many decorations."),
         .tiles = DecorGfx_HARD_DESK,
         .icon = {gDecorIcon_HardDesk, gDecorIconPalette_HardDesk},
     },
@@ -143,13 +161,14 @@ const struct Decoration gDecorations[] =
     [DECOR_SMALL_CHAIR] =
     {
         .id = DECOR_SMALL_CHAIR,
-        .name = _("小型椅子"),
+        .name = _("[Small Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "只能一个人坐的\n小椅子"),
+            "A small chair made\n"
+            "for one."),
         .tiles = DecorGfx_SMALL_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -157,13 +176,15 @@ const struct Decoration gDecorations[] =
     [DECOR_POKEMON_CHAIR] =
     {
         .id = DECOR_POKEMON_CHAIR,
-        .name = _("精灵球椅子"),
+        .name = _("[Pokémon Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "有着精灵球模样的\n小型椅子"),
+            "A small chair built\n"
+            "in the shape of a\n"
+            "[Poké Ball]."),
         .tiles = DecorGfx_POKEMON_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -171,13 +192,14 @@ const struct Decoration gDecorations[] =
     [DECOR_HEAVY_CHAIR] =
     {
         .id = DECOR_HEAVY_CHAIR,
-        .name = _("沉重椅子"),
+        .name = _("[Heavy Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "用铁做成的小型\n椅子"),
+            "A small chair made\n"
+            "of steel."),
         .tiles = DecorGfx_HEAVY_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -185,13 +207,14 @@ const struct Decoration gDecorations[] =
     [DECOR_PRETTY_CHAIR] =
     {
         .id = DECOR_PRETTY_CHAIR,
-        .name = _("粗糙椅子"),
+        .name = _("[Pretty Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "用木头做成的小型\n椅子"),
+            "A small chair made\n"
+            "of glass."),
         .tiles = DecorGfx_PRETTY_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -199,13 +222,14 @@ const struct Decoration gDecorations[] =
     [DECOR_COMFORT_CHAIR] =
     {
         .id = DECOR_COMFORT_CHAIR,
-        .name = _("松软椅子"),
+        .name = _("[Comfort Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "用叶子做成的小型\n椅子"),
+            "A small chair made\n"
+            "of leaves."),
         .tiles = DecorGfx_COMFORT_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -213,13 +237,14 @@ const struct Decoration gDecorations[] =
     [DECOR_RAGGED_CHAIR] =
     {
         .id = DECOR_RAGGED_CHAIR,
-        .name = _("漂亮椅子"),
+        .name = _("[Ragged Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "用玻璃做成的小型\n椅子"),
+            "A small chair made\n"
+            "of wood."),
         .tiles = DecorGfx_RAGGED_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -227,13 +252,14 @@ const struct Decoration gDecorations[] =
     [DECOR_BRICK_CHAIR] =
     {
         .id = DECOR_BRICK_CHAIR,
-        .name = _("砖块椅子"),
+        .name = _("[Brick Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "用砖块做成的小型\n椅子"),
+            "A small chair made\n"
+            "of brick."),
         .tiles = DecorGfx_BRICK_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -241,13 +267,14 @@ const struct Decoration gDecorations[] =
     [DECOR_CAMP_CHAIR] =
     {
         .id = DECOR_CAMP_CHAIR,
-        .name = _("露营椅子"),
+        .name = _("[Camp Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "用圆木做成的小型\n椅子"),
+            "A small chair made\n"
+            "of logs."),
         .tiles = DecorGfx_CAMP_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -255,13 +282,14 @@ const struct Decoration gDecorations[] =
     [DECOR_HARD_CHAIR] =
     {
         .id = DECOR_HARD_CHAIR,
-        .name = _("坚硬椅子"),
+        .name = _("[Hard Chair]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CHAIR,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "用石头做成的小型\n椅子"),
+            "A small chair made\n"
+            "of rock."),
         .tiles = DecorGfx_HARD_CHAIR,
         .icon = {NULL, NULL},
     },
@@ -269,13 +297,14 @@ const struct Decoration gDecorations[] =
     [DECOR_RED_PLANT] =
     {
         .id = DECOR_RED_PLANT,
-        .name = _("鲜红盆栽"),
+        .name = _("[Red Plant]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_PLANT,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "种着鲜红花朵的\n盆栽"),
+            "A vivid red potted\n"
+            "plant."),
         .tiles = DecorGfx_RED_PLANT,
         .icon = {gDecorIcon_RedPlant, gDecorIconPalette_RedPlant},
     },
@@ -283,13 +312,14 @@ const struct Decoration gDecorations[] =
     [DECOR_TROPICAL_PLANT] =
     {
         .id = DECOR_TROPICAL_PLANT,
-        .name = _("南国盆栽"),
+        .name = _("[Tropical Plant]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_PLANT,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "种着南国花朵的\n盆栽"),
+            "A flowering tropical\n"
+            "plant in a pot."),
         .tiles = DecorGfx_TROPICAL_PLANT,
         .icon = {gDecorIcon_TropicalPlant, gDecorIconPalette_TropicalPlant},
     },
@@ -297,13 +327,14 @@ const struct Decoration gDecorations[] =
     [DECOR_PRETTY_FLOWERS] =
     {
         .id = DECOR_PRETTY_FLOWERS,
-        .name = _("可爱的花"),
+        .name = _("[Pretty Flowers]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_PLANT,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "种着可爱花朵的\n盆栽"),
+            "A pot of cute\n"
+            "flowers."),
         .tiles = DecorGfx_PRETTY_FLOWERS,
         .icon = {gDecorIcon_PrettyFlowers, gDecorIconPalette_PrettyFlowers},
     },
@@ -311,13 +342,15 @@ const struct Decoration gDecorations[] =
     [DECOR_COLORFUL_PLANT] =
     {
         .id = DECOR_COLORFUL_PLANT,
-        .name = _("鲜艳盆栽"),
+        .name = _("[Colorful Plant]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_PLANT,
         .price = 5000,
         .description = COMPOUND_STRING(
-            "栽着各式各样花朵\n的大型盆栽"),
+            "A large pot with\n"
+            "many colorful\n"
+            "flowers."),
         .tiles = DecorGfx_COLORFUL_PLANT,
         .icon = {gDecorIcon_ColorfulPlant, gDecorIconPalette_ColorfulPlant},
     },
@@ -325,13 +358,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BIG_PLANT] =
     {
         .id = DECOR_BIG_PLANT,
-        .name = _("大盆栽"),
+        .name = _("[Big Plant]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_PLANT,
         .price = 5000,
         .description = COMPOUND_STRING(
-            "种著像雨伞般树木\n的大型盆栽"),
+            "A large, umbrella-\n"
+            "shaped plant in a\n"
+            "big pot."),
         .tiles = DecorGfx_BIG_PLANT,
         .icon = {gDecorIcon_BigPlant, gDecorIconPalette_BigPlant},
     },
@@ -339,13 +374,14 @@ const struct Decoration gDecorations[] =
     [DECOR_GORGEOUS_PLANT] =
     {
         .id = DECOR_GORGEOUS_PLANT,
-        .name = _("高大盆栽"),
+        .name = _("[Gorgeous Plant]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_PLANT,
         .price = 5000,
         .description = COMPOUND_STRING(
-            "种著高大树木的\n大型盆栽"),
+            "A large, impressive\n"
+            "plant in a big pot."),
         .tiles = DecorGfx_GORGEOUS_PLANT,
         .icon = {gDecorIcon_GorgeousPlant, gDecorIconPalette_GorgeousPlant},
     },
@@ -353,13 +389,15 @@ const struct Decoration gDecorations[] =
     [DECOR_RED_BRICK] =
     {
         .id = DECOR_RED_BRICK,
-        .name = _("红色砖块"),
+        .name = _("[Red Brick]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "红色的砖块，\n上面可放置东西"),
+            "A red-colored brick.\n"
+            "Decorations can be\n"
+            "placed on top."),
         .tiles = DecorGfx_RED_BRICK,
         .icon = {gDecorIcon_RedBrick, gDecorIconPalette_RedBrick},
     },
@@ -367,13 +405,15 @@ const struct Decoration gDecorations[] =
     [DECOR_YELLOW_BRICK] =
     {
         .id = DECOR_YELLOW_BRICK,
-        .name = _("黄色砖块"),
+        .name = _("[Yellow Brick]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "黄色的砖块，\n上面可放置东西"),
+            "A yellow-colored\n"
+            "brick. Put some\n"
+            "decorations on top."),
         .tiles = DecorGfx_YELLOW_BRICK,
         .icon = {gDecorIcon_YellowBrick, gDecorIconPalette_YellowBrick},
     },
@@ -381,13 +421,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BLUE_BRICK] =
     {
         .id = DECOR_BLUE_BRICK,
-        .name = _("蓝色砖块"),
+        .name = _("[Blue Brick]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "蓝色的砖块，\n上面可放置东西"),
+            "A blue-colored\n"
+            "brick. Put some\n"
+            "decorations on top."),
         .tiles = DecorGfx_BLUE_BRICK,
         .icon = {gDecorIcon_BlueBrick, gDecorIconPalette_BlueBrick},
     },
@@ -395,13 +437,15 @@ const struct Decoration gDecorations[] =
     [DECOR_RED_BALLOON] =
     {
         .id = DECOR_RED_BALLOON,
-        .name = _("红色气球"),
+        .name = _("[Red Balloon]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "装有水的红色气球\n，踩上去就会破掉"),
+            "A red balloon filled\n"
+            "with water. Bursts\n"
+            "if stepped on."),
         .tiles = DecorGfx_RED_BALLOON,
         .icon = {NULL, NULL},
     },
@@ -409,13 +453,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BLUE_BALLOON] =
     {
         .id = DECOR_BLUE_BALLOON,
-        .name = _("蓝色气球"),
+        .name = _("[Blue Balloon]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "装有水的蓝色气球\n，踩上去就会破掉"),
+            "A blue balloon filled\n"
+            "with water. Bursts\n"
+            "if stepped on."),
         .tiles = DecorGfx_BLUE_BALLOON,
         .icon = {NULL, NULL},
     },
@@ -423,13 +469,15 @@ const struct Decoration gDecorations[] =
     [DECOR_YELLOW_BALLOON] =
     {
         .id = DECOR_YELLOW_BALLOON,
-        .name = _("黄色气球"),
+        .name = _("[Yellow Balloon]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "装有水的黄色气球\n，踩上去就会破掉"),
+            "A yellow balloon\n"
+            "filled with water.\n"
+            "Pops if stepped on."),
         .tiles = DecorGfx_YELLOW_BALLOON,
         .icon = {NULL, NULL},
     },
@@ -437,13 +485,15 @@ const struct Decoration gDecorations[] =
     [DECOR_RED_TENT] =
     {
         .id = DECOR_RED_TENT,
-        .name = _("红色帐篷"),
+        .name = _("[Red Tent]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_ORNAMENT,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "大型的红色账篷，\n可以进入里面"),
+            "A large red tent.\n"
+            "You can hide inside\n"
+            "it."),
         .tiles = DecorGfx_RED_TENT,
         .icon = {gDecorIcon_RedTent, gDecorIconPalette_RedTent},
     },
@@ -451,13 +501,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BLUE_TENT] =
     {
         .id = DECOR_BLUE_TENT,
-        .name = _("蓝色帐篷"),
+        .name = _("[Blue Tent]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_ORNAMENT,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "大型的蓝色账篷，\n可以进入里面"),
+            "A large blue tent.\n"
+            "You can hide inside\n"
+            "it."),
         .tiles = DecorGfx_BLUE_TENT,
         .icon = {gDecorIcon_BlueTent, gDecorIconPalette_BlueTent},
     },
@@ -465,13 +517,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SOLID_BOARD] =
     {
         .id = DECOR_SOLID_BOARD,
-        .name = _("结实木板"),
+        .name = _("[Solid Board]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "放在洞穴的上方\n的话就可以走到\n对面去"),
+            "Place over a hole to\n"
+            "cross to the other\n"
+            "side."),
         .tiles = DecorGfx_SOLID_BOARD,
         .icon = {gDecorIcon_SolidBoard, gDecorIconPalette_SolidBoard},
     },
@@ -479,13 +533,14 @@ const struct Decoration gDecorations[] =
     [DECOR_SLIDE] =
     {
         .id = DECOR_SLIDE,
-        .name = _("滑梯"),
+        .name = _("[Slide]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_2x4,
         .category = DECORCAT_ORNAMENT,
         .price = 8000,
         .description = COMPOUND_STRING(
-            "从台子上方可以\n滑下来"),
+            "Use to slide down\n"
+            "from the platform."),
         .tiles = DecorGfx_SLIDE,
         .icon = {gDecorIcon_Slide, gDecorIconPalette_Slide},
     },
@@ -493,13 +548,14 @@ const struct Decoration gDecorations[] =
     [DECOR_FENCE_LENGTH] =
     {
         .id = DECOR_FENCE_LENGTH,
-        .name = _("竖栅栏"),
+        .name = _("[Fence Length]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "小型的栅栏，\n无法加以通过"),
+            "A small fence that\n"
+            "blocks passage."),
         .tiles = DecorGfx_FENCE_LENGTH,
         .icon = {NULL, NULL},
     },
@@ -507,13 +563,14 @@ const struct Decoration gDecorations[] =
     [DECOR_FENCE_WIDTH] =
     {
         .id = DECOR_FENCE_WIDTH,
-        .name = _("横栅栏"),
+        .name = _("[Fence Width]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "小型的栅栏，\n无法加以通过"),
+            "A small fence that\n"
+            "blocks passage."),
         .tiles = DecorGfx_FENCE_WIDTH,
         .icon = {NULL, NULL},
     },
@@ -521,13 +578,15 @@ const struct Decoration gDecorations[] =
     [DECOR_TIRE] =
     {
         .id = DECOR_TIRE,
-        .name = _("轮胎"),
+        .name = _("[Tire]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_2x2,
         .category = DECORCAT_ORNAMENT,
         .price = 800,
         .description = COMPOUND_STRING(
-            "老旧的大型轮胎，\n上面可放置东西"),
+            "An old large tire.\n"
+            "Decorations can be\n"
+            "placed on top."),
         .tiles = DecorGfx_TIRE,
         .icon = {gDecorIcon_Tire, gDecorIconPalette_Tire},
     },
@@ -535,13 +594,14 @@ const struct Decoration gDecorations[] =
     [DECOR_STAND] =
     {
         .id = DECOR_STAND,
-        .name = _("大平台"),
+        .name = _("[Stand]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_4x2,
         .category = DECORCAT_ORNAMENT,
         .price = 7000,
         .description = COMPOUND_STRING(
-            "踩著阶梯就可以\n爬到台上"),
+            "A large pedestal\n"
+            "with steps."),
         .tiles = DecorGfx_STAND,
         .icon = {gDecorIcon_Stand, gDecorIconPalette_Stand},
     },
@@ -549,13 +609,15 @@ const struct Decoration gDecorations[] =
     [DECOR_MUD_BALL] =
     {
         .id = DECOR_MUD_BALL,
-        .name = _("泥巴丸子"),
+        .name = _("[Mud Ball]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 200,
         .description = COMPOUND_STRING(
-            "圆形的泥巴丸子，\n一踩上去就会破掉"),
+            "A large ball of mud.\n"
+            "Crumbles if stepped\n"
+            "on."),
         .tiles = DecorGfx_MUD_BALL,
         .icon = {NULL, NULL},
     },
@@ -563,13 +625,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BREAKABLE_DOOR] =
     {
         .id = DECOR_BREAKABLE_DOOR,
-        .name = _("可以打破的门"),
+        .name = _("[Breakable Door]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "可以穿越通过的\n奇怪门板"),
+            "A weird door that\n"
+            "people can walk\n"
+            "right through."),
         .tiles = DecorGfx_BREAKABLE_DOOR,
         .icon = {gDecorIcon_BreakableDoor, gDecorIconPalette_BreakableDoor},
     },
@@ -577,13 +641,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SAND_ORNAMENT] =
     {
         .id = DECOR_SAND_ORNAMENT,
-        .name = _("沙制装饰品"),
+        .name = _("[Sand Ornament]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "一碰触就会崩塌的\n摆饰物品"),
+            "An ornament made\n"
+            "of sand. Crumbles if\n"
+            "touched."),
         .tiles = DecorGfx_SAND_ORNAMENT,
         .icon = {gDecorIcon_SandOrnament, gDecorIconPalette_SandOrnament},
     },
@@ -591,13 +657,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SILVER_SHIELD] =
     {
         .id = DECOR_SILVER_SHIELD,
-        .name = _("银盾"),
+        .name = _("[Silver Shield]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 0,
         .description = COMPOUND_STRING(
-            "在对战塔战胜\n50人的纪念奖牌"),
+            "Awarded for 50\n"
+            "straight wins at\n"
+            "the [Battle Tower]."),
         .tiles = DecorGfx_SILVER_SHIELD,
         .icon = {NULL, NULL},
     },
@@ -605,13 +673,15 @@ const struct Decoration gDecorations[] =
     [DECOR_GOLD_SHIELD] =
     {
         .id = DECOR_GOLD_SHIELD,
-        .name = _("金盾"),
+        .name = _("[Gold Shield]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 0,
         .description = COMPOUND_STRING(
-            "在对战塔战胜\n100人的纪念奖牌"),
+            "Awarded for 100\n"
+            "straight wins at\n"
+            "the [Battle Tower]."),
         .tiles = DecorGfx_GOLD_SHIELD,
         .icon = {NULL, NULL},
     },
@@ -619,13 +689,15 @@ const struct Decoration gDecorations[] =
     [DECOR_GLASS_ORNAMENT] =
     {
         .id = DECOR_GLASS_ORNAMENT,
-        .name = _("玻璃工艺品"),
+        .name = _("[Glass Ornament]"),
         .permission = DECORPERM_BEHIND_FLOOR,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_ORNAMENT,
         .price = 0,
         .description = COMPOUND_STRING(
-            "以玻璃依照美术馆\n里的知名雕刻模仿\n制作而成的东西"),
+            "A glass replica of\n"
+            "a famous sculpture\n"
+            "at the [Art Museum]."),
         .tiles = DecorGfx_GLASS_ORNAMENT,
         .icon = {gDecorIcon_GlassOrnament, gDecorIconPalette_GlassOrnament},
     },
@@ -633,13 +705,14 @@ const struct Decoration gDecorations[] =
     [DECOR_TV] =
     {
         .id = DECOR_TV,
-        .name = _("电视机"),
+        .name = _("TV"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "灰色的小型玩具\n电视机"),
+            "A small, gray-\n"
+            "colored toy TV."),
         .tiles = DecorGfx_TV,
         .icon = {NULL, NULL},
     },
@@ -647,13 +720,15 @@ const struct Decoration gDecorations[] =
     [DECOR_ROUND_TV] =
     {
         .id = DECOR_ROUND_TV,
-        .name = _("圆形电视机"),
+        .name = _("[Round Tv]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以橡实果的样子\n所制作的玩具\n电视机"),
+            "A toy TV modeled\n"
+            "in the image of a\n"
+            "[Seedot]."),
         .tiles = DecorGfx_ROUND_TV,
         .icon = {NULL, NULL},
     },
@@ -661,13 +736,15 @@ const struct Decoration gDecorations[] =
     [DECOR_CUTE_TV] =
     {
         .id = DECOR_CUTE_TV,
-        .name = _("可爱电视机"),
+        .name = _("[Cute Tv]"),
         .permission = DECORPERM_SOLID_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_ORNAMENT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以向尾喵的样子\n所制作的玩具\n电视机"),
+            "A toy TV modeled\n"
+            "in the image of a\n"
+            "[Skitty]."),
         .tiles = DecorGfx_CUTE_TV,
         .icon = {NULL, NULL},
     },
@@ -675,13 +752,15 @@ const struct Decoration gDecorations[] =
     [DECOR_GLITTER_MAT] =
     {
         .id = DECOR_GLITTER_MAT,
-        .name = _("闪亮地毯"),
+        .name = _("[Glitter Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "踩上去之后会\n闪亮亮的神奇地毯"),
+            "An odd mat that\n"
+            "glitters if stepped\n"
+            "on."),
         .tiles = DecorGfx_GLITTER_MAT,
         .icon = {NULL, NULL},
     },
@@ -689,13 +768,15 @@ const struct Decoration gDecorations[] =
     [DECOR_JUMP_MAT] =
     {
         .id = DECOR_JUMP_MAT,
-        .name = _("跳跃地毯"),
+        .name = _("[Jump Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "踩上去之后会\n跳跃的恶作剧地毯"),
+            "A trick mat that\n"
+            "jumps when it is\n"
+            "stepped on."),
         .tiles = DecorGfx_JUMP_MAT,
         .icon = {NULL, NULL},
     },
@@ -703,13 +784,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SPIN_MAT] =
     {
         .id = DECOR_SPIN_MAT,
-        .name = _("旋转地毯"),
+        .name = _("[Spin Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "踩上去之后会\n旋转的恶作剧地毯"),
+            "A trick mat that\n"
+            "spins around when\n"
+            "stepped on."),
         .tiles = DecorGfx_SPIN_MAT,
         .icon = {NULL, NULL},
     },
@@ -717,13 +800,15 @@ const struct Decoration gDecorations[] =
     [DECOR_C_LOW_NOTE_MAT] =
     {
         .id = DECOR_C_LOW_NOTE_MAT,
-        .name = _("低C音符地毯"),
+        .name = _("C Low [Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出\n低音Do声的地毯"),
+            "A mat that plays\n"
+            "a low C note when\n"
+            "stepped on."),
         .tiles = DecorGfx_C_LOW_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -731,13 +816,15 @@ const struct Decoration gDecorations[] =
     [DECOR_D_NOTE_MAT] =
     {
         .id = DECOR_D_NOTE_MAT,
-        .name = _("D音符地毯"),
+        .name = _("[D Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出\nRe声的地毯"),
+            "A mat that plays\n"
+            "a D note when\n"
+            "stepped on."),
         .tiles = DecorGfx_D_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -745,13 +832,15 @@ const struct Decoration gDecorations[] =
     [DECOR_E_NOTE_MAT] =
     {
         .id = DECOR_E_NOTE_MAT,
-        .name = _("E音符地毯"),
+        .name = _("[E Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出\nMi声的地毯"),
+            "A mat that plays\n"
+            "an E note when\n"
+            "stepped on."),
         .tiles = DecorGfx_E_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -759,13 +848,15 @@ const struct Decoration gDecorations[] =
     [DECOR_F_NOTE_MAT] =
     {
         .id = DECOR_F_NOTE_MAT,
-        .name = _("F音符地毯"),
+        .name = _("[F Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出\nFa声的地毯"),
+            "A mat that plays\n"
+            "an F note when\n"
+            "stepped on."),
         .tiles = DecorGfx_F_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -773,13 +864,15 @@ const struct Decoration gDecorations[] =
     [DECOR_G_NOTE_MAT] =
     {
         .id = DECOR_G_NOTE_MAT,
-        .name = _("G音符地毯"),
+        .name = _("[G Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出\nSo声的地毯"),
+            "A mat that plays\n"
+            "a G note when\n"
+            "stepped on."),
         .tiles = DecorGfx_G_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -787,13 +880,15 @@ const struct Decoration gDecorations[] =
     [DECOR_A_NOTE_MAT] =
     {
         .id = DECOR_A_NOTE_MAT,
-        .name = _("A音符地毯"),
+        .name = _("[A Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出\nLa声的地毯"),
+            "A mat that plays\n"
+            "an A note when\n"
+            "stepped on."),
         .tiles = DecorGfx_A_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -801,13 +896,15 @@ const struct Decoration gDecorations[] =
     [DECOR_B_NOTE_MAT] =
     {
         .id = DECOR_B_NOTE_MAT,
-        .name = _("B音符地毯"),
+        .name = _("[B Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出Ti声的地毯"),
+            "A mat that plays\n"
+            "a B note when\n"
+            "stepped on."),
         .tiles = DecorGfx_B_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -815,13 +912,15 @@ const struct Decoration gDecorations[] =
     [DECOR_C_HIGH_NOTE_MAT] =
     {
         .id = DECOR_C_HIGH_NOTE_MAT,
-        .name = _("高C音符地毯"),
+        .name = _("C High [Note Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_MAT,
         .price = 500,
         .description = COMPOUND_STRING(
-            "踩上去后会发出\n高音Do声的地毯"),
+            "A mat that plays\n"
+            "a high C note when\n"
+            "stepped on."),
         .tiles = DecorGfx_C_HIGH_NOTE_MAT,
         .icon = {NULL, NULL},
     },
@@ -829,13 +928,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SURF_MAT] =
     {
         .id = DECOR_SURF_MAT,
-        .name = _("冲浪地毯"),
+        .name = _("[Surf Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以冲浪形象制作的\n地毯，上面可放置\n东西"),
+            "A mat designed with\n"
+            "a [Surf] image.\n"
+            "Put items on top."),
         .tiles = DecorGfx_SURF_MAT,
         .icon = {gDecorIcon_SurfMat, gDecorIconPalette_SurfMat},
     },
@@ -843,13 +944,15 @@ const struct Decoration gDecorations[] =
     [DECOR_THUNDER_MAT] =
     {
         .id = DECOR_THUNDER_MAT,
-        .name = _("打雷地毯"),
+        .name = _("[Thunder Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以打雷形象制作的\n地毯，上面可放置\n东西"),
+            "A mat designed with\n"
+            "a [Thunder] image.\n"
+            "Put items on top."),
         .tiles = DecorGfx_THUNDER_MAT,
         .icon = {gDecorIcon_ThunderMat, gDecorIconPalette_ThunderMat},
     },
@@ -857,13 +960,15 @@ const struct Decoration gDecorations[] =
     [DECOR_FIRE_BLAST_MAT] =
     {
         .id = DECOR_FIRE_BLAST_MAT,
-        .name = _("大字爆炎地毯"),
+        .name = _("[Fire Blast Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以大字爆炎形象\n制作的地毯，上面\n可放置东西"),
+            "A mat designed with\n"
+            "a [Fire Blast] image.\n"
+            "Put items on top."),
         .tiles = DecorGfx_FIRE_BLAST_MAT,
         .icon = {gDecorIcon_FireBlastMat, gDecorIconPalette_FireBlastMat},
     },
@@ -871,13 +976,15 @@ const struct Decoration gDecorations[] =
     [DECOR_POWDER_SNOW_MAT] =
     {
         .id = DECOR_POWDER_SNOW_MAT,
-        .name = _("细雪地毯"),
+        .name = _("[Powder Snow Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以细雪形象制作的\n地毯，上面可放置\n东西"),
+            "A mat with a [Powder]\n"
+            "[Snow] image design.\n"
+            "Put items on top."),
         .tiles = DecorGfx_POWDER_SNOW_MAT,
         .icon = {gDecorIcon_PowderSnowMat, gDecorIconPalette_PowderSnowMat},
     },
@@ -885,13 +992,15 @@ const struct Decoration gDecorations[] =
     [DECOR_ATTRACT_MAT] =
     {
         .id = DECOR_ATTRACT_MAT,
-        .name = _("迷人地毯"),
+        .name = _("[Attract Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以迷人形象制作的\n地毯，上面可放置\n东西"),
+            "A mat designed with\n"
+            "an [Attract] image.\n"
+            "Put items on top."),
         .tiles = DecorGfx_ATTRACT_MAT,
         .icon = {gDecorIcon_AttractMat, gDecorIconPalette_AttractMat},
     },
@@ -899,13 +1008,15 @@ const struct Decoration gDecorations[] =
     [DECOR_FISSURE_MAT] =
     {
         .id = DECOR_FISSURE_MAT,
-        .name = _("地裂地毯"),
+        .name = _("[Fissure Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以地裂形象制作的\n地毯，上面可放置\n东西"),
+            "A mat designed with\n"
+            "a [Fissure] image.\n"
+            "Put items on top."),
         .tiles = DecorGfx_FISSURE_MAT,
         .icon = {gDecorIcon_FissureMat, gDecorIconPalette_FissureMat},
     },
@@ -913,13 +1024,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SPIKES_MAT] =
     {
         .id = DECOR_SPIKES_MAT,
-        .name = _("撒菱地毯"),
+        .name = _("[Spikes Mat]"),
         .permission = DECORPERM_PASS_FLOOR,
         .shape = DECORSHAPE_3x3,
         .category = DECORCAT_MAT,
         .price = 4000,
         .description = COMPOUND_STRING(
-            "以撒菱形象制作的\n地毯，上面可放置\n东西"),
+            "A mat designed with\n"
+            "a [Spikes] image.\n"
+            "Put items on top."),
         .tiles = DecorGfx_SPIKES_MAT,
         .icon = {gDecorIcon_SpikesMat, gDecorIconPalette_SpikesMat},
     },
@@ -927,13 +1040,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BALL_POSTER] =
     {
         .id = DECOR_BALL_POSTER,
-        .name = _("精灵球海报"),
+        .name = _("[Ball Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "印有精灵球的\n小张海报"),
+            "A small poster\n"
+            "printed with [Poké]\n"
+            "[Balls]."),
         .tiles = DecorGfx_BALL_POSTER,
         .icon = {NULL, NULL},
     },
@@ -941,13 +1056,14 @@ const struct Decoration gDecorations[] =
     [DECOR_GREEN_POSTER] =
     {
         .id = DECOR_GREEN_POSTER,
-        .name = _("绿色海报"),
+        .name = _("[Green Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "印有木守宫的\n小张海报"),
+            "A small poster with\n"
+            "a [Treecko] print."),
         .tiles = DecorGfx_GREEN_POSTER,
         .icon = {NULL, NULL},
     },
@@ -955,13 +1071,14 @@ const struct Decoration gDecorations[] =
     [DECOR_RED_POSTER] =
     {
         .id = DECOR_RED_POSTER,
-        .name = _("红色海报"),
+        .name = _("[Red Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "印有火稚鸡的\n小张海报"),
+            "A small poster with\n"
+            "a [Torchic] print."),
         .tiles = DecorGfx_RED_POSTER,
         .icon = {NULL, NULL},
     },
@@ -969,13 +1086,14 @@ const struct Decoration gDecorations[] =
     [DECOR_BLUE_POSTER] =
     {
         .id = DECOR_BLUE_POSTER,
-        .name = _("水色海报"),
+        .name = _("[Blue Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "印有水跃鱼的\n小张海报"),
+            "A small poster with\n"
+            "a [Mudkip] print."),
         .tiles = DecorGfx_BLUE_POSTER,
         .icon = {NULL, NULL},
     },
@@ -983,13 +1101,14 @@ const struct Decoration gDecorations[] =
     [DECOR_CUTE_POSTER] =
     {
         .id = DECOR_CUTE_POSTER,
-        .name = _("可爱海报"),
+        .name = _("[Cute Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_POSTER,
         .price = 1000,
         .description = COMPOUND_STRING(
-            "印有露力丽的\n小张海报"),
+            "A small poster with\n"
+            "an [Azurill] print."),
         .tiles = DecorGfx_CUTE_POSTER,
         .icon = {NULL, NULL},
     },
@@ -997,13 +1116,15 @@ const struct Decoration gDecorations[] =
     [DECOR_PIKA_POSTER] =
     {
         .id = DECOR_PIKA_POSTER,
-        .name = _("皮卡皮卡海报"),
+        .name = _("[Pika Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
         .description = COMPOUND_STRING(
-            "印有皮卡丘和皮丘\n的大张海报"),
+            "A large poster with\n"
+            "a [Pikachu] and\n"
+            "[Pichu] print."),
         .tiles = DecorGfx_PIKA_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1011,13 +1132,14 @@ const struct Decoration gDecorations[] =
     [DECOR_LONG_POSTER] =
     {
         .id = DECOR_LONG_POSTER,
-        .name = _("长的海报"),
+        .name = _("[Long Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
         .description = COMPOUND_STRING(
-            "印有饭匙蛇的\n大张海报"),
+            "A large poster with\n"
+            "a [Seviper] print."),
         .tiles = DecorGfx_LONG_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1025,13 +1147,14 @@ const struct Decoration gDecorations[] =
     [DECOR_SEA_POSTER] =
     {
         .id = DECOR_SEA_POSTER,
-        .name = _("大海海报"),
+        .name = _("[Sea Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
         .description = COMPOUND_STRING(
-            "印有古空棘鱼的\n大张海报"),
+            "A large poster with\n"
+            "a [Relicanth] print."),
         .tiles = DecorGfx_SEA_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1039,13 +1162,14 @@ const struct Decoration gDecorations[] =
     [DECOR_SKY_POSTER] =
     {
         .id = DECOR_SKY_POSTER,
-        .name = _("天空海报"),
+        .name = _("[Sky Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
         .description = COMPOUND_STRING(
-            "印有长翅鸥的\n大张海报"),
+            "A large poster with\n"
+            "a [Wingull] print."),
         .tiles = DecorGfx_SKY_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1053,13 +1177,14 @@ const struct Decoration gDecorations[] =
     [DECOR_KISS_POSTER] =
     {
         .id = DECOR_KISS_POSTER,
-        .name = _("飞吻海报"),
+        .name = _("[Kiss Poster]"),
         .permission = DECORPERM_NA_WALL,
         .shape = DECORSHAPE_2x1,
         .category = DECORCAT_POSTER,
         .price = 1500,
         .description = COMPOUND_STRING(
-            "印有迷唇娃的\n大张海报"),
+            "A large poster with\n"
+            "a [Smoochum] print."),
         .tiles = DecorGfx_KISS_POSTER,
         .icon = {NULL, NULL},
     },
@@ -1067,13 +1192,15 @@ const struct Decoration gDecorations[] =
     [DECOR_PICHU_DOLL] =
     {
         .id = DECOR_PICHU_DOLL,
-        .name = _("皮丘玩偶"),
+        .name = _("[Pichu Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "皮丘玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Pichu] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_PICHU_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1081,13 +1208,15 @@ const struct Decoration gDecorations[] =
     [DECOR_PIKACHU_DOLL] =
     {
         .id = DECOR_PIKACHU_DOLL,
-        .name = _("皮卡丘玩偶"),
+        .name = _("[Pikachu Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "皮卡丘玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Pikachu] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_PIKACHU_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1095,13 +1224,15 @@ const struct Decoration gDecorations[] =
     [DECOR_MARILL_DOLL] =
     {
         .id = DECOR_MARILL_DOLL,
-        .name = _("玛力露玩偶"),
+        .name = _("[Marill Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "玛力露玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Marill] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_MARILL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1109,13 +1240,15 @@ const struct Decoration gDecorations[] =
     [DECOR_TOGEPI_DOLL] =
     {
         .id = DECOR_TOGEPI_DOLL,
-        .name = _("波克比玩偶"),
+        .name = _("[Togepi Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "波克比玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Togepi] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_TOGEPI_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1123,13 +1256,15 @@ const struct Decoration gDecorations[] =
     [DECOR_CYNDAQUIL_DOLL] =
     {
         .id = DECOR_CYNDAQUIL_DOLL,
-        .name = _("火球鼠玩偶"),
+        .name = _("[Cyndaquil Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "火球鼠玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Cyndaquil] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_CYNDAQUIL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1137,13 +1272,15 @@ const struct Decoration gDecorations[] =
     [DECOR_CHIKORITA_DOLL] =
     {
         .id = DECOR_CHIKORITA_DOLL,
-        .name = _("菊草叶玩偶"),
+        .name = _("[Chikorita Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "菊草叶玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Chikorita] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_CHIKORITA_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1151,13 +1288,15 @@ const struct Decoration gDecorations[] =
     [DECOR_TOTODILE_DOLL] =
     {
         .id = DECOR_TOTODILE_DOLL,
-        .name = _("小锯鳄玩偶"),
+        .name = _("[Totodile Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "小锯鳄玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Totodile] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_TOTODILE_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1165,13 +1304,15 @@ const struct Decoration gDecorations[] =
     [DECOR_JIGGLYPUFF_DOLL] =
     {
         .id = DECOR_JIGGLYPUFF_DOLL,
-        .name = _("胖丁玩偶"),
+        .name = _("[Jigglypuff Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "胖丁玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Jigglypuff] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_JIGGLYPUFF_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1179,13 +1320,15 @@ const struct Decoration gDecorations[] =
     [DECOR_MEOWTH_DOLL] =
     {
         .id = DECOR_MEOWTH_DOLL,
-        .name = _("喵喵玩偶"),
+        .name = _("[Meowth Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "喵喵玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Meowth] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_MEOWTH_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1193,13 +1336,15 @@ const struct Decoration gDecorations[] =
     [DECOR_CLEFAIRY_DOLL] =
     {
         .id = DECOR_CLEFAIRY_DOLL,
-        .name = _("皮皮玩偶"),
+        .name = _("[Clefairy Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "皮皮玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Clefairy] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_CLEFAIRY_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1207,13 +1352,15 @@ const struct Decoration gDecorations[] =
     [DECOR_DITTO_DOLL] =
     {
         .id = DECOR_DITTO_DOLL,
-        .name = _("百变怪玩偶"),
+        .name = _("[Ditto Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "百变怪玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Ditto] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_DITTO_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1221,13 +1368,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SMOOCHUM_DOLL] =
     {
         .id = DECOR_SMOOCHUM_DOLL,
-        .name = _("迷唇娃玩偶"),
+        .name = _("[Smoochum Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "迷唇娃玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Smoochum] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_SMOOCHUM_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1235,13 +1384,15 @@ const struct Decoration gDecorations[] =
     [DECOR_TREECKO_DOLL] =
     {
         .id = DECOR_TREECKO_DOLL,
-        .name = _("木守宫玩偶"),
+        .name = _("[Treecko Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "木守宫玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Treecko] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_TREECKO_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1249,13 +1400,15 @@ const struct Decoration gDecorations[] =
     [DECOR_TORCHIC_DOLL] =
     {
         .id = DECOR_TORCHIC_DOLL,
-        .name = _("火稚鸡玩偶"),
+        .name = _("[Torchic Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "火稚鸡玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Torchic] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_TORCHIC_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1263,13 +1416,15 @@ const struct Decoration gDecorations[] =
     [DECOR_MUDKIP_DOLL] =
     {
         .id = DECOR_MUDKIP_DOLL,
-        .name = _("水跃鱼玩偶"),
+        .name = _("[Mudkip Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "水跃鱼玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Mudkip] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_MUDKIP_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1277,13 +1432,15 @@ const struct Decoration gDecorations[] =
     [DECOR_DUSKULL_DOLL] =
     {
         .id = DECOR_DUSKULL_DOLL,
-        .name = _("夜巡灵玩偶"),
+        .name = _("[Duskull Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "夜巡灵玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Duskull] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_DUSKULL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1291,13 +1448,15 @@ const struct Decoration gDecorations[] =
     [DECOR_WYNAUT_DOLL] =
     {
         .id = DECOR_WYNAUT_DOLL,
-        .name = _("小果然玩偶"),
+        .name = _("[Wynaut Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "小果然玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Wynaut] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_WYNAUT_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1305,13 +1464,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BALTOY_DOLL] =
     {
         .id = DECOR_BALTOY_DOLL,
-        .name = _("天秤偶玩偶"),
+        .name = _("[Baltoy Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "天秤偶玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Baltoy] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_BALTOY_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1319,13 +1480,15 @@ const struct Decoration gDecorations[] =
     [DECOR_KECLEON_DOLL] =
     {
         .id = DECOR_KECLEON_DOLL,
-        .name = _("变隐龙玩偶"),
+        .name = _("[Kecleon Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "变隐龙玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Kecleon] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_KECLEON_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1333,13 +1496,15 @@ const struct Decoration gDecorations[] =
     [DECOR_AZURILL_DOLL] =
     {
         .id = DECOR_AZURILL_DOLL,
-        .name = _("露力丽玩偶"),
+        .name = _("[Azurill Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "露力丽玩偶，\n要放置在地毯\n和桌子上"),
+            "An [Azurill] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_AZURILL_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1347,13 +1512,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SKITTY_DOLL] =
     {
         .id = DECOR_SKITTY_DOLL,
-        .name = _("向尾喵玩偶"),
+        .name = _("[Skitty Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "向尾喵玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Skitty] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_SKITTY_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1361,13 +1528,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SWABLU_DOLL] =
     {
         .id = DECOR_SWABLU_DOLL,
-        .name = _("青绵鸟玩偶"),
+        .name = _("[Swablu Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "青绵鸟玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Swablu] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_SWABLU_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1375,13 +1544,15 @@ const struct Decoration gDecorations[] =
     [DECOR_GULPIN_DOLL] =
     {
         .id = DECOR_GULPIN_DOLL,
-        .name = _("溶食兽玩偶"),
+        .name = _("[Gulpin Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "溶食兽玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Gulpin] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_GULPIN_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1389,13 +1560,15 @@ const struct Decoration gDecorations[] =
     [DECOR_LOTAD_DOLL] =
     {
         .id = DECOR_LOTAD_DOLL,
-        .name = _("莲叶童子玩偶"),
+        .name = _("[Lotad Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "莲叶童子玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Lotad] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_LOTAD_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1403,13 +1576,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SEEDOT_DOLL] =
     {
         .id = DECOR_SEEDOT_DOLL,
-        .name = _("橡实果玩偶"),
+        .name = _("[Seedot Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_DOLL,
         .price = 3000,
         .description = COMPOUND_STRING(
-            "橡实果玩偶，\n要放置在地毯\n和桌子上"),
+            "A [Seedot] doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_SEEDOT_DOLL,
         .icon = {NULL, NULL},
     },
@@ -1417,13 +1592,15 @@ const struct Decoration gDecorations[] =
     [DECOR_PIKA_CUSHION] =
     {
         .id = DECOR_PIKA_CUSHION,
-        .name = _("皮卡丘垫子"),
+        .name = _("[Pika Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "皮卡丘垫子，\n要放置在地毯\n和桌子上"),
+            "A [Pikachu] cushion.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_PIKA_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1431,13 +1608,15 @@ const struct Decoration gDecorations[] =
     [DECOR_ROUND_CUSHION] =
     {
         .id = DECOR_ROUND_CUSHION,
-        .name = _("圆形垫子"),
+        .name = _("[Round Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "玛力露丽垫子，\n要放置在地毯\n和桌子上"),
+            "A [Marill] cushion.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_ROUND_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1445,13 +1624,15 @@ const struct Decoration gDecorations[] =
     [DECOR_KISS_CUSHION] =
     {
         .id = DECOR_KISS_CUSHION,
-        .name = _("蛇纹熊垫子"),
+        .name = _("[Kiss Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "迷唇娃垫子，\n要放置在地毯\n和桌子上"),
+            "A [Smoochum]\n"
+            "cushion. Place it on\n"
+            "a mat or a desk."),
         .tiles = DecorGfx_KISS_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1459,13 +1640,15 @@ const struct Decoration gDecorations[] =
     [DECOR_ZIGZAG_CUSHION] =
     {
         .id = DECOR_ZIGZAG_CUSHION,
-        .name = _("团团转垫子"),
+        .name = _("[Zigzag Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "蛇纹熊垫子，\n要放置在地毯\n和桌子上"),
+            "A [Zigzagoon]\n"
+            "cushion. Place it on\n"
+            "a mat or a desk."),
         .tiles = DecorGfx_ZIGZAG_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1473,13 +1656,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SPIN_CUSHION] =
     {
         .id = DECOR_SPIN_CUSHION,
-        .name = _("钻石垫子"),
+        .name = _("[Spin Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "晃晃斑垫子，\n要放置在地毯\n和桌子上"),
+            "A [Spinda] cushion.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_SPIN_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1487,13 +1672,15 @@ const struct Decoration gDecorations[] =
     [DECOR_DIAMOND_CUSHION] =
     {
         .id = DECOR_DIAMOND_CUSHION,
-        .name = _("精灵球垫子"),
+        .name = _("[Diamond Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "勾魂眼垫子，\n要放置在地毯\n和桌子上"),
+            "A [Sableye] cushion.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_DIAMOND_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1501,13 +1688,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BALL_CUSHION] =
     {
         .id = DECOR_BALL_CUSHION,
-        .name = _("草垫子"),
+        .name = _("[Ball Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "精灵球垫子，\n要放置在地毯\n和桌子上"),
+            "A [Ball] cushion.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_BALL_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1515,13 +1704,15 @@ const struct Decoration gDecorations[] =
     [DECOR_GRASS_CUSHION] =
     {
         .id = DECOR_GRASS_CUSHION,
-        .name = _("火垫子"),
+        .name = _("[Grass Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "草标志垫子，\n要放置在地毯\n和桌子上"),
+            "A grass-mark\n"
+            "cushion. Place it on\n"
+            "a mat or a desk."),
         .tiles = DecorGfx_GRASS_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1529,13 +1720,15 @@ const struct Decoration gDecorations[] =
     [DECOR_FIRE_CUSHION] =
     {
         .id = DECOR_FIRE_CUSHION,
-        .name = _("水垫子"),
+        .name = _("[Fire Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "火标志垫子，\n要放置在地毯\n和桌子上"),
+            "A fire-mark\n"
+            "cushion. Place it on\n"
+            "a mat or a desk."),
         .tiles = DecorGfx_FIRE_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1543,13 +1736,15 @@ const struct Decoration gDecorations[] =
     [DECOR_WATER_CUSHION] =
     {
         .id = DECOR_WATER_CUSHION,
-        .name = _("亲吻垫子"),
+        .name = _("[Water Cushion]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x1,
         .category = DECORCAT_CUSHION,
         .price = 2000,
         .description = COMPOUND_STRING(
-            "水标志垫子，\n要放置在地毯\n和桌子上"),
+            "A water-mark\n"
+            "cushion. Place it on\n"
+            "a mat or a desk."),
         .tiles = DecorGfx_WATER_CUSHION,
         .icon = {NULL, NULL},
     },
@@ -1557,13 +1752,15 @@ const struct Decoration gDecorations[] =
     [DECOR_SNORLAX_DOLL] =
     {
         .id = DECOR_SNORLAX_DOLL,
-        .name = _("卡比兽玩偶"),
+        .name = _("[Snorlax Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_SNORLAX_DOLL,
         .icon = {gDecorIcon_SnorlaxDoll, gDecorIconPalette_SnorlaxDoll},
     },
@@ -1571,13 +1768,15 @@ const struct Decoration gDecorations[] =
     [DECOR_RHYDON_DOLL] =
     {
         .id = DECOR_RHYDON_DOLL,
-        .name = _("钻角犀兽玩偶"),
+        .name = _("[Rhydon Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_RHYDON_DOLL,
         .icon = {gDecorIcon_RhydonDoll, gDecorIconPalette_RhydonDoll},
     },
@@ -1585,13 +1784,15 @@ const struct Decoration gDecorations[] =
     [DECOR_LAPRAS_DOLL] =
     {
         .id = DECOR_LAPRAS_DOLL,
-        .name = _("拉普拉斯玩偶"),
+        .name = _("[Lapras Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_LAPRAS_DOLL,
         .icon = {gDecorIcon_LaprasDoll, gDecorIconPalette_LaprasDoll},
     },
@@ -1599,13 +1800,15 @@ const struct Decoration gDecorations[] =
     [DECOR_VENUSAUR_DOLL] =
     {
         .id = DECOR_VENUSAUR_DOLL,
-        .name = _("妙蛙花玩偶"),
+        .name = _("[Venusaur Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_VENUSAUR_DOLL,
         .icon = {gDecorIcon_VenusaurDoll, gDecorIconPalette_VenusaurDoll},
     },
@@ -1613,13 +1816,15 @@ const struct Decoration gDecorations[] =
     [DECOR_CHARIZARD_DOLL] =
     {
         .id = DECOR_CHARIZARD_DOLL,
-        .name = _("喷火龙玩偶"),
+        .name = _("[Charizard Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_CHARIZARD_DOLL,
         .icon = {gDecorIcon_CharizardDoll, gDecorIconPalette_CharizardDoll},
     },
@@ -1627,13 +1832,15 @@ const struct Decoration gDecorations[] =
     [DECOR_BLASTOISE_DOLL] =
     {
         .id = DECOR_BLASTOISE_DOLL,
-        .name = _("水箭龟玩偶"),
+        .name = _("[Blastoise Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_BLASTOISE_DOLL,
         .icon = {gDecorIcon_BlastoiseDoll, gDecorIconPalette_BlastoiseDoll},
     },
@@ -1641,13 +1848,15 @@ const struct Decoration gDecorations[] =
     [DECOR_WAILMER_DOLL] =
     {
         .id = DECOR_WAILMER_DOLL,
-        .name = _("吼吼鲸玩偶"),
+        .name = _("[Wailmer Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_WAILMER_DOLL,
         .icon = {gDecorIcon_WailmerDoll, gDecorIconPalette_WailmerDoll},
     },
@@ -1655,13 +1864,15 @@ const struct Decoration gDecorations[] =
     [DECOR_REGIROCK_DOLL] =
     {
         .id = DECOR_REGIROCK_DOLL,
-        .name = _("雷吉艾斯玩偶"),
+        .name = _("[Regirock Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_REGIROCK_DOLL,
         .icon = {gDecorIcon_RegirockDoll, gDecorIconPalette_RegirockDoll},
     },
@@ -1669,13 +1880,15 @@ const struct Decoration gDecorations[] =
     [DECOR_REGICE_DOLL] =
     {
         .id = DECOR_REGICE_DOLL,
-        .name = _("雷吉洛克玩偶"),
+        .name = _("[Regice Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_REGICE_DOLL,
         .icon = {gDecorIcon_RegiceDoll, gDecorIconPalette_RegiceDoll},
     },
@@ -1683,13 +1896,15 @@ const struct Decoration gDecorations[] =
     [DECOR_REGISTEEL_DOLL] =
     {
         .id = DECOR_REGISTEEL_DOLL,
-        .name = _("雷吉斯奇鲁玩偶"),
+        .name = _("[Registeel Doll]"),
         .permission = DECORPERM_SPRITE,
         .shape = DECORSHAPE_1x2,
         .category = DECORCAT_DOLL,
         .price = 10000,
         .description = COMPOUND_STRING(
-            "巨大玩偶，\n要放置在地毯\n和桌子上"),
+            "A large doll.\n"
+            "Place it on a mat\n"
+            "or a desk."),
         .tiles = DecorGfx_REGISTEEL_DOLL,
         .icon = {gDecorIcon_RegisteelDoll, gDecorIconPalette_RegisteelDoll},
     }

@@ -44,95 +44,94 @@ FiveIsland_ResortGorgeous_EventScript_SelphysHouseSign::
 	end
 
 FiveIsland_ResortGorgeous_Text_DaisyIntro::
-    .string "用这双手，\n"
-    .string "我要创造我的胜利！$"
+	.string "With these hands, I will create\n"
+	.string "my victory!$"
 
 FiveIsland_ResortGorgeous_Text_DaisyDefeat::
-    .string "真是羞愧死了……\n"
-    .string "我脸红了……$"
+	.string "The shame of this…\n"
+	.string "I'm red-faced…$"
 
 FiveIsland_ResortGorgeous_Text_DaisyPostBattle::
-    .string "噢，我的涂料管\n"
-    .string "散乱得到处都是！$"
+	.string "Uh-oh, my paint tubes have\n"
+	.string "scattered everywhere!$"
 
 FiveIsland_ResortGorgeous_Text_CelinaIntro::
-    .string "不好意思！\n"
-    .string "我正忙着画画。\l"
-    .string "请你别挡我的视线！$"
+	.string "Excuse me!\n"
+	.string "I'm trying to paint.\l"
+	.string "Please keep out of my sight!$"
 
 FiveIsland_ResortGorgeous_Text_CelinaDefeat::
-    .string "输了……\n"
-    .string "我觉得我出局了……$"
+	.string "This loss…\n"
+	.string "I feel like I'm whiting out…$"
 
 FiveIsland_ResortGorgeous_Text_CelinaPostBattle::
-    .string "雪野？\n"
-    .string "请稍微倾斜一下你的头部……\l"
-    .string "好了！这就是我想要的姿势！$"
+	.string "[Gillian]?\n"
+	.string "Please tilt your head slightly…\l"
+	.string "There! That's the look I want!$"
 
 FiveIsland_ResortGorgeous_Text_RaynaIntro::
-    .string "唔……\n"
-    .string "这鱼钓的，这儿真不安静……$"
+	.string "Hmm…\n"
+	.string "The angle, it is not quite there…$"
 
 FiveIsland_ResortGorgeous_Text_RaynaDefeat::
-    .string "呃……\n"
-    .string "我的感觉，太烦闷了……$"
+	.string "Oh…\n"
+	.string "My feelings, they are blue…$"
 
 FiveIsland_ResortGorgeous_Text_RaynaPostBattle::
-    .string "天空和海洋……\n"
-    .string "它们都是变幻无常的。\p"
-    .string "它们的这种特性\n"
-    .string "使得人们很难征服它们。$"
+	.string "The sky and the sea…\n"
+	.string "They are so fickle.\p"
+	.string "Their changing expressions make\n"
+	.string "them difficult to capture.$"
 
 FiveIsland_ResortGorgeous_Text_JackiIntro::
-    .string "如果你一定要知道，\n"
-    .string "我正打算拜访我朋友隐居的地方。$"
+	.string "I am visiting my friend's retreat,\n"
+	.string "if you must know.$"
 
 FiveIsland_ResortGorgeous_Text_JackiDefeat::
-    .string "噢，太强大了。$"
+	.string "Oh, my, so strong.$"
 
 FiveIsland_ResortGorgeous_Text_JackiPostBattle::
-    .string "在海边和煦的微风之中，\n"
-    .string "来一场从容的战斗真是令人惬意。$"
+	.string "I find it pleasurable to leisurely\n"
+	.string "battle in the gentle sea breeze.$"
 
 FiveIsland_ResortGorgeous_Text_GillianIntro::
-    .string "我正在想着\n"
-    .string "专门为宝可梦建一个游泳池。$"
+	.string "I'm thinking of having a pool\n"
+	.string "made specially for [Pokémon].$"
 
 FiveIsland_ResortGorgeous_Text_GillianDefeat::
-    .string "噢，我的天啊！$"
+	.string "Oh, my goodness gracious!$"
 
 FiveIsland_ResortGorgeous_Text_GillianPostBattle::
-    .string "一个游泳池是很好，但是我要说，\n"
-    .string "一个日光浴室也许更令人赞叹。$"
+	.string "A pool would be nice, but I must\n"
+	.string "say, a sun-room may be sublime.$"
 
 FiveIsland_ResortGorgeous_Text_DestinIntro::
-    .string "我很擅长跑步。\n"
-    .string "我速度可是很快的！$"
+	.string "I'm a good runner.\n"
+	.string "I'm really fast!$"
 
 FiveIsland_ResortGorgeous_Text_DestinDefeat::
-    .string "哎哟！\n"
-    .string "我撞到东西了！$"
+	.string "Oops!\n"
+	.string "I rushed things!$"
 
 FiveIsland_ResortGorgeous_Text_DestinPostBattle::
-    .string "当我迎着风奔跑时，\n"
-    .string "我感觉我能飞起来！$"
+	.string "When I run with the wind, it feels\n"
+	.string "like I could fly!$"
 
 FiveIsland_ResortGorgeous_Text_TobyIntro::
-    .string "我发现这个度假胜地之中\n"
-    .string "这些海上生物跟我很合拍。$"
+	.string "I say, this marine life here at\n"
+	.string "this resort agrees with me.$"
 
 FiveIsland_ResortGorgeous_Text_TobyDefeat::
-    .string "这太震惊了！\n"
-    .string "你一定在开玩笑。$"
+	.string "That's a shocker!\n"
+	.string "You must be joking.$"
 
 FiveIsland_ResortGorgeous_Text_TobyPostBattle::
-    .string "变得这么严重……\n"
-    .string "多么荒谬啊。$"
+	.string "Getting so serious over this…\n"
+	.string "How nonsensical.$"
 
 FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
-    .string "秋穗：谢谢你。\p"
-    .string "你可以走了。$"
+	.string "[Selphy]: Thank you.\p"
+	.string "You may go now.$"
 
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
-    .string "秋穗的家$"
-
+	.string "[Selphy's House]$"

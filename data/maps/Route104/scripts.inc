@@ -72,8 +72,8 @@ Route104_EventScript_RivalTrigger::
 @ Unused, shares script with Rustboro encounter instead
 Route104_EventScript_PlayRivalMusic::
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, Route104_EventScript_PlayMayMusic
-	goto_if_eq VAR_RESULT, FEMALE, Route104_EventScript_PlayBrendanMusic
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, Route104_EventScript_PlayMayMusic
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, Route104_EventScript_PlayBrendanMusic
 	return
 
 Route104_EventScript_PlayMayMusic::
@@ -86,8 +86,8 @@ Route104_EventScript_PlayBrendanMusic::
 
 Route104_EventScript_RivalEncounter::
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, Route104_EventScript_MayEncounter
-	goto_if_eq VAR_RESULT, FEMALE, Route104_EventScript_BrendanEncounter
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, Route104_EventScript_MayEncounter
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, Route104_EventScript_BrendanEncounter
 	end
 
 Route104_EventScript_MayEncounter::
@@ -995,97 +995,174 @@ Route104_EventScript_Darian::
 	end
 
 Route104_Text_BrineyLivesInSeasideCottage:
-    .string "那就是哈奇老人住的海边小屋。\n他曾经是个伟大的水手，\p即使永远都是风雨交加，\n他也从未害怕过大海。$"
+	.string "That seaside cottage is where\n"
+	.string "[Mr. Briney] lives.\p"
+	.string "He was once a mighty sailor who never\n"
+	.string "feared the sea, however stormy.$"
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
-    .string "大海，嗯？\p不知道海底\n是什么样子的？$"
+	.string "The sea, huh?\p"
+	.string "I wonder what it's like at the bottom\n"
+	.string "of the sea?$"
 
 Route104_Text_ThrowBallAtWeakenedPokemon:
-    .string "投出精灵球之前，\n要先让野生宝可梦变弱。\p如果它中毒或被灼伤、催眠的话，\n会更容易捕捉到它。$"
+	.string "If you're going to throw a [Poké Ball],\n"
+	.string "weaken the wild [Pokémon] first.\p"
+	.string "It will be easier to catch if it's been\n"
+	.string "poisoned, burned, or lulled to sleep.$"
 
 Route104_Text_OnlyThrowBallAtWildPokemon:
-    .string "你不能偷\n别人的宝可梦，\p你只能向野生的宝可梦\n投掷精灵球。$"
+	.string "You're a thief if you try to steal\n"
+	.string "someone else's [Pokémon].\p"
+	.string "You should throw [Poké Balls] only at\n"
+	.string "wild [Pokémon].$"
 
 Route104_Text_ImNotATrainer:
-    .string "哦，不，\n我不是训练家，\p但要是被训练家看见的话，\n他们就会向你挑战。\p如果你不想对战，\n最好躲着他们的视线。$"
+	.string "Oh, no, I'm not a [Trainer].\p"
+	.string "But that's right, if [Trainers] lock eyes,\n"
+	.string "it's a challenge to battle.\p"
+	.string "If you don't want to battle, stay out\n"
+	.string "of their sight.$"
 
 Route104_Text_LikeFillingMouthWithSeedsTakeThis:
-    .string "我喜欢在嘴里塞满种子，\n然后飞速射出去！\p这个给你，你也可以试试！\p把它给宝可梦使用，宝可梦就能\n学会快速射出种子的招式。$"
+	.string "I like filling my mouth with seeds,\n"
+	.string "then spitting them out fast!\p"
+	.string "You can have this, so you try it out!\p"
+	.string "Use it on a [Pokémon], and it will learn\n"
+	.string "a move for firing seeds rapidly.$"
 
 Route104_Text_TMsAreOneTimeUse:
-    .string "要提醒你！\pTM，就是招式学习器，\n只能使用一次。\p一旦你用了，它就会消失。\n所以使用之前要三思！$"
+	.string "A word of advice!\p"
+	.string "A TM, [Technical Machine], is good only\n"
+	.string "for one-time use.\p"
+	.string "Once you use it, it's gone.\n"
+	.string "Think twice before using it!$"
 
 Route104_Text_DontNeedThisTakeIt:
-    .string "这间花店最近\n开始卖小树，\p我太兴奋了，\n买了太多的东西。\p这个白色香草我不需要了，\n你想要吗？$"
+	.string "This [Flower Shop] started selling\n"
+	.string "saplings recently.\p"
+	.string "It made me so happy, I went overboard\n"
+	.string "shopping.\p"
+	.string "I don't need this [White Herb] anymore.\n"
+	.string "Would you take it, please?$"
 
 Route104_Text_FlowerShopSellingSaplings:
-    .string "这间花店最近\n开始卖小树，\p我太兴奋了，买了太多的东西。\n我该把它们放在哪儿呢？$"
+	.string "This [Flower Shop] started selling\n"
+	.string "saplings recently.\p"
+	.string "It made me so happy, I went overboard\n"
+	.string "shopping. Where should I put them?$"
 
 Route104_Text_MrBrineysCottage:
-    .string "哈奇老人的小屋$"
+	.string "[Mr. Briney's Cottage]$"
 
 Route104_Text_RouteSignPetalburg:
-    .string "1O4号道路\n{RIGHT_ARROW}橙华市$"
+	.string "[Route 104]\n"
+	.string "{RIGHT_ARROW} [Petalburg City]$"
 
 Route104_Text_RouteSignRustboro:
-    .string "104号道路\n{UP_ARROW}卡那兹市$"
+	.string "[Route 104]\n"
+	.string "{UP_ARROW} [Rustboro City]$"
 
 Route104_Text_PrettyPetalFlowShop:
-    .string "圣橙华花店$"
+	.string "[Pretty Petal Flower Shop]$"
 
 Route104_Text_TrainerTipsDoubleBattles:
-    .string "有用的公告牌！\p在丰缘地区中，一些结伴的训练家会向\n别人发起2对2的挑战，称作双打对战。\p在双打对战中，\n训练家要派出2只宝可梦，\l即列表左边的和最上边的。\l一定要注意宝可梦的排列顺序。$"
+	.string "[Trainer Tips]\p"
+	.string "In the [Hoenn] region there are pairs\n"
+	.string "of [Trainers] who challenge others\l"
+	.string "for 2-on-2 [Pokémon] battles called\l"
+	.string "[Double Battles].\p"
+	.string "In a [Double Battle], the [Trainer] must\n"
+	.string "send out two [Pokémon], the one at the\l"
+	.string "left of the list and the top one.\l"
+	.string "Watch how [Pokémon] are lined up.$"
 
 Route104_Text_MayWeShouldRegister:
-    .string "小遥：啊，{PLAYER}{KUN}！\p得文给你的宝可导航装了\n对战寻呼系统对吧？\p我们互相登记一下信息吧，\n这样就能随时联系了。$"
+	.string "[May]: Oh, hi, {PLAYER}{KUN}!\p"
+	.string "[Devon] upgraded your [PokéNav] with\n"
+	.string "the [Match Call] system, huh?\p"
+	.string "We should register each other so we\n"
+	.string "can get in contact anytime.$"
 
 Route104_Text_RegisteredMay:
-    .string "{PLAYER}把小遥\n登记到宝可导航里了。$"
+	.string "{PLAYER} registered [May]\n"
+	.string "in the [PokéNav].$"
 
 Route104_Text_MayHowsYourPokedex:
-    .string "小遥：对了，{PLAYER}{KUN}，\n你的宝可梦图鉴进展如何？$"
+	.string "[May]: Oh, by the way, {PLAYER}{KUN},\n"
+	.string "how's your [Pokédex] coming along?$"
 
 Route104_Text_MayMinesDecentLetsBattle:
-    .string "我这边已经很充实了。\n所以……\l要不要来场对战？$"
+	.string "Mine's looking pretty decent.\n"
+	.string "So…\l"
+	.string "How about a little battle?$"
 
 Route104_Text_MayHaventRaisedPokemon:
-    .string "小遥：哎——为什么？\p你没有好好捕捉和培育\n宝可梦吗？\p作为训练家可不应该这样！$"
+	.string "[May]: Oh, what's the matter?\p"
+	.string "Haven't you caught or raised your\n"
+	.string "[Pokémon] very much?\p"
+	.string "That's not very good for a [Trainer]!$"
 
 Route104_Text_MayLetsBattle:
-    .string "小遥：所以，怎么样？\n要不要来场对战？$"
+	.string "[May]: So, what do you think?\n"
+	.string "How about a little battle here?$"
 
 Route104_Text_MayIntro:
-    .string "小遥：你刚刚成为训练家，\n{PLAYER}{KUN}。我可不会输哦！$"
+	.string "[May]: You just became a [Trainer],\n"
+	.string "{PLAYER}{KUN}. I'm not going to lose!$"
 
 Route104_Text_MayDefeat:
-    .string "呜哇！\n比想象中厉害得多……$"
+	.string "Yikes!\n"
+	.string "You're better than I expected!$"
 
 Route104_Text_MayPostBattle:
-    .string "小遥：你的宝可梦\n培育得不错嘛！\p不过也不要只顾着战斗，\n像哈奇老人那样和宝可梦\l做朋友也很重要哦！$"
+	.string "[May]: I can tell you've gotten pretty\n"
+	.string "good with the way you handle [Pokémon].\p"
+	.string "But instead of only making them\n"
+	.string "battle, you should be like [Mr. Briney].\p"
+	.string "It's important to become friends with\n"
+	.string "[Pokémon], too.$"
 
 Route104_Text_BrendanWeShouldRegister:
-    .string "小悠：嘿，{PLAYER}！\p得文给你的宝可导航\n装了对战寻呼系统吧？\p我们互相登记一下信息吧，\n这样我们就能随时联系了。$"
+	.string "[Brendan]: Oh, hey, {PLAYER}!\p"
+	.string "Cool, you had [Devon] install the [Match]\n"
+	.string "[Call] system on your [PokéNav]!\p"
+	.string "Let's register each other in our\n"
+	.string "[Pokénavs] so we can keep in touch.$"
 
 Route104_Text_RegisteredBrendan:
-    .string "把小悠\n登记到宝可导航里了。$"
+	.string "{PLAYER} registered [Brendan]\n"
+	.string "in the [PokéNav].$"
 
 Route104_Text_BrendanHowsYourPokedex:
-    .string "小悠：{PLAYER}，你的宝可梦图鉴进展如何？\n有几页了吗？$"
+	.string "[Brendan]: {PLAYER}, how's your [Pokédex]?\n"
+	.string "Have you filled in any pages yet?$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
-    .string "我？我这边很顺利！\p来场对战让你看看\n我的成果如何？$"
+	.string "Me, I'm doing great!\p"
+	.string "Want to check out how good I am with\n"
+	.string "a battle?$"
 
 Route104_Text_BrendanNoConfidence:
-    .string "小悠：怎么了？\n对自己的宝可梦没信心吗？$"
+	.string "[Brendan]: What's the matter? Don't have\n"
+	.string "any confidence in your [Pokémon]?$"
 
 Route104_Text_BrendanLetsBattle:
-    .string "小悠：怎样？\n想和我来场对战吗？$"
+	.string "[Brendan]: What's up?\n"
+	.string "Want to have a battle with me?$"
 
 Route104_Text_BrendanIntro:
-    .string "小悠：虽然你刚成为训练家，\n但我不会手下留情哦！$"
+	.string "[Brendan]: I know you just became\n"
+	.string "a [Trainer], but I won't go easy!$"
 
 Route104_Text_BrendanDefeat:
-    .string "嘿……\n挺能干的嘛。$"
+	.string "Hmm…\n"
+	.string "You're pretty good.$"
 
 Route104_Text_BrendanPostBattle:
-    .string "小悠：你在培育宝可梦方面\n很有天赋啊，\p但要知道，\n你不能只顾着让宝可梦战斗。\p像哈奇老人那样，\n和宝可梦做朋友也很重要。$"
+	.string "[Brendan]: You've gotten pretty decent\n"
+	.string "at handling [Pokémon].\p"
+	.string "But, you know, you shouldn't just be\n"
+	.string "making [Pokémon] battle.\p"
+	.string "Like [Mr. Briney], it's important to\n"
+	.string "become friends with your [Pokémon].$"

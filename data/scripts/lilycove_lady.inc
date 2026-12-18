@@ -521,247 +521,261 @@ LilycoveCity_PokemonCenter_1F_EventScript_Pikachu::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheFavorLady:
-	.string "我是赖皮姐姐……$"
+	.string "I'm the [Favor Lady]…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ObsessedWithThing:
-	.string "最近我一直\n"
-	.string "想要{STR_VAR_1}的东西……$"
+	.string "I've recently developed an obsession\n"
+	.string "for {STR_VAR_1} things…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankYouForLastTime:
-	.string "啊……\n"
-	.string "之前谢谢你了……$"
+	.string "Oh…\n"
+	.string "Thank you for last time…$"
 
 LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing:
-	.string "以前，大概是{STR_VAR_3}……\p"
-	.string "{STR_VAR_3}给了我{STR_VAR_2}，\n"
-	.string "说它{STR_VAR_1}，\p"
-	.string "但那根本不{STR_VAR_1}，\n"
-	.string "完全不。$"
+	.string "Before, I think it was {STR_VAR_3}…\p"
+	.string "{STR_VAR_3} gave me one {STR_VAR_2},\n"
+	.string "saying it was {STR_VAR_1}.\p"
+	.string "But it wasn't {STR_VAR_1}.\n"
+	.string "Not in the least bit.$"
 
 LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeGreatThing:
-	.string "以前，{STR_VAR_3}给了我\n"
-	.string "非常{STR_VAR_1}的{STR_VAR_2}，\p"
-	.string "现在我还在珍藏着。$"
+	.string "Before, {STR_VAR_3} gave me a very\n"
+	.string "{STR_VAR_1} {STR_VAR_2}.\p"
+	.string "I cherish it now.$"
 
 LilycoveCity_PokemonCenter_1F_Text_WillYouShareThing:
-	.string "听着，如果你也有什么\n"
-	.string "{STR_VAR_1}的东西，\l"
-	.string "能送给我吗？$"
+	.string "Listen, if you have anything that\n"
+	.string "is {STR_VAR_1}, will you share it\l"
+	.string "with me?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatWillYouGiveMe:
-	.string "……真的？\n"
-	.string "你要给我什么？$"
+	.string "…Really?\n"
+	.string "What will you give me?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye:
-	.string "是吗？\n"
-	.string "那么再见吧……$"
+	.string "Is that so?\n"
+	.string "Then, it's good-bye…$"
 
 LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare:
-	.string "哎……\n"
-	.string "你不愿意给啊。$"
+	.string "Oh…\n"
+	.string "You're not willing to share?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt:
-	.string "哦？\n"
-	.string "那个{STR_VAR_2}{STR_VAR_1}吗？\p"
-	.string "……哎，真的吗？\p"
-	.string "谢谢你，我会保存好的……$"
+	.string "Oh?\n"
+	.string "That {STR_VAR_2} is {STR_VAR_1}?\p"
+	.string "…Oh, is that right?\p"
+	.string "Well, I owe you a thanks anyway.\n"
+	.string "I'll try to cherish it…$"
 
 LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis:
-	.string "啊……\p"
-	.string "真的是非常{STR_VAR_1}的\n"
-	.string "{STR_VAR_2}……\p"
-	.string "真好啊，\n"
-	.string "好像做梦一样……\p"
-	.string "谢谢你……\n"
-	.string "我会珍惜的……$"
+	.string "Oh…\p"
+	.string "That's a quite {STR_VAR_1}\n"
+	.string "{STR_VAR_2}…\p"
+	.string "Isn't it nice?\n"
+	.string "It's so dreamy…\p"
+	.string "Thank you…\n"
+	.string "I will cherish this…$"
 
 LilycoveCity_PokemonCenter_1F_Text_IWillTreasureThis:
-	.string "……啊，啊，啊……\p"
-	.string "多不可思议啊！\n"
-	.string "真的非常{STR_VAR_1}！\p"
-	.string "我从来都不知道{STR_VAR_2}\n"
-	.string "会这么{STR_VAR_1}！\p"
-	.string "谢谢，谢谢！\n"
-	.string "我会珍藏一辈子的！$"
+	.string "…Oh, oh, oh…\p"
+	.string "This is amazing!\n"
+	.string "This really is {STR_VAR_1}!\p"
+	.string "I never knew that one {STR_VAR_2}\n"
+	.string "could be this {STR_VAR_1}!\p"
+	.string "Thank you!\p"
+	.string "I will treasure this for the rest\n"
+	.string "of my life!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn:
-	.string "你给了我这么好的礼物，\n"
-	.string "这个就当作我的回礼吧。\p"
-	.string "希望你也能好好保存……$"
+	.string "I'll give you this wonderful item in\n"
+	.string "return for your fabulous gift.\p"
+	.string "I hope you will cherish it…$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt:
-	.string "哎，你的包包没空间\n"
-	.string "装下这个了啊。\p"
-	.string "整理好之后\n"
-	.string "再来找我吧……$"
+	.string "Oh, you can't have it if you don't have\n"
+	.string "the space for it.\p"
+	.string "Please come see me when you get\n"
+	.string "your [Bag] organized…$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheQuizLady:
-	.string "我是机智问答姐姐！\n"
-	.string "我喜欢谜题！$"
+	.string "I'm the [Quiz Lady]!\n"
+	.string "I love quizzes!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitingToTakeYourQuiz:
-	.string "哦？\p"
-	.string "我正在为你出的谜题\n"
-	.string "寻找挑战者。\p"
-	.string "下次再聊吧？$"
+	.string "Oh?\p"
+	.string "I'm waiting for a challenger to answer\n"
+	.string "the quiz you made.\p"
+	.string "We can chat another time, okay?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitingForChallenger:
-	.string "我正在寻找愿意挑战\n"
-	.string "{STR_VAR_1}的谜题的人！$"
+	.string "I'm waiting for someone to challenge\n"
+	.string "a quiz this {STR_VAR_1} thought up!$"
 
 LilycoveCity_PokemonCenter_1F_Text_TakeQuizChallenge:
-	.string "你能解出来的话，\n"
-	.string "就会得到精美的奖品！\p"
-	.string "想要挑战吗？$"
+	.string "If you answer correctly, you can win\n"
+	.string "fabulous prizes!\p"
+	.string "Would you like to take the quiz\n"
+	.string "challenge?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer:
-	.string "…… …… ……\n"
-	.string "…… …… ……$"
+	.string "… … … … … …\n"
+	.string "… … … … … …$"
 
 LilycoveCity_PokemonCenter_1F_Text_HowBoringBye:
-	.string "啊，真遗憾！\n"
-	.string "再见！$"
+	.string "Oh, how boring!\n"
+	.string "Bye-bye!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YoureGoingToQuit:
-	.string "啊啊！\n"
-	.string "你要退出吗？$"
+	.string "Awww!\n"
+	.string "You're going to quit?$"
 
 LilycoveCity_PokemonCenter_1F_Text_TakeTheQuizAnotherTime:
-	.string "以后再来挑战吧！$"
+	.string "Please take the quiz challenge\n"
+	.string "another time!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRight:
-	.string "真惊讶！你答对了！\n"
-	.string "真是敏锐的人啊！$"
+	.string "You're amazing! You've got it right!\n"
+	.string "You're one sharp customer!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize:
-	.string "恭喜！你解开了谜题！\p"
-	.string "这是{STR_VAR_1}提供的奖品！$"
+	.string "Congratulations!\n"
+	.string "You've got the quiz right!\p"
+	.string "You've won a prize provided by\n"
+	.string "{STR_VAR_1}!$"
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY:
-	.string "{STR_VAR_1}得到了\n"
-	.string "{STR_VAR_2}！$"
+	.string "{STR_VAR_1} received\n"
+	.string "one {STR_VAR_2}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp:
-	.string "哎？你的包包满了！\n"
-	.string "有空间的时候再来吧。$"
+	.string "Oh? Your [Bag] is filled up!\n"
+	.string "Come see me when you have room.$"
 
 LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs:
-	.string "唔……错了。\n"
-	.string "正确答案应该是“{STR_VAR_3}”！$"
+	.string "Hmm… Wrong!\n"
+	.string "The correct answer is “{STR_VAR_3}”!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize:
-	.string "真遗憾。\p"
-	.string "奖品{STR_VAR_1}我只好保留了！$"
+	.string "Too bad!\p"
+	.string "I get to keep the quiz prize\n"
+	.string "{STR_VAR_1} now!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz:
-	.string "那个，那个，\n"
-	.string "你也想出题吗？$"
+	.string "Listen, listen!\n"
+	.string "Would you like to make your own quiz?$"
 
 LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime:
-	.string "哦，知道了……\n"
-	.string "那，下次好了！$"
+	.string "Oh, I see…\n"
+	.string "Well, maybe next time!$"
 
 LilycoveCity_PokemonCenter_1F_Text_PickYourPrize:
-	.string "好的，首先你要选择一样\n"
-	.string "奖给回答正确的优胜者的礼物。\p"
-	.string "但要当心，如果挑战者\n"
-	.string "回答错了，\l"
-	.string "我就会保留奖品！$"
+	.string "Okay, the first thing you have to do\n"
+	.string "is pick the prize for the person that\l"
+	.string "answers your quiz correctly.\p"
+	.string "But beware, if the person taking\n"
+	.string "the quiz can't get it right, I get to\l"
+	.string "keep the prize!$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize:
-	.string "不选择奖品的话\n"
-	.string "就不能出题了。\p"
-	.string "你要放弃吗？$"
+	.string "If you don't choose a prize,\n"
+	.string "your quiz can't be made.\p"
+	.string "Are you going to quit making\n"
+	.string "your quiz?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WriteYourQuiz:
-	.string "啊，真棒！\n"
-	.string "真不错的奖品！\p"
-	.string "下面，你需要写下你的\n"
-	.string "问题和答案。$"
+	.string "Oh, how nice!\n"
+	.string "That's a wonderful prize!\p"
+	.string "Next, you need to write your quiz\n"
+	.string "question and its answer.$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion:
-	.string "不想出题了吗？$"
+	.string "Are you going to quit writing\n"
+	.string "your quiz question?$"
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer:
-	.string "你要退出\n"
-	.string "答案选择吗？$"
+	.string "Are you going to quit choosing\n"
+	.string "your quiz answer?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger:
-	.string "好的！\n"
-	.string "不错的问题。\p"
-	.string "我这就去找\n"
-	.string "愿意回答你的问题的挑战者。$"
+	.string "Thank you!\n"
+	.string "You've put together a nice quiz.\p"
+	.string "I'll go look for someone who'll take\n"
+	.string "your quiz challenge right away.$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady:
-	.string "我是华丽大赛姐姐！\n"
-	.string "我非常喜欢华丽大赛！$"
+	.string "I'm the [Contest Lady]!\n"
+	.string "I sure do love [Contests]!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock:
-	.string "谢谢你的宝可方块！$"
+	.string "Thanks for your {POKEBLOCK} before!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality:
-	.string "这是我的伙伴{STR_VAR_1}！\n"
-	.string "它就是{STR_VAR_2}的典型！\p"
-	.string "但我认为它的表现\n"
-	.string "还会更{STR_VAR_2}！$"
+	.string "This is my friend {STR_VAR_1}!\n"
+	.string "It's the epitome of {STR_VAR_2}!\p"
+	.string "But I think that it will display\n"
+	.string "even more {STR_VAR_2}!$"
 
 LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
-	.string "能帮我个忙吗？\p"
-	.string "给我个宝可方块可以吗？\n"
-	.string "我只想要一个而已！\p"
-	.string "……哎，等等……\n"
-	.string "你没有宝可方块盒？\l"
-	.string "真可惜，那么下次再说吧！$"
+	.string "So, I need your help!\p"
+	.string "Please, may I have one {POKEBLOCK}?\n"
+	.string "All I'm asking for is one!\p"
+	.string "…Oh, but…\n"
+	.string "Don't you have a {POKEBLOCK} [Case]?\l"
+	.string "That's no good. Next time, then!$"
 
 LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:
-	.string "能帮我个忙吗？\p"
-	.string "给我个宝可方块可以吗？\n"
-	.string "我只想要一个而已！$"
+	.string "So, I need your help!\p"
+	.string "Please, may I have one {POKEBLOCK}?\n"
+	.string "All I'm asking for is one!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock:
-	.string "啊啊啊！\n"
-	.string "一个宝可方块都不给吗？$"
+	.string "Awww!\n"
+	.string "I can't have one {POKEBLOCK}?!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
-	.string "嘁！小气鬼！$"
+	.string "Sheesh!\n"
+	.string "What a cheapskate!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock:
-	.string "耶！谢谢！\n"
-	.string "马上就用它去喂我的宝可梦！$"
+	.string "Yay!\n"
+	.string "Thank you!\p"
+	.string "I'll feed my [Pokémon] your {POKEBLOCK}\n"
+	.string "right away.$"
 
 LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks:
-	.string "……看上去什么变化\n"
-	.string "也没有啊……\p"
-	.string "唔……\p"
-	.string "啊，还是谢谢你！$"
+	.string "…It doesn't seem to have changed\n"
+	.string "in any way at all…\p"
+	.string "Hmm…\p"
+	.string "Oh, well!\n"
+	.string "Thank you very much!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks:
-	.string "哦，耶！\n"
-	.string "它很高兴啊！\p"
-	.string "它{STR_VAR_1}的{STR_VAR_2}\n"
-	.string "肯定提升了！\p"
-	.string "非常感谢！$"
+	.string "Oh, yay!\n"
+	.string "It's really delighted!\p"
+	.string "I think it really improved {STR_VAR_1}'s\n"
+	.string "{STR_VAR_2} quality, too.\p"
+	.string "Thank you so much!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ReadyToEnterContests:
-	.string "唔……\p"
-	.string "看来我们应该可以\n"
-	.string "参加华丽大赛了。\p"
-	.string "如果你在哪儿看到我们的话，\n"
-	.string "请为我们加油吧。$"
+	.string "Hmm…\p"
+	.string "I think we may be ready to enter\n"
+	.string "some [Contests].\p"
+	.string "If you see us in one somewhere,\n"
+	.string "I hope you'll cheer for us.$"
 
 LilycoveCity_PokemonCenter_1F_Text_Zigzagoon:
-	.string "{STR_VAR_1}：咕～咕呜！$"
+	.string "{STR_VAR_1}: Guguuh!$"
 
 LilycoveCity_PokemonCenter_1F_Text_Kecleon:
-	.string "{STR_VAR_1}：唧唧，唧唧！$"
+	.string "{STR_VAR_1}: Igigigiiih!$"
 
 LilycoveCity_PokemonCenter_1F_Text_Poochyena:
-	.string "{STR_VAR_1}：汪——呜……$"
+	.string "{STR_VAR_1}: Baaarun…$"
 
 LilycoveCity_PokemonCenter_1F_Text_Pikachu:
-	.string "{STR_VAR_1}：皮～卡！$"
+	.string "{STR_VAR_1}: Pikka!$"
 
 LilycoveCity_PokemonCenter_1F_Text_Skitty:
-	.string "{STR_VAR_1}：呜——喵～$"
+	.string "{STR_VAR_1}: Umyaaaan!$"

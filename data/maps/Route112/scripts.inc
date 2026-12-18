@@ -107,26 +107,35 @@ Route112_EventScript_Shayla::
 	end
 
 Route112_Text_LeaderGoingToAwakenThing:
-    .string "喂，我们老大真的\n打算唤醒那东西？$"
+	.string "Hey, man, is our leader really going\n"
+	.string "to awaken that thing?$"
 
 Route112_Text_YeahWeNeedMeteorite:
-    .string "嗯，听上去是这样，\n但据说我们还需要一块陨石。$"
+	.string "Sounds like it, yeah. But I heard\n"
+	.string "we need a [Meteorite] to do it.$"
 
 Route112_Text_OhThatsWhyCrewWentToFallarbor:
-    .string "哦，我明白了，\n所以大家才会去秋叶镇。$"
+	.string "Oh, I get it now. That's why the rest\n"
+	.string "of the crew went out to [Fallarbor].$"
 
 Route112_Text_CantLetAnyonePassUntilTheyreBack:
-    .string "说得没错。而且在他们回来前，\n我们不能让任何人通过这里。$"
+	.string "You got it. And until they come back,\n"
+	.string "we're not to let anyone pass, right.$"
 
 Route112_Text_NotEasyToGetBackToLavaridge:
-    .string "呃，我想去紫堇市，\n但如果我从这些岩脊上走下去，\l再回到釜炎镇就没那么容易了。$"
+	.string "Eh, I'd like to get to [Mauville], but if\n"
+	.string "I went down these ledges, it'd be no\l"
+	.string "easy matter to get back to [Lavaridge].$"
 
 Route112_Text_MtChimneyCableCarSign:
-    .string "烟囱山缆车\n“登山的捷径！”$"
+	.string "[Mt. Chimney Cable Car]\n"
+	.string "“A short walk {UP_ARROW} way!”$"
 
 Route112_Text_MtChimneySign:
-    .string "烟囱山\p“去釜炎镇或山顶，\n请乘坐缆车。”$"
+	.string "[Mt. Chimney]\p"
+	.string "“For [Lavaridge Town] or the summit,\n"
+	.string "please take the [Cable Car].”$"
 
 Route112_Text_RouteSignLavaridge:
-    .string "112号道路\n{LEFT_ARROW}釜炎镇$"
-
+	.string "[Route 112]\n"
+	.string "{LEFT_ARROW} [Lavaridge Town]$"

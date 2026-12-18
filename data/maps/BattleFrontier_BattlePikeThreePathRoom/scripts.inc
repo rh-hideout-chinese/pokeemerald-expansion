@@ -262,76 +262,106 @@ BattleFrontier_BattlePikeThreePathRoom_Movement_HintGiverReturnToPos:
 	step_end
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1:
-    .string "您现在在\n1号房间……$"
+	.string "You are currently in\n"
+	.string "the 1st room…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom3:
-    .string "您现在在\n3号房间……$"
+	.string "You are currently in\n"
+	.string "the 3rd room…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom5:
-    .string "您现在在\n5号房间……$"
+	.string "You are currently in\n"
+	.string "the 5th room…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom7:
-    .string "您现在在\n7号房间……$"
+	.string "You are currently in\n"
+	.string "the 7th room…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom9:
-    .string "您现在在\n9号房间……$"
+	.string "You are currently in\n"
+	.string "the 9th room…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom11:
-    .string "您现在在\n11号房间……$"
+	.string "You are currently in\n"
+	.string "the 11th room…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom13:
-    .string "您现在在\n13号房间……$"
+	.string "You are currently in\n"
+	.string "the 13th room…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_ContinueWithChallenge:
-    .string "您要继续\n您的挑战吗？$"
+	.string "Will you continue with\n"
+	.string "your challenge?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SaveChallengeAndQuit:
-    .string "要写入记录\n并且暂停吗？$"
+	.string "Would you like to save your challenge\n"
+	.string "and quit the game for now?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_RetireFromChallenge:
-    .string "要结束选择式对战的挑战吗？$"
+	.string "Do you wish to retire from your\n"
+	.string "Battle Choice challenge?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_AwaitingReturnSaveBeforeResume:
-    .string "我们已经恭候多时……\p在继续您的选择式对战\n挑战前，请让我先写入记录……$"
+	.string "We've been awaiting your return…\p"
+	.string "Before resuming your Battle Choice\n"
+	.string "challenge, let me save the game…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_PleaseEnjoyChallenge:
-    .string "请好好享受您的选择式对战\n挑战吧……$"
+	.string "Please do enjoy your Battle Choice\n"
+	.string "challenge…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SavingYourData:
-    .string "正在写入记录……\n请稍等……$"
+	.string "I am saving your data…\n"
+	.string "A little time, please…$"
 
 BattleFrontier_BattlePike_Text_PathBlockedNoTurningBack:
-    .string "道路被阻断了！\n没有退路了……$"
+	.string "The path is blocked!\n"
+	.string "And there is no turning back…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_FindingItDifficultToChoose:
-    .string "冒昧打扰，但……\p您是否觉得有些难以\n选择道路？$"
+	.string "I beg your pardon, but…\p"
+	.string "Are you perhaps finding it difficult\n"
+	.string "to choose your path?$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_ApologizeForImpertinence:
-    .string "原来如此……\n抱歉失礼了……$"
+	.string "I see…\n"
+	.string "I apologize for my impertinence…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutRightPath:
-    .string "哦，让我看看……有一些关于\n右边道路的事……$"
+	.string "Ah, let me see… There is something\n"
+	.string "about the path on the right…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutCenterPath:
-    .string "哦，让我看看……有一些关于\n中间道路的事……$"
+	.string "Ah, let me see… There is something\n"
+	.string "about the path in the center…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_SomethingAboutLeftPath:
-    .string "哦，让我看看……有一些关于\n左边道路的事……$"
+	.string "Ah, let me see… There is something\n"
+	.string "about the path on the left…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_AromaOfPokemon:
-    .string "似乎有宝可梦在里面的感觉……$"
+	.string "It seems to have the distinct aroma\n"
+	.string "of [Pokémon] wafting around it…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_PresenceOfPeople:
-    .string "是……训练家吗？\n感觉到好像有人在里面……$"
+	.string "Is it… A [Trainer]?\n"
+	.string "I sense the presence of people…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_HeardWhispering:
-    .string "好像听得到轻声细语般的声音……$"
+	.string "I seem to have heard something…\n"
+	.string "It may have been whispering…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_WaveOfNostaliga:
-    .string "不知道为什么，\n有股熟悉的氛围……$"
+	.string "For some odd reason, I felt a wave\n"
+	.string "of nostalgia coming from it…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_TerrifyingEvent:
-    .string "我很抱歉地说……\p一件可怕的事，没错，一件恐怖的事，\n将要降临到您头上……\p我劝您要万分小心\n做好最坏的打算。$"
+	.string "I am sorry to say…\p"
+	.string "A terrifying event, yes, a horrible one,\n"
+	.string "is about to befall you…\p"
+	.string "I urge you to pay the utmost care\n"
+	.string "and prepare for the worst…$"
 
 BattleFrontier_BattlePikeThreePathRoom_Text_DreadfulPresence:
-    .string "无论哪道门后都有一股很可怕的感觉……$"
+	.string "From every path I sense a dreadful\n"
+	.string "presence…$"

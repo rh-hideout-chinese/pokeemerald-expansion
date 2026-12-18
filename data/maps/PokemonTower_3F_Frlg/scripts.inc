@@ -17,38 +17,37 @@ PokemonTower_3F_EventScript_Hope::
 	end
 
 PokemonTower_3F_Text_HopeIntro::
-    .string "呃……哇……\n"
-    .string "呼呼……嘎嘎……$"
+	.string "Urrg… Awaa…\n"
+	.string "Huhu… Graa…$"
 
 PokemonTower_3F_Text_HopeDefeat::
-    .string "哗！\n"
-    .string "得救了！$"
+	.string "Hwa!\n"
+	.string "I'm saved!$"
 
 PokemonTower_3F_Text_HopePostBattle::
-    .string "用西尔佛观测镜\n"
-    .string "可以看清鬼的真面目！$"
+	.string "The ghosts can be identified by\n"
+	.string "the [Silph Scope].$"
 
 PokemonTower_3F_Text_CarlyIntro::
-    .string "呵呵呵……\n"
-    .string "咔哇哇哇哇哈！$"
+	.string "Kekeke…\n"
+	.string "Kwaaah!$"
 
 PokemonTower_3F_Text_CarlyDefeat::
-    .string "嗯？\n"
-    .string "我在做什么？$"
+	.string "Hmm?\n"
+	.string "What am I doing?$"
 
 PokemonTower_3F_Text_CarlyPostBattle::
-    .string "抱歉！\n"
-    .string "我刚才有些失态！$"
+	.string "Sorry!\n"
+	.string "I was possessed!$"
 
 PokemonTower_3F_Text_PatriciaIntro::
-    .string "滚！\n"
-    .string "邪恶的幽灵！$"
+	.string "Be gone!\n"
+	.string "Malevolent spirit!$"
 
 PokemonTower_3F_Text_PatriciaDefeat::
-    .string "呃！\n"
-    .string "幽灵终于消失了！！$"
+	.string "Whew!\n"
+	.string "The spirit left!$"
 
 PokemonTower_3F_Text_PatriciaPostBattle::
-    .string "上面的人……\n"
-    .string "他们一定被鬼迷心窍了。$"
-
+	.string "The others above…\n"
+	.string "They must have been possessed.$"

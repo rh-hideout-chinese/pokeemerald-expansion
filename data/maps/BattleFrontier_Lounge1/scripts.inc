@@ -151,66 +151,107 @@ BattleFrontier_Lounge1_EventScript_Boy2::
 	end
 
 BattleFrontier_Lounge1_Text_PokemonBreederIntro:
-    .string "我培育宝可梦有70年了！\n人们尊称为传说中的\l宝可梦顶尖培育家！\p若你能积累我这般经验，\n一眼就能看穿宝可梦的能力。\p你是训练家吧？\n难道不想了解自己宝可梦的能力？\p来！\n让我看看你的宝可梦！$"
+	.string "For 70 years I have raised [Pokémon]!\n"
+	.string "I am the man they revere as\l"
+	.string "the legendary top [Pokémon Breeder]!\p"
+	.string "If you ever become as seasoned as me,\n"
+	.string "you'll see the abilities of [Pokémon]\l"
+	.string "at a glance.\p"
+	.string "You're a [Trainer]. Doesn't it interest\n"
+	.string "you to know your own [Pokémon]'s\l"
+	.string "abilities?\p"
+	.string "Here!\n"
+	.string "Let's have a look at your [Pokémon]!$"
 
 BattleFrontier_Lounge1_Text_AverageAbility:
-    .string "……嗯……\p这一只，总的来说，\n有还算可以的能力。$"
+	.string "…Hmm…\p"
+	.string "This one, overall, I would describe\n"
+	.string "as being of average ability.$"
 
 BattleFrontier_Lounge1_Text_BetterThanAverageAbility:
-    .string "……嗯……\p这一只，总的来说，\n有中等偏上的能力。$"
+	.string "…Hmm…\p"
+	.string "This one, overall, I would describe as\n"
+	.string "having better-than-average ability.$"
 
 BattleFrontier_Lounge1_Text_ImpressiveAbility:
-    .string "……嗯……\p这一只，总的来说，\n有相当优秀的能力！$"
+	.string "…Hmm…\p"
+	.string "This one, overall, I would say is\n"
+	.string "quite impressive in ability!$"
 
 BattleFrontier_Lounge1_Text_OutstandingAbility:
-    .string "……嗯……\p这一只，总的来说，\n有了不起的能力！$"
+	.string "…Hmm…\p"
+	.string "This one, overall, I would say is\n"
+	.string "wonderfully outstanding in ability!$"
 
 BattleFrontier_Lounge1_Text_BestAspectHP:
-    .string "要说它最突出的地方，\n应该是它的体力……$"
+	.string "Incidentally, the best aspect of it,\n"
+	.string "I would say, is its HP…$"
 
 BattleFrontier_Lounge1_Text_BestAspectAtk:
-    .string "要说它最突出的地方，\n应该是它的攻击……$"
+	.string "Incidentally, the best aspect of it,\n"
+	.string "I would say, is its [Attack]…$"
 
 BattleFrontier_Lounge1_Text_BestAspectDef:
-    .string "要说它最突出的地方，\n应该是它的防御……$"
+	.string "Incidentally, the best aspect of it,\n"
+	.string "I would say, is its [Defense]…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpAtk:
-    .string "要说它最突出的地方，\n应该是它的特攻……$"
+	.string "Incidentally, the best aspect of it,\n"
+	.string "I would say, is its [Special Attack]…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpDef:
-    .string "要说它最突出的地方，\n应该是它的特防……$"
+	.string "Incidentally, the best aspect of it,\n"
+	.string "I would say, is its [Special Defense]…$"
 
 BattleFrontier_Lounge1_Text_BestAspectSpeed:
-    .string "要说它最突出的地方，\n应该是它的速度……$"
+	.string "Incidentally, the best aspect of it,\n"
+	.string "I would say, is its [Speed]…$"
 
 BattleFrontier_Lounge1_Text_StatRelativelyGood:
-    .string "有一般般的能力。\n……嗯……这是我对它的评价。$"
+	.string "That stat is relatively good.\n"
+	.string "…Hm… That's how I call it.$"
 
 BattleFrontier_Lounge1_Text_StatImpressive:
-    .string "有还可以的能力。\n……嗯……这是我对它的评价。$"
+	.string "That stat is quite impressive.\n"
+	.string "…Hm… That's how I call it.$"
 
 BattleFrontier_Lounge1_Text_StatOutstanding:
-    .string "有很不错的能力！\n……嗯……这是我对它的评价。$"
+	.string "That stat is outstanding!\n"
+	.string "…Hm… That's how I call it.$"
 
 BattleFrontier_Lounge1_Text_StatFlawless:
-    .string "有最强的能力！\n……嗯……这是我对它的评价。$"
+	.string "It's flawless! A thing of perfection!\n"
+	.string "…Hm… That's how I call it.$"
 
 BattleFrontier_Lounge1_Text_NoTimeForMyAdvice:
-    .string "什么？\n没空听我建议？\p年轻人就该多学习\n年长者的经验！$"
+	.string "What?\n"
+	.string "You have no time for my advice?\p"
+	.string "You should always be eager to learn\n"
+	.string "from the experiences of your elders!$"
 
 @ Unused
 BattleFrontier_Lounge1_Text_HaveBusinessNeedsTending:
-    .string "是的，现在有什么事？\p我有一些事情要处理！\n下次再说咯！$"
+	.string "Yes, what is it now?\p"
+	.string "I have business that needs tending!\n"
+	.string "Save it for next time!$"
 
 BattleFrontier_Lounge1_Text_LetsLookAtYourPokemon:
-    .string "哦，年轻人！\n想了解宝可梦的能力吗？\p来来来！\n让我看看一下你的宝可梦！$"
+	.string "Ah, youngster! Do your [Pokémon]'s\n"
+	.string "abilities intrigue you?\p"
+	.string "Here, here!\n"
+	.string "Let's have a look at your [Pokémon]!$"
 
 BattleFrontier_Lounge1_Text_EvenICantTell:
-    .string "哪怕是我这样的专家，\n也看不出未孵化宝可梦的能力！\p给我看只宝可梦！\n那才是我要看的！$"
+	.string "An expert I am, but even I can't tell\n"
+	.string "anything about an unhatched [Pokémon]!\p"
+	.string "Show me a [Pokémon]!\n"
+	.string "A [Pokémon] is what I need to see!$"
 
 BattleFrontier_Lounge1_Text_SaidMyMonIsOutstanding:
-    .string "他说我的宝可梦有了不起的能力！\n精心培育果然值得！$"
+	.string "He said my [Pokémon] is outstanding!\n"
+	.string "I'm glad I raised it carefully!$"
 
 BattleFrontier_Lounge1_Text_DidntDoAnythingSpecialRaisingIt:
-    .string "他说我的宝可梦有了不起的能力！\n可我并没特别培育过啊……$"
-
+	.string "He said my [Pokémon] is outstanding!\n"
+	.string "But I didn't do anything special\l"
+	.string "raising it…$"

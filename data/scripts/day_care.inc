@@ -266,143 +266,144 @@ EventScript_EggHatch::
 	end
 
 Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "我是培育屋的培育爷爷。\p"
-	.string "我会帮忙照看训练家的那些\n"
-	.string "珍贵的宝可梦。\p"
-	.string "如果想要培育你的宝可梦，\n"
-	.string "去和我老伴说吧。$"
+	.string "I'm the [Day-Care Man].\p"
+	.string "I help take care of the precious\n"
+	.string "[Pokémon] of [Trainers].\p"
+	.string "If you'd like me to raise your [Pokémon],\n"
+	.string "have a word with my wife.$"
 
 Route117_Text_DoYouWantEgg:
-	.string "是你啊！\p"
-	.string "我们正在培育你的宝可梦，\n"
-	.string "天哪，真是大吃一惊！\p"
-	.string "你的宝可梦有了一个蛋！\p"
-	.string "虽然不清楚它是怎么来的，\n"
-	.string "但确实是你的宝可梦的。\p"
-	.string "你想要这颗蛋对吧？$"
+	.string "Ah, it's you!\p"
+	.string "We were raising your [Pokémon],\n"
+	.string "and my goodness, were we surprised!\p"
+	.string "Your [Pokémon] had an [Egg]!\p"
+	.string "We don't know how it got there,\n"
+	.string "but your [Pokémon] had it.\p"
+	.string "You do want it, yes?$"
 
 Route117_Text_YourMonIsDoingFine:
-	.string "啊，是你呀！很高兴见到你。\n"
-	.string "你的{STR_VAR_1}状态很好。$"
+	.string "Ah, it's you! Good to see you.\n"
+	.string "Your {STR_VAR_1}'s doing fine.$"
 
 Route117_Text_IllKeepIt:
-	.string "那好吧，我会留着它。\n"
-	.string "谢谢！$"
+	.string "Well then, I'll keep it.\n"
+	.string "Thanks!$"
 
 Route117_Text_YouHaveNoRoomForIt:
-	.string "你没有地方放它了……\n"
-	.string "请整理宝可梦后再来吧。$"
+	.string "You have no room for it…\n"
+	.string "Come back when you've made room.$"
 
 Route117_Text_ReceivedEgg:
-	.string "{PLAYER}从培育爷爷\n"
-	.string "那里得到了蛋。$"
+	.string "{PLAYER} received the [Egg] from\n"
+	.string "the [Day-Care Man].$"
 
 Route117_Text_TakeGoodCareOfIt:
-	.string "请好好照顾它。$"
+	.string "Take good care of it.$"
 
 Route117_Text_FriendlyWithOtherTrainersMon:
-	.string "顺便一提，关于你的{STR_VAR_1}，\n"
-	.string "看起来它和\l"
-	.string "{STR_VAR_2}的{STR_VAR_3}关系很好。\p"
-	.string "我还看到它收到\n"
-	.string "了一封信件。$"
+	.string "By the way, about your {STR_VAR_1},\n"
+	.string "it seemed to be friendly with\l"
+	.string "{STR_VAR_2}'s {STR_VAR_3}.\p"
+	.string "I may even have seen it receiving\n"
+	.string "a piece of [Mail].$"
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "如果想取回你的宝可梦，\n"
-	.string "就去和我老伴说一声。$"
+	.string "If you want to pick up your [Pokémon],\n"
+	.string "have a word with my wife.$"
 
 Route117_Text_YourMonsAreDoingFine:
-	.string "啊，是你呀！你的{STR_VAR_1}和\n"
-	.string "{STR_VAR_2}状态都很好。$"
+	.string "Ah, it's you! Your {STR_VAR_1} and\n"
+	.string "{STR_VAR_2} are doing fine.$"
 
 Route117_Text_IWillKeepDoYouWantIt:
-	.string "我真的会好好保管它的。\n"
-	.string "你确定想要这个吗？$"
+	.string "I really will keep it.\n"
+	.string "You do want this, yes?$"
 
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "我是培育婆婆。\p"
-	.string "我们可以为你培育宝可梦。\p"
-	.string "想让我们培育1只吗？$"
+	.string "I'm the [Day-Care Lady].\p"
+	.string "We can raise [Pokémon] for you.\p"
+	.string "Would you like us to raise one?$"
 
 Route117_PokemonDayCare_Text_WhichMonShouldWeRaise:
-	.string "请选择想要我来帮你\n"
-	.string "培育的宝可梦。$"
+	.string "Which [Pokémon] should we raise for\n"
+	.string "you?$"
 
 Route117_PokemonDayCare_Text_WellRaiseYourMon:
-	.string "那么，我会照顾好\n"
-	.string "{STR_VAR_1}的。\p"
-	.string "你什么时候有时间了再过来吧。$"
+	.string "Fine, we'll raise your {STR_VAR_1}\n"
+	.string "for a while.\p"
+	.string "Come back for it later.$"
 
 Route117_PokemonDayCare_Text_WeCanRaiseOneMore:
-	.string "我们可以培育你的2只宝可梦。\n"
-	.string "想再托管1只吗？$"
+	.string "We can raise two of your [Pokémon].\n"
+	.string "Would you like us to raise one more?$"
 
 Route117_PokemonDayCare_Text_HusbandWasLookingForYou:
-	.string "我老伴正在找你。$"
+	.string "My husband was looking for you.$"
 
 Route117_PokemonDayCare_Text_FineThenComeAgain:
-	.string "哦，那好吧。\n"
-	.string "欢迎随时过来。$"
+	.string "Oh, fine, then.\n"
+	.string "Come again.$"
 
 Route117_PokemonDayCare_Text_NotEnoughMoney:
-	.string "哎呀，你的钱好像不够呢……$"
+	.string "You don't have enough money…$"
 
 Route117_PokemonDayCare_Text_TakeOtherOneBackToo:
-	.string "要带走另一只吗？$"
+	.string "Will you take back the other one,\n"
+	.string "too?$"
 
 Route117_PokemonDayCare_Text_ComeAgain:
-	.string "好的。\n"
-	.string "欢迎随时过来。$"
+	.string "Fine.\n"
+	.string "Come again.$"
 
 Route117_PokemonDayCare_Text_GoodToSeeYou:
-	.string "啊，是你呀！很高兴见到你。\n"
-	.string "你的宝可梦成长得很好！$"
+	.string "Ah, it's you! Good to see you.\n"
+	.string "Your [Pokémon] can only be doing good!$"
 
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels:
-	.string "{STR_VAR_1}的等级\n"
-	.string "差不多提高了{STR_VAR_2}级。$"
+	.string "By level, your {STR_VAR_1} has\n"
+	.string "grown by {STR_VAR_2}.$"
 
 Route117_PokemonDayCare_Text_YourTeamIsFull:
-	.string "哎呀，你的同行宝可梦队伍满了。\n"
-	.string "请整理宝可梦后再来吧。$"
+	.string "Your [Pokémon] team is full.\n"
+	.string "Make room, then come see me.$"
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
-	.string "你想领回哪只宝可梦？$"
+	.string "Which [Pokémon] will you take back?$"
 
 Route117_PokemonDayCare_Text_ItWillCostX:
-	.string "如果领回{STR_VAR_1}，\n"
-	.string "需要支付费用¥{STR_VAR_2}哦。$"
+	.string "If you want your {STR_VAR_1} back,\n"
+	.string "it will cost ¥{STR_VAR_2}.$"
 
 Route117_PokemonDayCare_Text_HeresYourMon:
-	.string "好的！\n"
-	.string "这是你的宝可梦。$"
+	.string "Perfect!\n"
+	.string "Here's your [Pokémon].$"
 
 Route117_PokemonDayCare_Text_TookBackMon:
-	.string "{PLAYER}把{STR_VAR_1}从\n"
-	.string "培育婆婆那里领回来了。$"
+	.string "{PLAYER} took back {STR_VAR_1} from\n"
+	.string "the [Day-Care Lady].$"
 
 Route117_PokemonDayCare_Text_YouHaveJustOneMon:
-	.string "咦？你只有1只\n"
-	.string "宝可梦呀。\p"
-	.string "下次再来吧。$"
+	.string "Oh? But you have just one\n"
+	.string "[Pokémon].\p"
+	.string "Come back another time.$"
 
 Route117_PokemonDayCare_Text_TakeYourMonBack:
-	.string "要领回你的宝可梦吗？$"
+	.string "Will you take your [Pokémon] back?$"
 
 Route117_PokemonDayCare_Text_WhatWillYouBattleWith:
-	.string "你要是把那宝可梦寄放的话，\n"
-	.string "接下来就无法战斗了！\p"
-	.string "下次再来吧。$"
+	.string "If you leave me that [Pokémon],\n"
+	.string "what will you battle with?\p"
+	.string "Come back another time.$"
 
 Text_EggHatchHuh:
-	.string "哦……？$"
+	.string "Huh?$"
 
 Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne:
-	.string "哦……？\n"
-	.string "哎呀呀……\p"
-	.string "你要是把那宝可梦寄放的话，\n"
-	.string "你就只剩下1只了。\p"
-	.string "去多捉一点宝可梦，\n"
-	.string "增加自己的伙伴吧。$"
+	.string "Huh?\n"
+	.string "Now, now.\p"
+	.string "If you leave that [Pokémon] with\n"
+	.string "me, you'll be left with just one.\p"
+	.string "You will be better off if you catch\n"
+	.string "some more, I dare say.$"

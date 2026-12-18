@@ -148,83 +148,118 @@ JaggedPass_EventScript_Autumn::
 	end
 
 JaggedPass_Text_EricIntro:
-    .string "烟囱山的凹凸山道……\p这正是我在每一座山中\n所渴望寻找到的东西。\p这凹凸不平的路面……\n震动着我的灵魂！$"
+	.string "[Mt. Chimney]'s [Jagged Pass]…\p"
+	.string "Now this is what I've always wanted\n"
+	.string "in a mountain.\p"
+	.string "This jagged bumpiness…\n"
+	.string "It rocks my soul!$"
 
 JaggedPass_Text_EricDefeat:
-    .string "失败让我痛苦！$"
+	.string "Losing left me bitter!$"
 
 JaggedPass_Text_EricPostBattle:
-    .string "确实，在宝可梦的对战中我失败了……\p但说到对山的热爱\n我绝对不会输给你！$"
+	.string "Yes, I did lose at [Pokémon]…\p"
+	.string "But, when it comes to the love of\n"
+	.string "the mountains, I have you beat!$"
 
 JaggedPass_Text_DianaIntro:
-    .string "这可不是可以随便来闲逛的地方，\n这里并不适合野餐。$"
+	.string "This place isn't your casual hike.\n"
+	.string "It's not suited for a picnic.$"
 
 JaggedPass_Text_DianaDefeat:
-    .string "哦哦哦，不！\n地面实在太颠簸了……$"
+	.string "Ohhh, no!\n"
+	.string "The ground is too bumpy…$"
 
 JaggedPass_Text_DianaPostBattle:
-    .string "知道吗？\p有些人能够轻松地驾着自行车\n在这可怕的路面上行驶呢。$"
+	.string "Did you know?\p"
+	.string "Some people cleverly ride their\n"
+	.string "bicycles up this horribly bumpy pass.$"
 
 JaggedPass_Text_DianaRegister:
-    .string "你还会回这儿来吗？\n回来的话，希望能和你再比试一次。$"
+	.string "Will you ever be back in this area?\n"
+	.string "If you do return, I'd like a rematch.$"
 
 JaggedPass_Text_DianaRematchIntro:
-    .string "不管在哪里，野餐都是愉快的。\n宝可梦也一样！$"
+	.string "Picnics are fun wherever you go.\n"
+	.string "Just like [Pokémon]!$"
 
 JaggedPass_Text_DianaRematchDefeat:
-    .string "我只是因为地面太颠簸\n才输的！$"
+	.string "I only lost because the ground is\n"
+	.string "too bumpy!$"
 
 JaggedPass_Text_DianaPostRematch:
-    .string "我会忘记这次失败，\n享受在这凹凸的山中远足的乐趣。$"
+	.string "I'll forget about losing and just\n"
+	.string "enjoy this bumpy hike.$"
 
 JaggedPass_Text_EthanIntro:
-    .string "凹凸山道很难走，\n这是个训练的好地方。$"
+	.string "[Jagged Pass] is hard to walk on.\n"
+	.string "It's a good place for training.$"
 
 JaggedPass_Text_EthanDefeat:
-    .string "在我们还在寻找一个合适立足点\n的时候，一切就结束了……$"
+	.string "It was all over while we were still\n"
+	.string "trying to find a good footing…$"
 
 JaggedPass_Text_EthanPostBattle:
-    .string "如果有越野自行车的话，\n我就能跳过断坡了。$"
+	.string "If I had an [Acro Bike], I'd be able to\n"
+	.string "jump ledges.$"
 
 JaggedPass_Text_EthanRegister:
-    .string "等我习惯了这凹凸的路面，\n就一定能赢！\p能把我登记到你的宝可导航吗？$"
+	.string "When I get more used to this bumpiness,\n"
+	.string "I'll be sure to win!\p"
+	.string "Can you register me in your [PokéNav]?$"
 
 JaggedPass_Text_EthanRematchIntro:
-    .string "我已经习惯这里凹凸的路，\n能一边唱歌一边攀登了。$"
+	.string "I got used to this bumpiness.\n"
+	.string "I sing while I climb now.$"
 
 JaggedPass_Text_EthanRematchDefeat:
-    .string "在这么高低不平的地面上对战\n还是不容易啊……$"
+	.string "It's still not easy to battle on this\n"
+	.string "bumpy ground…$"
 
 JaggedPass_Text_EthanPostRematch:
-    .string "我真该先去紫堇市的风野那儿\n弄台越野自行车……$"
+	.string "I should get an [Acro Bike] from [Rydel]\n"
+	.string "in [Mauville City]…$"
 
 JaggedPass_Text_GruntIntro:
-    .string "哇啊！\n你在这做什么？\p我在这儿干什么事？\p跟你有什么关系？$"
+	.string "Wah!\n"
+	.string "What are you doing here?\p"
+	.string "What am I doing in a place like this?\p"
+	.string "What business is it of yours?$"
 
 JaggedPass_Text_GruntDefeat:
-    .string "唔咕咕……\p我应该早点躲进\n基地里面的……$"
+	.string "Urrrgh…\p"
+	.string "I should've ducked into our [Hideout]\n"
+	.string "right away…$"
 
 JaggedPass_Text_GoWhereverYouWant:
-    .string "好吧好吧！\n我承认——你很强！\p别管我在干什么，\n赶紧去你想去的地方吧！$"
+	.string "Okay, oh-kay!\n"
+	.string "I admit it--you're strong!\p"
+	.string "Don't worry about me.\n"
+	.string "Go wherever you want!$"
 
 JaggedPass_Text_BoulderShakingInResponseToEmblem:
-    .string "喔！这块巨石对熔岩标志\n有反应！它晃动起来了！$"
+	.string "Oh! This boulder is shaking in response\n"
+	.string "to the [Magma Emblem]!$"
 
 JaggedPass_Text_JulioIntro:
-    .string "哎呀！一下子从山顶冲下来\n真的好可怕！$"
+	.string "Aiyeeh! It's awfully scary to shoot\n"
+	.string "down the mountain in one go!$"
 
 JaggedPass_Text_JulioDefeat:
-    .string "我觉得好像要崩溃了……$"
+	.string "I feel like I'm falling apart…$"
 
 JaggedPass_Text_JulioPostBattle:
-    .string "在自行车上被颠得这么厉害，\n屁股痛死了……$"
+	.string "My bicycle bounced around so much,\n"
+	.string "my rear end's sore…$"
 
 JaggedPass_Text_AutumnIntro:
-    .string "我每天都要爬这座山，\n对自己的体力很自信喔！$"
+	.string "I climb this hill every day.\n"
+	.string "I have confidence in my strength!$"
 
 JaggedPass_Text_AutumnDefeat:
-    .string "嗯……\n哪里不对劲呢？$"
+	.string "Hmm…\n"
+	.string "What went wrong?$"
 
 JaggedPass_Text_AutumnPostBattle:
-    .string "那边那块突起来一些的\n奇怪的岩石究竟是怎么回事？$"
-
+	.string "What is that odd rock protrusion\n"
+	.string "a little up the hill from here?$"

@@ -22,11 +22,15 @@ RustboroCity_Flat2_2F_EventScript_GavePremierBall::
 	end
 
 RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays:
-    .string "许多年以前，得文只是个\n微不足道的小公司。$"
+	.string "Way back in the old days, [Devon] was just\n"
+	.string "a teeny, tiny company.$"
 
 RustboroCity_Flat2_2F_Text_MyDaddyMadeThisYouCanHaveIt:
-    .string "我爸爸在公司里工作。\p他做了这个东西！\n但我不会用，给你吧。$"
+	.string "My daddy's working at the [Corporation].\p"
+	.string "My daddy made this!\n"
+	.string "But I can't use it, so you can have it.$"
 
 RustboroCity_Flat2_2F_Text_GoingToWorkAtDevonToo:
-    .string "我爸爸在公司里工作。\p我长大后，\n也要去得文工作。$"
-
+	.string "My daddy's working at the [Corporation].\p"
+	.string "When I grow up, I'm going to work for\n"
+	.string "[Devon], too.$"

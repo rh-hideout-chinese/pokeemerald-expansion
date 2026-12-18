@@ -28,32 +28,42 @@ Route110_TrickHousePuzzle4_EventScript_Paula::
 	end
 
 Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened:
-    .string "{PLAYER}在门上写下\n密码。\p“戏法大王真棒”\n…… …… …… ……\p锁“咔嗒”一声开了！$"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“[Trick Master] is cool.”\n"
+	.string "… … … … … … … …\p"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle4_Text_CoraIntro:
-    .string "思考这些太麻烦了，\n我只想战斗而已！$"
+	.string "It's too much bother to think this out.\n"
+	.string "I only wanted to battle!$"
 
 Route110_TrickHousePuzzle4_Text_CoraDefeat:
-    .string "就算会输，我还是喜欢\n挑战高手！$"
+	.string "Even though I lost, I still like battling\n"
+	.string "the best!$"
 
 Route110_TrickHousePuzzle4_Text_CoraPostBattle:
-    .string "只要有训练家的地方，\n都是我的目的地。\l你也是这么想的吧？$"
+	.string "Wouldn't you agree? You would go\n"
+	.string "anywhere if [Trainers] were there.$"
 
 Route110_TrickHousePuzzle4_Text_YujiIntro:
-    .string "哈！像这样的小石头，\n我用一根手指头就能推走！$"
+	.string "Heh! Boulders like this, I can brush\n"
+	.string "aside with one finger!$"
 
 Route110_TrickHousePuzzle4_Text_YujiDefeat:
-    .string "我能推动这些小石头，但\n我解不开谜题……$"
+	.string "I can push boulders, but I can't solve\n"
+	.string "the puzzle…$"
 
 Route110_TrickHousePuzzle4_Text_YujiPostBattle:
-    .string "四肢发达并不完全是好事……\n你必须要动脑子！$"
+	.string "It's not good enough to be brawny…\n"
+	.string "You have to use your head. Be brainy!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaIntro:
-    .string "戏法屋的谜题越来越难了，\n不是吗？$"
+	.string "The [Trick House] is getting trickier,\n"
+	.string "isn't it?$"
 
 Route110_TrickHousePuzzle4_Text_PaulaDefeat:
-    .string "哇啊！$"
+	.string "Aaak!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaPostBattle:
-    .string "有人成功走到头了吗？$"
-
+	.string "Has anyone made it to the end?$"

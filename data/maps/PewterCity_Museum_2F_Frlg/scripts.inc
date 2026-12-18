@@ -30,56 +30,55 @@ PewterCity_Museum_2F_EventScript_MoonStone::
 	end
 
 Text_SeismicTossTeach::
-    .string "宇宙的秘密……\n"
-    .string "地球的奥妙……\p"
-    .string "我们对这个世界的事\n"
-    .string "知道的太少了。\p"
-    .string "但是这能激励我们更努力地学习。\n"
-    .string "而不是乱折腾。\p"
-    .string "你唯一能折腾的一件事就是……\p"
-    .string "嗯，地球上投怎么样？\n"
-    .string "要让我把这技能教给一只宝可梦吗？$"
+	.string "The secrets of space…\n"
+	.string "The mysteries of earth…\p"
+	.string "There are so many things about\n"
+	.string "which we know so little.\p"
+	.string "But that should spur us to study\n"
+	.string "harder, not toss in the towel.\p"
+	.string "The only thing you should toss…\p"
+	.string "Well, how about [Seismic Toss]?\n"
+	.string "Should I teach that to a [Pokémon]?$"
 
 Text_SeismicTossDeclined::
-    .string "这样好吗？\n"
-    .string "我确定你一定会回来的。$"
+	.string "Is that so?\n"
+	.string "I'm sure you'll be back for it.$"
 
 Text_SeismicTossWhichMon::
-    .string "想要哪只宝可梦学习\n"
-    .string "地球上投？$"
+	.string "Which [Pokémon] wants to learn\n"
+	.string "[Seismic Toss]?$"
 
 Text_SeismicTossTaught::
-    .string "我希望你不再乱折腾了。\n"
-    .string "继续吧。$"
+	.string "I hope you won't toss in the towel.\n"
+	.string "Keep it up.$"
 
 PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
-    .string "月之石，哈？\p"
-    .string "它很特殊吗？\n"
-    .string "在我看来不过是普通石头罢了。$"
+	.string "[Moon Stone], huh?\p"
+	.string "What's so special about it?\n"
+	.string "Looks like an ordinary rock to me.$"
 
 PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding::
-    .string "1969年7月20日！\p"
-    .string "人类在那一天第一次\n"
-    .string "登上月球。\p"
-    .string "为了看到那个新闻，\n"
-    .string "我甚至买了台彩色电视机。$"
+	.string "July 20, 1969!\p"
+	.string "Humankind first set foot on the\n"
+	.string "moon that day.\p"
+	.string "I bought a color TV just so I\n"
+	.string "could watch that news.$"
 
 PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth::
-    .string "这个月我们正在进行\n"
-    .string "关于宇宙的展览。$"
+	.string "This month, we're running a space\n"
+	.string "exhibit.$"
 
 PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu::
-    .string "我想要一只皮卡丘！\n"
-    .string "它太可爱了！\p"
-    .string "我让我的爸爸去给我收服一只！$"
+	.string "I want a [Pikachu]!\n"
+	.string "It's so cute!\p"
+	.string "I asked my daddy to catch me one!$"
 
 PewterCity_Museum_1F_Text_PikachuSoonIPromise::
-    .string "好的，一只皮卡丘吧，我去捉！$"
+	.string "Yeah, a [Pikachu] soon, I promise!$"
 
 PewterCity_Museum_1F_Text_SpaceShuttle::
-    .string "航天飞机哥伦比亚号$"
+	.string "Space Shuttle$"
 
 PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon::
-    .string "落在的月见山的陨石\n"
-    .string "被称作月之石。$"
-
+	.string "A meteorite that fell on [Mt. Moon].\n"
+	.string "It is thought to be a [Moon Stone].$"

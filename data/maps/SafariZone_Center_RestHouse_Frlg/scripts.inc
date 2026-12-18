@@ -10,10 +10,9 @@ SafariZone_Center_RestHouse_EventScript_Scientist::
 	end
 
 SafariZone_Center_Text_WhereDidErikGo::
-    .string "敦子：我的男朋友阿初到\n"
-    .string "哪儿去了？$"
+	.string "[Sara]: Where did my boyfriend,\n"
+	.string "[Erik], go?$"
 
 SafariZone_Center_Text_CatchingMonsAsGifts::
-    .string "我正在抓宝可梦回家\n"
-    .string "作为礼物。$"
-
+	.string "I'm catching [Pokémon] to take home\n"
+	.string "as gifts.$"

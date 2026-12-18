@@ -46,92 +46,94 @@ MtMoon_1F_EventScript_Robby::
 	end
 
 MtMoon_1F_Text_MarcosIntro::
-    .string "哇！\n"
-    .string "吓我一大跳！\l"
-    .string "……不过就是个小孩嘛！$"
+	.string "WHOA!\n"
+	.string "You shocked me!\l"
+	.string "…Oh, you're just a kid!$"
 
 MtMoon_1F_Text_MarcosDefeat::
-    .string "哇！\n"
-    .string "吓我两大跳！$"
+	.string "Wow!\n"
+	.string "Shocked again!$"
 
 MtMoon_1F_Text_MarcosPostBattle::
-    .string "像你这样的小朋友\n"
-    .string "不应该在这么暗的地方晃悠。$"
+	.string "Kids like you shouldn't be\n"
+	.string "wandering around here in the dark.$"
 
 MtMoon_1F_Text_JoshIntro::
-    .string "你也是来这个山洞探险的吗？$"
+	.string "Did you come to explore the cave,\n"
+	.string "too?$"
 
 MtMoon_1F_Text_JoshDefeat::
-    .string "惨败！\n"
-    .string "太丢人了。$"
+	.string "Losing stinks!\n"
+	.string "It's so uncool.$"
 
 MtMoon_1F_Text_JoshPostBattle::
-    .string "我来这里的目的就是向\n"
-    .string "女生们显摆我本人的形象。$"
+	.string "I came all the way down here to\n"
+	.string "show off to girls.$"
 
 MtMoon_1F_Text_MiriamIntro::
-    .string "哇！\n"
-    .string "这里宽敞得出乎我预料！$"
+	.string "Wow! It's way bigger in here than\n"
+	.string "I thought!$"
 
 MtMoon_1F_Text_MiriamDefeat::
-    .string "喔！\n"
-    .string "我输了！$"
+	.string "Oh!\n"
+	.string "I lost it!$"
 
 MtMoon_1F_Text_MiriamPostBattle::
-    .string "你打算怎么从这儿出去？\n"
-    .string "这里太大了，我都要迷路了。$"
+	.string "How do you get out of here?\n"
+	.string "It's so big, I may get lost.$"
 
 MtMoon_1F_Text_JovanIntro::
-    .string "干嘛！\n"
-    .string "别鬼鬼祟祟地靠近我！$"
+	.string "What!\n"
+	.string "Don't sneak up on me!$"
 
 MtMoon_1F_Text_JovanDefeat::
-    .string "我的宝可梦是不会输的！$"
+	.string "My [Pokémon] won't do!$"
 
 MtMoon_1F_Text_JovanPostBattle::
-    .string "我必须抓一些更强的宝可梦了。\n"
-    .string "但是它们在哪儿呢？$"
+	.string "I have to find stronger [Pokémon].\n"
+	.string "Where might they be?$"
 
 MtMoon_1F_Text_IrisIntro::
-    .string "什么？\n"
-    .string "我在这儿等朋友来找我。$"
+	.string "What?\n"
+	.string "I'm waiting for my friends to find\l"
+	.string "me here.$"
 
 MtMoon_1F_Text_IrisDefeat::
-    .string "我输了？$"
+	.string "I lost?$"
 
 MtMoon_1F_Text_IrisPostBattle::
-    .string "听说这里有罕见的\n"
-    .string "化石，我就赶来了。$"
+	.string "I came because I heard there are\n"
+	.string "some very rare fossils here.$"
 
 MtMoon_1F_Text_KentIntro::
-    .string "有一些可疑的人在这个山洞里。\n"
-    .string "你呢，你在这里干什么？$"
+	.string "Suspicious men are in the cave.\n"
+	.string "What about you?$"
 
 MtMoon_1F_Text_KentDefeat::
-    .string "被你打败了！$"
+	.string "You got me!$"
 
 MtMoon_1F_Text_KentPostBattle::
-    .string "我看见他们了！\n"
-    .string "我可以肯定他们是火箭队的！$"
+	.string "I saw them!\n"
+	.string "I'm sure they're from [Team Rocket]!$"
 
 MtMoon_1F_Text_RobbyIntro::
-    .string "你要穿过这个山洞\n"
-    .string "才能到达华蓝市。$"
+	.string "You need to go through this cave\n"
+	.string "to get to [Cerulean City].$"
 
 MtMoon_1F_Text_RobbyDefeat::
-    .string "我输了。$"
+	.string "I lost.$"
 
 MtMoon_1F_Text_RobbyPostBattle::
-    .string "超音蝠是很难对付的！\n"
-    .string "不过你收服了一只的话，\l"
-    .string "你完全可以信任它。$"
+	.string "[Zubat] is tough!\n"
+	.string "But if you can catch one, you'll\l"
+	.string "be able to count on it.$"
 
 MtMoon_1F_Text_ZubatIsABloodsucker::
-    .string "注意！\n"
-    .string "超音蝠就像一只吸血鬼！$"
+	.string "Beware!\n"
+	.string "[Zubat] is a bloodsucker!$"
 
 MtMoon_1F_Text_BrockHelpsExcavateFossils::
-    .string "嗨，我在月见山\n"
-    .string "脚下挖掘化石。\p"
-    .string "有时候，深灰道馆的小刚\n"
-    .string "会来帮我的忙。$"
+	.string "Hi, I'm excavating for fossils here\n"
+	.string "under [Mt. Moon].\p"
+	.string "Sometimes, [Brock] of [Pewter Gym]\n"
+	.string "lends me a hand.$"

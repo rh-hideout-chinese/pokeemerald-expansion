@@ -9,5 +9,5 @@ BattleFrontier_ShowCaughtBannedSpeciesEnd:
 
 
 BattleFrontier_DoYouWantToSeeTheListOfCaughtBannedSpecies:
-	.string "要查看无法参加的\n"
-	.string "宝可梦名单吗？$"
+	.string "Do you want to see the list of\n"
+	.string "[Pokémon] species you can't bring?$"

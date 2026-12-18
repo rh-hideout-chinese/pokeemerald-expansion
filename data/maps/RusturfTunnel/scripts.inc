@@ -417,50 +417,108 @@ RusturfTunnel_EventScript_Mike::
 	end
 
 RusturfTunnel_Text_ComeAndGetSome:
-    .string "怎么，想过来？\n那就放马过来啊！$"
+	.string "What, are you coming?\n"
+	.string "Come and get some, then!$"
 
 RusturfTunnel_Text_Peeko:
-    .string "小皮：皮——皮可！$"
+	.string "[Peeko]: Pii pihyoh!$"
 
 RusturfTunnel_Text_GruntIntro:
-    .string "该死，真见鬼！\p那只当人质的宝可梦\n根本派不上用场！\p亏我还拼命逃跑……\n逃进了一个死胡同隧道！\p嘿！说你呢！\n你想和我打一场是吧？$"
+	.string "Grah, keelhaul it all!\p"
+	.string "That hostage [Pokémon] turned out to\n"
+	.string "be worthless!\p"
+	.string "And to think I made a getaway…\n"
+	.string "In this tunnel to nowhere!\p"
+	.string "Hey! You!\n"
+	.string "So you want to battle me?$"
 
 RusturfTunnel_Text_GruntDefeat:
-    .string "呃啊啊！\n我的犯罪生涯看来要到头了！$"
+	.string "Urrrggh! My career in crime comes to\n"
+	.string "a dead end!$"
 
 RusturfTunnel_Text_GruntTakePackage:
-    .string "太离谱了……\p老大明明告诉我\n这任务易如反掌。\p只要从得文公司\n偷个包裹就行……\p切！\n这么想要就还给你！$"
+	.string "This is plain not right…\p"
+	.string "The [Boss] told me this would be a\n"
+	.string "slick-and-easy job to pull.\p"
+	.string "All I had to do was steal some package\n"
+	.string "from [Devon].\p"
+	.string "Tch!\n"
+	.string "You want it back that badly, take it!$"
 
 RusturfTunnel_Text_PeekoGladToSeeYouSafe:
-    .string "小皮！\n你平安无事真是太好了！$"
+	.string "[Peeko]!\n"
+	.string "Am I glad to see you're safe!$"
 
 RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
-    .string "你是小皮的救命恩人啊！\p大家都叫我哈奇老人。\n你是……？\p…… …… …… ……\n…… …… …… ……\p原来如此，是{PLAYER}{KUN}啊！\n真的太感谢你了！\p以后遇到什么困难\n尽管来找我！\p我平时就住在橙华森林\n附近的海边小屋。\p来吧，小皮，\n我们回家了。\p小皮：皮可！$"
+	.string "[Peeko] owes her life to you!\p"
+	.string "They call me [Mr. Briney].\n"
+	.string "And, you are?\p"
+	.string "… … … … … … … …\n"
+	.string "… … … … … … … …\p"
+	.string "Ah, so you are {PLAYER}{KUN}!\n"
+	.string "I sincerely thank you!\p"
+	.string "Now, if there's anything that troubles\n"
+	.string "you, don't hesitate to tell me!\p"
+	.string "You can usually find me in my cottage\n"
+	.string "by the sea near [Petalburg Woods].\p"
+	.string "Come, [Peeko], we should make our way\n"
+	.string "home.\p"
+	.string "[Peeko]: Pihyoh!$"
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
-    .string "……\p为什么他们停工了？\n是因为岩床太硬吗？\p我心爱的人就在隧道那头的\n绿茵镇等着我……\p如果这条隧道能连通\n卡那兹市和绿茵镇，\l我就能天天见到她了……\p可是现在……\n我该怎么办？$"
+	.string "… …\p"
+	.string "Why can't they keep digging?\n"
+	.string "Is the bedrock too hard?\p"
+	.string "My beloved awaits me in [Verdanturf]\n"
+	.string "[Town] just beyond here…\p"
+	.string "If [Rustboro] and [Verdanturf] were\n"
+	.string "joined by this tunnel, I could visit\l"
+	.string "her every day…\p"
+	.string "But this…\n"
+	.string "What am I to do?$"
 
 RusturfTunnel_Text_ToGetToVerdanturf:
-    .string "想要从卡那兹市到绿茵镇，\n你得先到武斗镇，然后穿过\l凯那市和紫堇市……$"
+	.string "To get from [Rustboro] to [Verdanturf],\n"
+	.string "you need to go to [Dewford], then pass\l"
+	.string "through [Slateport] and [Mauville]…$"
 
 RusturfTunnel_Text_YouShatteredBoulderTakeHM:
-    .string "哇喔！\n你打碎了挡路的大石头。\p这个秘传学习器送给你，\n就当作是我的谢礼吧。$"
+	.string "Wow! You shattered that boulder\n"
+	.string "blocking the way.\p"
+	.string "To show you how much I appreciate it,\n"
+	.string "I'd like you to have this HM.$"
 
 RusturfTunnel_Text_ExplainStrength:
-    .string "那个秘传学习器\n里面是怪力。\p让力量大的宝可梦学会的话，\n就能够移动更大的石头了。$"
+	.string "That HM contains [Strength].\p"
+	.string "If a muscular [Pokémon] were to learn\n"
+	.string "that, it would be able to move even\l"
+	.string "large boulders.$"
 
 RusturfTunnel_Text_WandaReunion:
-    .string "满盈！\n现在我可以随时看到你了！\p满盈：真的……太好了。\p请来我家好好休息吧。$"
+	.string "[Wanda]!\n"
+	.string "Now I can see you anytime!\p"
+	.string "[Wanda]: That's…wonderful.\p"
+	.string "Please, take some rest at my home.$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
-    .string "在岩石的另一边……\n是我的男朋友。\p他……他挖隧道不只是\n为了见我，\p他磨破双手、任劳任怨，\n也是为了大家。$"
+	.string "On the other side of this rock…\n"
+	.string "My boyfriend is there.\p"
+	.string "He… He's not just digging the tunnel\n"
+	.string "to come see me.\p"
+	.string "He works his hands raw and rough\n"
+	.string "for the benefit of everyone.$"
 
 RusturfTunnel_Text_MikeIntro:
-    .string "你怎么称呼住在山里的野人？\n登山男，对不对？\p为什么不把生活在山里的宝可梦\n叫作登山宝可梦呢？$"
+	.string "What do you call a wild man up in the\n"
+	.string "mountains? A mountain man, right?\p"
+	.string "So why don't they call a [Pokémon] in\n"
+	.string "the mountains a mountain [Pokémon]?$"
 
 RusturfTunnel_Text_MikeDefeat:
-    .string "我的宝可梦……\n耗尽力量了……$"
+	.string "My [Pokémon]…\n"
+	.string "Ran out of power…$"
 
 RusturfTunnel_Text_MikePostBattle:
-    .string "他们停工是为了\n保护宝可梦吧？\n真是个暖心故事！$"
-
+	.string "They halted development here to\n"
+	.string "protect [Pokémon], right?\l"
+	.string "There's a feel-good story!$"

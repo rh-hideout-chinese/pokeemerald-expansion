@@ -16,8 +16,8 @@ BattleFrontier_BattlePalaceBattleRoom_OnTransition:
 
 BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfx::
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxMale
-	goto_if_eq VAR_RESULT, FEMALE, BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxFemale
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxMale
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxFemale
 	return
 
 @ The opponent's gfx are set to the players by default
@@ -441,79 +441,134 @@ BattleFrontier_BattlePalaceBattleRoom_Movement_SpenserEnter:
 	step_end
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetMeRestoreYourMons:
-    .string "太精彩了……\n让我帮您的宝可梦回复体力。$"
+	.string "Excellent…\n"
+	.string "Let me restore your [Pokémon].$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor2ndOpponent:
-    .string "下面是第2个对手，\n准备好了吗？$"
+	.string "The 2nd opponent is next.\n"
+	.string "Are you prepared?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor3rdOpponent:
-    .string "下面是第3个对手，\n准备好了吗？$"
+	.string "The 3rd opponent is next.\n"
+	.string "Are you prepared?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor4thOpponent:
-    .string "下面是第4个对手，\n准备好了吗？$"
+	.string "The 4th opponent is next.\n"
+	.string "Are you prepared?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor5thOpponent:
-    .string "下面是第5个对手，\n准备好了吗？$"
+	.string "The 5th opponent is next.\n"
+	.string "Are you prepared?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor6thOpponent:
-    .string "下面是第6个对手，\n准备好了吗？$"
+	.string "The 6th opponent is next.\n"
+	.string "Are you prepared?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_PreparedFor7thOpponent:
-    .string "下面是第7个对手，\n准备好了吗？$"
+	.string "The 7th opponent is next.\n"
+	.string "Are you prepared?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SaveAndQuitGame:
-    .string "要写入记录\n并且暂停吗？$"
+	.string "Would you like to save and quit\n"
+	.string "the game?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_WishToQuitChallenge:
-    .string "要退出挑战吗？$"
+	.string "Do you wish to quit your challenge?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SavingData:
-    .string "正在写入记录，\n请耐心等候……$"
+	.string "Saving the data.\n"
+	.string "Have patience…$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_RecordLastMatch:
-    .string "要将您的最后一场对战\n记录到开拓通行证上吗？$"
+	.string "Do you wish to record your latest\n"
+	.string "match on your [Frontier Pass]?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ChallengingPalaceMaven:
-    .string "现在……\p由于您连胜的战绩，\n您获得了挑战大师——\l宫殿守护者的资格……$"
+	.string "And now…\p"
+	.string "By winning consistently, you have\n"
+	.string "earned the privilege of challenging\l"
+	.string "our master, the [Palace Maven]…$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReadyForPalaceMaven:
-    .string "现在带您去见宫殿守护者，\n准备好了吗？$"
+	.string "I shall send for the [Palace Maven].\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_AnnounceArrivalOfSpenser:
-    .string "让我们以最热烈的欢呼声，\n迎接宫殿守护者郁金的登场！$"
+	.string "Let great fanfare announce the arrival\n"
+	.string "of the [Palace Maven], [Spenser]!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserFirstIntro:
-    .string "郁金：我的身体永远\n与宝可梦同在！\p我的灵魂永远\n与宝可梦共鸣！\p年轻的训练家啊！\n你信任你的宝可梦吗？\p你能矢志不渝地\n信任它们吗？\p如果你的牵绊不够坚韧，\n你绝无可能打败我的伙伴！$"
+	.string "[Spenser]: My physical being is with\n"
+	.string "[Pokémon] always!\p"
+	.string "My heart beats as one with\n"
+	.string "[Pokémon] always!\p"
+	.string "Young one of a [Trainer]!\n"
+	.string "Do you believe in your [Pokémon]?\p"
+	.string "Can you believe them through\n"
+	.string "and through?\p"
+	.string "If your bonds of trust are frail,\n"
+	.string "you will never beat my brethren!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ProveYourBondWithMons:
-    .string "就在此处，让我见证你和\n你的宝可梦之间的牵绊吧！$"
+	.string "The bond you share with your [Pokémon]!\n"
+	.string "Prove it to me here!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserPostSilverBattle:
-    .string "郁金：哇哈哈哈！\p居然没被我的虚张声势唬住！\n刚才的拙劣演技真是见笑了！\p来！\n把东西拿来！$"
+	.string "[Spenser]: Gwahahah!\p"
+	.string "Hah, you never fell for my bluster!\n"
+	.string "Sorry for trying that stunt!\p"
+	.string "Here!\n"
+	.string "Bring me the thing!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_LetsSeeFrontierPass:
-    .string "唉，真是的，明明刚才还在\n保持着的威严形象呢……\p来吧！\n给我您的开拓通行证吧！$"
+	.string "My, my, if only you could maintain that\n"
+	.string "facade of distinguished authority…\p"
+	.string "Here!\n"
+	.string "Let's see your [Frontier Pass]!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_ReceivedSpiritsSymbol:
-    .string "精神象征被印在了\n开拓通行证上！$"
+	.string "The Spirits Symbol was embossed on\n"
+	.string "the [Frontier Pass]!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserAwaitNextTime:
-    .string "郁金：你的宝可梦的眼中\n没有丝毫的迷茫，\p我会满怀期待地等候\n下一次我们的再会。$"
+	.string "[Spenser]: Your [Pokémon]'s eyes are \n"
+	.string "truly clear and unclouded.\p"
+	.string "I will eagerly await the next\n"
+	.string "opportunity to see you.$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserThisTimeWontHoldBack:
-    .string "郁金：哇哈哈哈！\n你又一路赢过来了？\p你和你的宝可梦之间\n的牵绊看来已然坚不可摧。\p很好！\p这次，我既不会虚张声势，\n也不会手下留情了。\l这次，我要动真格的了。\p准备好了吗？\n做好失败的觉悟吧！$"
+	.string "[Spenser]: Gwahahah!\n"
+	.string "You've battled your way up again?\p"
+	.string "You must have developed a truly\n"
+	.string "formidable bond with your [Pokémon].\p"
+	.string "So be it!\p"
+	.string "This time, I won't bluster or hold back.\n"
+	.string "This time, there's no fooling around.\p"
+	.string "Ready now?\n"
+	.string "Prepare to lose!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_Kaaah:
-    .string "…… …… ……嘎啊！$"
+	.string "… … …Kaaah!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserYourTeamIsAdmirable:
-    .string "郁金：何等激烈的战斗！\n就算是全力一搏，\l我的伙伴也没能打败你。\p你们的团队精神令人钦佩！\p来！\n把东西拿来吧！$"
+	.string "[Spenser]: Well, that was some display!\n"
+	.string "Even fully unleashed, my brethren\l"
+	.string "could not overpower you.\p"
+	.string "Your team spirit is truly admirable!\p"
+	.string "Here!\n"
+	.string "Bring me that thing, will you?$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_HurryWithFrontierPass:
-    .string "唉，真是的，明明应该再保持\n点风度的……\p嘎啊，来！\n把您的开拓通行证拿来吧！$"
+	.string "My, my, if only you could maintain\n"
+	.string "a certain level of decorum…\p"
+	.string "Gaaah, here!\n"
+	.string "Hurry with that [Frontier Pass], you!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpiritsSymbolTookGoldenShine:
-    .string "精神象征闪耀着\n金色的光芒！$"
+	.string "The Spirits Symbol took on\n"
+	.string "a golden shine!$"
 
 BattleFrontier_BattlePalaceBattleRoom_Text_SpenserComeSeeMeAgain:
-    .string "郁金：哇哈哈哈！\p记得常来！\n我和我的伙伴会等着你的！$"
+	.string "[Spenser]: Gwahahah!\p"
+	.string "Come see me time and again!\n"
+	.string "My brethren and I will be waiting!$"

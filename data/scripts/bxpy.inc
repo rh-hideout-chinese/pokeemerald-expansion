@@ -60,28 +60,30 @@ BXPY_Script_CheckErrors_16:
 
 
 DebugBXPY_Text_0:
-	.string "是$"
+	.string "yes$"
 
 BXPY_Script_CheckErrors_Text_0:
-	.string "同行宝可梦的数量过多。\n"
-	.string "最多只能携带{STR_VAR_1}只宝可梦。$"
+	.string "You have too many [Pokémon] in your\n"
+	.string "party. You cannot have more than\l"
+	.string "{STR_VAR_1}.$"
 
 BXPY_Script_CheckErrors_Text_1:
-	.string "队伍中必须有{STR_VAR_1}只健康的\n"
-	.string "宝可梦才能参加对战！$"
+	.string "You must have {STR_VAR_1} healthy\n"
+	.string "[Pokémon] in your party to battle!$"
 
 BXPY_Script_CheckErrors_Text_2:
-	.string "同行宝可梦的种类\n"
-	.string "不能重复。\l"
+	.string "All of the [Pokémon] in your party must be\n"
+	.string "of unique species.\l"
 	.string "{STR_VAR_1}\l"
-	.string "出现了不止一次。$"
+	.string "appear more than once.$"
 
 BXPY_Script_CheckErrors_Text_3:
-	.string "同行宝可梦携带的道具\n"
-	.string "不能重复。\l"
+	.string "All of the held items in your party must\n"
+	.string "be unique.\l"
 	.string "{STR_VAR_1}\l"
-	.string "出现了不止一次。$"
+	.string "appear more than once.$"
 
 BXPY_Script_CheckErrors_Text_4:
-	.string "部分宝可梦被限制参赛。\n"
-	.string "无法携带{STR_VAR_1}。$"
+	.string "Some [Pokémon] are restricted from\n"
+	.string "entering. You cannot bring\l"
+	.string "{STR_VAR_1}.$"

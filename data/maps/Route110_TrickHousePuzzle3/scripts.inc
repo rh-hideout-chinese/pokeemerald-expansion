@@ -302,32 +302,43 @@ Route110_TrickHousePuzzle3_EventScript_Alan::
 	end
 
 Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened:
-    .string "{PLAYER}在门上写下\n密码。\p“戏法大王令人仰慕”\n…… …… …… ……\p锁“咔嗒”一声开了！$"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“[Trick Master] is coveted.”\n"
+	.string "… … … … … … … …\p"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle3_Text_JustinIntro:
-    .string "我总是会绕回相同的地方！$"
+	.string "I keep coming back to this same place!$"
 
 Route110_TrickHousePuzzle3_Text_JustinDefeat:
-    .string "我已经麻烦缠身了，现在还有你\n打败了我。这不公平！$"
+	.string "I'm already having trouble, and then\n"
+	.string "you have to beat me? It's not fair!$"
 
 Route110_TrickHousePuzzle3_Text_JustinPostBattle:
-    .string "这儿到处都是门！\n太狭窄、太黑了！救命！$"
+	.string "It's full of doors here!\n"
+	.string "It's too small and dark in here! Help!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
-    .string "我不知道这儿发生了什么，\n我开始感到伤心了……$"
+	.string "I don't know what's going on here.\n"
+	.string "I'm starting to feel sad…$"
 
 Route110_TrickHousePuzzle3_Text_MarthaDefeat:
-    .string "你……你真讨厌！$"
+	.string "You… You're awful!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaPostBattle:
-    .string "我知道我很弱！\n而且我还没有方向感！$"
+	.string "I know I'm weak!\n"
+	.string "And, I have no sense of direction!$"
 
 Route110_TrickHousePuzzle3_Text_AlanIntro:
-    .string "我不明白，大家来这个\n稀奇古怪的房子究竟是为了什么？$"
+	.string "I don't get it. What would anyone want\n"
+	.string "with a house this bizarre?$"
 
 Route110_TrickHousePuzzle3_Text_AlanDefeat:
-    .string "我不明白，\n我怎么会输？$"
+	.string "I don't get it.\n"
+	.string "How did I lose?$"
 
 Route110_TrickHousePuzzle3_Text_AlanPostBattle:
-    .string "我不明白，\n这间房子里究竟有多少陷阱？\p也许你能回答这个问题吧。$"
-
+	.string "I don't get it.\n"
+	.string "How many traps are in this house?\p"
+	.string "You may be the one to solve that.$"

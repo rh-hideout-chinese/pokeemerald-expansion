@@ -67,29 +67,39 @@ LilycoveCity_MoveDeletersHouse_EventScript_LastMonWithSurf::
 	end
 
 LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
-    .string "那个……\n俺是谁来着？\p…… …… ……\n…… …… ……\p哦哦，对了！\n俺是遗忘爷爷哩！\p你是来让宝可梦\n忘记招式的呐？$"
+	.string "Uh…\n"
+	.string "Oh, yes, I'm the [Move Deleter].\p"
+	.string "I can make [Pokémon] forget their moves.\p"
+	.string "Would you like me to do that?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget:
-    .string "要选哪只宝可梦哩？$"
+	.string "Which [Pokémon] should forget a move?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
-    .string "嗯……于是乎，\n要忘记哪个招式哩？$"
+	.string "Which move should be forgotten?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
-    .string "啥？\n{STR_VAR_1}仅学习了一个招式哟？$"
+	.string "{STR_VAR_1} knows only one move\n"
+	.string "so it can't be forgotten…$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
-    .string "{STR_VAR_1}的{STR_VAR_2}？\n要忘掉它吗？$"
+	.string "Hm! {STR_VAR_1}'s {STR_VAR_2}?\n"
+	.string "That move should be forgotten?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonHasForgottenMove:
-    .string "大功告成哩！\p{STR_VAR_1}忘记了\n{STR_VAR_2}！$"
+	.string "It worked to perfection!\p"
+	.string "{STR_VAR_1} has forgotten\n"
+	.string "{STR_VAR_2} completely.$"
 
 LilycoveCity_MoveDeletersHouse_Text_ComeAgain:
-    .string "想想要忘记招式，\n就想起俺来吧！$"
+	.string "Come again if there are moves that\n"
+	.string "need to be forgotten.$"
 
 LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves:
-    .string "啥？那是蛋呐。\n什么招式都学不会哟……$"
+	.string "What?\n"
+	.string "No [Egg] should know any moves.$"
 
 LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf:
-    .string "嗯……\p你的{STR_VAR_1}好像不想\n忘记冲浪呐。$"
-
+	.string "Hm!\p"
+	.string "Your {STR_VAR_1} doesn't seem willing\n"
+	.string "to forget [Surf].$"

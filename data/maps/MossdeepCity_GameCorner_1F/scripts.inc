@@ -39,31 +39,49 @@ RS_MysteryEventsHouse_EventScript_Door::
 	end
 
 RS_MysteryEventsHouse_Text_OldManGreeting:
-    .string "我年轻的时候，作为训练家\n在全世界旅游。\p现在我已经变成一个老头了，\n我现在唯一的乐趣就是观看\l年轻训练家的对战。$"
+	.string "When I was young, I traveled the world\n"
+	.string "as a [Pokémon Trainer].\p"
+	.string "Now that I've become an old buzzard,\n"
+	.string "my only amusement is watching young\l"
+	.string "[Trainers] battle.$"
 
 RS_MysteryEventsHouse_Text_DoorIsLocked:
-    .string "门锁上了。$"
+	.string "The door appears to be locked.$"
 
 RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer:
-    .string "名叫{STR_VAR_1}的训练家\n来我家拜访了。\p你想挑战\n{STR_VAR_1}吗？$"
+	.string "A [Trainer] named {STR_VAR_1} is\n"
+	.string "visiting my home.\p"
+	.string "Would you like to challenge\n"
+	.string "{STR_VAR_1}?$"
 
 RS_MysteryEventsHouse_Text_YouWontBattle:
-    .string "你不想对战？看不到你的对战\n我好失望啊……$"
+	.string "You won't battle? I'm disappointed\n"
+	.string "that I can't see you battle…$"
 
 RS_MysteryEventsHouse_Text_KeepItToA3On3:
-    .string "很好，很好！\p但是我的房子没那么结实。\p我们可不可以来场\n3对3的比赛？$"
+	.string "Oh, good, good!\p"
+	.string "But my house isn't all that sturdy.\p"
+	.string "Could I ask you to keep it down to\n"
+	.string "a 3-on-3 match?$"
 
 RS_MysteryEventsHouse_Text_SaveYourProgress:
-    .string "在你们两个对战前\n可以先写入记录。$"
+	.string "Before you two battle, you should\n"
+	.string "save your progress.$"
 
 RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch:
-    .string "我希望看到一场好的比赛。$"
+	.string "I hope to see a good match!$"
 
 RS_MysteryEventsHouse_Text_BattleTie:
-    .string "所以，这会是陷入僵局\p一场双方都没人让步\n的对战！$"
+	.string "So, it became a standoff.\p"
+	.string "It was a brilliant match in which\n"
+	.string "neither side conceded a step!$"
 
 RS_MysteryEventsHouse_Text_BattleWon:
-    .string "太优秀了！\p我彷佛又看到了\n我年轻的时候！$"
+	.string "That was superlative!\p"
+	.string "Why, it was like seeing myself in\n"
+	.string "my youth again!$"
 
 RS_MysteryEventsHouse_Text_BattleLost:
-    .string "啊，太糟糕了！\p但是确实是场不错的对战。\n希望下次你可以赢。$"
+	.string "Ah, too bad for you!\p"
+	.string "But it was a good match.\n"
+	.string "I hope you can win next time.$"

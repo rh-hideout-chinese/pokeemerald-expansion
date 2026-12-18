@@ -55,11 +55,17 @@ LilycoveCity_DepartmentStore_3F_EventScript_Woman::
 	end
 
 LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
-    .string "要让宝可梦快速成长，\n最好使用道具。\p攻击增强剂能增加攻击，\n特攻增强剂则提升特攻。$"
+	.string "For quickly toughening up [Pokémon],\n"
+	.string "items are the best.\p"
+	.string "[Protein] boosts [Attack],\n"
+	.string "and [Calcium] raises [Sp. Atk].$"
 
 LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
-    .string "我想增强我的宝可梦的\n耐久，\p但我在考虑是用防御增强剂提升防御\n还是用特防增强剂提升特防。$"
+	.string "I want my [Pokémon] to have more\n"
+	.string "endurance.\p"
+	.string "I'm trying to decide whether to raise\n"
+	.string "[Defense] with [Iron], or [Sp. Def] with [Zinc].$"
 
 LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon:
-    .string "我给我的宝可梦吃速度增强剂，\n它的速度提升了。$"
-
+	.string "I gave a [Carbos] to my [Pokémon],\n"
+	.string "and its [Speed] went up.$"

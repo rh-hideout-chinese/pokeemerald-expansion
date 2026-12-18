@@ -142,13 +142,19 @@ LilycoveCity_DepartmentStore_5F_EventScript_LittleGirl::
 	end
 
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
-    .string "这里都是可爱的玩偶。\p不止是孩子，\n连我自己都想要。$"
+	.string "This place is full of cute [Dolls].\p"
+	.string "I should buy some for me, instead of\n"
+	.string "just for my children.$"
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
-    .string "我还没到能训练宝可梦的年龄，\n所以还是买个玩偶吧。$"
+	.string "I'm not big enough to raise [Pokémon],\n"
+	.string "so I'm getting a cute [Doll] instead.$"
 
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
-    .string "这里有很多可爱的\n垫子出售，\p我该买哪个？\n也许可以都买下来……$"
+	.string "They sell many cute [Mats] here.\p"
+	.string "I wonder which one I should get?\n"
+	.string "Maybe I'll buy them all…$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather:
-    .string "我想他们因为天气异常\n而关闭了顶楼。$"
+	.string "I think they closed the rooftop\n"
+	.string "because the weather is wild today.$"

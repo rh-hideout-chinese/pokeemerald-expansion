@@ -45,28 +45,28 @@ PewterCity_PokemonCenter_1F_EventScript_GBAKid2::
 	end
 
 PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone::
-    .string "什么！？\p"
-    .string "火箭队在月见山？\n"
-    .string "是么？\p"
-    .string "我在打电话！\n"
-    .string "要走了！$"
+	.string "What!?\p"
+	.string "[Team Rocket] is at [Mt. Moon]?\n"
+	.string "Huh?\p"
+	.string "I'm on the phone!\n"
+	.string "Scram!$"
 
 PewterCity_PokemonCenter_1F_Text_Jigglypuff::
-    .string "胖丁：噗噗！$"
+	.string "[Jigglypuff]: Puu pupuu!$"
 
 PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy::
-    .string "呵欠！\p"
-    .string "当胖丁唱歌时，\n"
-    .string "宝可梦会昏睡……\p"
-    .string "……我也会……\n"
-    .string "呼噜……$"
+	.string "Yawn!\p"
+	.string "When [Jigglypuff] sings, [Pokémon] get\n"
+	.string "drowsy…\p"
+	.string "…Me, too…\n"
+	.string "Snore…$"
 
 PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
-    .string "我真的想要一只皮卡丘，\n"
-    .string "所以我用我的皮皮交换了一只。$"
+	.string "I really want a [Pikachu], so I'm\n"
+	.string "trading my [Clefairy] for one.$"
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::
-    .string "我和那边的小孩交换了宝可梦。\p"
-    .string "我有两只皮卡丘，所以我\n"
-    .string "寻思着可以交换一只。$"
-
+	.string "I'm trading [Pokémon] with that kid\n"
+	.string "there.\p"
+	.string "I had two [Pikachu], so I figured\n"
+	.string "I might as well trade one.$"

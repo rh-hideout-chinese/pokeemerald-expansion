@@ -6,155 +6,156 @@ Route15_EventScript_RouteSign::
 	end
 
 Route15_Text_KindraIntro::
-    .string "我刚刚通过交换得到了新的宝可梦。\n"
-    .string "可以和你比试一下吗？$"
+	.string "I just got some [Pokémon] in trades.\n"
+	.string "Can I try them out on you?$"
 
 Route15_Text_KindraDefeat::
-    .string "还差得很远！$"
+	.string "Not good enough!$"
 
 Route15_Text_KindraPostBattle::
-    .string "在交换中取得的宝可梦是无法\n"
-    .string "改变其昵称的。\p"
-    .string "只有最初得到它的训练家\n"
-    .string "能改变昵称。$"
+	.string "You can't change the nickname of\n"
+	.string "any [Pokémon] you get in a trade.\p"
+	.string "Only the Original [Trainer] can get\n"
+	.string "the nickname changed.$"
 
 Route15_Text_BeckyIntro::
-    .string "你看着软绵绵的，\n"
-    .string "所以我应该能打败你。\p"
-    .string "我要开始了！$"
+	.string "You look gentle, so I think I can\n"
+	.string "beat you.\p"
+	.string "I'll give it a go!$"
 
 Route15_Text_BeckyDefeat::
-    .string "不，我判断错了！$"
+	.string "No, wrong!$"
 
 Route15_Text_BeckyPostBattle::
-    .string "我有点怕飙车族。\n"
-    .string "它们看起来丑陋且卑鄙！$"
+	.string "I'm afraid of [Bikers]. They look so\n"
+	.string "ugly and mean!$"
 
 Route15_Text_EdwinIntro::
-    .string "只要我吹一声口哨，\n"
-    .string "就能召唤出鸟系宝可梦。$"
+	.string "When I whistle, I can summon bird\n"
+	.string "[Pokémon].$"
 
 Route15_Text_EdwinDefeat::
-    .string "噢！\n"
-    .string "真是个悲剧！$"
+	.string "Ow!\n"
+	.string "That's tragic!$"
 
 Route15_Text_EdwinPostBattle::
-    .string "可能我不擅长战斗。\n"
-    .string "大概是我把属性弄错了吧。$"
+	.string "Maybe I'm not cut out for battles.\n"
+	.string "I'm not the right type, I guess.$"
 
 Route15_Text_ChesterIntro::
-    .string "嗯？我的鸟儿们在颤抖！\n"
-    .string "你很强，我没说错吧？$"
+	.string "Hmm? My birds are shivering!\n"
+	.string "You're good, aren't you?$"
 
 Route15_Text_ChesterDefeat::
-    .string "和我想像的一样！$"
+	.string "Just as I thought!$"
 
 Route15_Text_ChesterPostBattle::
-    .string "很明显，你不会不了解的，\n"
-    .string "其实……\p"
-    .string "像地震和地裂这样的技能\n"
-    .string "是不会对鸟系宝可梦造成伤害的。$"
+	.string "This is so obvious, you should know\n"
+	.string "this, but…\p"
+	.string "Moves like [Earthquake] and [Fissure]\n"
+	.string "have no effect on bird [Pokémon].$"
 
 Route15_Text_GraceIntro::
-    .string "噢，你有一点儿讨人喜欢！\n"
-    .string "就像一只可爱的宝可梦！$"
+	.string "Oh, you're a little cutie!\n"
+	.string "So like a darling [Pokémon]!$"
 
 Route15_Text_GraceDefeat::
-    .string "你看起来也很可爱！$"
+	.string "You looked so cute, too!$"
 
 Route15_Text_GracePostBattle::
-    .string "我不会怪你。\n"
-    .string "我搞得定你的。\l"
-    .string "我可是个成熟的女孩。$"
+	.string "I forgive you.\n"
+	.string "I can take it.\l"
+	.string "I'm a big girl now.$"
 
 Route15_Text_OliviaIntro::
-    .string "我培育宝可梦是为了保护自己，\n"
-    .string "因为我是一人军团。$"
+	.string "I raise [Pokémon] for protection\n"
+	.string "because I live alone.$"
 
 Route15_Text_OliviaDefeat::
-    .string "宝可梦对我的意义并不是\n"
-    .string "简单的输赢。$"
+	.string "[Pokémon] isn't about winning or\n"
+	.string "losing for me.$"
 
 Route15_Text_OliviaPostBattle::
-    .string "我喜欢当我回到家时宝可梦上前\n"
-    .string "迎接我的那种感觉。\p"
-    .string "真的很温暖。$"
+	.string "I love having my [Pokémon] greet me\n"
+	.string "when I get home.\p"
+	.string "It's so reassuring.$"
 
 Route15_Text_ErnestIntro::
-    .string "嘿，小子！来吧！\n"
-    .string "这是我从废物们手里得到的战利品！$"
+	.string "Hey, kid! C'mon!\n"
+	.string "I just got these off some loser!$"
 
 Route15_Text_ErnestDefeat::
-    .string "有何不可？$"
+	.string "Why not?$"
 
 Route15_Text_ErnestPostBattle::
-    .string "人生苦短。\n"
-    .string "当一个坏蛋是很刺激的。\l"
-    .string "所以火箭队万岁！$"
+	.string "Life's too short.\n"
+	.string "It's cool to live as an outlaw.\l"
+	.string "[Team Rocket Rules]!$"
 
 Route15_Text_AlexIntro::
-    .string "你要是输掉的话，\n"
-    .string "就把你身上的钱都交出来，小子！$"
+	.string "Fork over all your cash when you\n"
+	.string "lose to me, kid!$"
 
 Route15_Text_AlexDefeat::
-    .string "不会吧！$"
+	.string "That can't be true!$"
 
 Route15_Text_AlexPostBattle::
-    .string "我刚刚是开玩笑的。\n"
-    .string "不要动我的钱呀。$"
+	.string "I was just joking about the money.\n"
+	.string "Don't take me all serious.$"
 
 Route15_Text_CeliaIntro::
-    .string "什么事又酷又刺激？\n"
-    .string "当然交换宝可梦！$"
+	.string "What's cool and happening?\n"
+	.string "Trading [Pokémon]!$"
 
 Route15_Text_CeliaDefeat::
-    .string "我是说交换！$"
+	.string "I said trade!$"
 
 Route15_Text_CeliaPostBattle::
-    .string "我经常和我的朋友\n"
-    .string "交换宝可梦。$"
+	.string "I trade [Pokémon] with my friends\n"
+	.string "all the time.$"
 
 Route15_Text_YazminIntro::
-    .string "想和我的宝可梦战斗吗？$"
+	.string "Want to play with my [Pokémon]?$"
 
 Route15_Text_YazminDefeat::
-    .string "我太急躁了！$"
+	.string "I was too impatient!$"
 
 Route15_Text_YazminPostBattle::
-    .string "我还是跟弱一点的人训练吧。$"
+	.string "I'll go train with weaker people.$"
 
 Route15_Text_RouteSign::
-    .string "15号道路\n"
-    .string "往西到浅红市$"
+	.string "[Route 15]\n"
+	.string "West to [Fuchsia City]$"
 
 Route15_Text_MyaIntro::
-    .string "阿力：你很棒。\n"
-    .string "帮我训练我弟弟吧？$"
+	.string "[Mya]: You're perfect.\n"
+	.string "Help me train my little brother?$"
 
 Route15_Text_MyaDefeat::
-    .string "阿力：阿铁，你必须集中精力！\n"
-    .string "你要专心于你正在做的事！$"
+	.string "[Mya]: [Ron], you have to focus!\n"
+	.string "Concentrate on what you're doing!$"
 
 Route15_Text_MyaPostBattle::
-    .string "阿力：我们要改变它。\n"
-    .string "我要增加我们的训练计划。$"
+	.string "[Mya]: Okay, we'll turn it up.\n"
+	.string "I'll add to our training menu!$"
 
 Route15_Text_MyaNotEnoughMons::
-    .string "阿力：你想挑战我们吗？\n"
-    .string "你得有两只宝可梦才行。$"
+	.string "[Mya]: Do you want to challenge us?\n"
+	.string "You'll need two [Pokémon], though.$"
 
 Route15_Text_RonIntro::
-    .string "阿铁：我们要是输掉了，\n"
-    .string "姐姐她会变得很吓人。$"
+	.string "[Ron]: My sister gets scary when we\n"
+	.string "lose.$"
 
 Route15_Text_RonDefeat::
-    .string "阿铁：呃，不，不……\n"
-    .string "对不起姐姐！$"
+	.string "[Ron]: Oh, no, no…\n"
+	.string "Sis, I'm sorry!$"
 
 Route15_Text_RonPostBattle::
-    .string "阿铁：呃……\n"
-    .string "我希望我有一个温柔的姐姐……$"
+	.string "[Ron]: Oh, bleah…\n"
+	.string "I wish I had a nice sister…$"
 
 Route15_Text_RonNotEnoughMons::
-    .string "阿铁：你想和我们姐弟战斗吗？\p"
-    .string "你得有两只宝可梦。$"
+	.string "[Ron]: Did you want to battle with\n"
+	.string "my sister and me?\p"
+	.string "You need two [Pokémon], then.$"

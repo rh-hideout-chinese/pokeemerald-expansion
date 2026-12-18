@@ -43,32 +43,44 @@ Route110_TrickHousePuzzle6_EventScript_Sebastian::
 	end
 
 Route110_TrickHousePuzzle6_Text_WroteSecretCodeLockOpened:
-    .string "{PLAYER}在门上写下\n密码。\p“戏法大王是我的生命”\n…… …… …… ……\p锁“咔嗒”一声开了！$"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“[Trick Master] is my life.”\n"
+	.string "… … … … … … … …\p"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle6_Text_SophiaIntro:
-    .string "我听说这儿有间奇怪的房子，\n所以我就来了。$"
+	.string "When I heard there was a strange\n"
+	.string "house, I had to check it out.$"
 
 Route110_TrickHousePuzzle6_Text_SophiaDefeat:
-    .string "我发现了一个强大的训练家！$"
+	.string "I've discovered a tough [Trainer]!$"
 
 Route110_TrickHousePuzzle6_Text_SophiaPostBattle:
-    .string "调查这个地方\n令我非常快乐。\p这是值得一遍遍地\n挑战的地方！$"
+	.string "I'm sure having a good time checking\n"
+	.string "this place out.\p"
+	.string "It's a challenge I've found worth\n"
+	.string "repeating!$"
 
 Route110_TrickHousePuzzle6_Text_BennyIntro:
-    .string "也许我能让我的鸟类宝可梦\n飞过这些墙去……$"
+	.string "Maybe I could get my [Bird Pokémon]\n"
+	.string "to fly over the wall…$"
 
 Route110_TrickHousePuzzle6_Text_BennyDefeat:
-    .string "唔哇啊啊！计划告吹！$"
+	.string "Gwaaah! I blew it!$"
 
 Route110_TrickHousePuzzle6_Text_BennyPostBattle:
-    .string "哦呵呵呵……我想我试图\n作弊才会输的。$"
+	.string "Ehehehe… I guess I lost because\n"
+	.string "I was trying to cheat.$"
 
 Route110_TrickHousePuzzle6_Text_SebastianIntro:
-    .string "我快要被这些\n旋转门弄晕了……$"
+	.string "I'm getting dizzy from these rotating\n"
+	.string "doors…$"
 
 Route110_TrickHousePuzzle6_Text_SebastianDefeat:
-    .string "周围的一切都在转啊转啊……\n我再也受不了了……$"
+	.string "Everything's spinning around and\n"
+	.string "around. I can't take this anymore…$"
 
 Route110_TrickHousePuzzle6_Text_SebastianPostBattle:
-    .string "你好像没受影响啊，还是说你\n只是摆出一副面无表情的样子？$"
-
+	.string "You don't seem to be affected at all.\n"
+	.string "Or do you have your poker face on?$"

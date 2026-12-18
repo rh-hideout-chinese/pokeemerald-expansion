@@ -18,7 +18,7 @@ BattleFrontier_BattleTowerMultiBattleRoom_OnTransition:
 BattleFrontier_BattleTowerMultiBattleRoom_EventScript_SetObjGfx::
 	tower_setpartnergfx
 	checkplayergender
-	goto_if_eq VAR_RESULT, FEMALE, BattleFrontier_BattleTowerMultiBattleRoom_EventScript_SetPlayerGfxFemale
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, BattleFrontier_BattleTowerMultiBattleRoom_EventScript_SetPlayerGfxFemale
 	setvar VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_BRENDAN_NORMAL
 	return
 
@@ -438,49 +438,63 @@ BattleFrontier_BattleTowerMultiBattleRoom_Movement_WalkInPlaceLeft:
 	step_end
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor2ndOpponentSet:
-    .string "接下来是第2对对手。\n准备好了吗？$"
+	.string "The 2nd set of opponents is next.\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor3rdOpponentSet:
-    .string "接下来是第3对对手。\n准备好了吗？$"
+	.string "The 3rd set of opponents is next.\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor4thOpponentSet:
-    .string "接下来是第4对对手。\n准备好了吗？$"
+	.string "The 4th set of opponents is next.\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor5thOpponentSet:
-    .string "接下来是第5对对手。\n准备好了吗？$"
+	.string "The 5th set of opponents is next.\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor6thOpponentSet:
-    .string "接下来是第6对对手。\n准备好了吗？$"
+	.string "The 6th set of opponents is next.\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleTowerMultiBattleRoom_Text_ReadyFor7thOpponentSet:
-    .string "接下来是第7对对手。\n准备好了吗？$"
+	.string "The 7th set of opponents is next.\n"
+	.string "Are you ready?$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_2ndOpponentSetNext:
-    .string "接下来是第2对手。\n加油！$"
+	.string "The 2nd set of opponents is next.\n"
+	.string "Do your best!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_3rdOpponentSetNext:
-    .string "接下来是第3对手。\n加油！$"
+	.string "The 3rd set of opponents is next.\n"
+	.string "Do your best!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_4thOpponentSetNext:
-    .string "接下来是第4对手。\n加油！$"
+	.string "The 4th set of opponents is next.\n"
+	.string "Do your best!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_5thOpponentSetNext:
-    .string "接下来是第5对手。\n加油！$"
+	.string "The 5th set of opponents is next.\n"
+	.string "Do your best!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_6thOpponentSetNext:
-    .string "接下来是第6对手。\n加油！$"
+	.string "The 6th set of opponents is next.\n"
+	.string "Do your best!$"
 
 @ Unused
 BattleFrontier_BattleTowerMultiBattleRoom_Text_7thOpponentSetNext:
-    .string "接下来是第7对手。\n加油！$"
+	.string "The 7th set of opponents is next.\n"
+	.string "Do your best!$"
 
 gText_LinkStandby3::
-    .string "正在等待连接……$"
+	.string "Link standby…$"
 
 gText_YourPartnerHasRetired::
-    .string "您的搭档已退出。\p对战间挑战\n将取消。$"
+	.string "Your partner has retired.\p"
+	.string "Your [Battle Room] challenge\n"
+	.string "will be canceled.$"

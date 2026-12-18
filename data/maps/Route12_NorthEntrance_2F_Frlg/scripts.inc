@@ -14,8 +14,8 @@ Route12_NorthEntrance_2F_EventScript_Lass::
 	faceplayer
 	goto_if_set FLAG_GOT_TM27, Route12_NorthEntrance_2F_EventScript_ExplainTM27
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, Route12_NorthEntrance_2F_EventScript_TakeTMMale
-	call_if_eq VAR_RESULT, FEMALE, Route12_NorthEntrance_2F_EventScript_TakeTMFemale
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, Route12_NorthEntrance_2F_EventScript_TakeTMMale
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, Route12_NorthEntrance_2F_EventScript_TakeTMFemale
 	checkitemspace ITEM_TM27
 	goto_if_eq VAR_RESULT, FALSE, Route12_NorthEntrance_2F_EventScript_NoRoomForTM27
 	giveitem_msg Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl, ITEM_TM27
@@ -44,37 +44,36 @@ Route12_NorthEntrance_2F_EventScript_ExplainTM27::
 
 @ Male and female text identical, differ (presumably) in JP
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale::
-    .string "我宝可梦的骨灰寄存在\n"
-    .string "宝可梦塔。\p"
-    .string "把这个技能拿走吧。\n"
-    .string "我不再需要它了……$"
+	.string "My [Pokémon]'s ashes are stored in\n"
+	.string "[Pokémon Tower].\p"
+	.string "You can have this TM.\n"
+	.string "I don't need it anymore…$"
 
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreFemale::
-    .string "我宝可梦的骨灰寄存在\n"
-    .string "宝可梦塔。\p"
-    .string "把这个技能拿走吧。\n"
-    .string "我不再需要它了……$"
+	.string "My [Pokémon]'s ashes are stored in\n"
+	.string "[Pokémon Tower].\p"
+	.string "You can have this TM.\n"
+	.string "I don't need it anymore…$"
 
 Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl::
-    .string "{PLAYER}从小女孩那儿\n"
-    .string "得到了TM27。$"
+	.string "{PLAYER} received TM27\n"
+	.string "from the little girl.$"
 
 Route12_NorthEntrance_2F_Text_ExplainTM27::
-    .string "TM27叫做报恩……\p"
-    .string "如果你把宝可梦照顾得很好，\n"
-    .string "它将会在战斗中\l"
-    .string "以最大的力量回馈你的爱。$"
+	.string "TM27 is a move called [Return]…\p"
+	.string "If you treat your [Pokémon] good,\n"
+	.string "it will return your love by working\l"
+	.string "its hardest in battle.$"
 
 Route12_NorthEntrance_2F_Text_DontHaveRoomForThis::
-    .string "你身上的空间不足以存放此道具。$"
+	.string "You don't have room for this.$"
 
 Route12_NorthEntrance_2F_Text_TheresManFishing::
-    .string "一架望远镜……\n"
-    .string "我来看看……\p"
-    .string "一个正在钓鱼的男人……！$"
+	.string "Let's see what the binoculars have\n"
+	.string "to show…\p"
+	.string "There's a man fishing!$"
 
 Route12_NorthEntrance_2F_Text_ItsPokemonTower::
-    .string "一架望远镜……\n"
-    .string "我来看看……\p"
-    .string "那是一座宝可梦塔$"
-
+	.string "Let's see what the binoculars have\n"
+	.string "to show…\p"
+	.string "It's [Pokémon Tower]!$"

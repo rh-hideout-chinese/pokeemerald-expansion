@@ -74,52 +74,52 @@ SixIsland_WaterPath_House1_EventScript_SizeRecordNonEmpty::
 	end
 
 SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
-    .string "赫拉，赫拉，赫拉克罗斯！\n"
-    .string "威武闪光的虫属性之王！\l"
-    .string "我爱它，我需要它！赫拉克罗斯！$"
+	.string "Hera, hera, [Heracross]!\n"
+	.string "Big and shiny, it's the bug boss!\l"
+	.string "Love it, need it, [Heracross]!$"
 
 SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
-    .string "哎呦！\n"
-    .string "那是一只赫拉克罗斯！\p"
-    .string "快，快！\n"
-    .string "我能量量它有多大吗……$"
+	.string "Eeeeek!\n"
+	.string "That's a [Heracross]!\p"
+	.string "Please, please, may I measure how\n"
+	.string "big it is?$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeDeserveReward::
-    .string "哎呦它居然有{STR_VAR_2}！\n"
-    .string "我从来没见过这样大的！\l"
-    .string "这是你应得的奖励。$"
+	.string "Eeeek, it's {STR_VAR_2}!\n"
+	.string "I've never seen anything like this!\l"
+	.string "You deserve a reward!$"
 
 SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
-    .string "我想看到一只比这个\n"
-    .string "还要大一些的赫拉克罗斯。\p"
-    .string "啊，我是多么喜欢它啊！\n"
-    .string "巨大的赫拉克罗斯！$"
+	.string "I want to see a much, much bigger\n"
+	.string "[Heracross] than that one.\p"
+	.string "Oh, how I adore them, big\n"
+	.string "[Heracross]!$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeSameAsBefore::
-    .string "哼？这只{STR_VAR_2}的……\n"
-    .string "不是和原来那只一样吗！$"
+	.string "Huh? This {STR_VAR_2} measurement…\n"
+	.string "Oh, boo! It's the same as before.$"
 
 SixIsland_WaterPath_House1_Text_ItsXSizeYSizeWasBiggest::
-    .string "哦，它只有{STR_VAR_2}。\n"
-    .string "原来那只赫拉克罗斯比它更大。\p"
-    .string "它有{STR_VAR_3}，\n"
-    .string "那是我见过的最大的赫拉克罗斯。$"
+	.string "Oh, it's just {STR_VAR_2}.\n"
+	.string "The [Heracross] before was bigger.\p"
+	.string "It was {STR_VAR_3}, the biggest\n"
+	.string "[Heracross] you've brought me.$"
 
 SixIsland_WaterPath_House1_Text_ThisWontDo::
-    .string "哦，不！这不可能是赫拉克罗斯！\p"
-    .string "赫拉克罗斯看起来更有气概，\n"
-    .string "更加冷酷，还有一只可爱的触角！$"
+	.string "Oh, no! This won't do!\p"
+	.string "[Heracross] looks much more macho\n"
+	.string "and cool, and has a lovely horn!$"
 
 SixIsland_WaterPath_House1_Text_YourBagIsFull::
-    .string "你的背包满了。\n"
-    .string "装不下我的奖励了。$"
+	.string "Your [Bag] is full.\n"
+	.string "My reward won't fit.$"
 
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXSize::
-    .string "目前为止，我看过的最大的赫拉克罗斯，\n"
-    .string "尺寸为：\p"
-    .string "{STR_VAR_3}！$"
+	.string "The biggest [Heracross] that I have\n"
+	.string "ever seen measured so far is:\p"
+	.string "{STR_VAR_3}!$"
 
 SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
-    .string "那差不多是一张空白的图表。\p"
-    .string "它有空间\n"
-    .string "来写一些记录。$"
+	.string "It's a blank chart of some sort.\p"
+	.string "It has spaces for writing in\n"
+	.string "records of some kind.$"

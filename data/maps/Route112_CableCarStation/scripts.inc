@@ -84,11 +84,11 @@ Route112_CableCarStation_Movement_ExitCableCar:
 	step_end
 
 Route112_CableCarStation_Text_CableCarReadyGetOn:
-    .string "登山缆车即将发车。\n您要乘坐吗？$"
+	.string "The [Cable Car] is ready to go up.\n"
+	.string "Would you like to be on it?$"
 
 Route112_CableCarStation_Text_StepThisWay:
-    .string "这边请。$"
+	.string "Please step this way.$"
 
 Route112_CableCarStation_Text_RideAnotherTime:
-    .string "欢迎再次乘坐。$"
-
+	.string "Please ride with us another time.$"

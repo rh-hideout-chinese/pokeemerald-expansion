@@ -35,23 +35,23 @@ AuroraTicket_Obtained:
 	end
 
 sText_AuroraTicketForYou:
-	.string "感谢使用\n"
-	.string "神秘礼物系统。\p"
-	.string "您一定是{PLAYER}。\n"
-	.string "这是给您的票。$"
+	.string "Thank you for using the [Mystery]\n"
+	.string "[Gift] System.\p"
+	.string "You must be {PLAYER}.\n"
+	.string "There is a ticket here for you.$"
 
 sText_AuroraTicketUseAtPort:
-	.string "看起来是在\n"
-	.string "水静市港口使用的。\p"
-	.string "为什么不试一下\n"
-	.string "看看它到底怎么用？$"
+	.string "It appears to be for use at the\n"
+	.string "[Lilycove City] port.\p"
+	.string "Why not give it a try and see what\n"
+	.string "it is about?$"
 
 sText_AuroraTicketThankYou:
-	.string "感谢使用\n"
-	.string "神秘礼物系统。$"
+	.string "Thank you for using the [Mystery]\n"
+	.string "[Gift] System.$"
 
 sText_AuroraTicketBagFull:
-	.string "哦，抱歉，{PLAYER}。\n"
-	.string "您的包包里放重要物品的口袋满了。\p"
-	.string "请存一些东西到电脑\n"
-	.string "然后回来拿这个吧。$"
+	.string "Oh, I'm sorry, {PLAYER}.\n"
+	.string "Your [Bag]'s [Key Items Pocket] is full.\p"
+	.string "Please store something on your PC,\n"
+	.string "then come back for this.$"

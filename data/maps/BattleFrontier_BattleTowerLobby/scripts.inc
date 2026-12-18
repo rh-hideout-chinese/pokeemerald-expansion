@@ -924,230 +924,472 @@ BattleFrontier_BattleTowerLobby_EventScript_ExitRules::
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DirectYouToBattleRoom:
-    .string "我将带您到对战间。$"
+	.string "I'll direct you to your [Battle Room] now.$"
 
 BattleFrontier_BattleTowerLobby_Text_DidntSaveBeforeQuitting:
-    .string "抱歉！\p您在上次结束时\n没有写入记录。\p非常遗憾，没有写入记录的\n挑战我们将视其为无效。$"
+	.string "Excuse me!\p"
+	.string "You didn't save before you quit your\n"
+	.string "challenge last time.\p"
+	.string "Because of that, your challenge so far\n"
+	.string "has been disqualified. Sorry!$"
 
 BattleFrontier_BattleTowerLobby_Text_CongratsBeatenSeven:
-    .string "恭喜您！\n您已击败全部7位训练家！\p$"
+	.string "Congratulations!\n"
+	.string "You've beaten all seven [Trainers]!\p"
+	.string "$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_EarnedFabulousPrize:
-    .string "作为连续击败7位训练家的奖励，\n您将获得精美的奖品！\p$"
+	.string "For beating seven [Trainers] in a row,\n"
+	.string "you have earned this fabulous prize!\p"
+	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_ReceivedPrize:
-    .string "{PLAYER}得到奖品\n{STR_VAR_1}。$"
+	.string "{PLAYER} received the prize\n"
+	.string "{STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_BagFullMakeRoom:
-    .string "啊，您的包包已经满了。\p请将包包整理好之后\n再来找我。$"
+	.string "Oh, your [Bag] appears to be full.\p"
+	.string "Please make room in your [Bag], then come\n"
+	.string "see me.$"
 
 BattleFrontier_BattleTowerLobby_Text_ThankYouForPlaying:
-    .string "辛苦了！\p$"
+	.string "Thank you for playing!\p"
+	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_RecordWillBeSaved:
-    .string "正在写入记录，\n请稍等。$"
+	.string "Your record will be saved.\n"
+	.string "Please wait.$"
 
 BattleFrontier_BattleTowerLobby_Text_WeveBeenWaitingForYou:
-    .string "我们已经恭候多时了！\p$"
+	.string "We've been waiting for you!\p"
+	.string "$"
 
 BattleFrontier_BattleTowerLobby_Text_ProgressWillBeSaved:
-    .string "进入对战间之前需要\n写入记录，请稍等。$"
+	.string "Before entering a [Battle Room], your\n"
+	.string "progress will be saved. Please wait.$"
 
 BattleFrontier_BattleTowerLobby_Text_AboutToFace50thTrainer:
-    .string "下面您即将迎战的是\n第50位训练家了，\p现在起，您每次连续打败7位训练家，\n我们将会把奖章送给您参战的宝可梦。\p祝您好运！$"
+	.string "You're finally about to face the\n"
+	.string "50th [Trainer].\p"
+	.string "From here on, every time you beat seven\n"
+	.string "[Trainers] in a row, your [Pokémon] will\l"
+	.string "receive a commemorative [Ribbon].\p"
+	.string "Good luck!$"
 
 BattleFrontier_BattleTowerLobby_Text_HereAreSomeRibbons:
-    .string "这是连续打败7位\n强大的训练家的奖励。\p{PLAYER}得到奖章！$"
+	.string "Here are some [Ribbons] for beating\n"
+	.string "seven tough [Trainers] in a row.\p"
+	.string "{PLAYER} received some [Ribbons]!$"
 
 BattleFrontier_BattleTowerLobby_Text_PutRibbonOnMons:
-    .string "{PLAYER}给挑战的宝可梦\n戴上了奖章。$"
+	.string "{PLAYER} put the [Ribbons] on\n"
+	.string "the challenger [Pokémon].$"
 
 BattleFrontier_BattleTowerLobby_Text_DescribeFeelingsAboutBattleTower:
-    .string "打扰了，\n能占用你一点时间吗？\p请说说你在对战塔比赛开始之前的\n想法，也可以谈谈赢了或输了比赛\l之后的感受。$"
+	.string "Excuse me, do you have a moment?\p"
+	.string "Can you describe your feelings when\n"
+	.string "you're about to begin a [Battle Tower]\l"
+	.string "match, or when you've either won or\l"
+	.string "lost a match?$"
 
 BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouBegin:
-    .string "那么，你在比赛之前\n有什么想法呢？$"
+	.string "Okay, what are your feelings when\n"
+	.string "you're about to begin a match?$"
 
 BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveWon:
-    .string "那么，你在赢了比赛之后\n有什么感受呢？$"
+	.string "What do you feel when you've won\n"
+	.string "a match?$"
 
 BattleFrontier_BattleTowerLobby_Text_FeelWhatWhenYouveLost:
-    .string "能告诉我们输了比赛\n你有什么话想说吗？$"
+	.string "Can I hear about your feelings when\n"
+	.string "you have lost a match?$"
 
 BattleFrontier_BattleTowerLobby_Text_DontThinkMuchAboutIt:
-    .string "啊，那么说你并不会多想吗？\n看来是个沉着的人啊。$"
+	.string "Oh, so you don't think much about it?\n"
+	.string "You're one cool customer.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChangedYourMind:
-    .string "哎？你改主意了吗？\n看来你是个易变的人啊。$"
+	.string "Hunh? You changed your mind?\n"
+	.string "I guess you're fickle.$"
 
 BattleFrontier_BattleTowerLobby_Text_ThatsHowYouFeel:
-    .string "嗯，你是这么想的吗？\n很有新意啊。\p谢谢！$"
+	.string "Okay, so that's how you feel?\n"
+	.string "That's quite original.\p"
+	.string "Thanks!$"
 
 BattleFrontier_BattleTowerLobby_Text_WinsInRowRecorded:
-    .string "连胜的次数都会\n被记录下来。\p我可不想输得太难堪啊！$"
+	.string "The number of matches you win in a row\n"
+	.string "is recorded.\p"
+	.string "I'd better not get beaten in\n"
+	.string "an embarrassing way!$"
 
 BattleFrontier_BattleTowerLobby_Text_CanLeaveUntilLossOrSevenWins:
-    .string "进入对战塔后，只有被打败或者\n连续战胜7位训练家才能离开。\p开始挑战之前你最好\n做好充分的准备。$"
+	.string "Once you've entered the [Battle Tower],\n"
+	.string "you can't leave until you either lose\l"
+	.string "or you beat seven [Trainers] in a row.\p"
+	.string "You'd best be certain that you're up\n"
+	.string "to the challenge.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_DoubleBattleRoomConstruction:
-    .string "欢迎来到对战塔\n双打对战区！\p很不幸，\n对战间还在建设之中。\p当建筑完成后\n再来吧。$"
+	.string "Welcome to the [Battle Tower]\n"
+	.string "[Double Battle Corner]!\p"
+	.string "Unfortunately, the [Battle Rooms]\n"
+	.string "are still under construction.\p"
+	.string "Please come back when the work\n"
+	.string "is completed.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_MultiBattleRoomConstruction:
-    .string "欢迎来到对战塔\n多人对战区！\p很不幸，\n对战间还在建设之中。\p当建筑完成后\n再来吧。$"
+	.string "Welcome to the [Battle Tower]\n"
+	.string "[Multi Battle Corner]!\p"
+	.string "Unfortunately, the [Battle Rooms]\n"
+	.string "are still under construction.\p"
+	.string "Please come back when the work\n"
+	.string "is completed.$"
 
 BattleFrontier_BattleTowerLobby_Text_LookForwardToAnotherChallenge:
-    .string "随时恭候您再次挑战！$"
+	.string "We look forward to seeing you on\n"
+	.string "another challenge!$"
 
 BattleFrontier_BattleTowerLobby_Text_WhichLevelMode:
-    .string "对战间有2种挑战等级，\nLv. 50级和自由等级。\l您想选哪种？$"
+	.string "The [Battle Room] offers two levels\n"
+	.string "of challenge, Level 50 and Open Level.\l"
+	.string "Which is your choice?$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectMons:
-    .string "请选择要参加的\n宝可梦。$"
+	.string "Please select the [Pokémon] you wish\n"
+	.string "to enter.$"
 
 BattleFrontier_BattleTowerLobby_Text_OkayToSaveBeforeEntering:
-    .string "进入对战间之前需要\n先写入记录，可以吗？$"
+	.string "Before entering a [Battle Room], your\n"
+	.string "progress must be saved. Is that okay?$"
 
 BattleFrontier_BattleTowerLobby_Text_ShowYouToBattleRoom:
-    .string "现在我将带您前往\n{STR_VAR_1}对战间。$"
+	.string "I will now show you to the\n"
+	.string "{STR_VAR_1} [Battle Room].$"
 
 BattleFrontier_BattleTowerLobby_Text_RecordLastMatch:
-    .string "要将您在对战塔的最后一场对战\n记录到开拓通行证上吗？$"
+	.string "Shall I record your last [Battle Tower]\n"
+	.string "match on your [Frontier Pass]?$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50:
-    .string "这位客人！\p您符合条件的宝可梦不足{STR_VAR_2}只。\p需要有{STR_VAR_2}只不同的等级50以内的\n宝可梦才可以参加比赛，\p同时这些宝可梦携带的道具\n也需要各不相同。\p蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have {STR_VAR_2} eligible [Pokémon].\p"
+	.string "You must have {STR_VAR_2} different [Pokémon]\n"
+	.string "of Level 50 or less to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsEnd:
-	.string "准备好之后再来吧。$"
+	.string "Please come see me when you are ready.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpen:
-    .string "这位客人！\p您符合条件的宝可梦不足{STR_VAR_2}只。\p需要有{STR_VAR_2}只不同的宝可梦\n才可以参加比赛，\p同时这些宝可梦携带的道具\n也需要各不相同。\p蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have {STR_VAR_2} eligible [Pokémon].\p"
+	.string "You must have {STR_VAR_2} different [Pokémon]\n"
+	.string "to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Singles:
-    .string "这位客人！\p您能够参加对战的\n宝可梦不满3只。\p您需要准备3只等级50以内的\n不同种类的宝可梦，\p且让它们分别携带不同道具\n才可参加对战。\p此外，蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have three eligible [Pokémon].\p"
+	.string "You must have three different [Pokémon]\n"
+	.string "of Level 50 or less to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenSingles:
-    .string "这位客人！\p您能够参加对战的\n宝可梦不满3只。\p您需要准备3只\n不同种类的宝可梦，\p且让它们分别携带不同道具\n才可参加对战。\p此外，蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have three eligible [Pokémon].\p"
+	.string "You must have three different [Pokémon]\n"
+	.string "to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Doubles:
-    .string "这位客人！\p您能够参加对战的\n宝可梦不满4只。\p您需要准备4只等级50以内的\n不同种类的宝可梦，\p且让它们分别携带不同道具\n才可参加对战。\p此外，蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have four eligible [Pokémon].\p"
+	.string "You must have four different [Pokémon]\n"
+	.string "of Level 50 or less to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenDoubles:
-    .string "这位客人！\p您能够参加对战的\n宝可梦不满4只。\p您需要准备4只\n不同种类的宝可梦，\p且让它们分别携带不同道具\n才可参加对战。\p此外，蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have four eligible [Pokémon].\p"
+	.string "You must have four different [Pokémon]\n"
+	.string "to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLv50Multis:
-    .string "这位客人！\p您能够参加对战的\n宝可梦不满2只。\p您需要准备2只等级50以内的\n不同种类的宝可梦，\p且让它们分别携带不同道具\n才可参加对战。\p此外，蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have two eligible [Pokémon].\p"
+	.string "You must have two different [Pokémon]\n"
+	.string "of Level 50 or less to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_NotEnoughValidMonsLvOpenMultis:
-    .string "这位客人！\p您能够参加对战的\n宝可梦不满2只。\p您需要准备2只\n不同种类的宝可梦，\p且让它们分别携带不同道具\n才可参加对战。\p此外，蛋{STR_VAR_1}。$"
+	.string "Excuse me!\p"
+	.string "You don't have two eligible [Pokémon].\p"
+	.string "You must have two different [Pokémon]\n"
+	.string "to enter.\p"
+	.string "They also must be holding different\n"
+	.string "kinds of items.\p"
+	.string "[Eggs]{STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomSingleBattle:
-    .string "训练家的才能\n将在此接受考验！\p欢迎来到对战塔！\p我是您的单打对战间向导。$"
+	.string "Where the talents of [Trainers]\n"
+	.string "are put to the test!\p"
+	.string "Welcome to the [Battle Tower]!\p"
+	.string "I am your guide to the [Single]\n"
+	.string "[Battle Rooms].$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeSinglesChallenge:
-    .string "要挑战单打对战间吗？$"
+	.string "Would you like to take the [Single]\n"
+	.string "[Battle Room] challenge?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSinglesChallenge:
-    .string "对战塔的单打对战间\n是用3只宝可梦进行单打对战的设施，\p对战塔内有很多单打对战间，\n供团队对战使用。\p在单打对战间中，\n会有7位训练家等待挑战，\p如果顺利战胜7人，\n我们会向您呈上对战点数。\p如果您在挑战途中\n想要暂停的话，\p请确保在暂停前完好地写下了记录。\n否则我们将视挑战为无效。$"
+	.string "The [Battle Tower]'s [Single Battle]\n"
+	.string "[Rooms] are facilities for conducting\l"
+	.string "[Single Battles] with three [Pokémon].\p"
+	.string "There are many [Single Battle Rooms]\n"
+	.string "in the [Battle Tower] for team battles.\p"
+	.string "In each of the [Single Battle Rooms],\n"
+	.string "seven [Trainers] await your challenge.\p"
+	.string "If you manage to defeat all seven,\n"
+	.string "you will earn Battle Points.\p"
+	.string "If you want to interrupt your\n"
+	.string "challenge, please save the game.\p"
+	.string "If you don't save before interrupting,\n"
+	.string "you will be disqualified.$"
 
 BattleFrontier_BattleTowerLobby_Text_SelectThreeMons:
-    .string "请选择要参加挑战的\n3只宝可梦。$"
+	.string "Now please select the three [Pokémon]\n"
+	.string "that are to be entered.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeDoubleBattle:
-    .string "训练家的才能\n将在此接受考验！\p欢迎来到对战塔！\p我是您的双打对战间向导。$"
+	.string "Where the talents of [Trainers]\n"
+	.string "are put to the test!\p"
+	.string "Welcome to the [Battle Tower]!\p"
+	.string "I am your guide to the [Double]\n"
+	.string "[Battle Rooms].$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeDoublesChallenge:
-    .string "要挑战双打对战间吗？$"
+	.string "Would you like to take the [Double]\n"
+	.string "[Battle Room] challenge?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainDoublesChallenge:
-    .string "对战塔的双打对战间\n是用4只宝可梦进行双打对战的设施，\p对战塔内有很多双打对战间，\n供团队对战使用。\p在双打对战间中，\n会有7位训练家等待挑战，\p如果顺利战胜7人，\n我们会向您呈上对战点数。\p如果您在挑战途中\n想要暂停的话，\p请确保在暂停前完好地写下了记录。\n否则我们将视挑战为无效。$"
+	.string "The [Battle Tower]'s [Double Battle]\n"
+	.string "[Rooms] are facilities for conducting\l"
+	.string "[Double Battles] with four [Pokémon].\p"
+	.string "There are many [Double Battle Rooms]\n"
+	.string "in the [Battle Tower] for team battles.\p"
+	.string "In each of the [Double Battle Rooms],\n"
+	.string "seven [Trainers] await your challenge.\p"
+	.string "If you manage to defeat all seven,\n"
+	.string "you will earn Battle Points.\p"
+	.string "If you want to interrupt your\n"
+	.string "challenge, please save the game.\p"
+	.string "If you don't save before interrupting,\n"
+	.string "you will be disqualified.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectFourMons:
-    .string "请选择要参加挑战的\n4只宝可梦。$"
+	.string "Now please select the four [Pokémon]\n"
+	.string "that are to be entered.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeMultiBattle:
-    .string "训练家的才能\n将在此接受考验！\p欢迎来到对战塔！\p我是您的多人对战间向导。$"
+	.string "Where the talents of [Trainers]\n"
+	.string "are put to the test!\p"
+	.string "Welcome to the [Battle Tower]!\p"
+	.string "I am your guide to the [Multi]\n"
+	.string "[Battle Rooms].$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeMultisChallenge:
-    .string "要挑战多人对战间吗？$"
+	.string "Would you like to take the [Multi]\n"
+	.string "[Battle Room] challenge?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultisChallenge:
-    .string "对战塔的多人对战间\n是进行多人对战的设施。\p要参加多人对战，您需要在塔内\n选择1位训练家作为搭档，\l每人派出2只宝可梦进行比赛。\p塔内有个叫对战沙龙的房间，\n可以在那里遇到其他训练家。\p在那里，你需要选择1位训练家\n作为多人对战的搭档。\p组队成功后，\n将被引导至多人对战间。\p在多人对战间中，\n会有7组训练家等待挑战，\p如果顺利战胜7组，\n我们会向您呈上对战点数。\p如果您在挑战途中\n想要暂停的话，\p请确保在暂停前完好地写下了记录。\n否则我们将视挑战为无效。$"
+	.string "The [Battle Tower]'s [Multi Battle]\n"
+	.string "[Rooms] are facilities for conducting\l"
+	.string "[Multi Battles].\p"
+	.string "For [Multi Battles], you must partner\n"
+	.string "with a [Trainer] in the [Tower] and enter\l"
+	.string "with two [Pokémon] each.\p"
+	.string "Inside the [Tower] is a room named\n"
+	.string "the [Battle Salon] where you may meet\l"
+	.string "other [Trainers].\p"
+	.string "There, you must find a [Trainer] to act\n"
+	.string "as your partner in [Multi Battles].\p"
+	.string "Once you have partnered up, you will\n"
+	.string "be shown to a [Multi Battle Room].\p"
+	.string "In the [Multi Battle Room], seven\n"
+	.string "tag teams await your challenge.\p"
+	.string "If you manage to defeat all seven\n"
+	.string "teams, you will earn Battle Points.\p"
+	.string "If you want to interrupt your\n"
+	.string "challenge, please save the game.\p"
+	.string "If you don't save before interrupting,\n"
+	.string "you will be disqualified.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons:
-    .string "请选择要参加挑战的\n2只宝可梦。$"
+	.string "Now please select the two [Pokémon]\n"
+	.string "that are to be entered.$"
 
 BattleFrontier_BattleTowerLobby_Text_WelcomeLinkMultiBattle:
-    .string "训练家的才能\n将在此接受考验！\p欢迎来到对战塔！\p我是您的多人连线对战间向导。$"
+	.string "Where the talents of [Trainers]\n"
+	.string "are put to the test!\p"
+	.string "Welcome to the [Battle Tower]!\p"
+	.string "I am your guide to the [Link Multi]\n"
+	.string "[Battle Rooms].$"
 
 BattleFrontier_BattleTowerLobby_Text_TakeLinkMultisChallenge:
-    .string "要挑战多人连线对战间吗？$"
+	.string "Would you like to take the [Link Multi]\n"
+	.string "[Battle Room] challenge?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainLinkMultisChallenge:
-    .string "对战塔的多人对战间\n是和朋友一起进行\l多人对战的设施。\p您需要先使用无线适配器\n或GBA连接线与朋友连接，\p携带2只宝可梦和朋友\n组队进行挑战。\p对战塔内有很多\n多人对战间，\p供团队对战使用。\n在多人对战间中，\l会有7组训练家等待\p您和您朋友的组队挑战。\n如果顺利战胜7组，\p我们会向您呈上对战点数。\n请注意这里与其他房间不同，\p您不能暂停挑战。一旦挑战开始，\n就需要不间断地进行7次多人对战。$"
+	.string "The [Battle Tower]'s [Multi Battle]\n"
+	.string "[Rooms] are facilities for conducting\l"
+	.string "[Multi Battles] with a friend.\p"
+	.string "You must link with your friend using\n"
+	.string "Wireless Adapters or a Game Boy\l"
+	.string "Advance Game Link cable.\p"
+	.string "You must partner with your friend and\n"
+	.string "enter two different kinds of [Pokémon].\p"
+	.string "There are many [Multi Battle Rooms]\n"
+	.string "in the [Battle Tower] for team battles.\p"
+	.string "In a [Multi Battle Room], seven\n"
+	.string "tag teams await you and your friend\l"
+	.string "to make a tag-team challenge.\p"
+	.string "If you manage to defeat all seven\n"
+	.string "teams, you will earn Battle Points.\p"
+	.string "Please beware that unlike other [Rooms],\n"
+	.string "you may not interrupt your challenge.\p"
+	.string "Once you start, you must battle seven\n"
+	.string "[Multi Battles] in a row nonstop.$"
 
 BattleFrontier_BattleTowerLobby_Text_PleaseSelectTwoMons2:
-    .string "请选择要参加挑战的\n2只宝可梦。$"
+	.string "Now please select the two [Pokémon]\n"
+	.string "that are to be entered.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_ChoseSameMonAsFriend:
-    .string "您和您的朋友选择了\n同一种宝可梦。\p请选择与您朋友不同\n的宝可梦，确认您们选择的是同样的\l挑战等级，然后重新申请挑战。$"
+	.string "You have chosen the same kind of\n"
+	.string "[Pokémon] as your friend.\p"
+	.string "Please choose two [Pokémon] different\n"
+	.string "from your friend's, match the level\l"
+	.string "you wish to enter, and register again.$"
 
 BattleFrontier_BattleTowerLobby_Text_LinkMultiOnlyForTwoPlayers:
-    .string "多人连线对战间的挑战\n只对2位连接上的玩家开放。$"
+	.string "The [Link Multi Battle Room] challenge\n"
+	.string "is only for two linked players.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMon:
-    .string "您的朋友也选择了\n宝可梦{STR_VAR_1}。$"
+	.string "Your friend has also selected\n"
+	.string "the [Pokémon] {STR_VAR_1}.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendAlsoSelectedMons:
-    .string "您的朋友也选择了\n宝可梦{STR_VAR_1}和{STR_VAR_2}。$"
+	.string "Your friend has also selected the\n"
+	.string "[Pokémon] {STR_VAR_1} and {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlMode:
-    .string "您的朋友选择了不同的\n挑战等级。$"
+	.string "Your friend has chosen a different\n"
+	.string "battle level.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMon:
-    .string "您的朋友选择了不同的\n挑战等级。\p您的朋友也选择了\n宝可梦{STR_VAR_1}。$"
+	.string "Your friend has chosen a different\n"
+	.string "battle level.\p"
+	.string "Your friend has also selected\n"
+	.string "the [Pokémon] {STR_VAR_1}.$"
 
 @ Unused
 BattleFrontier_BattleTowerLobby_Text_FriendChoseDifferentLvlModeSameMons:
-    .string "您的朋友选择了不同的\n挑战等级。\p您的朋友也选择了\n宝可梦{STR_VAR_1}和{STR_VAR_2}。$"
+	.string "Your friend has chosen a different\n"
+	.string "battle level.\p"
+	.string "Your friend has also selected the\n"
+	.string "[Pokémon] {STR_VAR_1} and {STR_VAR_2}.$"
 
 BattleFrontier_BattleTowerLobby_Text_ChooseDifferentMonsMatchLvlMode:
-    .string "请选择2只与您的朋友不同的宝可梦，\n确认您们选择的是同样的挑战等级，\l然后重新申请挑战。$"
+	.string "Please choose two [Pokémon] different\n"
+	.string "from your friend's, match the level\l"
+	.string "you wish to enter, and register again.$"
 
 BattleFrontier_BattleTowerLobby_Text_SaveGameBeforeShowingIn:
-    .string "开始挑战之前需要先写入记录，\n请稍等。$"
+	.string "I will save the game before\n"
+	.string "showing you in. Please wait.$"
 
 BattleFrontier_BattleTowerLobby_Text_CongratsDefeatedMaiden:
-    .string "恭喜！\n您打败了对战塔大君，\l并且在与7位训练家的对战中全胜！$"
+	.string "Congratulations!\n"
+	.string "You have defeated the [Salon Maiden]\l"
+	.string "and swept seven [Trainers]!$"
 
 BattleFrontier_BattleTowerLobby_Text_AwardYouTheseBattlePoints:
-    .string "为了表彰您无限的才能，\n我们将向您呈上对战点数。$"
+	.string "In recognition of your infinite talent,\n"
+	.string "we award you these Battle Point(s).$"
 
 BattleFrontier_Text_ObtainedXBattlePoints:
-    .string "{PLAYER}获得了\n{STR_VAR_1}BP的对战点数。$"
+	.string "{PLAYER} obtained {STR_VAR_1} Battle Point(s).$"
 
 BattleFrontier_BattleTowerLobby_Text_RulesAreListed:
-    .string "上面列出了对战塔的规则。$"
+	.string "The [Battle Tower] rules are listed.$"
 
 BattleFrontier_BattleTowerLobby_Text_ReadWhichHeading:
-    .string "要读哪一部分的说明？$"
+	.string "Which heading do you want to read?$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainTowerRules:
-    .string "对战塔中\n有4种类型的对战——\l单打对战，双打对战，\l多人对战和多人连线对战。\p每种对战都有不同的\n对战间，\p请到相应的向导处\n申请参加挑战。$"
+	.string "The [Battle Tower] is a facility where\n"
+	.string "four types of battles are waged--\l"
+	.string "[Single Battle], [Double Battle], [Multi]\l"
+	.string "[Battle], and [Link Multi Battle].\p"
+	.string "For each of these types, there are\n"
+	.string "separate [Battle Rooms].\p"
+	.string "Please speak with a guide offering\n"
+	.string "the type of battle you wish to enter.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMonRules:
-    .string "根据进入的对战间的不同，\n需要携带的宝可梦的数量\l也各不同。\p单打对战模式\n需要3只宝可梦，\p双打对战需要4只，\n而多人模式需要2只。$"
+	.string "Depending on the [Battle Room] you are\n"
+	.string "entering, you will be required to take\l"
+	.string "a certain number of [Pokémon].\p"
+	.string "The [Single Battle] mode requires\n"
+	.string "three [Pokémon].\p"
+	.string "The [Double Battle] mode requires four,\n"
+	.string "and the [Multi] modes both require two.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainSalonRules:
-    .string "您需要在对战沙龙内找到一同组队\n挑战多人对战间的训练家。\p仔细查看每个训练家的宝可梦和\n招式来选择您的最佳搭档。\p连续打败7组训练家后，\n您可以选择新的搭档。$"
+	.string "The [Battle Salon] is where you must\n"
+	.string "find a partner to form a tag team for\l"
+	.string "the [Multi Battle Room] challenge.\p"
+	.string "Choose the best partner for you by\n"
+	.string "examining other [Trainers]'\l"
+	.string "[Pokémon] and their moves.\p"
+	.string "You may choose a new tag partner\n"
+	.string "after winning seven straight matches.$"
 
 BattleFrontier_BattleTowerLobby_Text_ExplainMultiLinkRules:
-    .string "通过多人连线对战模式\n可以和朋友一起挑战。\p需要先和朋友通过无线适配器\n或GBA连接线进行连接，\p并在挑战申请处选好\n您要携带的宝可梦，\p这些宝可梦的种类要\n与您朋友的不同。\p同时，与其他模式不同，\n在这里您不可以暂停挑战。$"
+	.string "The [Link Multi Battle] Mode is for two\n"
+	.string "friends to mount a challenge together.\p"
+	.string "You and your friend must be linked with\n"
+	.string "Wireless Adapters or a GBA Game Link\l"
+	.string "cable.\p"
+	.string "You must choose two [Pokémon] at\n"
+	.string "the registration counter.\p"
+	.string "These [Pokémon] must be different\n"
+	.string "from those of your friend.\p"
+	.string "You may not interrupt this challenge\n"
+	.string "in the middle, unlike other modes.$"

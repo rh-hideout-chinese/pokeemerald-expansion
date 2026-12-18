@@ -233,136 +233,135 @@ SilphCo_7F_EventScript_Grunt3::
 	end
 
 SilphCo_7F_Text_HaveMonForSavingUs::
-    .string "啊！你！你不是火箭队的吧！\n"
-    .string "你是来救我们吗？\l"
-    .string "呃，谢谢！\p"
-    .string "我想把这个宝可梦送给你\n"
-    .string "来表达感谢。$"
+	.string "Oh! Hi! You're not a [Rocket]!\n"
+	.string "You came to save us?\l"
+	.string "Why, thank you!\p"
+	.string "I want you to have this [Pokémon]\n"
+	.string "for saving us.$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
-    .string "{PLAYER}从西尔佛的员工处\n"
-    .string "得到了一只拉普拉斯！$"
+	.string "{PLAYER} obtained a [Lapras] from\n"
+	.string "the [Silph] employee!$"
 
 SilphCo_7F_Text_ExplainLapras::
-    .string "它是一个拉普拉斯。\n"
-    .string "这是一个很聪明的宝可梦。\p"
-    .string "我们一直养在我们的实验室里，但它\n"
-    .string "在你手里会更有用。\p"
-    .string "我想你会成为一个优秀的拉普拉斯\n"
-    .string "训练家！\p"
-    .string "它是一只游泳高手。\n"
-    .string "它可以带你漫游四海！$"
+	.string "It's a [Lapras].\n"
+	.string "It's a very intelligent [Pokémon].\p"
+	.string "We kept it in our lab, but it will\n"
+	.string "be much better off with you.\p"
+	.string "I think you will be a good [Trainer]\n"
+	.string "for [Lapras]!\p"
+	.string "It's a good swimmer.\n"
+	.string "It'll give you a lift across water!$"
 
 SilphCo_7F_Text_RocketBossWentToBoardroom::
-    .string "火箭队的老大去了\n"
-    .string "会议室！\p"
-    .string "我们的总裁还好吗？\n"
-    .string "我很担心。$"
+	.string "[Team Rocket]'s [Boss] went to the\n"
+	.string "boardroom!\p"
+	.string "Is our [President] okay?\n"
+	.string "I'm worried.$"
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
-    .string "火箭队在找大师球，\n"
-    .string "那是能抓住任何宝可梦的精灵球。$"
+	.string "[Team Rocket] was after the [Master]\n"
+	.string "[Ball], which catches any [Pokémon].$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
-    .string "我们取消了大师球项目\n"
-    .string "就是因为担心火箭队。$"
+	.string "We canceled the [Master Ball]\n"
+	.string "project because of [Team Rocket].$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
-    .string "如果火箭队接管西尔佛或者宝可梦的话\n"
-    .string "事情就难以想象了。$"
+	.string "It would be bad if [Team Rocket]\n"
+	.string "took over [Silph] or our [Pokémon].$"
 
 SilphCo_7F_Text_WowYouChasedOffTeamRocket::
-    .string "哇喔！\p"
-    .string "你一个人就赶走了\n"
-    .string "全部火箭队？$"
+	.string "Wow!\p"
+	.string "You chased off [Team Rocket] all by\n"
+	.string "yourself?$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
-    .string "你！\n"
-    .string "这里真的很危险！\p"
-    .string "你来救我的？\n"
-    .string "你做不到的！$"
+	.string "You!\n"
+	.string "It's really dangerous here!\p"
+	.string "You came to save me?\n"
+	.string "You can't!$"
 
 SilphCo_7F_Text_ThankYouSoMuch::
-    .string "太感谢你了！$"
+	.string "Thank you so much!$"
 
 SilphCo_7F_Text_Grunt3Intro::
-    .string "嗯，哦！\n"
-    .string "我闻到了一只小老鼠的味道！$"
+	.string "Uh-oh!\n"
+	.string "I smell a little mouse!$"
 
 SilphCo_7F_Text_Grunt3Defeat::
-    .string "看不见了！$"
+	.string "Lights out!$"
 
 SilphCo_7F_Text_Grunt3PostBattle::
-    .string "你到处乱窜是不会找到\n"
-    .string "我们的老大的！$"
+	.string "You won't find my [Boss] by just\n"
+	.string "scurrying around!$"
 
 SilphCo_7F_Text_JoshuaIntro::
-    .string "呵呵呵！\p"
-    .string "你当我是西尔佛的员工？$"
+	.string "Heheh!\p"
+	.string "You mistook me for a [Silph] worker?$"
 
 SilphCo_7F_Text_JoshuaDefeat::
-    .string "我完成了！$"
+	.string "I'm done!$"
 
 SilphCo_7F_Text_JoshuaPostBattle::
-    .string "尽管你如此年轻，你也是一个\n"
-    .string "技术高超的训练家！$"
+	.string "Despite your age, you are a\n"
+	.string "skilled [Trainer]!$"
 
 SilphCo_7F_Text_Grunt1Intro::
-    .string "我是火箭队\n"
-    .string "四兄弟之一！$"
+	.string "I am one of the four [Rocket]\n"
+	.string "[Brothers]!$"
 
 SilphCo_7F_Text_Grunt1Defeat::
-    .string "哎咳！\n"
-    .string "哥哥，我输了！$"
+	.string "Aack!\n"
+	.string "Brothers, I lost!$"
 
 SilphCo_7F_Text_Grunt1PostBattle::
-    .string "没关系。\n"
-    .string "我的哥哥们会好好回报你的！$"
+	.string "Doesn't matter.\n"
+	.string "My brothers will repay the favor!$"
 
 SilphCo_7F_Text_Grunt2Intro::
-    .string "一个少年入侵者？\n"
-    .string "那一定就是你！$"
+	.string "A child intruder?\n"
+	.string "That must be you!$"
 
 SilphCo_7F_Text_Grunt2Defeat::
-    .string "好吧！\n"
-    .string "我输了！$"
+	.string "Fine!\n"
+	.string "I lost!$"
 
 SilphCo_7F_Text_Grunt2PostBattle::
-    .string "在把我们的老大惹火之前\n"
-    .string "赶快回家吧！$"
+	.string "Go on home before my [Boss] gets\n"
+	.string "ticked off!$"
 
 SilphCo_7F_Text_RivalWhatKeptYou::
-    .string "{RIVAL}：你来的可真慢，{PLAYER}？$"
+	.string "{RIVAL}: What kept you, {PLAYER}?$"
 
 SilphCo_7F_Text_RivalIntro::
-    .string "{RIVAL}：哈哈哈！我等在这儿\n"
-    .string "还以为会让你感动万分呢！\p"
-    .string "我猜火箭队拖慢了你\n"
-    .string "的脚步？我才不会管那些呢！\p"
-    .string "我在金黄市看到了你，所以我决定\n"
-    .string "来看看你是否有所成长了！$"
+	.string "{RIVAL}: Hahaha! I thought you'd\n"
+	.string "turn up if I waited here!\p"
+	.string "I guess [Team Rocket] slowed you\n"
+	.string "down! Not that I care!\p"
+	.string "I saw you in [Saffron], so I decided\n"
+	.string "to see if you got better!$"
 
 SilphCo_7F_Text_RivalDefeat::
-    .string "哎呀哎呀！\n"
-    .string "那么，看来你准备好面对\l"
-    .string "火箭队的老大了啊！$"
+	.string "Oh, man!\n"
+	.string "So, you are ready for [Boss]\l"
+	.string "[Rocket]!$"
 
 SilphCo_7F_Text_RivalPostBattle::
-    .string "好，{PLAYER}！\n"
-    .string "那我先走一步了！\p"
-    .string "只要查询宝可梦图鉴，我\n"
-    .string "就能知道哪个宝可梦比较强以及\l"
-    .string "它们是怎么进化的！\p"
-    .string "哈哈我真是个天才啊\p"
-    .string "我准备去宝可梦联盟把\n"
-    .string "四天王消灭掉。\p"
-    .string "我将会成为世界上\n"
-    .string "最强大的训练家！\p"
-    .string "{PLAYER}，嗯，祝你好运！\n"
-    .string "别翻白眼哦！\l"
-    .string "哈哈！$"
+	.string "Well, {PLAYER}!\n"
+	.string "I'm moving on up and ahead!\p"
+	.string "By checking my [Pokédex], I'm\n"
+	.string "starting to see what's strong and\l"
+	.string "how they evolve!\p"
+	.string "Am I a genius or what?\p"
+	.string "I'm going to the [Pokémon League] to\n"
+	.string "boot out the [Elite Four].\p"
+	.string "I'll become the world's most\n"
+	.string "powerful [Trainer]!\p"
+	.string "{PLAYER}, well, good luck to you!\n"
+	.string "Don't sweat it!\l"
+	.string "Smell ya!$"
 
 SilphCo_7F_Text_FloorSign::
-    .string "西尔佛公司总部\n"
-    .string "7层$"
-
+	.string "[Silph Co. Head Office]\n"
+	.string "7F$"

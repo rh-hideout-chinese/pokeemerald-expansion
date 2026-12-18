@@ -42,47 +42,83 @@ BattleFrontier_Lounge5_EventScript_LittleBoy::
 	end
 
 BattleFrontier_Lounge5_Text_NatureGirlGreeting::
-	.string "呵呵！\n我能看出宝可梦在想什么哦！\p来吧！\n让我看看你的宝可梦！$"
+	.string "Ehehe!\n"
+	.string "I can tell what [Pokémon] are thinking!\p"
+	.string "Please!\n"
+	.string "Can I see your [Pokémon]?$"
 
 BattleFrontier_Lounge5_Text_NatureGirlNoneShown::
-    .string "砰！\n咔嚓！$"
+	.string "Boo!\n"
+	.string "Cheapie!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow::
-    .string "嗯嗯……\p它说它想去战斗！\n它说无论会受什么伤，\l它都想去战斗！$"
+	.string "Hmhm…\p"
+	.string "This one says it likes to battle!\n"
+	.string "It will battle even if it has a lot\l"
+	.string "of ouchies!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighDefenseLow::
-    .string "嗯嗯……\p它说它想去战斗！\n但如果它受伤太重，\l它会更多照顾自己的！$"
+	.string "Hmhm…\p"
+	.string "This one says it likes to battle!\n"
+	.string "But if it gets enough ouchies,\l"
+	.string "it will worry about itself!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighSupportLow::
-    .string "嗯嗯……\p它说它想去战斗！\n但如果它受伤太重，\l它会避开战斗的！$"
+	.string "Hmhm…\p"
+	.string "This one says it likes to battle!\n"
+	.string "But if it gets enough ouchies,\l"
+	.string "it will turn sneaky!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighAttackLow::
-    .string "嗯嗯……\p它说它会照顾自己更多一些！\n但如果它受伤太重，\l它还是会报复！$"
+	.string "Hmhm…\p"
+	.string "This one says it looks after itself!\n"
+	.string "But if it gets enough ouchies,\l"
+	.string "it will hit back!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighDefenseLow::
-	.string "嗯嗯……\p它说它会照顾自己更多一些！\n它说就算受伤很重，\l它还是会更多照顾自己！$"
+	.string "Hmhm…\p"
+	.string "This one says it looks after itself!\n"
+	.string "It says it worries about itself whether\l"
+	.string "or not it has a lot of ouchies!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighSupportLow::
-	.string "嗯嗯……\p它说它会照顾自己更多一些！\n但如果它受伤太重，\l它会避开战斗的！$"
+	.string "Hmhm…\p"
+	.string "This one says it looks after itself!\n"
+	.string "But if it gets enough ouchies,\l"
+	.string "it will turn sneaky!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighAttackLow::
-	.string "嗯嗯……\p它说它会小心躲开战斗的！\n但如果它受伤太重，\l它还是会报复！$"
+	.string "Hmhm…\p"
+	.string "This one says it likes to be sneaky!\n"
+	.string "But if it gets enough ouchies,\l"
+	.string "it will hit back!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighDefenseLow::
-	.string "嗯嗯……\p它说它会小心躲开战斗的！\n但如果它受伤太重，\l它会更多照顾自己！$"
+	.string "Hmhm…\p"
+	.string "This one says it likes to be sneaky!\n"
+	.string "But if it gets enough ouchies,\l"
+	.string "it will worry about itself!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow::
-	.string "嗯嗯……\p它说它会小心躲开战斗的！\n它说就算受伤很重，\l它还是想避开战斗！$"
+	.string "Hmhm…\p"
+	.string "This one says it likes to be sneaky!\n"
+	.string "It says it likes to be sneaky even\l"
+	.string "if it has a lot of ouchies!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlEgg::
-    .string "你在说什么傻话！蛋可在沉睡啊！\n我怎么跟它交谈呢！$"
+	.string "That's silly! An [Egg] is asleep!\n"
+	.string "I can't talk to it!$"
 
 BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon::
-    .string "好像魔法一样啊！\n那边那位小女孩说她能\l懂得宝可梦在说什么！$"
+	.string "How charming!\n"
+	.string "That little lady claims she can\l"
+	.string "understand [Pokémon]!$"
 
 BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound::
-    .string "我感觉那个小女孩好像在\n说什么很晦涩难懂的话。$"
+	.string "I have this feeling that the little girl\n"
+	.string "is saying something profound.$"
 
 BattleFrontier_Lounge5_Text_GirlPlaysAtRedHouseALot::
-    .string "我知道我知道！\p那个小女孩经常在\n红色的房子里玩！$"
-
+	.string "I know something!\p"
+	.string "That little girl plays at the red house\n"
+	.string "a lot!$"

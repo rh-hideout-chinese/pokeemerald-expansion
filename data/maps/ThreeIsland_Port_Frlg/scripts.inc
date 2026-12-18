@@ -37,28 +37,27 @@ ThreeIsland_Port_EventScript_Biker2::
 	end
 
 ThreeIsland_Port_Text_WereKantoRiderFederation::
-    .string "我们是关都飙车族！\n"
-    .string "呜！呜！呜！\p"
-    .string "我的车子太安静了，所以\n"
-    .string "我不得不自己发出排气的声音！$"
+	.string "We're the [Kanto Rider Federation]!\n"
+	.string "Vroom! Vavavavooom! Vroom!\p"
+	.string "My bike's wimpy, so I have to\n"
+	.string "make exhaust noises myself!$"
 
 ThreeIsland_Port_Text_ForkOverMoney::
-    .string "嘿，站住，小姐！\n"
-    .string "借点儿钱花花！$"
+	.string "Hey, hey, lady!\n"
+	.string "Fork over some spending money!$"
 
 ThreeIsland_Port_Text_IllCallThePolice::
-    .string "哎！\p"
-    .string "你，你是谁？！\n"
-    .string "我要叫警察了！$"
+	.string "Aiyeeh!\p"
+	.string "Wh-who are you?!\n"
+	.string "I… I'll call the police!$"
 
 ThreeIsland_Port_Text_ThankGoodnessBikersGone::
-    .string "那些飙车族……\n"
-    .string "它们都不见了？\p"
-    .string "真是谢天谢地！\n"
-    .string "那些家伙都让我烦透了！$"
+	.string "Those [Bikers]…\n"
+	.string "Are they gone?\p"
+	.string "Oh, thank goodness!\n"
+	.string "They certainly had me terrified!$"
 
 ThreeIsland_Port_Text_EverythingTurnedOutForBest::
-    .string "那些飙车族不见了，\n"
-    .string "但小迷很安全。\p"
-    .string "一切事情都变好了！$"
-
+	.string "Those [Bikers] ran off, and\n"
+	.string "[Lostelle] was found safe.\p"
+	.string "Everything turned out for the best!$"

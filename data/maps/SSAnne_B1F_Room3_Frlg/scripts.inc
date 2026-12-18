@@ -7,13 +7,12 @@ SSAnne_B1F_Room3_EventScript_Dylan::
 	end
 
 SSAnne_B1F_Room3_Text_DylanIntro::
-    .string "我喜欢像你一样争强好胜的孩子！$"
+	.string "I like feisty kids like you!$"
 
 SSAnne_B1F_Room3_Text_DylanDefeat::
-    .string "啊！\n"
-    .string "我输了！$"
+	.string "Argh!\n"
+	.string "Lost it!$"
 
 SSAnne_B1F_Room3_Text_DylanPostBattle::
-    .string "海洋宝可梦在深水中生活。\n"
-    .string "你需要一个破钓竿来把它们钓上钩！$"
-
+	.string "Sea [Pokémon] live in deep water.\n"
+	.string "You'll need a [Rod] to fish them up!$"

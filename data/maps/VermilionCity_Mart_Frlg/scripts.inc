@@ -33,16 +33,15 @@ VermilionCity_Mart_Items::
 	end
 
 VermilionCity_Mart_Text_TeamRocketAreWickedPeople::
-	.string "有一些邪恶的人们\n"
-	.string "用宝可梦从事犯罪活动。\p"
-	.string "比如说，火箭队\n"
-	.string "非法交易珍贵的宝可梦。\p"
-	.string "他们也遗弃那些他们认为\n"
-	.string "不受欢迎的或没用了的宝可梦。\p"
-	.string "我说的就是火箭队，\n"
-	.string "他们真是一群可怕的人。$"
+	.string "There are wicked people who will\n"
+	.string "use [Pokémon] for criminal acts.\p"
+	.string "[Team Rocket] traffics in rare\n"
+	.string "[Pokémon], for example.\p"
+	.string "They also abandon [Pokémon] that\n"
+	.string "they consider unpopular or useless.\p"
+	.string "That's the sort of horrid people\n"
+	.string "they are, [Team Rocket].$"
 
 VermilionCity_Mart_Text_MonsGoodOrBadDependingOnTrainer::
-	.string "我认为宝可梦品质是好是坏。\n"
-	.string "完全取决于它的训练家。$"
-
+	.string "I think [Pokémon] can be good or\n"
+	.string "bad. It depends on the [Trainer].$"

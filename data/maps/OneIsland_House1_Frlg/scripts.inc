@@ -10,11 +10,10 @@ OneIsland_House1_EventScript_OldWoman::
 	end
 
 OneIsland_House1_Text_GazeUponVolcanoOnSunnyDays::
-    .string "在晴天的日子，\n"
-    .string "我会去好好地观察火山。\p"
-    .string "这是我日常做的事。$"
+	.string "On sunny days, I step out and gaze\n"
+	.string "upon the volcano.\p"
+	.string "That's my daily routine.$"
 
 OneIsland_House1_Text_LastTimeMtEmberErupted::
-    .string "让我想想……上一次\n"
-    .string "灯火山爆发是什么时候？$"
-
+	.string "Let me think… When was the last\n"
+	.string "time [Mt. Ember] erupted?$"

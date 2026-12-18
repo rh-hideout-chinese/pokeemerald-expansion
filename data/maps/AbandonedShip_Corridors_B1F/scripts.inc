@@ -54,23 +54,32 @@ AbandonedShip_Corridors_B1F_EventScript_Duncan::
 	end
 
 AbandonedShip_Corridors_B1F_Text_DuncanIntro:
-    .string "启航的时候，我们水手\n都带着自己的宝可梦。\l对战一场怎么样？$"
+	.string "When we go out to sea, we [Sailors]\n"
+	.string "always bring our [Pokémon].\l"
+	.string "How about a quick battle?$"
 
 AbandonedShip_Corridors_B1F_Text_DuncanDefeat:
-    .string "哎呀，我被击沉了！$"
+	.string "Whoops, I'm sunk!$"
 
 AbandonedShip_Corridors_B1F_Text_DuncanPostBattle:
-    .string "我们的船现在搁浅了。\p如果有会潜水的宝可梦的话，\n或许能帮上什么忙……$"
+	.string "The ship's bottom has sunk into the\n"
+	.string "depths.\p"
+	.string "If a [Pokémon] knew how to go underwater,\n"
+	.string "we might make some progress…$"
 
 AbandonedShip_Corridors_B1F_Text_YayItsAShip:
-    .string "耶！\n是船啊！$"
+	.string "Yay!\n"
+	.string "It's a ship!$"
 
 AbandonedShip_Corridors_B1F_Text_DoorIsLocked:
-    .string "门锁上了。\p门上写着“仓库”。$"
+	.string "The door is locked.\p"
+	.string "“[Storage]” is painted on the door.$"
 
 AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
-    .string "{PLAYER}插入了\n仓库的钥匙。\p插入的钥匙很快卡住了，\n不过门被打开了。$"
+	.string "{PLAYER} inserted and turned the\n"
+	.string "[Storage Key].\p"
+	.string "The inserted [Key] stuck fast,\n"
+	.string "but the door opened.$"
 
 AbandonedShip_Text_TheDoorIsOpen:
-    .string "门开了。$"
-
+	.string "The door is open.$"

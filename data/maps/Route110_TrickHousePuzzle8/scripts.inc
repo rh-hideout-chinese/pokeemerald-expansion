@@ -27,33 +27,44 @@ Route110_TrickHousePuzzle8_EventScript_Leroy::
 	msgbox Route110_TrickHousePuzzle8_Text_LeroyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened:
-    .string "{PLAYER}在门上写下\n密码。\p“我爱戏法大王”\n…… …… …… ……\p锁“咔嗒”一声开了！$"
+Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“[Trick Master] I love.”\n"
+	.string "… … … … … … … …\p"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle8_Text_VincentIntro:
-    .string "没有多少训练家 \n能到达这里。$"
+	.string "Not many [Trainers] have made it\n"
+	.string "this far.$"
 
 Route110_TrickHousePuzzle8_Text_VincentDefeat:
-    .string "这就意味着你也非常强大……$"
+	.string "That must mean you're tough, too…$"
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
-    .string "你已经打败了宝可梦联盟冠军？\n太厉害了！$"
+	.string "You've beaten the [Pokémon League]\n"
+	.string "[Champion]? That's too much!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraIntro:
-    .string "跟我对战，\n你应该感到非常幸运！$"
+	.string "Consider yourself lucky to be\n"
+	.string "battling me!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraDefeat:
-    .string "这不可能！\n我怎么会输！$"
+	.string "This isn't right!\n"
+	.string "I can't lose!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraPostBattle:
-    .string "你能打败我真是奇迹，\n你可以引以为傲了。$"
+	.string "It's a miracle that you beat me.\n"
+	.string "You can brag about it.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyIntro:
-    .string "你也在艰难地挑战这\n戏法屋啊。$"
+	.string "You've been slugging through the [Trick]\n"
+	.string "[House] challenge, too.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyDefeat:
-    .string "明白了……\n你的行事风格很特别。$"
+	.string "I see…\n"
+	.string "You possess an extraordinary style.$"
 
 Route110_TrickHousePuzzle8_Text_LeroyPostBattle:
-    .string "见到你这样的人\n戏法大王应该会很高兴吧。$"
-
+	.string "Seeing someone like you should please\n"
+	.string "the [Trick Master].$"

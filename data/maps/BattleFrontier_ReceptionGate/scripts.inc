@@ -294,98 +294,211 @@ BattleFrontier_ReceptionGate_EventScript_ExitFrontierPassGuide::
 	end
 
 BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay:
-    .string "您是第一次来吗？\n这边请！$"
+	.string "Is it your first time here?\n"
+	.string "Please step this way!$"
 
 BattleFrontier_ReceptionGate_Text_WelcomeToBattleFrontier:
-    .string "这里是宝可梦对战的最前线！\n欢迎来到对战开拓区！$"
+	.string "The front lines of [Pokémon] battling!\n"
+	.string "Welcome to the [Battle Frontier]!$"
 
 BattleFrontier_ReceptionGate_Text_IssueFrontierPass:
-    .string "每位初次来访的客人都可以\n得到一张开拓通行证。\p它可以在对战开拓区的\n所有设施中使用。\p给，这是您的！$"
+	.string "For a first-time visitor, we issue\n"
+	.string "the [Frontier Pass].\p"
+	.string "It's for use at all the facilities\n"
+	.string "in the [Battle Frontier].\p"
+	.string "Here you are!$"
 
 BattleFrontier_ReceptionGate_Text_ObtainedFrontierPass:
-    .string "{PLAYER}获得了\n开拓通行证。$"
+	.string "{PLAYER} obtained\n"
+	.string "the [Frontier Pass].$"
 
 BattleFrontier_ReceptionGate_Text_PlacedTrainerCardInFrontierPass:
-    .string "{PLAYER}把训练家卡\n收入了开拓通行证中。$"
+	.string "{PLAYER} placed the [Trainer Card]\n"
+	.string "in the [Frontier Pass].$"
 
 BattleFrontier_ReceptionGate_Text_EnjoyBattleFrontier:
-    .string "希望您能尽情享受\n对战开拓区的一切！$"
+	.string "We hope you enjoy all that the [Battle]\n"
+	.string "[Frontier] has to offer!$"
 
 BattleFrontier_ReceptionGate_Text_IfItIsntPlayerYouCame:
-    .string "？？？：嗨，这不是{PLAYER}{KUN}吗！\n你终于来啦！$"
+	.string "???: Well, if it isn't {PLAYER}{KUN}!\n"
+	.string "You came out here!$"
 
 BattleFrontier_ReceptionGate_Text_OhMrScottGoodDay:
-    .string "向导：啊，亚希达先生！\n您好！$"
+	.string "[Guide]: Oh! [Mr. Scott], sir!\n"
+	.string "Good day to you, sir!$"
 
 BattleFrontier_ReceptionGate_Text_ScottGreatToSeeYouHere:
-    .string "亚希达：能在这里见到你真是太好了，\n真的！\p希望你慢慢探索\n这里的每个角落。\p当然，也希望你能在这里\n体验到最纯粹的对战精髓。\p我在这儿也有房间，\n有空记得随时来坐坐。$"
+	.string "[Scott]: It's great to see you here,\n"
+	.string "it really is!\p"
+	.string "I hope you'll take your time and\n"
+	.string "explore everywhere.\p"
+	.string "Naturally, I hope you'll also experience\n"
+	.string "the pure essence of battling.\p"
+	.string "I also have my quarters here, so feel\n"
+	.string "free to visit if you have time.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToFacilities:
-    .string "我是您的对战开拓区的\n各个设施的向导。$"
+	.string "I'm your guide to the various facilities\n"
+	.string "here in the [Battle Frontier].$"
 
 BattleFrontier_ReceptionGate_Text_LearnAboutWhich2:
-    .string "您想了解哪个设施呢？$"
+	.string "Which would you like to learn about?$"
 
 BattleFrontier_ReceptionGate_Text_BattleTowerInfo:
-    .string "这座巨大的高塔被视为\n对战开拓区的标志。\p塔内有4种类型的对战间，\n分别用于单打、双打、多人和\l多人连线对战。$"
+	.string "It is the gigantic tower considered\n"
+	.string "to be the [Battle Frontier]'s symbol.\p"
+	.string "There are four kinds of [Battle Rooms]\n"
+	.string "in the tower for [Single], [Double], [Multi],\l"
+	.string "and [Link Multi Battles].$"
 
 BattleFrontier_ReceptionGate_Text_BattleDomeInfo:
-    .string "对战巨蛋是外形像是巨大的\n蛋一样的建筑。\p这里会举办名为\n对战锦标赛的活动。\p对战锦标赛有2种模式——\n单打和双打对战。$"
+	.string "The [Battle Dome] is the large building\n"
+	.string "shaped like a huge egg.\p"
+	.string "Events named Battle Tourneys are held\n"
+	.string "in this facility.\p"
+	.string "The Battle Tourneys are offered in\n"
+	.string "two courses--for [Single] and [Double]\l"
+	.string "[Battles].$"
 
 BattleFrontier_ReceptionGate_Text_BattlePalaceInfo:
-    .string "对战宫殿是位于对战开拓区\n右侧的红色建筑。\p里面有2种对战厅，\n分别用于单打和双打对战。$"
+	.string "The [Battle Palace] is the red building\n"
+	.string "on the right of the [Battle Frontier].\p"
+	.string "There are two kinds of [Battle Halls]\n"
+	.string "for [Single] and [Double Battles].$"
 
 BattleFrontier_ReceptionGate_Text_BattleArenaInfo:
-    .string "对战竞技场是位于对战开拓区\n中央偏右的道场式建筑。\p这里会举办名为三回合\n定胜负锦标赛的活动。$"
+	.string "The [Battle Arena] is the dojo-like\n"
+	.string "building at the center-right of\l"
+	.string "the [Battle Frontier].\p"
+	.string "An event called the Set KO Tourney\n"
+	.string "takes place at the [Battle Arena].$"
 
 BattleFrontier_ReceptionGate_Text_BattleFactoryInfo:
-    .string "对战工厂是离我们最近的那个\n大型建筑。\p这里会举办名为\n交换式对战的活动。\p交换式对战分2种，\n分别是单打和双打对战。$"
+	.string "The [Battle Factory] is the large\n"
+	.string "building that is the closest to us.\p"
+	.string "An event called the Battle Swap\n"
+	.string "is conducted there.\p"
+	.string "The Battle Swap event is offered in\n"
+	.string "two courses for [Single] and [Double]\l"
+	.string "[Battles].$"
 
 BattleFrontier_ReceptionGate_Text_BattlePikeInfo:
-    .string "对战管道是位于对战开拓区\n中央偏左的宝可梦造型的建筑。\p这里会举办名为\n选择式对战的活动。$"
+	.string "The [Battle Pike] is the building shaped\n"
+	.string "like a [Pokémon] at the center-left of\l"
+	.string "the [Battle Frontier].\p"
+	.string "An event called the Battle Choice\n"
+	.string "is conducted there.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePyramidInfo:
-    .string "对战金字塔是巨大的金字塔建筑。\p这里会举办名为\n探索式对战的活动。$"
+	.string "The [Battle Pyramid] is the enormous\n"
+	.string "pyramid.\p"
+	.string "An event called the Battle Quest\n"
+	.string "is conducted there.$"
 
 BattleFrontier_ReceptionGate_Text_RankingHallInfo:
-    .string "排名大厅位于对战塔附近。\p那里可以看到挑战过对战开拓区各个\n设施的训练家们所留下的非凡纪录。$"
+	.string "The [Ranking Hall] is located near\n"
+	.string "the [Battle Tower].\p"
+	.string "There, you may see the most fantastic\n"
+	.string "records left by the [Trainers] that\l"
+	.string "took on the many challenges of\l"
+	.string "the [Battle Frontier].$"
 
 BattleFrontier_ReceptionGate_Text_ExchangeCornerInfo:
-    .string "兑换服务区位于对战塔附近。\p可以用在对战开拓区得到的对战点数\n兑换精美的奖品。$"
+	.string "The [Exchange Service Corner] is near\n"
+	.string "the [Battle Tower].\p"
+	.string "The Battle Points you have earned in\n"
+	.string "the [Battle Frontier] may be exchanged\l"
+	.string "for fabulous prizes there.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToRules:
-    .string "我是您的对战开拓区各个设施中\n各项通用基本规则的向导。$"
+	.string "I'm your guide to the basic rules that\n"
+	.string "are common to all the challenges\l"
+	.string "offered by the facilities in the [Battle]\l"
+	.string "[Frontier].$"
 
 BattleFrontier_ReceptionGate_Text_LearnAboutWhat:
-    .string "您想了解什么内容呢？$"
+	.string "What would you like to learn about?$"
 
 BattleFrontier_ReceptionGate_Text_LevelModeInfo:
-    .string "对战开拓区的所有挑战设施\n都提供2种模式可供选择——\lLv. 50级和自由等级。$"
+	.string "All the challenges at the [Battle]\n"
+	.string "[Frontier]'s facilities come in\l"
+	.string "two courses--Level 50 and Open Level.$"
 
 BattleFrontier_ReceptionGate_Text_Level50Info:
-    .string "Lv. 50级允许等级50级以内的\n宝可梦参加。\p但是，您遇到的训练家不会\n使用等级50以内的宝可梦。\p这是对战开拓区的\n入门级对战，\p我们建议您从这个模式\n开始挑战。$"
+	.string "The Level 50 course is open to [Pokémon]\n"
+	.string "up to and including Level 50.\p"
+	.string "Please keep in mind, however, that\n"
+	.string "no [Trainer] you face will have any\l"
+	.string "[Pokémon] below Level 50.\p"
+	.string "This course is the entry level for\n"
+	.string "battles at the [Battle Frontier].\p"
+	.string "To begin, we hope you will challenge\n"
+	.string "this course.$"
 
 BattleFrontier_ReceptionGate_Text_OpenLevelInfo:
-    .string "自由等级对于参加的宝可梦\n没有等级限制。\p对手的宝可梦等级会根据\n您的宝可梦等级进行调整。\p但是，您遇到的训练家不会\n使用等级60以内的宝可梦。$"
+	.string "The Open Level course places no limit\n"
+	.string "on the levels of [Pokémon] entering\l"
+	.string "challenges.\p"
+	.string "The levels of your opponents will\n"
+	.string "be adjusted to match the levels of\l"
+	.string "your [Pokémon].\p"
+	.string "However, no [Trainer] you face will\n"
+	.string "have any [Pokémon] below Level 60.$"
 
 BattleFrontier_ReceptionGate_Text_MonEntryInfo:
-    .string "绝大多数种类的宝可梦都可以\n参加所有设施里面的挑战，\p但蛋和某些特定种类的宝可梦\n无法参加。\p挑战所需的宝可梦数量\n取决于具体设施。\p但在所有设施中，都无法使用2只\n或以上的相同种类的宝可梦。$"
+	.string "Virtually any kind of [Pokémon] may take\n"
+	.string "on the challenges at all facilities.\p"
+	.string "[Eggs] and certain kinds of [Pokémon],\n"
+	.string "however, are not permitted.\p"
+	.string "The numbers of [Pokémon] required for\n"
+	.string "challenges will depend on the facility.\p"
+	.string "At all facilities, however, two or more\n"
+	.string "of the same kind of [Pokémon] are not\l"
+	.string "permitted.$"
 
 BattleFrontier_ReceptionGate_Text_HoldItemsInfo:
-    .string "在对战开拓区参加挑战时，\n宝可梦不能携带相同的道具。\p请确保所有参加挑战的宝可梦\n都携带了不同的道具。$"
+	.string "When entering a challenge at a [Battle]\n"
+	.string "[Frontier] facility, [Pokémon] may not\l"
+	.string "be holding the same kind of item.\p"
+	.string "Please make sure that all [Pokémon]\n"
+	.string "entering a challenge are holding\l"
+	.string "different items.$"
 
 BattleFrontier_ReceptionGate_Text_YourGuideToFrontierPass:
-    .string "我是您的开拓通行证向导。$"
+	.string "I'm your guide to the [Frontier Pass].$"
 
 BattleFrontier_ReceptionGate_Text_LearnAboutWhich1:
-    .string "您想了解什么内容呢？$"
+	.string "Which would you like to learn about?$"
 
 BattleFrontier_ReceptionGate_Text_SymbolsInfo:
-    .string "对战开拓区共设有\n7个挑战设施。\p训练家若展现出卓越实力，\n就能获得各设施颁发的象征。\p要获得象征，训练家可能需要\n连续击败多位对手，\l或多次赢得赛事。\p赢得象征绝非易事，\n祝您好运！$"
+	.string "There are seven facilities at\n"
+	.string "the [Battle Frontier].\p"
+	.string "[Trainers] who gain recognition for\n"
+	.string "their abilities may be rewarded with\l"
+	.string "symbols from each of the facilities.\p"
+	.string "To earn a symbol, [Trainers] may need\n"
+	.string "to defeat other [Trainers] in a row,\l"
+	.string "and may need to win events repeatedly.\p"
+	.string "It's certainly not easy to win symbols.\n"
+	.string "I wish you the best of luck!$"
 
 BattleFrontier_ReceptionGate_Text_RecordedBattleInfo:
-    .string "可以在您的开拓通行证上\n记录下您的一场对战。\p您可以记录您与朋友\n之间进行的对战，\p或记录下在对战开拓区进行过的对战，\n但不包括对战管道以及对战金字塔中\l的对战。\p对战结束时您可以选择\n是否要记录对战。$"
+	.string "It is possible to record one battle\n"
+	.string "on your [Frontier Pass].\p"
+	.string "You may record a battle you had with\n"
+	.string "a friend or friends.\p"
+	.string "Or you may record a battle conducted\n"
+	.string "at the [Battle Frontier] excluding\l"
+	.string "matches at the [Battle Pike] or\l"
+	.string "the [Battle Pyramid].\p"
+	.string "You may choose to record your match\n"
+	.string "at the end of a battle.$"
 
 BattleFrontier_ReceptionGate_Text_BattlePointsInfo:
-    .string "对战点数是向对战开拓区中表现出色\n的训练家给予的奖励。\p您可以在兑换服务区用\n对战点数兑换奖品。$"
-
+	.string "Battle Points are rewards given to\n"
+	.string "[Trainers] who battled outstandingly\l"
+	.string "at the [Battle Frontier].\p"
+	.string "You may trade in your Battle Points\n"
+	.string "for prizes at the [Exchange Service]\l"
+	.string "[Corner].$"

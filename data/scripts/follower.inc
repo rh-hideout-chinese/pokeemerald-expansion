@@ -1,14 +1,14 @@
 gText_FollowerLovesYou::
-	.string "{STR_VAR_1}一脸崇拜\n地看着你！$"
+	.string "{STR_VAR_1} is regarding you with\nadoration!$"
 
 gText_FollowerLostInThought::
-	.string "{STR_VAR_1}看起来\n好像正在思考！$"
+	.string "{STR_VAR_1} seems lost in thought.$"
 
 gText_FollowerDefault::
-	.string "错误：找不到脚本。$"
+	.string "ERROR 404: Script not found.$"
 
 gText_WantsToFly::
-	.string "{STR_VAR_1}一直在\n盯着天空。\p要使用飞翔吗？$"
+	.string "{STR_VAR_1} looks up at the\nsky restlessly.\pWould you like to use [Fly]?$"
 
 EventScript_Follower::
 	lock

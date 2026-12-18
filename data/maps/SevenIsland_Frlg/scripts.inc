@@ -19,38 +19,39 @@ SevenIsland_EventScript_Scientist::
 	end
 
 Text_SwordsDanceTeach::
-    .string "没多少人会来这里。\p"
-    .string "如果我在这里特训，\n"
-    .string "我一定能变得越来越强。\p"
-    .string "嗯，越来越强……\p"
-    .string "你想不想学一下这个技能？\n"
-    .string "剑舞。$"
+	.string "Not many people come out here.\p"
+	.string "If I train here, I'm convinced that\n"
+	.string "I'll get stronger and stronger.\p"
+	.string "Yep, stronger and stronger…\p"
+	.string "How would you like to learn a move\n"
+	.string "like that? It's [Swords Dance].$"
 
 Text_SwordsDanceDeclined::
-    .string "好吧，没兴趣也没关系。$"
+	.string "Well, that's fine, too.$"
 
 Text_SwordsDanceWhichMon::
-    .string "哪只宝可梦想学会这个技能？\n"
-    .string "我来教它。$"
+	.string "All right, pick which [Pokémon]\n"
+	.string "I should teach it to.$"
 
 Text_SwordsDanceTaught::
-    .string "要是我们能不断变强该多好，对吧？$"
+	.string "If only we could keep getting\n"
+	.string "stronger and stronger, eh?$"
 
 SevenIsland_Text_IslandSign::
-    .string "七之岛\n"
-    .string "无尽探索之岛$"
+	.string "[Seven Island]\n"
+	.string "Quest Island of Infinity$"
 
 SevenIsland_Text_IslandsMadeInSevenDays::
-    .string "因为一共有七个小岛，\n"
-    .string "所以它们被统称为七岛。\p"
-    .string "……年轻人都是这么认为的。\p"
-    .string "事实上，\n"
-    .string "这些岛之所以被这么命名，\l"
-    .string "据说因为它们是在七天内造成的。$"
+	.string "These islands are called the [Sevii]\n"
+	.string "[Islands] because there are seven.\p"
+	.string "…Or at least that's what the young\n"
+	.string "people believe.\p"
+	.string "The truth is, these islands are so\n"
+	.string "named because they are said to\l"
+	.string "have been made in seven days.$"
 
 SevenIsland_Text_IslandVirtuallyUntouched::
-    .string "这个岛几乎没有被开发过，\n"
-    .string "还保持着它的自然风貌。\p"
-    .string "所以如果想到处转转的话\n"
-    .string "会稍微有点困难。$"
-
+	.string "This island has been left virtually\n"
+	.string "untouched in its natural state.\p"
+	.string "It could be a little difficult to\n"
+	.string "hike around because of that.$"

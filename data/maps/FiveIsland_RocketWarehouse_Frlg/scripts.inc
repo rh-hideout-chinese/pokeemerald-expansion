@@ -171,132 +171,138 @@ FiveIsland_RocketWarehouse_Movement_AdminWalkToSwitch::
 	step_end
 
 FiveIsland_RocketWarehouse_Text_ManyMonsLockedInPen::
-    .string "有很多宝可梦被锁在围栏里……$"
+	.string "There are many [Pokémon] locked\n"
+	.string "away in the pen…$"
 
 FiveIsland_RocketWarehouse_Text_PenUnlockedMonsFled::
-    .string "因为围栏的大门没上锁。\n"
-    .string "宝可梦逃跑了。$"
+	.string "The pen door is unlocked.\n"
+	.string "The [Pokémon] appear to have fled.$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Intro::
-    .string "你敢来这里是因为知道\n"
-    .string "这里是火箭队的仓库吗？$"
+	.string "Did you come here knowing it's\n"
+	.string "[Team Rocket]'s [Warehouse]?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Defeat::
-    .string "你清楚自己在做什么吗？！$"
+	.string "What do you think you're doing?!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2PostBattle::
-    .string "你说火箭队解散了？\n"
-    .string "你来自哪个星球？$"
+	.string "[Team Rocket] broke up?\n"
+	.string "What planet are you from?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt1Intro::
-    .string "哦，你的宝可梦现在看起来很强。\n"
-    .string "愿意卖掉它们吗？\p"
-    .string "哦？\n"
-    .string "想要打一场？$"
+	.string "Oh, now your [Pokémon] look strong.\n"
+	.string "You're willing to sell them?\p"
+	.string "Oh?\n"
+	.string "You wanted to battle?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt1Defeat::
-    .string "哦，但是……\n"
-    .string "太多了！$"
+	.string "Oh, but…\n"
+	.string "Too much!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt1PostBattle::
-    .string "我们会给你开一个好价钱。\n"
-    .string "把宝可梦卖给我们吧！$"
+	.string "We can give you a great price.\n"
+	.string "Sell us your [Pokémon]!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3Intro::
-    .string "我从别人那听说过关于你的事情。\p"
-    .string "但是像你这样的孩子不可能\n"
-    .string "了解我们的坂木老大！$"
+	.string "I got word about you from the\n"
+	.string "others.\p"
+	.string "But there's no way a kid like you'd\n"
+	.string "know our [Boss Giovanni]!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3Defeat::
-    .string "你…不…准…笑…$"
+	.string "Don't…you…dare…laugh…$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3PostBattle::
-    .string "不要掺和到大人的事情中来，\n"
-    .string "你这只上窜下跳的小老鼠！$"
+	.string "Don't mess in the doings of adults,\n"
+	.string "you jumped-up pip-squeak!$"
 
 FiveIsland_RocketWarehouse_Text_Admin1Intro::
-    .string "我不知道我做的是对还是错……\p"
-    .string "我只是信任坂木\n"
-    .string "并且按照命令行事。$"
+	.string "I don't know or care if what I'm\n"
+	.string "doing is right or wrong…\p"
+	.string "I just put my faith in [Giovanni]\n"
+	.string "and do as I am told.$"
 
 FiveIsland_RocketWarehouse_Text_Admin1Defeat::
-    .string "我……\n"
-    .string "我被击垮了……$"
+	.string "I…\n"
+	.string "I'm shattered…$"
 
 FiveIsland_RocketWarehouse_Text_Admin1PostBattle::
-    .string "你在按照你的信仰和道德行事。\p"
-    .string "我现在明白了……$"
+	.string "You're doing things according to\n"
+	.string "your beliefs and morals.\p"
+	.string "I understand now…$"
 
 FiveIsland_RocketWarehouse_Text_MadeItSoYouCanComeBackThrough::
-    .string "我做到了，因此你能从那回来。\p"
-    .string "你休息恢复下之后\n"
-    .string "准备继续前进吧。\p"
-    .string "干部们成为训练家要比我晚，\n"
-    .string "但现在却完全超越了我。\p"
-    .string "你最好好好锻炼自己\n"
-    .string "来迎接严厉的挑战。$"
+	.string "I've made it so you can come back\n"
+	.string "in through there.\p"
+	.string "Why don't you go get rested and\n"
+	.string "refreshed for what lies ahead?\p"
+	.string "The [Admin] after me outranks me\n"
+	.string "thoroughly as a [Trainer].\p"
+	.string "You'd better steel yourself for one\n"
+	.string "harsh challenge.$"
 
 FiveIsland_RocketWarehouse_Text_Admin2Intro::
-    .string "小朋友，\n"
-    .string "扮英雄的游戏结束了。\p"
-    .string "散播关于火箭队\n"
-    .string "如何解散的谎言……\p"
-    .string "这是一个明显的想要\n"
-    .string "扰乱我们的队伍的计划。\p"
-    .string "幸好，我们不会无知到因为\n"
-    .string "一个孩子的谎言而就此沦落！\p"
-    .string "而现在，我会让你见识一下\n"
-    .string "生气的大人有多可怕！$"
+	.string "That's quite enough of you \n"
+	.string "playing the hero, kid.\p"
+	.string "Spreading lies about how [Team]\n"
+	.string "[Rocket] has disbanded…\p"
+	.string "It's such an obvious attempt to\n"
+	.string "cause confusion in our ranks.\p"
+	.string "Fortunately, we're not so ignorant\n"
+	.string "to fall for the lies of a child!\p"
+	.string "And now, I'll show you how scary\n"
+	.string "an angry adult can be!$"
 
 FiveIsland_RocketWarehouse_Text_Admin2Defeat::
-    .string "呃……\n"
-    .string "你太强了……\p"
-    .string "……\n"
-    .string "那-那是坂木的徽章！\p"
-    .string "传言是真的吗？\n"
-    .string "火箭队真的解散了？$"
+	.string "Urgh…\n"
+	.string "You were too strong…\p"
+	.string "…\n"
+	.string "Th-that's [Giovanni]'s [Badge]!\p"
+	.string "So it's true?\n"
+	.string "[Team Rocket] really has disbanded?$"
 
 FiveIsland_RocketWarehouse_Text_Admin2PostBattle::
-    .string "我们将放弃这个仓库……\p"
-    .string "但不要认为已经结束了。\n"
-    .string "我不会善罢甘休的。\p"
-    .string "我会找到坂木。\n"
-    .string "并且复活火箭队！\l"
-    .string "我要…\p"
-    .string "就这样，再会！$"
+	.string "We will abandon this [Warehouse]…\p"
+	.string "But don't think this is over.\n"
+	.string "I won't let this be the end.\p"
+	.string "I will find [Giovanni].\n"
+	.string "And I will resurrect [Team Rocket]!\l"
+	.string "I will…\p"
+	.string "Until then, farewell!$"
 
 FiveIsland_RocketWarehouse_Text_ReportWithGraphsAndText::
-    .string "电脑屏幕上有\n"
-    .string "图表和文字的报告。\p"
-    .string "“电波对宝可梦进化的影响”\p"
-    .string "…… …… ……\p"
-    .string "这太难懂了……$"
+	.string "A report with graphs and text is on\n"
+	.string "the PC monitor.\p"
+	.string "“The Influence of Magnetic Waves\n"
+	.string "on [Pokémon] Evolution”…\p"
+	.string "… … … … … …\p"
+	.string "It's too difficult to understand…$"
 
 FiveIsland_RocketWarehouse_Text_GideonIntro::
-    .string "我差一点就能把蓝宝石卖了\n"
-    .string "赚到大笔大笔的钱……\p"
-    .string "你却过来毁了整个交易！\p"
-    .string "呋呋……呋呋呋呋……\n"
-    .string "绝不能饶恕你！$"
+	.string "I almost managed to sell the\n"
+	.string "[Sapphire] for huge money…\p"
+	.string "Then, you just had to come along\n"
+	.string "and blow the whole deal apart!\p"
+	.string "Fufu… Fufufufu…\n"
+	.string "There's no forgiveness for you!$"
 
 FiveIsland_RocketWarehouse_Text_GideonDefeat::
-    .string "噶！该死！\n"
-    .string "混蛋！真气人！$"
+	.string "Gah! Darn!\n"
+	.string "Darn! Darn!$"
 
 FiveIsland_RocketWarehouse_Text_GideonPostBattle::
-    .string "如果我卖不了它，它就没价值了！\n"
-    .string "来吧，拿着它吧！$"
+	.string "If I can't sell it, it's worthless!\n"
+	.string "Go ahead, take it!$"
 
 FiveIsland_RocketWarehouse_Text_GetLostLeaveMeBe::
-    .string "你现在想要什么？\n"
-    .string "走开，滚远点，让我一个人呆着。$"
+	.string "What do you want now?\n"
+	.string "Go on, get lost, leave me be.$"
 
 FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair::
-    .string "什么，又是你？\p"
-    .string "你……你莫非是坂木的孩子？\n"
-    .string "我没认错吧？\p"
-    .string "不，我认错了。\n"
-    .string "坂木的孩子是红头发。\p"
-    .string "那你别来烦我了。\n"
-    .string "让我单独呆一会儿！$"
-
+	.string "What, you again?\p"
+	.string "You… You're not [Giovanni]'s kid,\n"
+	.string "are you?\p"
+	.string "No, that can't be right!\n"
+	.string "[Giovanni]'s kid has red hair.\p"
+	.string "You don't have any reasons for\n"
+	.string "bugging me. Leave me alone!$"

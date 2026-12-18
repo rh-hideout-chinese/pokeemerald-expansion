@@ -27,11 +27,30 @@ MeteorFalls_StevensCave_EventScript_Defeated::
 	end
 
 MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
-    .string "大吾：咦，{PLAYER}{KUN}，\n你知道我在这里啊。\p你会不会……认为我只是\n个普通的石头狂人？\p……不。\p我们在绿岭市宇宙中心\n共同战斗过，\p我拥有怎样的实力\n你应该很清楚了吧。\p好吧，{PLAYER}{KUN}，\n如果你想和我对战的话，做好觉悟吧！$"
+	.string "[Steven]: Oh, wow, {PLAYER}{KUN}.\n"
+	.string "I'm amazed you knew where to find me.\p"
+	.string "Do you, uh…maybe think of me as\n"
+	.string "just a rock maniac?\p"
+	.string "No, that can't be right.\p"
+	.string "We battled alongside each other at\n"
+	.string "the [Sootopolis Space Center].\p"
+	.string "You should have a very good idea\n"
+	.string "about how good I am.\p"
+	.string "Okay, {PLAYER}{KUN}, if you're going to mount\n"
+	.string "a serious challenge, expect the worst!$"
 
 MeteorFalls_StevensCave_Text_StevenDefeat:
-    .string "你……\n没想到你已经变得这么强了……$"
+	.string "You…\n"
+	.string "I had no idea you'd become so strong…$"
 
 MeteorFalls_StevensCave_Text_MyPredictionCameTrue:
-    .string "大吾：说起来……从在武斗镇的石之洞窟\n第一次遇到你，我就有种感觉，\p感觉你最终将会\n成为冠军。\p我的预感通常都\n很准确吧。\p那么……接下来你要去的地方是……\p…… …… ……\n…… …… ……\p呵呵呵，即使是我也不知道呀。$"
-
+	.string "[Steven]: Come to think of it, ever since\n"
+	.string "our paths first crossed in [Granite]\l"
+	.string "[Cave] in [Dewford], I had this feeling.\p"
+	.string "I thought that you would eventually\n"
+	.string "become the [Champion].\p"
+	.string "My predictions usually come true.\p"
+	.string "And where will you go from here?\p"
+	.string "… … … … … …\n"
+	.string "… … … … … …\p"
+	.string "Fufufu, even I couldn't tell you that.$"

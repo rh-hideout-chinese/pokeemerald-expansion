@@ -2,35 +2,36 @@ Route21_North_Frlg_MapScripts::
 	.byte 0
 
 Route21_North_Text_RonaldIntro::
-	.string "你想不想知道这儿的鱼是否咬人？$"
+	.string "You want to know if the fish are\n"
+	.string "biting?$"
 
 Route21_North_Text_RonaldDefeat::
-	.string "铛！$"
+	.string "Dang!$"
 
 Route21_North_Text_RonaldPostBattle::
-	.string "我什么也捉不到。\n"
-	.string "没有一只好的宝可梦！$"
+	.string "I can't catch anything good.\n"
+	.string "Not one good [Pokémon] to be had!$"
 
 Route21_North_Text_WadeIntro::
-	.string "我收服了好多好多！\n"
-	.string "你想不想要呢？$"
+	.string "I got a big haul!\n"
+	.string "Wanna go for it?$"
 
 Route21_North_Text_WadeDefeat::
-	.string "呵呵，鲤鱼王不仅仅\n"
-	.string "是以等级区分的，懂吗？$"
+	.string "Heheh, [Magikarp] just don't make\n"
+	.string "the grade, do they?$"
 
 Route21_North_Text_WadePostBattle::
-	.string "我只想抓鲤鱼王！$"
+	.string "I seem to only catch [Magikarp]!$"
 
 Route21_North_Text_SpencerIntro::
-	.string "海洋洗涤了我的身体和灵魂！$"
+	.string "The sea cleanses my body and soul!$"
 
 Route21_North_Text_SpencerDefeat::
-	.string "妈呀！$"
+	.string "Ayah!$"
 
 Route21_North_Text_SpencerPostBattle::
-	.string "大海是很伟大的，能包容一切，\n"
-	.string "但是我也很喜欢山。$"
+	.string "The sea is great and all, but I\n"
+	.string "like the mountains, too.$"
 
 @ Below is the battle text for the Cue Ball that was on Route 21 in Gen 1.
 @ This trainer wasnt used in Gen 3 so their text goes unused/untranslated

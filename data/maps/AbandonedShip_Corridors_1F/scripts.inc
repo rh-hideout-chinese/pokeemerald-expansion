@@ -11,13 +11,16 @@ AbandonedShip_Corridors_1F_EventScript_Charlie::
 	end
 
 AbandonedShip_Corridors_1F_Text_CharlieIntro:
-    .string "带着游泳圈上船\n有什么好笑的？$"
+	.string "What's so funny about having my inner\n"
+	.string "tube aboard the ship?$"
 
 AbandonedShip_Corridors_1F_Text_CharlieDefeat:
-    .string "啊，你赢了！$"
+	.string "Whoa, you overwhelmed me!$"
 
 AbandonedShip_Corridors_1F_Text_CharliePostBattle:
-    .string "抓着游泳圈的时候\n是很难扔精灵球的！$"
+	.string "It's not easy throwing [Poké Balls]\n"
+	.string "while hanging on to an inner tube!$"
 
 AbandonedShip_Corridors_1F_Text_IsntItFunHere:
-    .string "这里挺好玩的吧？\n我一来这里就兴奋！$"
+	.string "Isn't it fun here?\n"
+	.string "I get excited just being here!$"

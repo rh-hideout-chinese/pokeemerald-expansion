@@ -42,97 +42,96 @@ RockTunnel_B1F_EventScript_Winston::
 	end
 
 RockTunnel_B1F_Text_SofiaIntro::
-    .string "你知道怎样避免\n"
-    .string "在深山里迷路么？\p"
-    .string "你可以折断树枝\n"
-    .string "作为路标。$"
+	.string "Do you know how you can avoid\n"
+	.string "getting lost in the mountains?\p"
+	.string "You can bend twigs as trail\n"
+	.string "markers.$"
 
 RockTunnel_B1F_Text_SofiaDefeat::
-    .string "哦哦哦！\n"
-    .string "我尽力了！$"
+	.string "Ohhh!\n"
+	.string "I did my best!$"
 
 RockTunnel_B1F_Text_SofiaPostBattle::
-    .string "我想回家！$"
+	.string "I want to go home!$"
 
 RockTunnel_B1F_Text_DudleyIntro::
-    .string "哈哈哈！\n"
-    .string "你能战胜我么？$"
+	.string "Hahaha!\n"
+	.string "Can you beat my power?$"
 
 RockTunnel_B1F_Text_DudleyDefeat::
-    .string "诶呀！\n"
-    .string "你竟然比我强！$"
+	.string "Oops!\n"
+	.string "Outmuscled!$"
 
 RockTunnel_B1F_Text_DudleyPostBattle::
-    .string "我只追求力量，\n"
-    .string "因为我懒得思考！$"
+	.string "I go for power because I hate\n"
+	.string "thinking.$"
 
 RockTunnel_B1F_Text_CooperIntro::
-    .string "你有宝可梦图鉴？\n"
-    .string "我也想要一个。$"
+	.string "You have a [Pokédex]?\n"
+	.string "I want one, too.$"
 
 RockTunnel_B1F_Text_CooperDefeat::
-    .string "可恶啊！\n"
-    .string "真嫉妒你啊！$"
+	.string "Shoot!\n"
+	.string "I am so jealous!$"
 
 RockTunnel_B1F_Text_CooperPostBattle::
-    .string "当你完成了你的宝可梦图鉴，\n"
-    .string "可以把它送给我吗？$"
+	.string "When you finish your [Pokédex],\n"
+	.string "can I have it?$"
 
 RockTunnel_B1F_Text_SteveIntro::
-    .string "嗯…你了解\n"
-    .string "宝可梦cosplay吗？$"
+	.string "Um… Do you know about [Pokémon]\n"
+	.string "cosplay?$"
 
 RockTunnel_B1F_Text_SteveDefeat::
-    .string "好吧，就这样吧。$"
+	.string "Well, that's that.$"
 
 RockTunnel_B1F_Text_StevePostBattle::
-    .string "所谓cosplay宝可梦，\n"
-    .string "就是为了好玩打扮成宝可梦的样子！\p"
-    .string "我最喜欢扮成皮皮了。$"
+	.string "[Pokémon] cosplay is dressing up as\n"
+	.string "[Pokémon] for fun.\p"
+	.string "[Clefairy] is a favorite.$"
 
 RockTunnel_B1F_Text_AllenIntro::
-    .string "我的宝可梦技能，\n"
-    .string "会把你打到哭！$"
+	.string "My [Pokémon] techniques will leave\n"
+	.string "you crying!$"
 
 RockTunnel_B1F_Text_AllenDefeat::
-    .string "我投降！\n"
-    .string "你是一个更好的技术员！$"
+	.string "I give!\n"
+	.string "You're a better technician!$"
 
 RockTunnel_B1F_Text_AllenPostBattle::
-    .string "在山里，你经常会遇到\n"
-    .string "岩石属性的宝可梦。$"
+	.string "In mountains, you'll often find\n"
+	.string "[Rock]-type [Pokémon].$"
 
 RockTunnel_B1F_Text_MarthaIntro::
-    .string "虽然我不经常来这儿，\n"
-    .string "但我还是要和你打一场。$"
+	.string "I don't often come here, but I will\n"
+	.string "battle you.$"
 
 RockTunnel_B1F_Text_MarthaDefeat::
-    .string "啊！\n"
-    .string "我输了！$"
+	.string "Oh!\n"
+	.string "I lost!$"
 
 RockTunnel_B1F_Text_MarthaPostBattle::
-    .string "我喜欢小小的宝可梦。\n"
-    .string "大的实在是太吓人了！$"
+	.string "I like tiny [Pokémon].\n"
+	.string "Big ones are too scary!$"
 
 RockTunnel_B1F_Text_EricIntro::
-    .string "尽你所能打中我！$"
+	.string "Hit me with your best shot!$"
 
 RockTunnel_B1F_Text_EricDefeat::
-    .string "开火！$"
+	.string "Fired away!$"
 
 RockTunnel_B1F_Text_EricPostBattle::
-    .string "小子，我会培育我自己的宝可梦\n"
-    .string "来打败你的！$"
+	.string "I'll raise my [Pokémon] to beat\n"
+	.string "yours, kid.$"
 
 RockTunnel_B1F_Text_WinstonIntro::
-    .string "我在家里的时候，\n"
-    .string "给宝可梦画插画。$"
+	.string "I draw illustrations of [Pokémon]\n"
+	.string "when I'm home.$"
 
 RockTunnel_B1F_Text_WinstonDefeat::
-    .string "呼呼…\n"
-    .string "累死了…$"
+	.string "Whew…\n"
+	.string "I'm exhausted…$"
 
 RockTunnel_B1F_Text_WinstonPostBattle::
-    .string "我是一名画师，不是战士。\n"
-    .string "我要回家画画去了。$"
-
+	.string "I'm an artist, not a fighter.\n"
+	.string "I'll go home to draw.$"

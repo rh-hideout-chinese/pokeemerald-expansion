@@ -23,8 +23,8 @@ SaffronCity_CopycatsHouse_2F_EventScript_Copycat::
 	checkitem ITEM_POKE_DOLL
 	goto_if_eq VAR_RESULT, TRUE, EventScript_MimicTutor
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, SaffronCity_CopycatsHouse_2F_EventScript_MimicPlayerMale
-	call_if_eq VAR_RESULT, FEMALE, SaffronCity_CopycatsHouse_2F_EventScript_MimicPlayerFemale
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, SaffronCity_CopycatsHouse_2F_EventScript_MimicPlayerMale
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, SaffronCity_CopycatsHouse_2F_EventScript_MimicPlayerFemale
 	release
 	end
 
@@ -45,74 +45,74 @@ SaffronCity_CopycatsHouse_2F_EventScript_Game::
 	end
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyMale::
-    .string "{PLAYER}：嗨！\n"
-    .string "你喜欢宝可梦吗？\p"
-    .string "{PLAYER}：喔，不，我只是问问你罢了。\p"
-    .string "{PLAYER}：嗯？\n"
-    .string "你确实很厉害！\p"
-    .string "模仿少女：嗯？快速模仿？\n"
-    .string "对，那是我的爱好！$"
+	.string "{PLAYER}: Hi!\n"
+	.string "Do you like [Pokémon]?\p"
+	.string "{PLAYER}: Uh, no, I just asked you.\p"
+	.string "{PLAYER}: Huh?\n"
+	.string "You're strange!\p"
+	.string "[Copycat]: Hmm? Quit mimicking?\n"
+	.string "But, that's my favorite hobby!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
-    .string "{PLAYER}：嗨。\n"
-    .string "你一定热爱着宝可梦\p"
-    .string "{PLAYER}：不，不是问我。\n"
-    .string "我是在问你。\p"
-    .string "{PLAYER}：再说一遍？\n"
-    .string "你真古怪！\l"
-    .string "模仿少女：嗯？快速模仿？\l"
-    .string "那是我的最爱！$"
+	.string "{PLAYER}: Hi.\n"
+	.string "You must like [Pokémon].\p"
+	.string "{PLAYER}: No, not me.\n"
+	.string "I asked you.\p"
+	.string "{PLAYER}: Pardon?\n"
+	.string "You're weird!\l"
+	.string " \l"
+	.string "[Copycat]: Hmm? Quit mimicking?\l"
+	.string "But that's my favorite hobby!$"
 
 Text_MimicTeach::
-    .string "哇塞！\n"
-    .string "皮皮玩偶\p"
-    .string "给我的？\n"
-    .string "谢谢你！\p"
-    .string "你想要什么？\n"
-    .string "我能教给你模仿这个技能。$"
+	.string "Oh wow!\n"
+	.string "A [Poké Doll]!\p"
+	.string "For me?\n"
+	.string "Thank you!\p"
+	.string "You know what?\n"
+	.string "I can teach the move [Mimic].$"
 
 Text_MimicDeclined::
-    .string "你不喜欢模仿？$"
+	.string "Don't you like [Mimic]?$"
 
 Text_MimicWhichMon::
-    .string "我真的很喜欢模仿！\n"
-    .string "谁想要来学会这个技能？$"
+	.string "I really love [Mimic]!\n"
+	.string "Who's going to learn it?$"
 
 Text_MimicTaughtMale::
-    .string "{PLAYER}：嗨！\n"
-    .string "首先要谢谢你！\p"
-    .string "{PLAYER}：再说一遍？\p"
-    .string "{PLAYER}：模仿我的动作\n"
-    .string "很有意思吗？\p"
-    .string "模仿少女：你敢打赌的吧！\n"
-    .string "那真是太有意思了！$"
+	.string "{PLAYER}: Hi!\n"
+	.string "Thanks for earlier!\p"
+	.string "{PLAYER}: Pardon?\p"
+	.string "{PLAYER}: Is it that fun to mimic my\n"
+	.string "every move?\p"
+	.string "[Copycat]: You bet!\n"
+	.string "It's a scream!$"
 
 Text_MimicTaughtFemale::
-    .string "{PLAYER}：嗨\n"
-    .string "谢谢你为我做的一切！\p"
-    .string "{PLAYER}：再说一遍？\p"
-    .string "{PLAYER}：学我说话\n"
-    .string "很有意思吗？\p"
-    .string "模仿达人：你敢打赌吗？\n"
-    .string "那真是太有意思了！$"
+	.string "{PLAYER}: Hi!\n"
+	.string "Thanks for what you did for us.\p"
+	.string "{PLAYER}: Pardon?\p"
+	.string "{PLAYER}: Is it really that fun to\n"
+	.string "copy what I say and do?\p"
+	.string "[Copycat]: You bet!\n"
+	.string "It's a scream!$"
 
 SaffronCity_CopycatsHouse_2F_Text_Doduo::
-    .string "嘟嘟：嘻嘻！\p"
-    .string "魔镜魔镜告诉我，\n"
-    .string "谁是这个世界上最漂亮的人？$"
+	.string "[Doduo]: Giiih!\p"
+	.string "PRETTY MIRROR LOOK AT ME,\n"
+	.string "SEE HOW PRETTY I CAN BE?$"
 
 SaffronCity_CopycatsHouse_2F_Text_RareMonOnlyDoll::
-    .string "这真是少见的宝可梦啊！\n"
-    .string "嗯？这只是个玩偶！$"
+	.string "This is a rare [Pokémon]!\n"
+	.string "Huh? It's only a doll!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MarioWearingABucket::
-    .string "游戏里马力欧\n"
-    .string "正在用头顶蘑菇！$"
+	.string "A game with [Mario] wearing a bucket\n"
+	.string "on his head!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MySecrets::
-    .string "……\p"
-    .string "我的秘密！\p"
-    .string "我的特长：模仿！\n"
-    .string "我的爱好：收集玩偶！\l"
-    .string "我最喜欢的宝可梦：皮皮！$"
-
+	.string "…\p"
+	.string "My Secrets!\p"
+	.string "Skill: Mimicry!\n"
+	.string "Hobby: Collecting dolls!\l"
+	.string "Favorite [Pokémon]: [Clefairy]!$"

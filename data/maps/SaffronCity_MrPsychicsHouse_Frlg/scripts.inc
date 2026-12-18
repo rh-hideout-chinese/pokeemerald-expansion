@@ -25,20 +25,19 @@ SaffronCity_MrPsychicsHouse_EventScript_AlreadyGotTM29::
 	end
 
 SaffronCity_MrPsychicsHouse_Text_YouWantedThis::
-    .string "……慢着！什么都别说！\p"
-    .string "我有预感你需要这个！$"
+	.string "…Wait! Don't say a word!\p"
+	.string "You wanted this!$"
 
 SaffronCity_MrPsychicsHouse_Text_ReceivedTM29FromMrPsychic::
-    .string "{PLAYER}从超能先生那里\n"
-    .string "得到TM29。$"
+	.string "{PLAYER} received TM29\n"
+	.string "from [Mr. Psychic].$"
 
 SaffronCity_MrPsychicsHouse_Text_ExplainTM29::
-    .string "你已经知道了，不是吗？\n"
-    .string "TM29是精神强念。\p"
-    .string "这是一种可以降低目标\n"
-    .string "特殊能力值的攻击。$"
+	.string "You already know, don't you?\n"
+	.string "TM29 is [Psychic].\p"
+	.string "It's an attack that may also lower\n"
+	.string "the target's special stats.$"
 
 SaffronCity_MrPsychicsHouse_Text_YouveNoRoom::
-    .string "你想要把这个放哪儿？\n"
-    .string "你已经没有空间了。$"
-
+	.string "Where do you plan to put this?\n"
+	.string "You've no room.$"

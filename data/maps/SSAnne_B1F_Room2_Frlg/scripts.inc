@@ -7,12 +7,11 @@ SSAnne_B1F_Room2_EventScript_Huey::
 	end
 
 SSAnne_B1F_Room2_Text_HueyIntro::
-    .string "即使我们水手也是有宝可梦！$"
+	.string "Even us sailors have [Pokémon], too!$"
 
 SSAnne_B1F_Room2_Text_HueyDefeat::
-    .string "不错，你还不赖。$"
+	.string "Okay, you're not bad.$"
 
 SSAnne_B1F_Room2_Text_HueyPostBattle::
-    .string "我们的宝可梦都是在\n"
-    .string "出海时收服的。$"
-
+	.string "We caught all our [Pokémon] while\n"
+	.string "we were out at sea.$"

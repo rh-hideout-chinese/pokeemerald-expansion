@@ -35,36 +35,35 @@ SilphCo_3F_EventScript_Grunt::
 	end
 
 SilphCo_3F_Text_WhatAmIToDo::
-    .string "我是西尔佛公司的员工。\n"
-    .string "我该做什么好呢？$"
+	.string "I work for [Silph Co.]\n"
+	.string "What am I to do?$"
 
 SilphCo_3F_Text_YouAndYourMonsSavedUs::
-    .string "{PLAYER}！\n"
-    .string "你和你的宝可梦救了我们！$"
+	.string "{PLAYER}!\n"
+	.string "You and your [Pokémon] saved us!$"
 
 SilphCo_3F_Text_GruntIntro::
-    .string "不要给我们添乱了，小孩！$"
+	.string "Quit messing with us, kid!$"
 
 SilphCo_3F_Text_GruntDefeat::
-    .string "我放弃！$"
+	.string "I give up!$"
 
 SilphCo_3F_Text_GruntPostBattle::
-    .string "一个提示？你可以用一个卡片钥匙\n"
-    .string "来打开门！$"
+	.string "A hint? You can open doors with\n"
+	.string "a [Card Key]!$"
 
 SilphCo_3F_Text_JoseIntro::
-    .string "比起火箭队我\n"
-    .string "更支持西尔佛公司！$"
+	.string "I support [Team Rocket] more than\n"
+	.string "I support [Silph Co.]!$"
 
 SilphCo_3F_Text_JoseDefeat::
-    .string "你真的打败我了！$"
+	.string "You really got me!$"
 
 SilphCo_3F_Text_JosePostBattle::
-    .string "哼……\p"
-    .string "火箭队说，如果我帮助\n"
-    .string "他们，他们就会让我研究宝可梦。$"
+	.string "Humph…\p"
+	.string "[Team Rocket] said that if I helped\n"
+	.string "them, they'd let me study [Pokémon].$"
 
 SilphCo_3F_Text_FloorSign::
-    .string "西尔佛公司总部\n"
-    .string "3层$"
-
+	.string "[Silph Co. Head Office]\n"
+	.string "3F$"

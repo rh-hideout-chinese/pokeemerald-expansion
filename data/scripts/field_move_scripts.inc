@@ -44,15 +44,16 @@ EventScript_CancelCut::
 	end
 
 Text_WantToCut:
-	.string "这棵树好像可以砍断！\n"
-	.string "要用居合劈来砍吗？$"
+	.string "This tree looks like it can be\n"
+	.string "[Cut] down!\p"
+	.string "Would you like to [Cut] it?$"
 
 Text_MonUsedFieldMove:
-	.string "{STR_VAR_1}使出了{STR_VAR_2}！$"
+	.string "{STR_VAR_1} used {STR_VAR_2}!$"
 
 Text_CantCut:
-	.string "这棵树好像可以用\n"
-	.string "秘传招式砍断！$"
+	.string "This tree looks like it can be\n"
+	.string "[Cut] down!$"
 
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
@@ -228,12 +229,12 @@ EventScript_CancelSmash::
 	end
 
 Text_WantToSmash:
-	.string "好像可以用秘传招式击碎！\n"
-	.string "要使用碎岩吗？$"
+	.string "This rock appears to be breakable.\n"
+	.string "Would you like to use [Rock Smash]?$"
 
 Text_CantSmash:
-	.string "看起来很硬的岩石……\n"
-	.string "或许可以用秘传招式击碎？$"
+	.string "It's a rugged rock, but a [Pokémon]\n"
+	.string "may be able to smash it.$"
 
 EventScript_StrengthBoulder::
 	lockall
@@ -278,22 +279,22 @@ EventScript_CancelStrength::
 	end
 
 Text_WantToStrength:
-	.string "好大的岩石……\n"
-	.string "或许可以用秘传招式推动？\l"
-	.string "要使用怪力吗？$"
+	.string "It's a big boulder, but a [Pokémon]\n"
+	.string "may be able to push it aside.\p"
+	.string "Would you like to use [Strength]?$"
 
 Text_MonUsedStrength:
-	.string "{STR_VAR_1}使出了怪力！\p"
-	.string "使出了怪力后，\n"
-	.string "可以推动岩石了！$"
+	.string "{STR_VAR_1} used [Strength]!\p"
+	.string "{STR_VAR_1}'s [Strength] made it\n"
+	.string "possible to move boulders around!$"
 
 Text_CantStrength:
-	.string "好大的岩石……\n"
-	.string "或许可以用秘传招式推动？$"
+	.string "It's a big boulder, but a [Pokémon]\n"
+	.string "may be able to push it aside.$"
 
 Text_StrengthActivated:
-	.string "使出了怪力后，\n"
-	.string "可以推动岩石了！$"
+	.string "[Strength] made it possible to move\n"
+	.string "boulders around.$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -320,16 +321,15 @@ EventScript_EndWaterfall::
 	end
 
 Text_CantWaterfall:
-	.string "伴随着巨大的轰响，\n"
-	.string "大量的水从上方倾泻而下！\n"
-	.string "或许可以用秘传招式攀上去？$"
+	.string "A wall of water is crashing down with\n"
+	.string "a mighty roar.$"
 
 Text_WantToWaterfall:
-	.string "好大的瀑布啊！\n"
-	.string "要使用攀瀑吗？$"
+	.string "It's a large waterfall.\n"
+	.string "Would you like to use [Waterfall]?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1}使出了攀瀑。$"
+	.string "{STR_VAR_1} used [Waterfall].$"
 
 EventScript_UseDive::
 	lockall
@@ -415,30 +415,30 @@ EventScript_UseCutGrass::
 	goto EventScript_CutGrassCommon
 
 Text_CantDive:
-	.string "这里的水很深。\n"
-	.string "好像可以用秘传招式潜下去。$"
+	.string "The sea is deep here. A [Pokémon]\n"
+	.string "may be able to go underwater.$"
 
 Text_WantToDive:
-	.string "这里的水很深。\n"
-	.string "要使用潜水吗？$"
+	.string "The sea is deep here.\n"
+	.string "Would you like to use [Dive]?$"
 
 Text_MonUsedDive:
-	.string "{STR_VAR_1}使出了潜水。$"
+	.string "{STR_VAR_1} used [Dive].$"
 
 Text_CantSurface:
-	.string "上方有亮光洒下。\n"
-	.string "好像可以从这里浮出水面。$"
+	.string "Light is filtering down from above.\n"
+	.string "A [Pokémon] may be able to surface.$"
 
 Text_WantToSurface:
-	.string "上方有亮光洒下。\n"
-	.string "要使用潜水吗？$"
+	.string "Light is filtering down from above.\n"
+	.string "Would you like to use [Dive]?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN
 	end
 
 Text_FailSweetScent:
-	.string "看起来这里什么也没有……$"
+	.string "Looks like there's nothing here…$"
 
 EventScript_UseDefog::
 	lockall
@@ -480,10 +480,12 @@ EventScript_EndRockClimb::
 	end
 
 Text_WantToRockClimb:
-    .string "岩石表面看起来非常粗糙……\n要使用攀岩吗？$"
+	.string "The cliff is steep.\n"
+	.string "Would you like to use Rock Climb?$"
 
 Text_MonUsedRockClimb:
-    .string "{STR_VAR_1}使出了攀岩！$"
+	.string "{STR_VAR_1} used Rock Climb!$"
 
 Text_CantRockClimb:
-    .string "岩石表面看起来非常粗糙……\n或许可以用秘传招式攀爬？$"
+	.string "The cliff is steep.\n"
+	.string "A Pokémon may be able to climb it.$"

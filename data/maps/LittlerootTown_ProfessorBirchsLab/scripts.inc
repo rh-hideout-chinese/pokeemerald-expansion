@@ -178,8 +178,8 @@ LittlerootTown_ProfessorBirchsLab_EventScript_UpgradeToNationalDex::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayUpgradeComment
-	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanUpgradeComment
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayUpgradeComment
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanUpgradeComment
 	playse SE_PC_ON
 	waitse
 	delay 20
@@ -513,8 +513,8 @@ LittlerootTown_ProfessorBirchsLab_EventScript_GivePokedex::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayGivePokeBalls
-	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanGivePokeBalls
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayGivePokeBalls
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanGivePokeBalls
 	setvar VAR_BIRCH_LAB_STATE, 5
 	setflag FLAG_ADVENTURE_STARTED
 	setvar VAR_OLDALE_TOWN_STATE, 1
@@ -578,8 +578,8 @@ LittlerootTown_ProfessorBirchsLab_EventScript_Rival::
 	goto_if_ge VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 6, LittlerootTown_ProfessorBirchsLab_EventScript_RivalHaveYouGoneToBattleFrontier
 	goto_if_ge VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 2, LittlerootTown_ProfessorBirchsLab_EventScript_RivalTakeBreakFromFieldwork
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayWhereShouldIGoNext
-	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanWhereShouldIGoNext
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayWhereShouldIGoNext
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanWhereShouldIGoNext
 	release
 	end
 
@@ -593,8 +593,8 @@ LittlerootTown_ProfessorBirchsLab_EventScript_BrendanWhereShouldIGoNext::
 
 LittlerootTown_ProfessorBirchsLab_EventScript_RivalFuturePlans::
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayWhatNextImStayingHere
-	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanPreferCollectingSlowly
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayWhatNextImStayingHere
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanPreferCollectingSlowly
 	release
 	end
 
@@ -608,8 +608,8 @@ LittlerootTown_ProfessorBirchsLab_EventScript_BrendanPreferCollectingSlowly:
 
 LittlerootTown_ProfessorBirchsLab_EventScript_RivalHaveYouGoneToBattleFrontier::
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayHaveYouGoneToBattleFrontier
-	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanHaveYouGoneToBattleFrontier
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayHaveYouGoneToBattleFrontier
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanHaveYouGoneToBattleFrontier
 	release
 	end
 
@@ -623,8 +623,8 @@ LittlerootTown_ProfessorBirchsLab_EventScript_BrendanHaveYouGoneToBattleFrontier
 
 LittlerootTown_ProfessorBirchsLab_EventScript_RivalTakeBreakFromFieldwork::
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayTakeBreakFromFieldwork
-	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanTakeBreakFromFieldwork
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_ProfessorBirchsLab_EventScript_MayTakeBreakFromFieldwork
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_ProfessorBirchsLab_EventScript_BrendanTakeBreakFromFieldwork
 	release
 	end
 
@@ -657,154 +657,338 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ScottAboardSSTidalCall::
 	end
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork:
-    .string "什么？小田卷博士？\p博士去实地调查了，\n现在不在这里。\p啊，我给你解释一下\n什么是实地调查吧。\p实地调查，就是走出研究所，\n去田里或山间等自然环境中\l做研究。\p博士是那种坐不住的人，\n比起坐下来读书\l了解什么事情，他更愿意\l走出门去，亲身体验一下。$"
+	.string "Hunh? [Prof. Birch]?\p"
+	.string "The [Prof]'s away on fieldwork.\n"
+	.string "Ergo, he isn't here.\p"
+	.string "Oh, let me explain what fieldwork is.\p"
+	.string "It is to study things in the natural\n"
+	.string "environment, like fields and mountains,\l"
+	.string "instead of a laboratory.\p"
+	.string "The [Prof] isn't one for doing desk work.\n"
+	.string "He's the type of person who would\l"
+	.string "rather go outside and experience\l"
+	.string "things than read about them here.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchIsntOneForDeskWork:
-    .string "博士是那种坐不住的人，\n比起坐下来读书\l了解什么事情，他更愿意\l走出门去，亲身体验一下。$"
+	.string "The [Prof] isn't one for doing desk work.\n"
+	.string "He's the type of person who would\l"
+	.string "rather go outside and experience\l"
+	.string "things than read about them here.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo:
-    .string "小田卷博士正在研究\n宝可梦的栖息分布，\p他喜欢让{RIVAL}帮忙。\n两人感情很好。$"
+	.string "[Prof. Birch] is studying the habitats\n"
+	.string "and distribution of [Pokémon].\p"
+	.string "The [Prof] enjoys {RIVAL}'s help, too.\n"
+	.string "There's a lot of love there.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:
-    .string "小田卷博士：……{PLAYER}{KUN}，\p我从你爸爸那儿听说了\n很多关于你的事。\p听说你还没有\n自己的宝可梦？\p但你刚才对战的样子\n真是镇静自若！\p果然是遗传了\n你父亲的才能！\p对了，作为谢礼，\n你刚才用的那只宝可梦\l就送给你吧！\p{PLAYER}得到{STR_VAR_1}！$"
+	.string "[Prof. Birch]: So, {PLAYER}{KUN}.\p"
+	.string "I've heard so much about you from\n"
+	.string "your father.\p"
+	.string "I've heard that you don't have your\n"
+	.string "own [Pokémon] yet.\p"
+	.string "But the way you battled earlier,\n"
+	.string "you pulled it off with aplomb!\p"
+	.string "I guess you have your father's blood\n"
+	.string "in your veins after all!\p"
+	.string "Oh, yes. As thanks for rescuing me,\n"
+	.string "I'd like you to have the [Pokémon] you\l"
+	.string "used earlier.\p"
+	.string "{PLAYER} received the {STR_VAR_1}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon:
-    .string "小田卷博士：要顺便给这只{STR_VAR_1}\n起昵称吗？$"
+	.string "[Prof. Birch]: While you're at it, why not\n"
+	.string "give a nickname to that {STR_VAR_1}?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:
-    .string "小田卷博士：如果你努力培育宝可梦\n积累经验，一定可以成为一名优秀的\l训练家。\p我的孩子{RIVAL}也在一边当我的助手，\n一边研究宝可梦。\p{PLAYER}{KUN}，\n去见见{RIVAL}怎么样？$"
+	.string "[Prof. Birch]: If you work at [Pokémon]\n"
+	.string "and gain experience, I think you'll make\l"
+	.string "an extremely good [Trainer].\p"
+	.string "My kid, {RIVAL}, is also studying\n"
+	.string "[Pokémon] while helping me out.\p"
+	.string "{PLAYER}{KUN}, don't you think it might be\n"
+	.string "a good idea to go see {RIVAL}?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou:
-    .string "小田卷博士：太好了！\n{RIVAL}肯定会很高兴的！\p让{RIVAL}教教你\n成为训练家的意义吧。$"
+	.string "[Prof. Birch]: Great!\n"
+	.string "{RIVAL} should be happy, too.\p"
+	.string "Get {RIVAL} to teach you what it\n"
+	.string "means to be a [Trainer].$"
 
 LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay:
-    .string "小田卷博士：别这么说嘛，\n去见见我家孩子！$"
+	.string "[Prof. Birch]: Oh, don't be that way.\n"
+	.string "You should go meet my kid.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome:
-    .string "小田卷博士：{RIVAL}？\n可能回家里去了，\p也可能去草丛里\n调查什么了……\p你和宝可梦累了的话，\n记得回家休息一下。$"
+	.string "[Prof. Birch]: {RIVAL}?\n"
+	.string "Gone home, I think.\p"
+	.string "Or maybe that kid's scrabbling around\n"
+	.string "in tall grass again somewhere…\p"
+	.string "If you or your [Pokémon] get tired,\n"
+	.string "you should get some rest at home.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex:
-    .string "小田卷博士：哦，{PLAYER}{KUN}！\p听说你第一次对战就赢了\n{RIVAL}，很厉害啊！\p{RIVAL}做我的助手\n已经很久了，\p作为训练家而言，\n经验非常丰富。\p{PLAYER}{KUN}，这个宝可梦图鉴\n是我为了研究订购的，\l但现在我想把它给你。$"
+	.string "[Prof. Birch]: Oh, hi, {PLAYER}{KUN}!\p"
+	.string "I heard you beat {RIVAL} on\n"
+	.string "your first try. That's excellent!\p"
+	.string "{RIVAL}'s been helping with my research\n"
+	.string "for a long time.\p"
+	.string "{RIVAL} has an extensive history as\n"
+	.string "a [Trainer] already.\p"
+	.string "Here, {PLAYER}{KUN}, I ordered this for my\n"
+	.string "research, but I think you should have\l"
+	.string "this [Pokédex].$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ReceivedPokedex:
-    .string "{PLAYER}得到了宝可梦图鉴！$"
+	.string "{PLAYER} received the [Pokédex]!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
-    .string "小田卷博士：宝可梦图鉴是一种\n能够自动记录你遇见或捕获的\l宝可梦的高科技工具，\p我家{RIVAL}无论去哪儿\n都一直带着它。\p每当{RIVAL}捕捉到稀有宝可梦\n并记录数据到宝可梦图鉴上时，\l那孩子就会来找在外实地调查的我，\l把成果展示给我看。$"
+	.string "[Prof. Birch]: The [Pokédex] is a high-tech\n"
+	.string "tool that automatically makes a record\l"
+	.string "of any [Pokémon] you meet or catch.\p"
+	.string "My kid, {RIVAL}, goes everywhere\n"
+	.string "with it.\p"
+	.string "Whenever my kid catches a rare [Pokémon]\n"
+	.string "and records its data in the [Pokédex],\l"
+	.string "why, {RIVAL} looks for me while I'm out\l"
+	.string "doing fieldwork, and shows me.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait:
-    .string "小田卷博士：前面还有无数的宝可梦\n在等着你！\p啊——\n我又想去做实地调查了！$"
+	.string "[Prof. Birch]: Countless [Pokémon]\n"
+	.string "await you!\p"
+	.string "Argh, I'm getting the itch to get out\n"
+	.string "and do fieldwork again!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese:
-    .string "小遥：哇，{PLAYER}{KUN}！\n你也拿到宝可梦图鉴啦！\p太好了！和我一样！\n这个送给你！$"
+	.string "[May]: Oh, wow, {PLAYER}{KUN}!\n"
+	.string "You got a [Pokédex], too!\p"
+	.string "That's great! Just like me!\n"
+	.string "I've got something for you, too!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCutePokemonWithPokeBalls:
-    .string "小遥：宝可梦捕捉得越多\n就感觉会越有趣！\p我要去各处寻找\n不同的宝可梦，\p发现可爱的宝可梦的话，\n就用精灵球捕捉它们！$"
+	.string "[May]: It's fun if you can get a lot of\n"
+	.string "[Pokémon]!\p"
+	.string "I'm going to look all over the place\n"
+	.string "because I want different [Pokémon].\p"
+	.string "If I find any cute [Pokémon], I'll catch\n"
+	.string "them with [Poké Balls]!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OhYourBagsFull:
-    .string "呀，你的包包满了。$"
+	.string "Oh? Your [Bag]'s full.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext:
-    .string "小遥：接下来该去\n哪里找宝可梦呢？$"
+	.string "[May]: I wonder where I should go look\n"
+	.string "for [Pokémon] next?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese:
-    .string "小悠：哦……？\n你也拿到宝可梦图鉴了啊。\p那这个送给你！$"
+	.string "[Brendan]: Huh…\n"
+	.string "So you got a [Pokédex], too.\p"
+	.string "Well then, here.\n"
+	.string "I'll give you these.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCoolPokemonWithPokeBalls:
-    .string "小悠：你知道吗，捕捉的宝可梦\n越多就越有趣。\p我要去各地寻找\n捕捉不同的宝可梦，\p如果见到很帅气的宝可梦，\n我肯定会用精灵球捕捉到！$"
+	.string "[Brendan]: You know it's more fun to\n"
+	.string "have a whole bunch of [Pokémon].\p"
+	.string "I'm going to explore all over the place\n"
+	.string "to find different [Pokémon].\p"
+	.string "If I find any cool [Pokémon], you bet\n"
+	.string "I'll try to get them with [Poké Balls].$"
 
 LittlerootTown_ProfessorBirchsLab_Text_HeyYourBagsFull:
-    .string "喂，你的包包满了。$"
+	.string "Hey, your [Bag]'s full.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanWhereShouldIGoNext:
-    .string "小悠：接下来该去哪儿\n找宝可梦呢……$"
+	.string "[Brendan]: Where should I look for\n"
+	.string "[Pokémon] next…$"
 
 LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine:
-    .string "看上去是个很先进的机器，\n一定是博士做研究时用的。$"
+	.string "It's a serious-looking machine.\n"
+	.string "The [Prof] must use this for research.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_PCUsedForResearch:
-    .string "研究用的电脑，\n还是不要随便乱碰的好。$"
+	.string "It's a PC used for research.\n"
+	.string "Better not mess around with it.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CrammedWithBooksOnPokemon:
-    .string "塞满了关于宝可梦的书。$"
+	.string "It's crammed with books on [Pokémon].$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BookTooHardToRead:
-    .string "一本晦涩难懂的书。$"
+	.string "It's a book that's too hard to read.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational:
-    .string "小田卷博士：好了……\p{PLAYER}{KUN}，{RIVAL}，\n你们在帮我研究宝可梦的成果显著，\p多亏了你们，\n我发现了许多新的事实。\p看来在丰缘地区中\n栖息着其它地区的\l宝可梦。\p这说明丰缘地区的自然环境\n是多么地丰富多样！\p因此，我要把你们的宝可梦图鉴\n升级为全国模式。\p来，让我看看你们的宝可梦图鉴。$"
+	.string "[Prof. Birch]: Now…\p"
+	.string "{PLAYER}{KUN} and {RIVAL}, I've had the two\n"
+	.string "of you help me study [Pokémon].\p"
+	.string "Thanks to your help, new facts\n"
+	.string "are coming to light.\p"
+	.string "It appears that in the [Hoenn] region,\n"
+	.string "there are also [Pokémon] from other\l"
+	.string "regions.\p"
+	.string "It goes to show how rich and varied\n"
+	.string "the natural environments of [Hoenn]\l"
+	.string "happen to be.\p"
+	.string "That's why I think it's necessary for\n"
+	.string "me to upgrade your [Pokédex] to\l"
+	.string "the [National] Mode.\p"
+	.string "Here, let me see your [Pokédex] units.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayUpgradeSoCool:
-    .string "小遥：嘿嘿！\p太好了，我的宝可梦图鉴\n也跟着升级了！\p多亏了你捕捉了那么多\n宝可梦呀，{PLAYER}{KUN}！$"
+	.string "[May]: Eheheh!\p"
+	.string "It's so cool that even my [Pokédex]\n"
+	.string "is getting updated!\p"
+	.string "It's because you went out and caught\n"
+	.string "so many [Pokémon], {PLAYER}{KUN}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanYouCanThankMe:
-    .string "小悠：我跑遍了全丰缘地区\n寻找宝可梦，\p你的宝可梦图鉴能够升级\n全国模式可要感谢我！\p你运气真好，{PLAYER}！$"
+	.string "[Brendan]: I went out all over [Hoenn]\n"
+	.string "and checked out [Pokémon].\p"
+	.string "You can thank me for getting\n"
+	.string "the [National] Mode [Pokédex].\p"
+	.string "Yep, you're lucky, {PLAYER}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone:
-    .string "小田卷博士：好，升级完成啦！$"
+	.string "[Prof. Birch]: Okay, all done!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational:
-    .string "{PLAYER}的宝可梦图鉴升级成了\n全国模式！$"
+	.string "{PLAYER}'s [Pokédex] was upgraded\n"
+	.string "to the [National] Mode!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
-    .string "小田卷博士：记住，\n即使成为了冠军，\l你的宝可梦之旅也仍未结束，\p这条名为宝可梦的道路\n永无止境，\p总有一片未曾踏足的草丛\n在等待着你去探索！$"
+	.string "[Prof. Birch]: But listen.\n"
+	.string "You've become the [Champion],\l"
+	.string "but your [Pokémon] journey isn't over.\p"
+	.string "There is no end to the road\n"
+	.string "that is [Pokémon].\p"
+	.string "Somewhere, there is a grassy patch\n"
+	.string "that's waiting for you!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork:
-    .string "小遥：我准备暂时\n不继续实地调查了，\p留在这里帮博士的忙。$"
+	.string "[May]: I think I'll take a short break\n"
+	.string "from fieldwork.\p"
+	.string "I think I'll help the [Prof] here for\n"
+	.string "a while.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork:
-    .string "小悠：从现在起，\n我打算暂停实地调查，\p就留在这里帮博士的忙。$"
+	.string "[Brendan]: For the time being,\n"
+	.string "I'm taking a break from fieldwork.\p"
+	.string "I'll be helping out the [Prof] here\n"
+	.string "for a while.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon:
-    .string "小田卷博士：哦，{PLAYER}{KUN}！\n我看看你的宝可梦图鉴。\p…… …… ……\n…… …… ……\p没错，\n毫无疑问，\p你真的完成了丰缘地区的\n宝可梦图鉴，\p真是太了不起了！\p我有礼物要送给你，\n就当作是我对你\l出色工作的感谢。\p这是只有在其它地区\n才能找到的稀有宝可梦！\p从这3只中\n选择1只吧！$"
+	.string "[Prof. Birch]: Oh, {PLAYER}{KUN}!\n"
+	.string "Let's have a look at your [Pokédex].\p"
+	.string "… … … … … …\n"
+	.string "… … … … … …\p"
+	.string "Yes, there's no doubt about it.\p"
+	.string "You really have completed the [Hoenn]\n"
+	.string "region's [Pokédex].\p"
+	.string "That's more than just impressive.\p"
+	.string "I have a gift for you.\p"
+	.string "Consider it my show of appreciation\n"
+	.string "for the fantastic work you've done.\p"
+	.string "My gift is a rare [Pokémon] only found\n"
+	.string "in another region!\p"
+	.string "You can have any one of these\n"
+	.string "three [Pokémon]!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CanHaveAnyOneOfRarePokemon:
-    .string "小田卷博士：这是只有在其它地区\n才能找到的稀有宝可梦！\p从这3只中\n挑1只吧！$"
+	.string "[Prof. Birch]: These are rare [Pokémon]\n"
+	.string "only found in another region!\p"
+	.string "You can have any one of these\n"
+	.string "three [Pokémon]!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeCyndaquil:
-    .string "小田卷博士：你看中了\n火属性宝可梦火球鼠！\p你还是那么地眼尖啊！\p那么，你要选择火球鼠？$"
+	.string "[Prof. Birch]: The [Fire Pokémon]\n"
+	.string "[Cyndaquil] caught your eye!\p"
+	.string "You're as sharp as ever!\p"
+	.string "So the [Cyndaquil] is your choice?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeTotodile:
-    .string "小田卷博士：你选的是\n水属性宝可梦小锯鳄！\p你总能选出最好的一个。\p那么，你要选择小锯鳄？$"
+	.string "[Prof. Birch]: The [Water Pokémon]\n"
+	.string "[Totodile] is your choice!\p"
+	.string "You know how to pick a good one.\p"
+	.string "So, you'll take the [Totodile]?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeChikorita:
-    .string "小田卷博士：你选的是\n草属性宝可梦菊草叶！\p你很清楚自己想要什么。\p那么，你要选择菊草叶？$"
+	.string "[Prof. Birch]: The [Grass Pokémon]\n"
+	.string "[Chikorita] is your choice!\p"
+	.string "You sure know what you're doing.\p"
+	.string "So, you'll take the [Chikorita]?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_TakeYourTimeAllInvaluable:
-    .string "小田卷博士：决定前好好\n考虑一下吧，\p它们都是很珍贵的宝可梦。$"
+	.string "[Prof. Birch]: Take your time before\n"
+	.string "you decide.\p"
+	.string "They're all invaluable [Pokémon].$"
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_PickedFinePokemon:
-    .string "小田卷博士：明白了！\n你选了一只很好的宝可梦！$"
+	.string "[Prof. Birch]: I see!\n"
+	.string "You picked a fine [Pokémon]!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter:
-    .string "{PLAYER}从小田卷博士处\n得到了{STR_VAR_1}！$"
+	.string "{PLAYER} received the {STR_VAR_1}\n"
+	.string "from [Prof. Birch]!$"
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter:
-    .string "要给刚得到的\n{STR_VAR_1}起昵称吗？$"
+	.string "Want to give a nickname to\n"
+	.string "the {STR_VAR_1} you received?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting:
-    .string "小田卷博士：记住，{PLAYER}{KUN}，\n即使完成了丰缘地区的宝可梦图鉴，\l你的宝可梦之旅也仍未结束，\p这条名为宝可梦的道路\n永无止境，\p总有一片未曾踏足的草丛\n在等待着你去探索！$"
+	.string "[Prof. Birch]: Listen, {PLAYER}{KUN}.\n"
+	.string "You've completed the [Hoenn Pokédex],\l"
+	.string "but your [Pokémon] journey isn't over.\p"
+	.string "There is no end to the road\n"
+	.string "that is [Pokémon].\p"
+	.string "Somewhere, there is a grassy patch\n"
+	.string "that's waiting for you!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BetterLeaveOthersAlone:
-    .string "你已经拿到了你的宝可梦，\n其他的还是留下吧。$"
+	.string "You received the promised [Pokémon].\n"
+	.string "Better leave the others alone.$"
 
 @ Unused
 LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon:
-    .string "噢，你没有放下这只\n宝可梦的地方了。$"
+	.string "Oh, you don't have any room for\n"
+	.string "this [Pokémon].$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
-    .string "小遥：{PLAYER}{KUN}，这以后……\n你打算怎么做？\p继续对战提升\n自己的实力吗？\p还是试着完成\n全国宝可梦图鉴？\p我要留在这儿给博士帮忙。$"
+	.string "[May]: {PLAYER}{KUN}, after this…\n"
+	.string "What are you going to do?\p"
+	.string "Are you going to keep battling\n"
+	.string "and sharpening your skills?\p"
+	.string "Or are you going to try filling\n"
+	.string "the [National Pokédex]?\p"
+	.string "I'm staying here to help the [Prof].$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly:
-    .string "小悠：比起收集\n宝可梦，我更喜欢一步步慢慢培育\l我自己选择的那一只。$"
+	.string "[Brendan]: Rather than collecting\n"
+	.string "[Pokémon], I prefer slowly and \l"
+	.string "steadily raising the one I chose.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier:
-    .string "小遥：嗨，你好，{PLAYER}{KUN}！\n你去过对战开拓区了吗？$"
+	.string "[May]: Oh, hi, {PLAYER}{KUN}!\n"
+	.string "Have you gone to that place,\l"
+	.string "the [Battle Frontier]?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier:
-    .string "小悠：喂，{PLAYER}！\n你去过对战开拓区了吗？$"
+	.string "[Brendan]: Hey, {PLAYER}!\n"
+	.string "Have you gone out to that place,\l"
+	.string "the [Battle Frontier]?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
-    .string "…… …… ……\n…… …… ……哔！\p亚希达：嗨，{PLAYER}！\n是我，亚希达，\p我现在在破浪号上呢。\n在海上的感觉真是不错！\p对了……\p有个地方想邀请\n你能去看看。\p感兴趣的话，就去凯那市或\n水静市的码头去乘船吧。\p见面之后再跟你详细说，\n我等你！\p…… …… ……\n…… …… ……咔哒！$"
+	.string "… … … … … …\n"
+	.string "… … … … … Beep!\p"
+	.string "[Scott]: Hi, hi, {PLAYER}!\n"
+	.string "It's me, [Scott].\p"
+	.string "I'm aboard the [S.S. Tidal] now.\n"
+	.string "It feels great to be on the sea!\p"
+	.string "By the way…\p"
+	.string "There's this place that I'd like to\n"
+	.string "invite you to for a visit.\p"
+	.string "If you're interested, board a ferry\n"
+	.string "at either [Slateport] or [Lilycove].\p"
+	.string "I'll fill you in on the details when\n"
+	.string "we meet. I'll be waiting!\p"
+	.string "… … … … … …\n"
+	.string "… … … … … Click!$"

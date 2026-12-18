@@ -35,23 +35,22 @@ Route16_House_EventScript_Fearow::
 	end
 
 Route16_House_Text_FoundMySecretRetreat::
-    .string "哦，天哪。\n"
-    .string "你发现了我的秘密藏身处！\p"
-    .string "请不要告诉任何人我在这里！\n"
-    .string "如果你答应的话这个就给你！$"
+	.string "Oh, dear.\n"
+	.string "You've found my secret retreat.\p"
+	.string "Please don't tell anyone I'm here.\n"
+	.string "I'll make it up to you with this!$"
 
 Route16_House_Text_ReceivedHM02FromGirl::
-    .string "{PLAYER}从女孩那儿\n"
-    .string "获得了HM02。$"
+	.string "{PLAYER} received HM02\n"
+	.string "from the girl.$"
 
 Route16_House_Text_ExplainHM02::
-    .string "HM02是技能飞翔。\n"
-    .string "这是一个极为的方便技能。\p"
-    .string "请好好利用它吧。$"
+	.string "HM02 is [Fly].\n"
+	.string "It's a wonderfully convenient move.\p"
+	.string "Please, put it to good use.$"
 
 Route16_House_Text_DontHaveAnyRoomForThis::
-    .string "你身上没有足够的空间存放它了。$"
+	.string "You don't have any room for this.$"
 
 Route16_House_Text_Fearow::
-    .string "大嘴雀：法露$"
-
+	.string "[Fearow]: Kyueen!$"

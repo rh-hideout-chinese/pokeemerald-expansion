@@ -1356,423 +1356,430 @@ LilycoveCity_ContestLobby_EventScript_DelayForRSPlayer::
 	return
 
 LilycoveCity_ContestLobby_Text_ReceptionDontHavePokeblockCase:
-	.string "您好！\p"
-	.string "这里是宝可梦华丽大赛的\n"
-	.string "接待前台。\p"
-	.string "哎呀？看起来您还没有\n"
-	.string "宝可方块盒吧。\p"
-	.string "这样的话，我们就提供\n"
-	.string "一个给您吧！$"
+	.string "Hello!\p"
+	.string "This is the reception counter for\n"
+	.string "[Pokémon Contests].\p"
+	.string "Oh? It appears that you don't have\n"
+	.string "a {POKEBLOCK} [Case] yet.\p"
+	.string "In that case, we need to provide you\n"
+	.string "with this!$"
 
 LilycoveCity_ContestLobby_Text_NowThatWeveClearedThatUp:
-	.string "好的，\n"
-	.string "这样就没问题了……\p"
-	.string "您好！\p"
-	.string "这里是宝可梦华丽大赛的\n"
-	.string "接待前台。$"
+	.string "Okay, now that we've cleared that\n"
+	.string "up…\p"
+	.string "Hello!\p"
+	.string "This is the reception counter for\n"
+	.string "[Pokémon Contests].$"
 
 LilycoveCity_ContestLobby_Text_ContestReception:
-	.string "您好！\p"
-	.string "这里是宝可梦华丽大赛的\n"
-	.string "接待前台。$"
+	.string "Hello!\p"
+	.string "This is the reception counter for\n"
+	.string "[Pokémon Contests].$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_CounterOnlyFor4PlayerContests:
-	.string "您好！\p"
-	.string "这里是为4名选手\n"
-	.string "比赛准备的接待前台。$"
+	.string "Hello!\p"
+	.string "This reception counter is only\n"
+	.string "for 4-player [Pokémon Contests].$"
 
 LilycoveCity_ContestLobby_Text_EnterContest1:
-	.string "要让您的宝可梦\n"
-	.string "参加华丽大赛吗？$"
+	.string "Would you like to enter your [Pokémon]\n"
+	.string "in our [Contests]?$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic1:
-	.string "您想听哪部分的说明呢？$"
+	.string "Which topic would you like?$"
 
 LilycoveCity_ContestLobby_Text_ExplainContests:
-	.string "华丽大赛需要4位参赛选手各自派出\n"
-	.string "1只宝可梦参加评审比赛。\p"
-	.string "华丽大赛分为第1轮和\n"
-	.string "第2轮评审2个阶段。\p"
-	.string "第1轮评审是通过观众人气\n"
-	.string "投票来评选的。\p"
-	.string "第2轮评审是宝可梦通过\n"
-	.string "招式展示进行表演。\p"
-	.string "您应该精心设计您的\n"
-	.string "宝可梦的表演招式\l"
-	.string "以获得更高的评价。\p"
-	.string "最后将第1轮和第2轮的成绩\n"
-	.string "相加作为最终的总成绩。\p"
-	.string "总成绩最高的宝可梦\n"
-	.string "就是华丽大赛的冠军。$"
+	.string "A [Pokémon Contest] involves four\n"
+	.string "[Trainers] entering one [Pokémon] each\l"
+	.string "in competitive judging.\p"
+	.string "A [Contest] has two stages of judging,\n"
+	.string "primary and secondary.\p"
+	.string "Primary judging is a popularity poll\n"
+	.string "involving the audience.\p"
+	.string "Secondary judging features appeals\n"
+	.string "by the [Pokémon] using their moves.\p"
+	.string "Plan appeals carefully to earn the\n"
+	.string "most attention of the [Judge] and\l"
+	.string "excite the audience.\l"
+	.string "Do your best to stand out.\p"
+	.string "The primary and secondary scores are\n"
+	.string "added at the end.\p"
+	.string "The [Pokémon] garnering the highest\n"
+	.string "score is declared the winner.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestTypes:
-	.string "一共有5个类别的比赛。\p"
-	.string "分别是帅气、美丽、可爱、\n"
-	.string "聪明，以及强壮！\p"
-	.string "请为您报名的宝可梦\n"
-	.string "选择最适合它的类别！$"
+	.string "There are five kinds of [Contests].\p"
+	.string "[Cool], [Beauty], [Cute], [Smart], and\n"
+	.string "[Tough] are the five categories.\p"
+	.string "Choose the [Contest] that is right for\n"
+	.string "the [Pokémon] you plan to enter.$"
 
 LilycoveCity_ContestLobby_Text_ExplainContestRanks:
-	.string "在华丽大赛中共有4个\n"
-	.string "不同的级别。\p"
-	.string "分别是普通级、高手级、究极级\n"
-	.string "和大师级。\p"
-	.string "任何宝可梦都可以参加\n"
-	.string "华丽大赛的普通级。\p"
-	.string "获得普通级胜利的宝可梦\n"
-	.string "就获得了参加同一类别的\l"
-	.string "华丽大赛的高手级的资格。\p"
-	.string "依此类推，获得高手级比赛胜利的\n"
-	.string "就能参加究极级，究极级比赛胜利\l"
-	.string "的就能参加大师级。\p"
-	.string "而大师级比赛中获胜的宝可梦\n"
-	.string "可以随意再次参加华丽大赛的大师级。$"
+	.string "There are four ranks of [Pokémon]\n"
+	.string "[Contests].\p"
+	.string "[Normal], [Super], [Hyper], and [Master]\n"
+	.string "are the four ranks.\p"
+	.string "In the [Normal] Rank, any [Pokémon] may\n"
+	.string "enter.\p"
+	.string "Any [Pokémon] that won a [Normal] Rank\n"
+	.string "[Contest] may move up to the [Super] Rank\l"
+	.string "in the same category.\p"
+	.string "In the same way, a [Super] Rank winner\n"
+	.string "can move up to the [Hyper] Rank, and\l"
+	.string "a [Hyper] Rank winner can advance to\l"
+	.string "the [Master] Rank in the same category.\p"
+	.string "A [Pokémon] that won in the [Master] Rank\n"
+	.string "may compete in the [Master] Rank as\l"
+	.string "often as its [Trainer] wants.$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
-	.string "您想要参加哪个级别呢？$"
+	.string "Which Rank would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest1:
-	.string "您想要参加哪种华丽大赛呢？$"
+	.string "Which [Contest] would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon1:
-	.string "您想让哪只宝可梦参加呢？$"
+	.string "Which [Pokémon] would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_MonNotQualifiedForRank:
-	.string "非常抱歉，您的宝可梦\n"
-	.string "尚未取得参加这个级别\l"
-	.string "的华丽大赛的资格……$"
+	.string "I'm terribly sorry, but your [Pokémon]\n"
+	.string "is not qualified to compete at this\l"
+	.string "Rank yet…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart:
-	.string "非常抱歉，宝可梦蛋是\n"
-	.string "无法参加华丽大赛的。$"
+	.string "I'm sorry, but an [Egg] cannot take part\n"
+	.string "in a [Pokémon Contest].$"
 
 LilycoveCity_ContestLobby_Text_MonInNoConditionForContest:
-	.string "您的宝可梦当前状态不佳，\n"
-	.string "无法参加华丽大赛……$"
+	.string "Your [Pokémon] appears to be in no\n"
+	.string "condition to take part in a [Contest]…$"
 
 LilycoveCity_ContestLobby_Text_AlreadyWonEnterAnyway:
-	.string "啊，这个奖章……\p"
-	.string "您的宝可梦曾在这个级别\n"
-	.string "的华丽大赛中获胜过吧？\p"
-	.string "要继续参加这个级别\n"
-	.string "的华丽大赛吗？$"
+	.string "Oh, but that [Ribbon]…\p"
+	.string "Your [Pokémon] has won this [Contest]\n"
+	.string "before, hasn't it?\p"
+	.string "Would you like to enter it in this\n"
+	.string "[Contest] anyway?$"
 
 LilycoveCity_ContestLobby_Text_ConfirmContestMon:
-	.string "要用这些宝可梦参加华丽大赛吗？$"
+	.string "Is that your [Contest Pokémon]?$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNum4:
-	.string "那么，我来为您的宝可梦\n"
-	.string "办理报名手续！\p"
-	.string "它的参赛编号是4号。\n"
-	.string "华丽大赛即将开始。$"
+	.string "Okay, your [Pokémon] will be entered\n"
+	.string "in this [Contest].\p"
+	.string "Your [Pokémon] is Entry No. 4.\n"
+	.string "The [Contest] will begin shortly.$"
 
 LilycoveCity_ContestLobby_Text_ComeThroughHere:
-	.string "那么，这边请！\n"
-	.string "比赛要加油哦！$"
+	.string "Please come in through here.\n"
+	.string "Good luck!$"
 
 LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize:
-	.string "恭喜！您的宝可梦\n"
-	.string "获得了华丽大赛的胜利！\p"
-	.string "我们为您准备了奖品。\n"
-	.string "那么，这边请！$"
+	.string "Congratulations! Your [Pokémon] is the\n"
+	.string "[Contest] winner!\p"
+	.string "We have your prize right here.\n"
+	.string "Please, right this way!$"
 
 LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater:
-	.string "请稍后再来领取\n"
-	.string "您的奖品吧。$"
+	.string "Please come back for your prize\n"
+	.string "later on.$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollows:
-	.string "主持人：大家好！\n"
-	.string "{STR_VAR_2}的\l"
-	.string "{STR_VAR_3}即将开始！\p"
-	.string "参加比赛的训练家和\n"
-	.string "宝可梦有——$"
+	.string "MC: Hello! We're just getting started\n"
+	.string "with a {STR_VAR_3} Rank [Pokémon]\l"
+	.string "{STR_VAR_2}!\p"
+	.string "The participating [Trainers] and their\n"
+	.string "[Pokémon] are as follows:$"
 
 ContestHall_Text_GettingStartedParticipantsAsFollowsLink:
-	.string "主持人：大家好！\n"
-	.string "4名玩家的连接\l"
-	.string "{STR_VAR_2}即将开始！\p"
-	.string "参加比赛的训练家和\n"
-	.string "宝可梦有——$"
+	.string "MC: Hello! We're just getting started\n"
+	.string "with a 4-player linked [Pokémon]\l"
+	.string "{STR_VAR_2}!\p"
+	.string "The participating [Trainers] and their\n"
+	.string "[Pokémon] are as follows:$"
 
 ContestHall_Text_EntryXTrainersMon:
-	.string "主持人：参赛编号{STR_VAR_2}号！\n"
-	.string "{STR_VAR_1}的{STR_VAR_3}！$"
+	.string "MC: Entry No. {STR_VAR_2}!\n"
+	.string "{STR_VAR_1}'s {STR_VAR_3}!$"
 
 ContestHall_Text_SeenContestantsAudienceWillVote:
-	.string "主持人：4位参赛选手的宝可梦\n"
-	.string "已经全部登场完毕！\p"
-	.string "现在进入第1轮评审！\p"
-	.string "现场观众将为您最喜爱的\n"
-	.string "宝可梦选手投票！\p"
-	.string "话不多说——\n"
-	.string "投票现在开始！$"
+	.string "MC: We've just seen the four [Pokémon]\n"
+	.string "contestants.\p"
+	.string "Now it's time for primary judging!\p"
+	.string "The audience will vote on their\n"
+	.string "favorite [Pokémon] contestants.\p"
+	.string "Without any further ado, let the\n"
+	.string "voting begin!$"
 
 ContestHall_Text_VotingUnderWay:
-	.string "投票进行中……$"
+	.string "Voting under way…$"
 
 ContestHall_Text_VotingCompleteLetsAppeal:
-	.string "投票环节圆满结束！\p"
-	.string "在统计票数的同时，\n"
-	.string "让我们进入第2轮评审！\p"
-	.string "接下来将迎来万众期待的\n"
-	.string "宝可梦表演时间！\p"
-	.string "请各位选手用炫目的招式\n"
-	.string "展现最精彩的演出吧！\p"
-	.string "拿出你们的热情——\n"
-	.string "表演现在开始！$"
+	.string "Voting is now complete!\p"
+	.string "While the votes are being tallied,\n"
+	.string "let's move on to secondary judging!\p"
+	.string "The second stage of judging is the\n"
+	.string "much anticipated appeal time!\p"
+	.string "May the contestants amaze us with\n"
+	.string "superb appeals of dazzling moves!\p"
+	.string "Let's see a little enthusiasm!\n"
+	.string "Let's appeal!$"
 
 ContestHall_Text_ThatsItForJudging:
-	.string "主持人：评审到此结束！$"
+	.string "MC: That's it for judging!$"
 
 ContestHall_Text_ThankYouForAppeals:
-	.string "感谢大家为我们带来了\n"
-	.string "如此出色的表演！\p"
-	.string "全部评审已完成！\n"
-	.string "衷心感谢大家的出色表现！$"
+	.string "Thank you all for a most wonderful\n"
+	.string "display of quality appeals!\p"
+	.string "This concludes all judging!\n"
+	.string "Thank you for your fine efforts!$"
 
 ContestHall_Text_JudgeLooksReady:
-	.string "现在只剩下最激动人心的环节——\n"
-	.string "冠军的最终揭晓！\p"
-	.string "评委已准备好\n"
-	.string "宣布最终结果！$"
+	.string "Now, all that remains is the pulse-\n"
+	.string "pounding proclamation of the winner.\p"
+	.string "The [Judge] looks ready to make\n"
+	.string "the announcement!$"
 
 ContestHall_Text_WeWillNowDeclareWinner:
-	.string "评委：现在公布本次大赛的冠军！$"
+	.string "[Judge]: We will now declare the winner!$"
 
 ContestHall_Text_CongratsTrainerXandMon:
-	.string "主持人：{STR_VAR_2}号！\p"
-	.string "{STR_VAR_3}和{STR_VAR_1}，\n"
-	.string "恭喜你们！$"
+	.string "MC: Entry No. {STR_VAR_2}!\p"
+	.string "{STR_VAR_3} and {STR_VAR_1},\n"
+	.string "congratulations!$"
 
 ContestHall_Text_CongratsPleaseCompeteAgain:
-	.string "主持人：恭喜获胜！\n"
-	.string "期待您下次再参加！$"
+	.string "MC: Congratulations!\n"
+	.string "Please do compete again!$"
 
 ContestHall_Text_AcceptYourPrize:
-	.string "主持人：请来领取\n"
-	.string "您的奖品！$"
+	.string "MC: Here you are!\n"
+	.string "Please accept your prize!$"
 
 ContestHall_Text_ConferRibbonAsPrize:
-	.string "我们将授予您这个奖章\n"
-	.string "作为比赛的奖励！$"
+	.string "We confer on you this [Ribbon]\n"
+	.string "as your prize!$"
 
 ContestHall_Text_ReceivedRibbon:
-	.string "{PLAYER}获得了奖章。$"
+	.string "{PLAYER} received a [Ribbon].$"
 
 ContestHall_Text_PutRibbonOnMon:
-	.string "{PLAYER}给{STR_VAR_1}\n"
-	.string "戴上了奖章！$"
+	.string "{PLAYER} put the [Ribbon] on\n"
+	.string "{STR_VAR_1}.$"
 
 ContestHall_Text_PickUpPrizeAtCounterLater:
-	.string "请稍后在服务台\n"
-	.string "领取您的奖品。\l"
-	.string "期待您下次再参加！$"
+	.string "Please pick up your prize at\n"
+	.string "the reception counter later.\l"
+	.string "Please do compete again!$"
 
 @ Unused
 ContestHall_Text_OnlyRegister4Players:
-	.string "我只登记了4个选手\n"
-	.string "参加比赛。\p"
-	.string "如果另外3个选手连接过来\n"
-	.string "所有4人将进入同一场比赛。\p"
-	.string "您想加入吗？$"
+	.string "I only register four players for\n"
+	.string "[Pokémon Contests].\p"
+	.string "If three other players link up, all\n"
+	.string "four may enter the same [Contest].\p"
+	.string "Would you like to take part?$"
 
 LilycoveCity_ContestLobby_Text_ProgressWillBeSaved:
-	.string "在比赛开始之前，\n"
-	.string "需要先写入记录。$"
+	.string "Before entering a [Contest], your\n"
+	.string "progress will be saved.$"
 
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime:
-	.string "期待您下次再参加！$"
+	.string "We hope you will participate another\n"
+	.string "time.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterContest2:
-	.string "您想参加比赛吗？$"
+	.string "Would you like to enter a [Contest]?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_Explain4PlayerContest:
-	.string "当4个选手准备完毕，通过\n"
-	.string "连接线进行连接，\l"
-	.string "然后在我这里进行登记。\p"
-	.string "请叫您的对手们\n"
-	.string "选择同一个比赛。\p"
-	.string "比赛会在所有选手登记进入后\n"
-	.string "开启。\p"
-	.string "之后，正常的比赛规则\n"
-	.string "就会启动。$"
+	.string "When four players are ready, connect\n"
+	.string "over a Game Link cable, and register\l"
+	.string "with me, please.\p"
+	.string "Please choose the same [Contest]\n"
+	.string "as your fellow contestants.\p"
+	.string "The [Contest] begins as soon as all\n"
+	.string "players register their entry.\p"
+	.string "After that, the usual [Contest] rules\n"
+	.string "apply.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichContest2:
-	.string "您想参加哪个比赛？$"
+	.string "Which [Contest] would you like to enter?$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon2:
-	.string "要让哪只宝可梦参加？$"
+	.string "Which [Pokémon] would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_Transmitting:
-	.string "连接中……$"
+	.string "Transmitting…$"
 
 LilycoveCity_ContestLobby_Text_TransmissionError:
-	.string "连接错误……$"
+	.string "Transmission error…$"
 
 LilycoveCity_ContestLobby_Text_PlayersChoseDifferentContest:
-	.string "您可能选择了和其他玩家\n"
-	.string "不同的比赛。$"
+	.string "You may have chosen a different\n"
+	.string "[Contest] than another player.$"
 
 LilycoveCity_ContestLobby_Text_PlayersMadeDifferentChoice:
-	.string "您可能和其他玩家的\n"
-	.string "选择不一致。$"
+	.string "You may have made a different\n"
+	.string "choice than another player.$"
 
 LilycoveCity_ContestLobby_Text_PleaseWaitBButtonCancel:
-	.string "请稍候。\n"
-	.string "…… B键：取消$"
+	.string "Please wait.\n"
+	.string "… … B Button: Cancel$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_ParticipateAnotherTime2:
-	.string "希望您下次\n"
-	.string "再来参加。$"
+	.string "We hope you will participate another\n"
+	.string "time.$"
 
 @ Unused
 LilycoveCity_ContestLobby_Text_TransmissionErrorTryAgain:
-	.string "连接错误。\n"
-	.string "请重试。$"
+	.string "Transmission error.\n"
+	.string "Please try again.$"
 
 LilycoveCity_ContestLobby_Text_YourMonIsEntryNumX:
-	.string "那么，我来为您的宝可梦\n"
-	.string "办理报名手续！\p"
-	.string "它的参赛编号是{STR_VAR_2}号。$"
+	.string "Your [Pokémon] will be entered in\n"
+	.string "the [Contest].\p"
+	.string "Your [Pokémon] is Entry No. {STR_VAR_2}.$"
 
 LilycoveCity_ContestLobby_Text_ContestBeginShortly:
-	.string "华丽大赛即将开始。$"
+	.string "The [Contest] will begin shortly.$"
 
 LilycoveCity_ContestLobby_Text_LinkContestReception:
-	.string "欢迎！这里是宝可梦华丽大赛\n"
-	.string "连接前台。\p"
-	.string "您可以和朋友们在这里\n"
-	.string "进行连接华丽大赛。$"
+	.string "Welcome! This is the [Pokémon Contest]\n"
+	.string "link reception counter.\p"
+	.string "You may enter [Contests] together with\n"
+	.string "one or more friends.$"
 
 LilycoveCity_ContestLobby_Text_WhichTopic2:
-	.string "您想听哪部分的说明呢？$"
+	.string "Which topic would you like?$"
 
 LilycoveCity_ContestLobby_Text_EnterContest3:
-	.string "要参加华丽大赛吗？$"
+	.string "Would you like to enter a [Contest]?$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichContest3:
-	.string "您想要参加哪种华丽大赛呢？$"
+	.string "Which [Contest] would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_MonInNoCondition2:
-	.string "您的宝可梦尚未取得参加\n"
-	.string "这个级别的华丽大赛的资格……$"
+	.string "Your [Pokémon] appears to be in no\n"
+	.string "condition to take part in a [Contest]…$"
 
 LilycoveCity_ContestLobby_Text_EggCannotTakePart2:
-	.string "非常抱歉，宝可梦蛋是\n"
-	.string "无法参加华丽大赛的。$"
+	.string "I'm sorry, but an [Egg] cannot take part\n"
+	.string "in a [Pokémon Contest].$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichPokemon3:
-	.string "您想让哪只宝可梦参加呢？$"
+	.string "Which [Pokémon] would you like to enter?$"
 
 LilycoveCity_ContestLobby_Text_PleaseDecideLinkLeader:
-	.string "请先确定由哪一位\n"
-	.string "担任组长。\p"
-	.string "其他成员请选择\n"
-	.string "“加入群组。”$"
+	.string "Please decide which of you will\n"
+	.string "become the [Group Leader].\p"
+	.string "The other players must then choose\n"
+	.string "“[Join Group].”$"
 
 LilycoveCity_ContestLobby_Text_PlayerAt4PCounterUseGMode:
-	.string "有1名或以上的玩家在连接前台\n"
-	.string "报名参加了这次的联机比赛。\p"
-	.string "4名玩家需要都使用\n"
-	.string "GBA连接线进行连接。\p"
-	.string "当所有玩家全部准备就绪时，\n"
-	.string "请选择G-模式 (全球模式)，\l"
-	.string "重新完成报名。$"
+	.string "At least one player has entered using\n"
+	.string "the 4-player reception counter.\p"
+	.string "There must be four players connected\n"
+	.string "using a GBA Game Link cable.\p"
+	.string "When the four players are ready,\n"
+	.string "select [G-Mode] ([Global Mode]),\l"
+	.string "then register to enter again, please.$"
 
 LilycoveCity_ContestLobby_Text_ExplainLinkContest:
-	.string "这里举行由2~4名玩家使用\n"
-	.string "无线适配器或GBA连接线\l"
-	.string "进行的华丽大赛。\p"
-	.string "参加者先要选择他们所\n"
-	.string "想要参加的模式。\p"
-	.string "共有2种不同的模式。\p"
-	.string "E模式(绿宝石模式)适用于\n"
-	.string "2~4名玩家全部使用宝可梦\l"
-	.string "绿宝石的卡带的情况。\p"
-	.string "G-模式(全球模式)则只适用于\n"
-	.string "4名玩家全部使用宝可梦\l"
-	.string "红/蓝/绿宝石的卡带的情况。\p"
-	.string "4名玩家需要讨论确定\n"
-	.string "要选择的模式。\p"
-	.string "当所有玩家都选择了\n"
-	.string "相同的模式和比赛类别，\l"
-	.string "即完成报名登记。\p"
-	.string "之后华丽大赛将按照\n"
-	.string "常规流程开始。$"
+	.string "This is a [Contest] for two to four\n"
+	.string "players linked using a Wireless\l"
+	.string "Adapter or a GBA Game Link cable.\p"
+	.string "Participants are first asked to choose\n"
+	.string "the mode they wish to enter.\p"
+	.string "There are two different modes.\p"
+	.string "[E-Mode] ([Emerald Mode]) is for\n"
+	.string "two to four players, each with a\l"
+	.string "[Pokémon] Emerald Game Pak.\p"
+	.string "[G-Mode] ([Global Mode]) is only for\n"
+	.string "four players, each with a [Pokémon]\l"
+	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
+	.string "The players should discuss which mode\n"
+	.string "they want, then choose the same mode.\p"
+	.string "Once all the players have chosen\n"
+	.string "the same [Contest] in the same mode,\l"
+	.string "the entry registration is complete.\p"
+	.string "After that, a [Contest] will start in\n"
+	.string "the usual manner.$"
 
 LilycoveCity_ContestLobby_Text_ExplainEMode:
-	.string "在E模式(绿宝石模式)，\n"
-	.string "2~4名玩家可以进行连接华丽大赛，\l"
-	.string "而且每名玩家都需要使用\l"
-	.string "宝可梦绿宝石的卡带。\p"
-	.string "玩家们需要通过无线适配器\n"
-	.string "或者是GBA连接线进行连接。\p"
-	.string "如果玩家数量少于4人，\n"
-	.string "那么在会场里的训练家就会\l"
-	.string "作为补充参加到华丽大赛中。\p"
-	.string "要注意的是使用红/蓝宝石卡带\n"
-	.string "的玩家不能使用E模式。$"
+	.string "In [E-Mode] ([Emerald Mode]),\n"
+	.string "a [Link Contest] can be held with\l"
+	.string "two to four players. Each player must\l"
+	.string "have a [Pokémon] Emerald Game Pak.\p"
+	.string "The players must be linked with each\n"
+	.string "other using Wireless Adapters or\l"
+	.string "GBA Game Link cables.\p"
+	.string "If there are fewer than four players,\n"
+	.string "[Trainers] in the hall will join to fill\l"
+	.string "the 4-player [Contest] lineup.\p"
+	.string "Please be aware that [E-Mode] is not\n"
+	.string "available in [Pokémon] Ruby or Sapphire.$"
 
 LilycoveCity_ContestLobby_Text_ExplainGMode:
-	.string "G模式(全球模式)专供\n"
-	.string "使用GBA连接线连接\l"
-	.string "的4名玩家使用。\p"
-	.string "每名玩家都需要持有\n"
-	.string "红/蓝/绿宝石中的任意卡带。\p"
-	.string "华丽大赛将在所有玩家\n"
-	.string "选择了G模式后(绿宝石)，\l"
-	.string "或是在连接前台报名后(红/蓝宝石)\l"
-	.string "正式开始。$"
+	.string "[G-Mode] ([Global Mode]) is specifically\n"
+	.string "for four players who are linked using\l"
+	.string "GBA Game Link cables.\p"
+	.string "Each player must have a [Pokémon]\n"
+	.string "Emerald, Ruby, or Sapphire Game Pak.\p"
+	.string "The [Contest] starts after all players\n"
+	.string "choose [G-Mode] ([Pokémon] Emerald) or\l"
+	.string "enter through the 4-player reception\l"
+	.string "counter ([Pokémon] Ruby or Sapphire).$"
 
 LilycoveCity_ContestLobby_Text_NoWirelessAdapterInGMode:
-	.string "非常抱歉。\p"
-	.string "G模式不能通过\n"
-	.string "无线适配器连接。\p"
-	.string "请选择E模式或\n"
-	.string "使用GBA连接线重试。$"
+	.string "I'm terribly sorry.\p"
+	.string "[G-Mode] does not function\n"
+	.string "with Wireless Adapters.\p"
+	.string "Please select [E-Mode] or try\n"
+	.string "again using a GBA Game Link cable.$"
 
 LilycoveCity_ContestLobby_Text_WhichContestMode:
-	.string "您想要参加哪个模式呢？$"
+	.string "Which [Contest Mode] would you like\n"
+	.string "to enter?$"
 
 ContestHall_Text_GettingStartedWireless:
-	.string "主持人：大家好！\n"
-	.string "4名玩家的连接\l"
-	.string "{STR_VAR_2}即将开始！$"
+	.string "MC: Hello! We're just getting started\n"
+	.string "with a 4-player linked [Pokémon]\l"
+	.string "{STR_VAR_2}!$"
 
 ContestHall_Text_ParticipantsAsFollows:
-	.string "参加比赛的训练家和\n"
-	.string "宝可梦有——$"
+	.string "The participating [Trainers] and their\n"
+	.string "[Pokémon] are as follows:$"
 
 ContestHall_Text_WeveSeenContestants:
-	.string "主持人：4位参赛选手的宝可梦\n"
-	.string "已经全部登场完毕！\p"
-	.string "现在进入第1轮评审！$"
+	.string "MC: We've just seen the four [Pokémon]\n"
+	.string "contestants.\p"
+	.string "Now it's time for primary judging!$"
 
 ContestHall_Text_AudienceWillVote:
-	.string "现场观众将为您最喜爱的\n"
-	.string "宝可梦选手投票！$"
+	.string "The audience will vote on their\n"
+	.string "favorite [Pokémon] contestants.$"
 
 ContestHall_Text_LetVotingBegin:
-	.string "话不多说——\n"
-	.string "投票现在开始！$"
+	.string "Without any further ado,\n"
+	.string "let the voting begin!$"
 
 ContestHall_Text_VotingComplete:
-	.string "投票环节圆满结束！\p"
-	.string "在统计票数的同时，\n"
-	.string "让我们进入第2轮评审！$"
+	.string "Voting is now complete!\p"
+	.string "While the votes are being tallied,\n"
+	.string "let's move on to secondary judging!$"
 
 ContestHall_Text_SecondStageOfJudging:
-	.string "接下来将迎来万众期待的\n"
-	.string "宝可梦表演时间！\p"
-	.string "请各位选手用炫目的招式\n"
-	.string "展现最精彩的演出吧！$"
+	.string "The second stage of judging is\n"
+	.string "the much-anticipated appeal time!\p"
+	.string "May the contestants amaze us with\n"
+	.string "superb appeals of dazzling moves!$"
 
 ContestHall_Text_LetsAppeal:
-	.string "拿出你们的热情——\n"
-	.string "表演现在开始！$"
+	.string "Let's see a little enthusiasm!\n"
+	.string "Let's appeal!$"

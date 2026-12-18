@@ -314,60 +314,78 @@ Route110_TrickHousePuzzle7_EventScript_Everett::
 	msgbox Route110_TrickHousePuzzle7_Text_EverettPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened:
-    .string "{PLAYER}在门上写下\n密码。\p“我想拥抱戏法大王”\n…… …… …… ……\p锁“咔嗒”一声开了！$"
+Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened::
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“[Trick Master] is huggable.”\n"
+	.string "… … … … … … … …\p"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaIntro:
-    .string "戏法大王总是像一阵烟\n似的消失了，他怎么做到的？$"
+	.string "The [Trick Master] always vanishes\n"
+	.string "like smoke. How does he do it?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaDefeat:
-    .string "啊呀！你真是太强了！\n你怎么做到的？$"
+	.string "Aiyeeeh! You're much too strong!\n"
+	.string "How do you do it?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaPostBattle:
-    .string "我也想要像一阵烟一样\n消失或者出现。$"
+	.string "I wish I could appear and disappear as\n"
+	.string "if I were smoke, too.$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaIntro:
-    .string "总是在同样的地方转来转去……\n这会招致厄运的……$"
+	.string "Going around the same spot…\n"
+	.string "It begets ill fortune…$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaDefeat:
-    .string "败了！\n不祥的预兆……$"
+	.string "Defeated!\n"
+	.string "It's a bad sign…$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaPostBattle:
-    .string "我已经在同一个地方转了\n十多次了……真不幸……$"
+	.string "I've circled the same spot over ten\n"
+	.string "times now… It's ill fortune…$"
 
 Route110_TrickHousePuzzle7_Text_AlexisIntro:
-    .string "胜利的人就会先离开这儿，\n我有这样的预感。$"
+	.string "Whoever wins will get through here\n"
+	.string "first. That's the feeling I get.$"
 
 Route110_TrickHousePuzzle7_Text_AlexisDefeat:
-    .string "哦！\n好，那么，你先走吧！$"
+	.string "Oh!\n"
+	.string "Well, go ahead, then!$"
 
 Route110_TrickHousePuzzle7_Text_AlexisPostBattle:
-    .string "你会解开戏法屋所有的谜题，\n我有这样的预感。$"
+	.string "You're solving all the puzzles in the\n"
+	.string "[Trick House]. That's the feeling I get.$"
 
 Route110_TrickHousePuzzle7_Text_MarielaIntro:
-    .string "哼哼哼哼，终于来了！\n我们这就开始吧！$"
+	.string "Nufufufu, here at last!\n"
+	.string "Let's get right with it!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaDefeat:
-    .string "你只是碰巧赢了而已！$"
+	.string "You're so casual about winning!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaPostBattle:
-    .string "哼！我一点也没有遗憾\n一点也不！$"
+	.string "Humph! I'm not upset!\n"
+	.string "Not me!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroIntro:
-    .string "我一直看着你走了过来！$"
+	.string "I ever so closely watched you coming!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroDefeat:
-    .string "我没有预见到这样的结果……$"
+	.string "This outcome I didn't see coming…$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroPostBattle:
-    .string "啊，不管怎样，\n我们在命运之地相识了。\p虽然对对方来说我们都是怪人，\n我们也都要努力啊！$"
+	.string "Well, anyway, we both picked a weird\n"
+	.string "place to get acquainted.\p"
+	.string "As one weirdo to another,\n"
+	.string "let's do our best!$"
 
 Route110_TrickHousePuzzle7_Text_EverettIntro:
-    .string "被困在这儿真讨厌……$"
+	.string "It's awfully cramped in here…$"
 
 Route110_TrickHousePuzzle7_Text_EverettDefeat:
-    .string "啊，你真强。$"
+	.string "Oh, yes, strong you are.$"
 
 Route110_TrickHousePuzzle7_Text_EverettPostBattle:
-    .string "我本来打算打败你之后\n和你交换位置，结果……$"
-
+	.string "I was hoping to switch places with you\n"
+	.string "when I beat you, but…$"

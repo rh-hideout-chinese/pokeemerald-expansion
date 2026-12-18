@@ -380,37 +380,38 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_YellowFlute::
 	end
 
 CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon::
-    .string "我非常非常想要那个多边兽！\n"
-    .string "可是老虎机太难赢了！$"
+	.string "I sure do fancy that [Porygon]!\n"
+	.string "But, it's hard to win at slots!$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday::
-    .string "哇哈哈！我今天人品大爆发了哇！\n"
-    .string "要是每天都像今天一样就好了……$"
+	.string "Gahaha! I raked it in today!\n"
+	.string "If only every day were like this…$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_CoinCaseRequired::
-    .string "你还没有代币盒……$"
+	.string "A [Coin Case] is required…$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_WeExchangeCoinsForPrizes::
-    .string "你可以用硬代币和我们兑换奖品。$"
+	.string "We exchange your [Coins] for prizes.$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_WhichPrize::
-    .string "你想要哪个奖品？$"
+	.string "Which prize would you like?$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_HereYouGo::
 	.string "はい どうぞ$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_YouWantPrize::
-    .string "嗯，你想要的是{STR_VAR_1}？$"
+	.string "So, you want the {STR_VAR_1}?$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_YouWantTM::
-    .string "好的，你想要的是技能机{STR_VAR_2}？$"
+	.string "Okay, a TM of {STR_VAR_2}\n"
+	.string "is what you want?$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_NeedMoreCoins::
-    .string "抱歉，你的代币不够兑换它哦。$"
+	.string "Sorry, you'll need more [Coins]\n"
+	.string "than that.$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_OopsNotEnoughRoom::
 	.string "おきゃくさん もう もてないよ$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_OhFineThen::
 	.string "あっ そう$"
-

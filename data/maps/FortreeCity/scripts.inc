@@ -88,38 +88,68 @@ FortreeCity_Movement_KecleonFlee:
 	step_end
 
 FortreeCity_Text_SawGiganticPokemonInSky:
-    .string "没人肯相信我，但我确实在天空中\n看到了巨大的宝可梦。\p它好像在辗转着\n飞向131号水路。\p话说……\n唔唔……你身上，呃……好像有焦味。\p你刚从火山或什么地方来吗？$"
+	.string "No one believes me, but I saw this\n"
+	.string "gigantic [Pokémon] in the sky.\p"
+	.string "It seemed to squirm as it flew toward\n"
+	.string "[Route 131].\p"
+	.string "By the way… Sniff…\n"
+	.string "Um… You, uh…smell singed.\p"
+	.string "Were you at a volcano or something?$"
 
 FortreeCity_Text_SomethingBlockingGym:
-    .string "我想去宝可梦道馆，\n但有东西堵了路。\p在120号道路训练了\n那么久，现在却……$"
+	.string "I want to go to the [Pokémon Gym],\n"
+	.string "but something's blocking the way.\p"
+	.string "After all the bother I went through\n"
+	.string "training on [Route 120]…$"
 
 FortreeCity_Text_ThisTimeIllBeatWinona:
-    .string "我带着我漂亮又可爱的\n宝可梦一起来了。\l这一次，我一定要打败娜琪。$"
+	.string "I've got my pride-and-joy [Pokémon]\n"
+	.string "with me. This time, I'll beat [Winona].$"
 
 FortreeCity_Text_TreesGrowByDrinkingRainwater:
-    .string "树木吸收了渗进地面的雨水，\n慢慢长大……\p我们茵郁市就是在\n水和土地上建造起来的。$"
+	.string "The ground absorbs rainwater, and\n"
+	.string "trees grow by drinking that water…\p"
+	.string "Our [Fortree City] exists because\n"
+	.string "there's both water and soil.$"
 
 FortreeCity_Text_EveryoneHealthyAndLively:
-    .string "城市中的房子\n都建在树上。\p也许正因这种生活方式，\n大家都很健康，充满活力。\p哈，我也一样——我感觉\n好像年轻了30岁。$"
+	.string "The [City] consists of homes built on\n"
+	.string "trees.\p"
+	.string "Perhaps because of that lifestyle,\n"
+	.string "everyone is healthy and lively.\p"
+	.string "Why, even myself--I feel as if I've\n"
+	.string "grown thirty years younger.$"
 
 FortreeCity_Text_BugPokemonComeThroughWindow:
-    .string "住在树顶上\n没什么问题，\p但有时虫属性宝可梦会\n从窗户爬进来，\l经常吓人一跳。$"
+	.string "Living on top of trees is okay.\p"
+	.string "But sometimes [Bug Pokémon] come in\n"
+	.string "through windows.\l"
+	.string "It can be really startling.$"
 
 FortreeCity_Text_PokemonThatEvolveWhenTraded:
-    .string "我听说，有些宝可梦\n会在交换中进化！$"
+	.string "There are [Pokémon] that evolve when\n"
+	.string "you trade them! That's what I heard.$"
 
 FortreeCity_Text_SomethingUnseeable:
-    .string "有什么看不见的东西挡在路上。$"
+	.string "Something unseeable is in the way.$"
 
 FortreeCity_Text_UnseeableUseDevonScope:
-    .string "有什么看不见的东西挡在路上。\p要使用得文侦测镜吗？$"
+	.string "Something unseeable is in the way.\p"
+	.string "Want to use the [Devon Scope]?$"
 
 FortreeCity_Text_UsedDevonScopePokemonFled:
-    .string "{PLAYER}使用得文侦测镜。\p看不见的宝可梦\n现出了原形！\p受惊的宝可梦溜掉了！$"
+	.string "{PLAYER} used the [Devon Scope].\p"
+	.string "An invisible [Pokémon] became completely\n"
+	.string "visible!\p"
+	.string "The startled [Pokémon] fled!$"
 
 FortreeCity_Text_CitySign:
-    .string "这里是茵郁市。\n“与自然嬉戏的树上城市。”$"
+	.string "[Fortree City]\n"
+	.string "“The treetop city that frolics with\l"
+	.string "nature.”$"
 
 FortreeCity_Text_GymSign:
-    .string "茵郁市宝可梦道馆\n馆主：娜琪\p“翱翔在世界的\n鸟宝可梦训练家！”$"
-
+	.string "[Fortree City Pokémon Gym]\n"
+	.string "[Leader]: [Winona]\p"
+	.string "“The bird user taking flight into\n"
+	.string "the world.”$"

@@ -23,16 +23,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
         .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_SHELL_ARMOR },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("草苗龟"),
+        .speciesName = _("[Turtwig]"),
         .cryId = CRY_TURTWIG,
         .natDexNum = NATIONAL_DEX_TURTWIG,
-        .categoryName = _("嫩叶"),
+        .categoryName = _("[Tiny Leaf]"),
         .height = 4,
         .weight = 102,
         .description = COMPOUND_STRING(
-			"沐浴着阳光，\n"
-			"用全身进行光合作用。\n"
-			"甲壳是泥土变硬后形成的。"),
+            "The shell on its back is made of soil.\n"
+            "On a very healthy [Turtwig], the shell\n"
+            "should feel moist. The leaf on its head\n"
+            "wilts if it is thirsty."),
         .pokemonScale = 491,
         .pokemonOffset = 20,
         .trainerScale = 256,
@@ -92,16 +93,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
         .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_SHELL_ARMOR },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("树林龟"),
+        .speciesName = _("[Grotle]"),
         .cryId = CRY_GROTLE,
         .natDexNum = NATIONAL_DEX_GROTLE,
-        .categoryName = _("树丛"),
+        .categoryName = _("[Grove]"),
         .height = 11,
         .weight = 970,
         .description = COMPOUND_STRING(
-			"知道哪里会涌出清澈的水，\n"
-			"会让伙伴宝可梦骑在它背上，\n"
-			"将其运到那个地方。"),
+            "A [Grotle] that lives in the forest is said\n"
+            "to have its own secret springwater well.\n"
+            "It carries fellow [Pokémon] there on\n"
+            "its back."),
         .pokemonScale = 320,
         .pokemonOffset = 9,
         .trainerScale = 256,
@@ -167,15 +169,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_SHELL_ARMOR },
         .bodyColor = BODY_COLOR_GREEN,
         .noFlip = TRUE,
-        .speciesName = _("土台龟"),
+        .speciesName = _("[Torterra]"),
         .cryId = CRY_TORTERRA,
         .natDexNum = NATIONAL_DEX_TORTERRA,
-        .categoryName = _("大陆"),
+        .categoryName = _("[Continent]"),
         .height = 22,
         .weight = 3100,
         .description = COMPOUND_STRING(
-			"有的宝可梦会在土台龟背上出生，\n"
-			"并在此度过一生。"),
+            "Some [Pokémon] are born on a [Torterra]'s\n"
+            "back and spend their entire life there.\n"
+            "Ancient people imagined that beneath\n"
+            "the ground, a gigantic [Torterra] dwelled."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -234,16 +238,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
         .bodyColor = BODY_COLOR_BROWN,
         .noFlip = TRUE,
-        .speciesName = _("小火焰猴"),
+        .speciesName = _("[Chimchar]"),
         .cryId = CRY_CHIMCHAR,
         .natDexNum = NATIONAL_DEX_CHIMCHAR,
-        .categoryName = _("小猴"),
+        .categoryName = _("[Chimp]"),
         .height = 5,
         .weight = 62,
         .description = COMPOUND_STRING(
-			"腹部产生的瓦斯在屁屁燃烧着。\n"
-			"身体状况不好的话，\n"
-			"火焰会变弱。"),
+            "Its fiery rear end is fueled by gas made\n"
+            "in its belly. Before going to sleep,\n"
+            "[Chimchar] extinguish the flame on their\n"
+            "tails to prevent fires."),
         .pokemonScale = 432,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -307,15 +312,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
         .bodyColor = BODY_COLOR_BROWN,
         .noFlip = TRUE,
-        .speciesName = _("猛火猴"),
+        .speciesName = _("[Monferno]"),
         .cryId = CRY_MONFERNO,
         .natDexNum = NATIONAL_DEX_MONFERNO,
-        .categoryName = _("顽皮"),
+        .categoryName = _("[Playful]"),
         .height = 9,
         .weight = 220,
         .description = COMPOUND_STRING(
-			"能熟练控制尾部火焰的大小，\n"
-			"以自己擅长的距离进行战斗。"),
+            "It carefully controls the intensity of\n"
+            "the flame on its tail, so as to keep its\n"
+            "foes at an adequate distance.\n"
+            "Its fiery tail is but one weapon."),
         .pokemonScale = 338,
         .pokemonOffset = 9,
         .trainerScale = 256,
@@ -383,15 +390,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_BLAZE, ABILITY_NONE, ABILITY_IRON_FIST },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("烈焰猴"),
+        .speciesName = _("[Infernape]"),
         .cryId = CRY_INFERNAPE,
         .natDexNum = NATIONAL_DEX_INFERNAPE,
-        .categoryName = _("火焰"),
+        .categoryName = _("[Flame]"),
         .height = 12,
         .weight = 550,
         .description = COMPOUND_STRING(
-			"会使用手脚缠绕着火焰的独特格斗技，\n"
-			"无论什么样的对手都会勇敢对抗。"),
+            "Its crown of fire is indicative of its\n"
+            "fiery nature. It uses a special kind of\n"
+            "martial arts involving all of its limbs to\n"
+            "take on any opponent."),
         .pokemonScale = 282,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -454,16 +463,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_DEFIANT },
     #endif
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("波加曼"),
+        .speciesName = _("[Piplup]"),
         .cryId = CRY_PIPLUP,
         .natDexNum = NATIONAL_DEX_PIPLUP,
-        .categoryName = _("企鹅"),
+        .categoryName = _("[Penguin]"),
         .height = 4,
         .weight = 52,
         .description = COMPOUND_STRING(
-			"不擅长走路，有时还会跌到，\n"
-			"但波加曼强烈的自尊心会让\n"
-			"它挺起胸膛，毫不在意。"),
+            "A poor walker, it often falls down. However,\n"
+            "its strong pride makes it puff up its chest\n"
+            "without a care. It's difficult to bond with\n"
+            "since it won't listen to its [Trainer]."),
         .pokemonScale = 491,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -526,16 +536,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_DEFIANT },
     #endif
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("波皇子"),
+        .speciesName = _("[Prinplup]"),
         .cryId = CRY_PRINPLUP,
         .natDexNum = NATIONAL_DEX_PRINPLUP,
-        .categoryName = _("企鹅"),
+        .categoryName = _("[Penguin]"),
         .height = 8,
         .weight = 230,
         .description = COMPOUND_STRING(
-			"每一只波皇子都认为自己\n"
-			"是最了不起的，\n"
-			"因此它们无法形成群体。"),
+            "Because every [Prinplup] considers itself\n"
+            "to be the most important, they can never\n"
+            "form a group. It searches for prey in\n"
+            "icy seas."),
         .pokemonScale = 366,
         .pokemonOffset = 10,
         .trainerScale = 257,
@@ -609,15 +620,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_DEFIANT },
     #endif
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("帝王拿波"),
+        .speciesName = _("[Empoleon]"),
         .cryId = CRY_EMPOLEON,
         .natDexNum = NATIONAL_DEX_EMPOLEON,
-        .categoryName = _("皇帝"),
+        .categoryName = _("[Emperor]"),
         .height = 17,
         .weight = 845,
         .description = COMPOUND_STRING(
-			"伤害到它自尊心的家伙，\n"
-			"会被它用能切断浮冰的翅膀一分为二。"),
+            "The three horns that extend from its\n"
+            "beak attest to its power. It avoids\n"
+            "unnecessary disputes, but it will decimate\n"
+            "anything that threatens its pride."),
         .pokemonScale = 259,
         .pokemonOffset = 0,
         .trainerScale = 290,
@@ -680,15 +693,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_KEEN_EYE, ABILITY_NONE, ABILITY_NONE },
     #endif
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("姆克儿"),
+        .speciesName = _("[Starly]"),
         .cryId = CRY_STARLY,
         .natDexNum = NATIONAL_DEX_STARLY,
-        .categoryName = _("椋鸟"),
+        .categoryName = _("[Starling]"),
         .height = 3,
         .weight = 20,
         .description = COMPOUND_STRING(
-			"会成群结队来弥补单枪匹马的弱小，\n"
-			"然而群体一旦变大又会起争执。"),
+            "They flock around mountains and fields,\n"
+            "chasing after bug [Pokémon]. However,\n"
+            "they bicker if the group grows too big.\n"
+            "Their singing is noisy and annoying."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -763,15 +778,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
         .abilities = { ABILITY_INTIMIDATE, ABILITY_NONE, ABILITY_RECKLESS },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("姆克鸟"),
+        .speciesName = _("[Staravia]"),
         .cryId = CRY_STARAVIA,
         .natDexNum = NATIONAL_DEX_STARAVIA,
-        .categoryName = _("椋鸟"),
+        .categoryName = _("[Starling]"),
         .height = 6,
         .weight = 155,
         .description = COMPOUND_STRING(
-			"有组成庞大的团队来行动的习性。\n"
-			"各个团队之间的争斗很激烈。"),
+            "Recognizing their own weakness, they\n"
+            "maintain huge flocks. Fierce scuffles\n"
+            "break out between various flocks.\n"
+            "When alone, a [Staravia] cries noisily."),
         .pokemonScale = 422,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -849,16 +866,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
         .abilities = { ABILITY_INTIMIDATE, ABILITY_NONE, ABILITY_RECKLESS },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("姆克鹰"),
+        .speciesName = _("[Staraptor]"),
         .cryId = CRY_STARAPTOR,
         .natDexNum = NATIONAL_DEX_STARAPTOR,
-        .categoryName = _("猛禽"),
+        .categoryName = _("[Predator]"),
         .height = 12,
         .weight = 249,
         .description = COMPOUND_STRING(
-			"即使自己的身体受了伤\n"
-			"也不会停止攻击。\n"
-			"很在意自己头冠的形状。"),
+            "When [Staravia] evolve into [Staraptor],\n"
+            "they leave the flock to live alone. It has\n"
+            "a savage nature. It will courageously\n"
+            "challenge foes that are much larger."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -936,20 +954,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
         .abilities = { ABILITY_CONTRARY, ABILITY_CONTRARY, ABILITY_CONTRARY },
         .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("姆克鹰"),
+        .speciesName = _("[Staraptor]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_STARAPTOR_MEGA,
     #else
         .cryId = CRY_STARAPTOR,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_STARAPTOR,
-        .categoryName = _("猛禽"),
+        .categoryName = _("[Predator]"),
         .height = 19,
         .weight = 500,
         .description = COMPOUND_STRING(
-			"拥有顶级的飞行能力。\n"
-			"能抓着超过400公斤的\n"
-			"大钢蛇轻轻松松地飞翔。"),
+            "[Mega Staraptor] is a top-class flier.\n"
+            "It can easily soar through the sky while\n"
+            "gripping a [Steelix] that weighs more than\n"
+            "880 lbs."),
         .frontPic = gMonFrontPic_StaraptorMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -995,15 +1014,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FIELD),
         .abilities = { ABILITY_SIMPLE, ABILITY_UNAWARE, ABILITY_MOODY },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("大牙狸"),
+        .speciesName = _("[Bidoof]"),
         .cryId = CRY_BIDOOF,
         .natDexNum = NATIONAL_DEX_BIDOOF,
-        .categoryName = _("圆鼠"),
+        .categoryName = _("[Plump Mouse]"),
         .height = 5,
         .weight = 200,
         .description = COMPOUND_STRING(
-			"总是啃大树和石头来磨结实的门牙。\n"
-			"在水边筑巢生活。"),
+            "A comparison revealed that [Bidoof]'s front\n"
+            "teeth grow at the same rate as [Rattata]'s.\n"
+            "It constantly gnaws on logs and rocks to\n"
+            "whittle down its front teeth."),
         .pokemonScale = 432,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -1079,16 +1100,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FIELD),
         .abilities = { ABILITY_SIMPLE, ABILITY_UNAWARE, ABILITY_MOODY },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("大尾狸"),
+        .speciesName = _("[Bibarel]"),
         .cryId = CRY_BIBAREL,
         .natDexNum = NATIONAL_DEX_BIBAREL,
-        .categoryName = _("河狸"),
+        .categoryName = _("[Beaver]"),
         .height = 10,
         .weight = 315,
         .description = COMPOUND_STRING(
-			"用树干和泥巴筑坝堵住河流，\n"
-			"建造住所。\n"
-			"以勤劳而闻名。"),
+            "It makes its nest by damming streams\n"
+            "with bark and mud. A river dammed by\n"
+            "[Bibarel] will never overflow its banks,\n"
+            "which is appreciated by people nearby."),
         .pokemonScale = 305,
         .pokemonOffset = 8,
         .trainerScale = 257,
@@ -1161,16 +1183,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SHED_SKIN, ABILITY_NONE, ABILITY_RUN_AWAY },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("圆法师"),
+        .speciesName = _("[Kricketot]"),
         .cryId = CRY_KRICKETOT,
         .natDexNum = NATIONAL_DEX_KRICKETOT,
-        .categoryName = _("蟋蟀"),
+        .categoryName = _("[Cricket]"),
         .height = 3,
         .weight = 22,
         .description = COMPOUND_STRING(
-			"触角之间互相碰撞的话，\n"
-			"就会奏出叮叮咚咚\n"
-			"如同木琴一般的音色。"),
+            "It shakes its head back to front,\n"
+            "causing its antennae to hit each other\n"
+            "and sound like a xylophone.\n"
+            "These sounds are fall hallmarks."),
         .pokemonScale = 530,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1256,16 +1279,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SWARM, ABILITY_NONE, ABILITY_TECHNICIAN },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("音箱蟀"),
+        .speciesName = _("[Kricketune]"),
         .cryId = CRY_KRICKETUNE,
         .natDexNum = NATIONAL_DEX_KRICKETUNE,
-        .categoryName = _("蟋蟀"),
+        .categoryName = _("[Cricket]"),
         .height = 10,
         .weight = 255,
         .description = COMPOUND_STRING(
-			"有村子会让它们互相\n"
-			"比拼变化多端的叫声，\n"
-			"当成娱乐活动。"),
+            "It signals its emotions with its melodies.\n"
+            "There is a village that hosts a contest\n"
+            "based on the amazingly variable cries\n"
+            "of this [Pokémon]."),
         .pokemonScale = 305,
         .pokemonOffset = 8,
         .trainerScale = 257,
@@ -1341,16 +1365,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RIVALRY, ABILITY_INTIMIDATE, ABILITY_GUTS },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("小猫怪"),
+        .speciesName = _("[Shinx]"),
         .cryId = CRY_SHINX,
         .natDexNum = NATIONAL_DEX_SHINX,
-        .categoryName = _("闪光"),
+        .categoryName = _("[Flash]"),
         .height = 5,
         .weight = 95,
         .description = COMPOUND_STRING(
-			"每当活动身体时，\n"
-			"肌肉就会伸缩产生电。\n"
-			"危机时刻，身体会发光。"),
+            "It rapidly contracts and relaxes its\n"
+            "muscles to generate electricity. Its\n"
+            "body shines if endangered. It flees\n"
+            "while the foe is momentarily blinded."),
         .pokemonScale = 432,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -1422,16 +1447,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RIVALRY, ABILITY_INTIMIDATE, ABILITY_GUTS },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("勒克猫"),
+        .speciesName = _("[Luxio]"),
         .cryId = CRY_LUXIO,
         .natDexNum = NATIONAL_DEX_LUXIO,
-        .categoryName = _("电光"),
+        .categoryName = _("[Spark]"),
         .height = 9,
         .weight = 305,
         .description = COMPOUND_STRING(
-			"在锐利的爪子尖端有强烈的电流流过，\n"
-			"只要稍稍碰擦到，\n"
-			"就能让对手晕厥。"),
+            "Strong electricity courses through the\n"
+            "tips of its sharp claws. A light scratch\n"
+            "has enough amperage to cause fainting\n"
+            "in foes."),
         .pokemonScale = 338,
         .pokemonOffset = 10,
         .trainerScale = 256,
@@ -1507,15 +1533,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_RIVALRY, ABILITY_INTIMIDATE, ABILITY_GUTS },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("伦琴猫"),
+        .speciesName = _("[Luxray]"),
         .cryId = CRY_LUXRAY,
         .natDexNum = NATIONAL_DEX_LUXRAY,
-        .categoryName = _("目光"),
+        .categoryName = _("[Gleam Eyes]"),
         .height = 14,
         .weight = 420,
         .description = COMPOUND_STRING(
-			"伦琴猫的透视能力对于\n"
-			"发现危险的事物非常有帮助。"),
+            "It has eyes which can see through\n"
+            "anything. [Luxray]'s ability to see\n"
+            "through objects comes in handy when\n"
+            "it's scouting for danger."),
         .pokemonScale = 265,
         .pokemonOffset = 2,
         .trainerScale = 262,
@@ -1589,16 +1617,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
         .abilities = { ABILITY_MOLD_BREAKER, ABILITY_NONE, ABILITY_SHEER_FORCE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("头盖龙"),
+        .speciesName = _("[Cranidos]"),
         .cryId = CRY_CRANIDOS,
         .natDexNum = NATIONAL_DEX_CRANIDOS,
-        .categoryName = _("头锤"),
+        .categoryName = _("[Head Butt]"),
         .height = 9,
         .weight = 315,
         .description = COMPOUND_STRING(
-			"大约1亿年前的宝可梦。\n"
-			"在丛林中出生长大，\n"
-			"会用头锤把阻挡它的树木撞断。"),
+            "A lifelong jungle dweller from 100 million\n"
+            "years ago, its skull is as hard as iron.\n"
+            "It would snap obstructing trees with\n"
+            "headbutts."),
         .pokemonScale = 338,
         .pokemonOffset = 10,
         .trainerScale = 256,
@@ -1656,16 +1685,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
         .abilities = { ABILITY_MOLD_BREAKER, ABILITY_NONE, ABILITY_SHEER_FORCE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("战槌龙"),
+        .speciesName = _("[Rampardos]"),
         .cryId = CRY_RAMPARDOS,
         .natDexNum = NATIONAL_DEX_RAMPARDOS,
-        .categoryName = _("头锤"),
+        .categoryName = _("[Head Butt]"),
         .height = 16,
         .weight = 1025,
         .description = COMPOUND_STRING(
-			"因为头盖骨厚达30厘米，\n"
-			"所以即使用头激烈对撞\n"
-			"也绝对不会晕倒。"),
+            "The result of repeated headbutts\n"
+            "is a skull grown thick and hard.\n"
+            "However, its brain has shrunk in size\n"
+            "compared with [Cranidos]'s."),
         .pokemonScale = 259,
         .pokemonOffset = 1,
         .trainerScale = 296,
@@ -1726,16 +1756,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_SOUNDPROOF },
         .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("盾甲龙"),
+        .speciesName = _("[Shieldon]"),
         .cryId = CRY_SHIELDON,
         .natDexNum = NATIONAL_DEX_SHIELDON,
-        .categoryName = _("护盾"),
+        .categoryName = _("[Shield]"),
         .height = 5,
         .weight = 570,
         .description = COMPOUND_STRING(
-			"拥有超群的防御力，\n"
-			"因此不会惹上什么争斗，\n"
-			"能够安稳吃草和树果度日。"),
+            "This [Pokémon] lived in primeval jungles.\n"
+            "Few enemies would have been willing to\n"
+            "square off against its heavily armored\n"
+            "face, so it's thought."),
         .pokemonScale = 432,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -1794,16 +1825,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_SOUNDPROOF },
         .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("护城龙"),
+        .speciesName = _("[Bastiodon]"),
         .cryId = CRY_BASTIODON,
         .natDexNum = NATIONAL_DEX_BASTIODON,
-        .categoryName = _("护盾"),
+        .categoryName = _("[Shield]"),
         .height = 13,
         .weight = 1495,
         .description = COMPOUND_STRING(
-			"如果横着排成一排，\n"
-			"无论什么宝可梦都无法突破。\n"
-			"就这样保护着自己的孩子。"),
+            "Their rock-hard faces serve to protect\n"
+            "them from any frontral attacks.\n"
+            "When attacked, they form a wall.\n"
+            "They shielded their young in that way."),
         .pokemonScale = 272,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -1862,16 +1894,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SHED_SKIN, ABILITY_NONE, ABILITY_OVERCOAT },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("结草儿"),
+        .speciesName = _("[Burmy]"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("蓑衣虫"),
+        .categoryName = _("[Bagworm]"),
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
-			"蓑衣只要稍有缺损，\n"
-			"就会立即用身边的材料加以修补。\n"
-			"蓑衣内的身体十分细瘦且畏惧寒冷。"),
+            "If its cloak is even slightly damaged, it\n"
+            "will immediately repair it with whatever is\n"
+            "near at hand. The [Pokémon] within the cloak\n"
+            "is scrawny and vulnerable to the cold."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -1930,16 +1963,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SHED_SKIN, ABILITY_NONE, ABILITY_OVERCOAT },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("结草儿"),
+        .speciesName = _("[Burmy]"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("蓑衣虫"),
+        .categoryName = _("[Bagworm]"),
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
-			"将吐出的丝揉合泥沙制成蓑衣。\n"
-			"泥沙所制的蓑衣不耐风雨，\n"
-			"因此它会躲藏在洞穴等处。"),
+            "It weaves a cloak together with sand, mud,\n"
+            "and silk it spits out. This earthen cloak\n"
+            "is ruined by wind and rain, so the [Pokémon]\n"
+            "hides away in caves and other such places."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -1998,16 +2032,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SHED_SKIN, ABILITY_NONE, ABILITY_OVERCOAT },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("结草儿"),
+        .speciesName = _("[Burmy]"),
         .cryId = CRY_BURMY,
         .natDexNum = NATIONAL_DEX_BURMY,
-        .categoryName = _("蓑衣虫"),
+        .categoryName = _("[Bagworm]"),
         .height = 2,
         .weight = 34,
         .description = COMPOUND_STRING(
-			"当身边找不到适合的材料时，\n"
-			"会用尘土草芥等垃圾来做蓑衣。\n"
-			"裹起来的感觉似乎意外地还不坏。"),
+            "When confronted by a lack of other\n"
+            "materials, [Burmy] will create its cloak\n"
+            "using dust and refuse. The cloak seems to\n"
+            "be more comfortable than one would think."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -2067,16 +2102,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_ANTICIPATION, ABILITY_NONE, ABILITY_OVERCOAT },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("结草贵妇"),
+        .speciesName = _("[Wormadam]"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("蓑衣虫"),
+        .categoryName = _("[Bagworm]"),
         .height = 5,
         .weight = 65,
         .description = COMPOUND_STRING(
-			"草木制成的蓑衣与躯体融合，\n"
-			"如体毛皮肤般成为了身体的一部分。\n"
-			"据考察这乃是进化能量带来的作用。"),
+            "Its appearance changes depending\n"
+            "on where [Burmy] evolved. The materials\n"
+            "on hand become a part of its body.\n"
+            "The cloak is never shed."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2132,16 +2168,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_ANTICIPATION, ABILITY_NONE, ABILITY_OVERCOAT },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("结草贵妇"),
+        .speciesName = _("[Wormadam]"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("蓑衣虫"),
+        .categoryName = _("[Bagworm]"),
         .height = 5,
         .weight = 65,
         .description = COMPOUND_STRING(
-			"泥沙形成的皮肤有相当的硬度。\n"
-			"若是姆克儿的嘴喙程度的攻击，\n"
-			"轻而易举就可以反弹回去。"),
+            "Its earthen skin is reasonably hard, it has\n"
+            "no problem repelling a [Starly]'s pecking.\n"
+            "It is said that a [Wormadam] that evolves\n"
+            "on a cold day will have a thicker cloak."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2198,16 +2235,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_ANTICIPATION, ABILITY_NONE, ABILITY_OVERCOAT },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("结草贵妇"),
+        .speciesName = _("[Wormadam]"),
         .cryId = CRY_WORMADAM,
         .natDexNum = NATIONAL_DEX_WORMADAM,
-        .categoryName = _("蓑衣虫"),
+        .categoryName = _("[Bagworm]"),
         .height = 5,
         .weight = 65,
         .description = COMPOUND_STRING(
-			"尘土草芥等垃圾构成的身体\n"
-			"能毫不起眼地融入周围景色之中，\n"
-			"正好适合用来躲避天敌袭击。"),
+            "Its body, composed of refuse, blends in to\n"
+            "the scenery enough to be inconspicuous.\n"
+            "This seems to be the perfect way for it to\n"
+            "evade the detection of predators."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2264,10 +2302,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),                         \
         .abilities = { ABILITY_SWARM, ABILITY_NONE, ABILITY_TINTED_LENS },  \
         .bodyColor = BODY_COLOR_YELLOW,                                     \
-        .speciesName = _("绅士蛾"),                                         \
+        .speciesName = _("[Mothim]"),                                         \
         .cryId = CRY_MOTHIM,                                                \
         .natDexNum = NATIONAL_DEX_MOTHIM,                                   \
-        .categoryName = _("蓑衣蛾"),                                          \
+        .categoryName = _("[Moth]"),                                          \
         .height = 9,                                                        \
         .weight = 233,                                                      \
         .description = gMothimPokedexText,                                  \
@@ -2332,16 +2370,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_HONEY_GATHER, ABILITY_NONE, ABILITY_HUSTLE },
         .bodyColor = BODY_COLOR_YELLOW,
-        .speciesName = _("三蜜蜂"),
+        .speciesName = _("[Combee]"),
         .cryId = CRY_COMBEE,
         .natDexNum = NATIONAL_DEX_COMBEE,
-        .categoryName = _("幼蜂"),
+        .categoryName = _("[Tiny Bee]"),
         .height = 3,
         .weight = 55,
         .description = COMPOUND_STRING(
-			"从出生时起就是3只一起。\n"
-			"为了取悦蜂女王，\n"
-			"一直都在采集着花蜜。"),
+            "A [Pokémon] formed by three others.\n"
+            "It constantly gathers honey from flowers\n"
+            "to please [Vespiquen]. At night, they\n"
+            "cluster to form a beehive and sleep."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2418,16 +2457,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_UNNERVE },
         .bodyColor = BODY_COLOR_YELLOW,
-        .speciesName = _("蜂女王"),
+        .speciesName = _("[Vespiquen]"),
         .cryId = CRY_VESPIQUEN,
         .natDexNum = NATIONAL_DEX_VESPIQUEN,
-        .categoryName = _("蜂巢"),
+        .categoryName = _("[Beehive]"),
         .height = 12,
         .weight = 385,
         .description = COMPOUND_STRING(
-			"躯体是孩子们的巢穴。\n"
-			"释放出各种各样的费洛蒙，\n"
-			"自由地控制孩子们。"),
+            "It houses its colony in cells in its body\n"
+            "and releases various pheromones to\n"
+            "make those grubs do its bidding.\n"
+            "There is only one in a colony."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -2493,16 +2533,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_FAIRY),
         .abilities = { ABILITY_RUN_AWAY, ABILITY_PICKUP, ABILITY_VOLT_ABSORB },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("帕奇利兹"),
+        .speciesName = _("[Pachirisu]"),
         .cryId = CRY_PACHIRISU,
         .natDexNum = NATIONAL_DEX_PACHIRISU,
-        .categoryName = _("电松鼠"),
+        .categoryName = _("[EleSquirrel]"),
         .height = 4,
         .weight = 39,
         .description = COMPOUND_STRING(
-			"有时候也会发现为了\n"
-			"将储存的电分给同伴而互相\n"
-			"摩擦颊囊的帕奇利兹。"),
+            "A pair may be seen rubbing their cheek\n"
+            "pouches together in an effort to share\n"
+            "stored electricity. It stores them with\n"
+            "berries in tree holes."),
         .pokemonScale = 491,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -2579,15 +2620,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FIELD),
         .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_WATER_VEIL },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("泳圈鼬"),
+        .speciesName = _("[Buizel]"),
         .cryId = CRY_BUIZEL,
         .natDexNum = NATIONAL_DEX_BUIZEL,
-        .categoryName = _("海鼬"),
+        .categoryName = _("[Sea Weasel]"),
         .height = 7,
         .weight = 295,
         .description = COMPOUND_STRING(
-			"会像螺旋桨一样旋转2条尾巴来游泳。\n"
-			"潜水的时候浮囊会瘪掉。"),
+            "It inflates its flotation sac, keeping its\n"
+            "face above water in order to watch for\n"
+            "prey movement. It swims by rotating its\n"
+            "two tails like a screw."),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -2657,16 +2700,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FIELD),
         .abilities = { ABILITY_SWIFT_SWIM, ABILITY_NONE, ABILITY_WATER_VEIL },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("浮潜鼬"),
+        .speciesName = _("[Floatzel]"),
         .cryId = CRY_FLOATZEL,
         .natDexNum = NATIONAL_DEX_FLOATZEL,
-        .categoryName = _("海鼬"),
+        .categoryName = _("[Sea Weasel]"),
         .height = 11,
         .weight = 335,
         .description = COMPOUND_STRING(
-			"大量栖息在渔村，\n"
-			"不仅会去帮助溺水的人，\n"
-			"还会帮忙搬运捕获的猎物。"),
+            "Its flotation sac developed as a result\n"
+            "of pursuing aquatic prey. It can double\n"
+            "as a rubber raft. It assists in the rescues\n"
+            "of drowning people."),
         .pokemonScale = 320,
         .pokemonOffset = 7,
         .trainerScale = 256,
@@ -2741,16 +2785,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_CHLOROPHYLL, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_PINK,
         .noFlip = TRUE,
-        .speciesName = _("樱花宝"),
+        .speciesName = _("[Cherubi]"),
         .cryId = CRY_CHERUBI,
         .natDexNum = NATIONAL_DEX_CHERUBI,
-        .categoryName = _("樱桃"),
+        .categoryName = _("[Cherry]"),
         .height = 4,
         .weight = 33,
         .description = COMPOUND_STRING(
-			"在阳光下会渐渐变红。\n"
-			"吸收养分，小球瘪掉的话，\n"
-			"就是说快要进化了。"),
+            "The small ball holds the nutrients needed\n"
+            "for evolution. Apparently, it is also very\n"
+            "sweet and tasty. [Pokémon] like [Starly] and\n"
+            "[Taillow] try to peck it off."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -2817,16 +2862,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_FLOWER_GIFT, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_PURPLE,
         .noFlip = TRUE,
-        .speciesName = _("樱花儿"),
+        .speciesName = _("[Cherrim]"),
         .cryId = CRY_CHERRIM,
         .natDexNum = NATIONAL_DEX_CHERRIM,
-        .categoryName = _("樱花"),
+        .categoryName = _("[Blossom]"),
         .height = 5,
         .weight = 93,
         .description = COMPOUND_STRING(
-			"除了偶尔颤动之外几乎动也不动。\n"
-			"从紧闭的花瓣中泄漏而出的香气\n"
-			"会吸引多种宝可梦聚集而来。"),
+            "It's motionless, save for the occasional\n"
+            "quiver. A rich array of [Pokémon] can be\n"
+            "found gathered around it, drawn by the\n"
+            "scent exuded from its folded petals."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2888,16 +2934,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_GRASS),
         .abilities = { ABILITY_FLOWER_GIFT, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_PINK,
-        .speciesName = _("樱花儿"),
+        .speciesName = _("[Cherrim]"),
         .cryId = CRY_CHERRIM,
         .natDexNum = NATIONAL_DEX_CHERRIM,
-        .categoryName = _("樱花"),
+        .categoryName = _("[Blossom]"),
         .height = 5,
         .weight = 93,
         .description = COMPOUND_STRING(
-			"一到了晴天就会非常积极地活动起来，\n"
-			"但只要太阳被遮住，\n"
-			"就会立刻闭上花瓣停止动作。"),
+            "[Cherrim] takes this form on sunny days.\n"
+            "Its faint scent entices bug [Pokémon] to it.\n"
+            "It immediately closes its petals and\n"
+            "becomes immobile once the sun hides."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -2961,16 +3008,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_STICKY_HOLD, ABILITY_STORM_DRAIN, ABILITY_SAND_FORCE },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("无壳海兔"),
+        .speciesName = _("[Shellos]"),
         .cryId = CRY_SHELLOS,
         .natDexNum = NATIONAL_DEX_SHELLOS,
-        .categoryName = _("海兔"),
+        .categoryName = _("[Sea Slug]"),
         .height = 3,
         .weight = 63,
         .description = COMPOUND_STRING(
-			"会渗透出紫色的汁液来威吓敌人。\n"
-			"跟过去相比，\n"
-			"这个样子的群体似乎更多了。"),
+            "It oozes a purple fluid to deter enemies.\n"
+            "While harmless, the fluid is awfully sticky.\n"
+            "Apparently, there are more [West Sea]\n"
+            "[Shellos] now than there were in the past."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3026,16 +3074,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_STICKY_HOLD, ABILITY_STORM_DRAIN, ABILITY_SAND_FORCE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("无壳海兔"),
+        .speciesName = _("[Shellos]"),
         .cryId = CRY_SHELLOS,
         .natDexNum = NATIONAL_DEX_SHELLOS,
-        .categoryName = _("海兔"),
+        .categoryName = _("[Sea Slug]"),
         .height = 3,
         .weight = 63,
         .description = COMPOUND_STRING(
-			"经常能在岩岸发现它的身影。\n"
-			"如果只是一定程度的时间，\n"
-			"它也能在陆地上活动。"),
+            "It's capable of spending a limited amount\n"
+            "of time on land until their skin dries out.\n"
+            "One theory suggests that living in cold\n"
+            "seas causes [Shellos] to take on this form."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3091,16 +3140,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_STICKY_HOLD, ABILITY_STORM_DRAIN, ABILITY_SAND_FORCE },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("海兔兽"),
+        .speciesName = _("[Gastrodon]"),
         .cryId = CRY_GASTRODON,
         .natDexNum = NATIONAL_DEX_GASTRODON,
-        .categoryName = _("海兔"),
+        .categoryName = _("[Sea Slug]"),
         .height = 9,
         .weight = 299,
         .description = COMPOUND_STRING(
-			"能在岩岸发现它的踪影。\n"
-			"会用黏液慢慢溶解\n"
-			"并吸食捕捉到的猎物。"),
+            "It appears on shallow-water beaches to\n"
+            "eat sand for nourishment. Should one\n"
+            "[Gastrodon] encounter another of a\n"
+            "different color, a fierce battle will ensue."),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -3154,16 +3204,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_STICKY_HOLD, ABILITY_STORM_DRAIN, ABILITY_SAND_FORCE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("海兔兽"),
+        .speciesName = _("[Gastrodon]"),
         .cryId = CRY_GASTRODON,
         .natDexNum = NATIONAL_DEX_GASTRODON,
-        .categoryName = _("海兔"),
+        .categoryName = _("[Sea Slug]"),
         .height = 9,
         .weight = 299,
         .description = COMPOUND_STRING(
-			"渔夫说道，\n"
-			"虽然曾经很少遇见这个样子的海兔兽，\n"
-			"但现在它们有增加的倾向。"),
+            "Found more often on land than in the sea.\n"
+            "They normally live in rocky seashores, but\n"
+            "when cloudy or rainy, they can sometimes\n"
+            "be found on mountains, far from the sea."),
         .pokemonScale = 338,
         .pokemonOffset = 8,
         .trainerScale = 256,
@@ -3220,16 +3271,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_AFTERMATH, ABILITY_UNBURDEN, ABILITY_FLARE_BOOST },
         .bodyColor = BODY_COLOR_PURPLE,
         .noFlip = TRUE,
-        .speciesName = _("飘飘球"),
+        .speciesName = _("[Drifloon]"),
         .cryId = CRY_DRIFLOON,
         .natDexNum = NATIONAL_DEX_DRIFLOON,
-        .categoryName = _("气球"),
+        .categoryName = _("[Balloon]"),
         .height = 4,
         .weight = 12,
         .description = COMPOUND_STRING(
-			"人或宝可梦的魂魄聚集\n"
-			"在一起后生成的宝可梦。\n"
-			"非常喜欢湿哒哒的季节。"),
+            "Because of the way it floats aimlessly,\n"
+            "an old folktale calls it a “Signpost for\n"
+            "Wandering Spirits.” Children holding\n"
+            "them sometimes vanish."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -3291,16 +3343,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_AFTERMATH, ABILITY_UNBURDEN, ABILITY_FLARE_BOOST },
         .bodyColor = BODY_COLOR_PURPLE,
         .noFlip = TRUE,
-        .speciesName = _("随风球"),
+        .speciesName = _("[Drifblim]"),
         .cryId = CRY_DRIFBLIM,
         .natDexNum = NATIONAL_DEX_DRIFBLIM,
-        .categoryName = _("热气球"),
+        .categoryName = _("[Blimp]"),
         .height = 12,
         .weight = 150,
         .description = COMPOUND_STRING(
-			"能让人或宝可梦乘着飞行，\n"
-			"但因为只能跟着风向飘，\n"
-			"所以不知道会飞到哪里去。"),
+            "Even while under careful observation,\n"
+            "large flocks of [Drifblim] flying at dusk\n"
+            "will inexplicably disappear from view.\n"
+            "No one knows where they go."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -3363,16 +3416,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_RUN_AWAY, ABILITY_KLUTZ, ABILITY_LIMBER },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("卷卷耳"),
+        .speciesName = _("[Buneary]"),
         .cryId = CRY_BUNEARY,
         .natDexNum = NATIONAL_DEX_BUNEARY,
-        .categoryName = _("兔子"),
+        .categoryName = _("[Rabbit]"),
         .height = 4,
         .weight = 55,
         .description = COMPOUND_STRING(
-			"如果感觉到有危险，\n"
-			"就会竖起双耳保持警觉。\n"
-			"在寒冷的夜里把脸埋在毛皮里睡觉。"),
+            "You can tell how it feels by the way\n"
+            "it rolls its ears. When it's scared,\n"
+            "both ears are rolled up. When it senses\n"
+            "danger, it perks them up."),
         .pokemonScale = 491,
         .pokemonOffset = 16,
         .trainerScale = 256,
@@ -3430,16 +3484,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_CUTE_CHARM, ABILITY_KLUTZ, ABILITY_LIMBER },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("长耳兔"),
+        .speciesName = _("[Lopunny]"),
         .cryId = CRY_LOPUNNY,
         .natDexNum = NATIONAL_DEX_LOPUNNY,
-        .categoryName = _("兔子"),
+        .categoryName = _("[Rabbit]"),
         .height = 12,
         .weight = 333,
         .description = COMPOUND_STRING(
-			"耳朵似乎非常敏感，\n"
-			"触摸时要温柔小心，\n"
-			"否则会被它用柔软的脚狠踹。"),
+            "An extremely cautious [Pokémon].\n"
+            "It is very conscious of its looks and\n"
+            "never fails to groom its ears.\n"
+            "It runs with sprightly jumps."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -3499,19 +3554,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_SCRAPPY, ABILITY_SCRAPPY, ABILITY_SCRAPPY },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("长耳兔"),
+        .speciesName = _("[Lopunny]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_LOPUNNY_MEGA,
     #else
         .cryId = CRY_LOPUNNY,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_LOPUNNY,
-        .categoryName = _("兔子"),
+        .categoryName = _("[Rabbit]"),
         .height = 13,
         .weight = 283,
         .description = COMPOUND_STRING(
-			"战斗的本能因超级进化而觉醒。\n"
-			"会舍弃干扰它攻击的毛发。"),
+            "[Mega Evolution] awakens its combative\n"
+            "instincts. It has shed any fur that got in\n"
+            "the way of its attacks.\n"
+            "crescent."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -3572,16 +3629,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_LIMBER, ABILITY_OWN_TEMPO, ABILITY_KEEN_EYE },
         .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("魅力喵"),
+        .speciesName = _("[Glameow]"),
         .cryId = CRY_GLAMEOW,
         .natDexNum = NATIONAL_DEX_GLAMEOW,
-        .categoryName = _("装乖"),
+        .categoryName = _("[Catty]"),
         .height = 5,
         .weight = 39,
         .description = COMPOUND_STRING(
-			"一不称心，就会竖起爪子。\n"
-			"但偶尔会从喉咙里发出声响来撒娇，\n"
-			"这样的性格很受部分人喜爱。"),
+            "It is a very fickle [Pokémon], which is\n"
+            "very popular among some. It claws its\n"
+            "[Trainer]'s nose if it isn't fed and\n"
+            "purrs when affectionate."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3640,16 +3698,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_THICK_FAT, ABILITY_OWN_TEMPO, ABILITY_DEFIANT },
         .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("东施喵"),
+        .speciesName = _("[Purugly]"),
         .cryId = CRY_PURUGLY,
         .natDexNum = NATIONAL_DEX_PURUGLY,
-        .categoryName = _("虎斑猫"),
+        .categoryName = _("[Tiger Cat]"),
         .height = 10,
         .weight = 438,
         .description = COMPOUND_STRING(
-			"为了让自己的身体看起来大些，\n"
-			"以此威吓对手，\n"
-			"会把分叉的尾巴紧紧缠在腰上。"),
+            "It is a brazen brute that barges its way\n"
+            "into another [Pokémon]'s nest and claims\n"
+            "it as its own. It binds its body with its\n"
+            "tails to make itself look bigger."),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -3712,16 +3771,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STENCH, ABILITY_AFTERMATH, ABILITY_KEEN_EYE },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("臭鼬噗"),
+        .speciesName = _("[Stunky]"),
         .cryId = CRY_STUNKY,
         .natDexNum = NATIONAL_DEX_STUNKY,
-        .categoryName = _("臭鼬"),
+        .categoryName = _("[Skunk]"),
         .height = 4,
         .weight = 192,
         .description = COMPOUND_STRING(
-			"从屁屁喷出的臭液的气味\n"
-			"会扩散到半径2公里的范围，\n"
-			"周围的宝可梦都会逃得无影无踪。"),
+            "It protects itself by spraying a\n"
+            "nose-curling, stinky fluid from its rear\n"
+            "to repel attackers. The stench lingers\n"
+            "for 24 hours."),
         .pokemonScale = 491,
         .pokemonOffset = 17,
         .trainerScale = 256,
@@ -3782,16 +3842,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_STENCH, ABILITY_AFTERMATH, ABILITY_KEEN_EYE },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("坦克臭鼬"),
+        .speciesName = _("[Skuntank]"),
         .cryId = CRY_SKUNTANK,
         .natDexNum = NATIONAL_DEX_SKUNTANK,
-        .categoryName = _("臭鼬"),
+        .categoryName = _("[Skunk]"),
         .height = 10,
         .weight = 380,
         .description = COMPOUND_STRING(
-			"会从尾巴尖端喷出奇臭无比的\n"
-			"液体进行攻击，然而面对来自\n"
-			"上方的攻击时会不知所措。"),
+            "It attacks by spraying a horribly smelly\n"
+            "fluid from the tip of its tail. The fluid\n"
+            "smells worse the longer it is allowed\n"
+            "to fester."),
         .pokemonScale = 305,
         .pokemonOffset = 9,
         .trainerScale = 257,
@@ -3851,16 +3912,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_LEVITATE, ABILITY_HEATPROOF, ABILITY_HEAVY_METAL },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("铜镜怪"),
+        .speciesName = _("[Bronzor]"),
         .cryId = CRY_BRONZOR,
         .natDexNum = NATIONAL_DEX_BRONZOR,
-        .categoryName = _("青铜"),
+        .categoryName = _("[Bronze]"),
         .height = 5,
         .weight = 605,
         .description = COMPOUND_STRING(
-			"过去的人们相信，\n"
-			"铜镜怪背上的花纹里\n"
-			"蕴藏着神秘的力量。"),
+            "Implements shaped like it were discovered\n"
+            "in ancient tombs. There are researchers\n"
+            "who believe this [Pokémon] reflected like a\n"
+            "mirror in the distant past."),
         .pokemonScale = 432,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -3928,16 +3990,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
         .abilities = { ABILITY_LEVITATE, ABILITY_HEATPROOF, ABILITY_HEAVY_METAL },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("青铜钟"),
+        .speciesName = _("[Bronzong]"),
         .cryId = CRY_BRONZONG,
         .natDexNum = NATIONAL_DEX_BRONZONG,
-        .categoryName = _("铜钟"),
+        .categoryName = _("[Bronze Bell]"),
         .height = 13,
         .weight = 1870,
         .description = COMPOUND_STRING(
-			"从遥远的过去开始就作为\n"
-			"能召唤雨云的宝可梦被供奉着。\n"
-			"时不时会被埋入地下。"),
+            "In ages past, this [Pokémon] was revered as\n"
+            "a bringer of rain. One caused a news stir\n"
+            "when it was dug up at a construction site\n"
+            "after a 2000-year sleep."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -4000,16 +4063,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING),
         .abilities = { ABILITY_KEEN_EYE, ABILITY_TANGLED_FEET, ABILITY_BIG_PECKS },
         .bodyColor = BODY_COLOR_BLACK,
-        .speciesName = _("聒噪鸟"),
+        .speciesName = _("[Chatot]"),
         .cryId = CRY_CHATOT,
         .natDexNum = NATIONAL_DEX_CHATOT,
-        .categoryName = _("音符"),
+        .categoryName = _("[Music Note]"),
         .height = 5,
         .weight = 19,
         .description = COMPOUND_STRING(
-			"学习人类的语言来鸣叫。\n"
-			"当伙伴们聚集在同一个地方时，\n"
-			"大家就会学习到同样的词汇。"),
+            "It mimics the cries of other [Pokémon] to\n"
+            "trick them into thinking it's one of them.\n"
+            "This way they won't attack it. It can\n"
+            "also learn and speak human words."),
         .pokemonScale = 432,
         .pokemonOffset = 15,
         .trainerScale = 256,
@@ -4085,16 +4149,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_INFILTRATOR },
         .bodyColor = BODY_COLOR_PURPLE,
         .noFlip = TRUE,
-        .speciesName = _("花岩怪"),
+        .speciesName = _("[Spiritomb]"),
         .cryId = CRY_SPIRITOMB,
         .natDexNum = NATIONAL_DEX_SPIRITOMB,
-        .categoryName = _("封印"),
+        .categoryName = _("[Forbidden]"),
         .height = 10,
         .weight = 1080,
         .description = COMPOUND_STRING(
-			"总是作恶多端，\n"
-			"不料有一天本体被神奇的\n"
-			"法术绑缚在了楔石上。"),
+            "A [Pokémon] that was formed by 108 spirits.\n"
+            "Its constant mischief and misdeeds\n"
+            "resulted in it being bound to an\n"
+            "[Odd Keystone] by a mysterious spell."),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -4153,16 +4218,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
         .abilities = { ABILITY_SAND_VEIL, ABILITY_NONE, ABILITY_ROUGH_SKIN },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("圆陆鲨"),
+        .speciesName = _("[Gible]"),
         .cryId = CRY_GIBLE,
         .natDexNum = NATIONAL_DEX_GIBLE,
-        .categoryName = _("陆鲨"),
+        .categoryName = _("[Land Shark]"),
         .height = 7,
         .weight = 205,
         .description = COMPOUND_STRING(
-			"生活在被地热加温的横洞里。\n"
-			"如果有敌人靠近，\n"
-			"就会从洞里扑出来大口咬住。"),
+            "It nests in horizontal holes warmed by\n"
+            "geothermal heat. Foes who stray too\n"
+            "close can expect to be pounced on\n"
+            "and bitten."),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -4234,16 +4300,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
         .abilities = { ABILITY_SAND_VEIL, ABILITY_NONE, ABILITY_ROUGH_SKIN },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("尖牙陆鲨"),
+        .speciesName = _("[Gabite]"),
         .cryId = CRY_GABITE,
         .natDexNum = NATIONAL_DEX_GABITE,
-        .categoryName = _("洞穴"),
+        .categoryName = _("[Cave]"),
         .height = 14,
         .weight = 560,
         .description = COMPOUND_STRING(
-			"最喜欢闪闪发光的东西，\n"
-			"所以会把在洞窟里找到的宝贝\n"
-			"都积存到自己的巢穴中。"),
+            "Shiny objects are its passion. It can be\n"
+            "found in its cave, scarcely moving,\n"
+            "its gaze fixed on the jewels it's amassed\n"
+            "or [Carbink] it has caught."),
         .pokemonScale = 265,
         .pokemonOffset = 2,
         .trainerScale = 262,
@@ -4319,16 +4386,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
         .abilities = { ABILITY_SAND_VEIL, ABILITY_NONE, ABILITY_ROUGH_SKIN },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("烈咬陆鲨"),
+        .speciesName = _("[Garchomp]"),
         .cryId = CRY_GARCHOMP,
         .natDexNum = NATIONAL_DEX_GARCHOMP,
-        .categoryName = _("音速"),
+        .categoryName = _("[Mach]"),
         .height = 19,
         .weight = 950,
         .description = COMPOUND_STRING(
-			"在高速穿梭时，\n"
-			"翅膀会生成空气之刃，\n"
-			"使周围的树木都被切断。"),
+            "When it folds up its body and extends its\n"
+            "wings, it looks like a jet plane. It is\n"
+            "covered in fine scales that reduce drag,\n"
+            "enabling it to fly at high speeds."),
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 326,
@@ -4402,19 +4470,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
         .abilities = { ABILITY_SAND_FORCE, ABILITY_SAND_FORCE, ABILITY_SAND_FORCE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("烈咬陆鲨"),
+        .speciesName = _("[Garchomp]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_GARCHOMP_MEGA,
     #else
         .cryId = CRY_GARCHOMP,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_GARCHOMP,
-        .categoryName = _("音速"),
+        .categoryName = _("[Mach]"),
         .height = 19,
         .weight = 950,
         .description = COMPOUND_STRING(
-			"性格比超级进化前更粗暴。\n"
-			"会用双臂的镰刀把敌人割得粉碎。"),
+            "Excess energy melted its arms and wings\n"
+            "into giant scythes, sending it mad with\n"
+            "rage. It swings its scythes wildly and\n"
+            "slices the ground to pieces."),
         .pokemonScale = 256,
         .pokemonOffset = 1,
         .trainerScale = 326,
@@ -4480,20 +4550,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_DRAGON),
         .abilities = { ABILITY_LEVITATE, ABILITY_LEVITATE, ABILITY_LEVITATE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("烈咬陆鲨"),
+        .speciesName = _("[Garchomp]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_GARCHOMP, //CRY_GARCHOMP_MEGA_Z (unreleased)
     #else
         .cryId = CRY_GARCHOMP,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_GARCHOMP,
-        .categoryName = _("音速"),
+        .categoryName = _("[Mach]"),
         .height = 19,
         .weight = 990,
         .description = COMPOUND_STRING(
-			"新的超级进化的样子。\n"
-			"它会以音速四处飞行，\n"
-			"用翅膀上骇人的爪子撕裂敌人。"),
+            "[Garchomp] has gained a new [Mega-Evolved]\n"
+            "form. It flies around foes at Mach speed\n"
+            "and cuts them to shreds with its sinister\n"
+            "wing claws."),
         .frontPic = gMonFrontPic_GarchompMegaZ,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -4540,16 +4611,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STEADFAST, ABILITY_INNER_FOCUS, ABILITY_PRANKSTER },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("利欧路"),
+        .speciesName = _("[Riolu]"),
         .cryId = CRY_RIOLU,
         .natDexNum = NATIONAL_DEX_RIOLU,
-        .categoryName = _("波纹"),
+        .categoryName = _("[Emanation]"),
         .height = 7,
         .weight = 202,
         .description = COMPOUND_STRING(
-			"从体内发出的波导会\n"
-			"在害怕或悲伤时变强，\n"
-			"并向伙伴传递危险的信号。"),
+            "It can discern the physical and emotional\n"
+            "states of people, [Pokémon], and other\n"
+            "natural things from the shape of their\n"
+            "aura waves."),
         .pokemonScale = 365,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -4610,15 +4682,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_STEADFAST, ABILITY_INNER_FOCUS, ABILITY_JUSTIFIED },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("路卡利欧"),
+        .speciesName = _("[Lucario]"),
         .cryId = CRY_LUCARIO,
         .natDexNum = NATIONAL_DEX_LUCARIO,
-        .categoryName = _("波导"),
+        .categoryName = _("[Aura]"),
         .height = 12,
         .weight = 540,
         .description = COMPOUND_STRING(
-			"通过侦测对方发出的波导，\n"
-			"就能读取其想法和行动。"),
+            "It understands human speech.\n"
+            "It is said that no foe can remain invisible\n"
+            "to [Lucario], since it can detect [Auras].\n"
+            "Even foes it could not otherwise see."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -4678,20 +4752,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_ADAPTABILITY, ABILITY_ADAPTABILITY, ABILITY_ADAPTABILITY },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("路卡利欧"),
+        .speciesName = _("[Lucario]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_LUCARIO_MEGA,
     #else
         .cryId = CRY_LUCARIO,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_LUCARIO,
-        .categoryName = _("波导"),
+        .categoryName = _("[Aura]"),
         .height = 13,
         .weight = 575,
         .description = COMPOUND_STRING(
-			"沐浴在爆发性的能量中，\n"
-			"使得斗争的本能觉醒了。\n"
-			"对于敌人，毫不留情。"),
+            "It readies itself to face its enemies by\n"
+            "focusing its mental energies. Its fighting\n"
+            "style can be summed up in a single word:\n"
+            "heartless."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -4752,20 +4827,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_AURA_GUARD, ABILITY_AURA_GUARD, ABILITY_AURA_GUARD },
         .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("路卡利欧"),
+        .speciesName = _("[Lucario]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_LUCARIO_MEGA_Z,
     #else
         .cryId = CRY_LUCARIO,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_LUCARIO,
-        .categoryName = _("波导"),
+        .categoryName = _("[Aura]"),
         .height = 13,
         .weight = 494,
         .description = COMPOUND_STRING(
-			"让波导包裹全身来\n"
-			"化解任何攻击，\n"
-			"仿佛跳舞般地战斗。"),
+            "By completely cloaking itself in its aura,\n"
+            "[Mega Lucario Z] can parry all manner of\n"
+            "attacks, battling as if it were gracefully\n"
+            "dancing."),
         .frontPic = gMonFrontPic_LucarioMegaZ,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -4811,16 +4887,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SAND_STREAM, ABILITY_NONE, ABILITY_SAND_FORCE },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("沙河马"),
+        .speciesName = _("[Hippopotas]"),
         .cryId = CRY_HIPPOPOTAS,
         .natDexNum = NATIONAL_DEX_HIPPOPOTAS,
-        .categoryName = _("河马"),
+        .categoryName = _("[Hippo]"),
         .height = 8,
         .weight = 495,
         .description = COMPOUND_STRING(
-			"会紧紧闭上鼻孔，\n"
-			"然后在沙子里如同步行般地前进。\n"
-			"组成约10只的群体一起生活。"),
+            "[Hippopotas] shuts its nostrils tight when\n"
+            "travelling through sand. Instead of\n"
+            "perspiration, it expels grains of sand\n"
+            "from its body."),
         .pokemonScale = 366,
         .pokemonOffset = 11,
         .trainerScale = 257,
@@ -4894,16 +4971,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
         .abilities = { ABILITY_SAND_STREAM, ABILITY_NONE, ABILITY_SAND_FORCE },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("河马兽"),
+        .speciesName = _("[Hippowdon]"),
         .cryId = CRY_HIPPOWDON,
         .natDexNum = NATIONAL_DEX_HIPPOWDON,
-        .categoryName = _("重量"),
+        .categoryName = _("[Heavyweight]"),
         .height = 20,
         .weight = 3000,
         .description = COMPOUND_STRING(
-			"嘴巴张得大大的，\n"
-			"炫耀自己的强大。\n"
-			"向上卷起大量的沙子进行攻击。"),
+            "It is surprisingly quick to anger.\n"
+            "It brandishes its gaping mouth in a\n"
+            "display of fearsome strength and raises\n"
+            "vast quantities of sand while attacking."),
         .pokemonScale = 261,
         .pokemonOffset = 2,
         .trainerScale = 334,
@@ -4974,16 +5052,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_WATER_3),
         .abilities = { ABILITY_BATTLE_ARMOR, ABILITY_SNIPER, ABILITY_KEEN_EYE },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("钳尾蝎"),
+        .speciesName = _("[Skorupi]"),
         .cryId = CRY_SKORUPI,
         .natDexNum = NATIONAL_DEX_SKORUPI,
-        .categoryName = _("蝎子"),
+        .categoryName = _("[Scorpion]"),
         .height = 8,
         .weight = 120,
         .description = COMPOUND_STRING(
-			"用尾巴上的钩爪夹住猎物并注入毒素。\n"
-			"很执着，\n"
-			"毒不发作就绝不松开。"),
+            "It grips prey with its tail claws and\n"
+            "injects poison. It tenaciously hangs\n"
+            "on until the poison takes.\n"
+            "It can survive a year without food."),
         .pokemonScale = 366,
         .pokemonOffset = 12,
         .trainerScale = 257,
@@ -5056,16 +5135,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG, EGG_GROUP_WATER_3),
         .abilities = { ABILITY_BATTLE_ARMOR, ABILITY_SNIPER, ABILITY_KEEN_EYE },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("龙王蝎"),
+        .speciesName = _("[Drapion]"),
         .cryId = CRY_DRAPION,
         .natDexNum = NATIONAL_DEX_DRAPION,
-        .categoryName = _("蝎怪"),
+        .categoryName = _("[Ogre Scorp]"),
         .height = 13,
         .weight = 615,
         .description = COMPOUND_STRING(
-			"双臂的钩爪有着能把\n"
-			"汽车扯成废铁的破坏力。\n"
-			"会从钩爪的前端放出毒素。"),
+            "Possessing a sturdy build, it takes\n"
+            "pride in its strength. It has the power\n"
+            "in its clawed arms to make scrap\n"
+            "out of a car."),
         .pokemonScale = 272,
         .pokemonOffset = 5,
         .trainerScale = 256,
@@ -5131,16 +5211,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_ANTICIPATION, ABILITY_DRY_SKIN, ABILITY_POISON_TOUCH },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("不良蛙"),
+        .speciesName = _("[Croagunk]"),
         .cryId = CRY_CROAGUNK,
         .natDexNum = NATIONAL_DEX_CROAGUNK,
-        .categoryName = _("毒击"),
+        .categoryName = _("[Toxic Mouth]"),
         .height = 7,
         .weight = 230,
         .description = COMPOUND_STRING(
-			"鼓起毒囊鸣叫，\n"
-			"让周围响起诡异的声音，\n"
-			"如果对手畏缩了，便施以毒击。"),
+            "[Croagunk] rarely fights fairly. Inflating\n"
+            "its poison sacs, it fills the area with\n"
+            "an odd sound and hits flinching\n"
+            "opponents with a poison jab."),
         .pokemonScale = 365,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5214,16 +5295,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
         .abilities = { ABILITY_ANTICIPATION, ABILITY_DRY_SKIN, ABILITY_POISON_TOUCH },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("毒骷蛙"),
+        .speciesName = _("[Toxicroak]"),
         .cryId = CRY_TOXICROAK,
         .natDexNum = NATIONAL_DEX_TOXICROAK,
-        .categoryName = _("毒击"),
+        .categoryName = _("[Toxic Mouth]"),
         .height = 13,
         .weight = 444,
         .description = COMPOUND_STRING(
-			"喉咙里带有毒囊。\n"
-			"如果从喉咙发出声响，\n"
-			"储存的毒素会被炼制得更强劲。"),
+            "Swaying and dodging the attacks\n"
+            "of its foes, it weaves its flexible body\n"
+            "in close, then lunges out with its\n"
+            "poisonous claws."),
         .pokemonScale = 272,
         .pokemonOffset = 3,
         .trainerScale = 256,
@@ -5298,16 +5380,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_GREEN,
         .noFlip = TRUE,
-        .speciesName = _("尖牙笼"),
+        .speciesName = _("[Carnivine]"),
         .cryId = CRY_CARNIVINE,
         .natDexNum = NATIONAL_DEX_CARNIVINE,
-        .categoryName = _("捕虫"),
+        .categoryName = _("[Bug Catcher]"),
         .height = 14,
         .weight = 270,
         .description = COMPOUND_STRING(
-			"先用甜香的唾液引诱猎物，\n"
-			"然后用大颚大口地嚼。\n"
-			"要花1整天吃掉猎物。"),
+            "Hanging from branches using its\n"
+            "tentacles, it looks like a plant.\n"
+            "It attracts prey with its sweet-smelling\n"
+            "saliva, then chomps down."),
         .pokemonScale = 265,
         .pokemonOffset = 2,
         .trainerScale = 262,
@@ -5377,15 +5460,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
         .abilities = { ABILITY_SWIFT_SWIM, ABILITY_STORM_DRAIN, ABILITY_WATER_VEIL },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("荧光鱼"),
+        .speciesName = _("[Finneon]"),
         .cryId = CRY_FINNEON,
         .natDexNum = NATIONAL_DEX_FINNEON,
-        .categoryName = _("飞翅鱼"),
+        .categoryName = _("[Wing Fish]"),
         .height = 4,
         .weight = 70,
         .description = COMPOUND_STRING(
-			"身体侧面的线条会储存太阳光。\n"
-			"到了夜里就会鲜亮闪烁。"),
+            "Its double tail fins propel its energetic\n"
+            "jumps. When it breaks the surface of the\n"
+            "sea, [Wingull] swoop down to grab it on\n"
+            "the fly."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -5462,15 +5547,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
         .abilities = { ABILITY_SWIFT_SWIM, ABILITY_STORM_DRAIN, ABILITY_WATER_VEIL },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("霓虹鱼"),
+        .speciesName = _("[Lumineon]"),
         .cryId = CRY_LUMINEON,
         .natDexNum = NATIONAL_DEX_LUMINEON,
-        .categoryName = _("霓虹"),
+        .categoryName = _("[Neon]"),
         .height = 12,
         .weight = 240,
         .description = COMPOUND_STRING(
-			"为了不被天敌发现，\n"
-			"会用胸部的2片鳍在海底爬行。"),
+            "[Lumineon] swimming in the darkness\n"
+            "of the deep sea look like stars shining\n"
+            "in the night sky. It competes for food\n"
+            "with [Lanturn]."),
         .pokemonScale = 282,
         .pokemonOffset = 4,
         .trainerScale = 256,
@@ -5546,16 +5633,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
         .abilities = { ABILITY_SNOW_WARNING, ABILITY_NONE, ABILITY_SOUNDPROOF },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("雪笠怪"),
+        .speciesName = _("[Snover]"),
         .cryId = CRY_SNOVER,
         .natDexNum = NATIONAL_DEX_SNOVER,
-        .categoryName = _("树冰"),
+        .categoryName = _("[Frost Tree]"),
         .height = 10,
         .weight = 505,
         .description = COMPOUND_STRING(
-			"或许是对人类感兴趣，\n"
-			"只要在雪山发现了脚印，\n"
-			"就会聚集到那周围去。"),
+            "During cold seasons, it migrates to the\n"
+            "mountain's lower reaches. Seemingly\n"
+            "curious about people, they gather around\n"
+            "footsteps they find on snowy mountains."),
         .pokemonScale = 305,
         .pokemonOffset = 7,
         .trainerScale = 257,
@@ -5629,16 +5717,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
         .abilities = { ABILITY_SNOW_WARNING, ABILITY_NONE, ABILITY_SOUNDPROOF },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("暴雪王"),
+        .speciesName = _("[Abomasnow]"),
         .cryId = CRY_ABOMASNOW,
         .natDexNum = NATIONAL_DEX_ABOMASNOW,
-        .categoryName = _("树冰"),
+        .categoryName = _("[Frost Tree]"),
         .height = 22,
         .weight = 1355,
         .description = COMPOUND_STRING(
-			"雪花盛开之时会从某处现身，\n"
-			"雪花凋零之时则会再度\n"
-			"前往某处并隐藏自己的身影。"),
+            "It lives a quiet life on mountains that\n"
+            "are perpetually covered in snow. It hides\n"
+            "itself by whipping up blizzards.\n"
+            "It is also known as “The Ice Monster.”"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -5711,20 +5800,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_GRASS),
         .abilities = { ABILITY_SNOW_WARNING, ABILITY_SNOW_WARNING, ABILITY_SNOW_WARNING },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("暴雪王"),
+        .speciesName = _("[Abomasnow]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_ABOMASNOW_MEGA,
     #else
         .cryId = CRY_ABOMASNOW,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_ABOMASNOW,
-        .categoryName = _("树冰"),
+        .categoryName = _("[Frost Tree]"),
         .height = 27,
         .weight = 1850,
         .description = COMPOUND_STRING(
-			"背后的四颗新芽会长成巨大的冰柱，\n"
-			"不喜欢与他人交往，\n"
-			"选择在深山里安静地生活。"),
+            "The sprouts on [Abomasnow]'s back grow into\n"
+            "great shafts of ice when it [Mega Evolves].\n"
+            "Dislikes associating with others and\n"
+            "chooses to live quietly deep in mountains."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 348,
@@ -5788,15 +5878,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("洛托姆"),
+        .speciesName = _("[Rotom]"),
         .cryId = CRY_ROTOM,
         .natDexNum = NATIONAL_DEX_ROTOM,
-        .categoryName = _("等离子"),
+        .categoryName = _("[Plasma]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"作为驱动特殊马达的动力能源\n"
-			"而被长期研究的宝可梦。"),
+            "Its body is composed of plasma and loves\n"
+            "to surprise others. One boy's invention led\n"
+            "to the development of many machines that\n"
+            "can use of [Rotom]'s unique capabilities."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -5871,16 +5963,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("洛托姆"),
+        .speciesName = _("[Rotom]"),
         .cryId = CRY_ROTOM,
         .natDexNum = NATIONAL_DEX_ROTOM,
-        .categoryName = _("等离子"),
+        .categoryName = _("[Plasma]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"钻进了烤箱微波炉的样子。\n"
-			"会用高温将周围烤得焦黑，\n"
-			"然后开心地大笑。"),
+            "If the convection microwave oven is\n"
+            "not working properly, then the [Rotom]\n"
+            "inhabiting it will become lethargic. It\n"
+            "makes mischief by turning up the heat."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -5946,16 +6039,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_RED,
         .noFlip = TRUE,
-        .speciesName = _("洛托姆"),
+        .speciesName = _("[Rotom]"),
         .cryId = CRY_ROTOM,
         .natDexNum = NATIONAL_DEX_ROTOM,
-        .categoryName = _("等离子"),
+        .categoryName = _("[Plasma]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"由于已经停止生产，\n"
-			"能让洛托姆钻进去的洗衣机\n"
-			"在市场上被高价买卖。"),
+            "It enjoys coming up with water-based\n"
+            "pranks. The model of washing machine that\n"
+            "[Rotom] can inspirit has been discontinued,\n"
+            "so they are now traded at high prices."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6020,15 +6114,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("洛托姆"),
+        .speciesName = _("[Rotom]"),
         .cryId = CRY_ROTOM,
         .natDexNum = NATIONAL_DEX_ROTOM,
-        .categoryName = _("等离子"),
+        .categoryName = _("[Plasma]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"装在冰箱里的特殊马达是让\n"
-			"洛托姆发生形态变化的关键。"),
+            "In this form, [Rotom] likes to play freezing\n"
+            "cold pranks. You may find it's turned the\n"
+            "bath you just filled to solid ice!\n"
+            "It battles by spewing cold air."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6092,16 +6188,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("洛托姆"),
+        .speciesName = _("[Rotom]"),
         .cryId = CRY_ROTOM,
         .natDexNum = NATIONAL_DEX_ROTOM,
-        .categoryName = _("等离子"),
+        .categoryName = _("[Plasma]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"虽然能让洛托姆钻进去的\n"
-			"家电产品有好几种，\n"
-			"但最先被研发出来的是电风扇。"),
+            "The first appliance developed that [Rotom]\n"
+            "coud inspirit was the electric fan. It uses\n"
+            "its power over wind in its pranks, happily\n"
+            "blowing any important documents it finds."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6190,16 +6287,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_RED,
-        .speciesName = _("洛托姆"),
+        .speciesName = _("[Rotom]"),
         .cryId = CRY_ROTOM,
         .natDexNum = NATIONAL_DEX_ROTOM,
-        .categoryName = _("等离子"),
+        .categoryName = _("[Plasma]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"钻进割草机的样子。\n"
-			"砍倒花草后，\n"
-			"它会自信满满地耀武扬威。"),
+            "The lawn mower is an appliance that led to\n"
+            "the development of the [Rotom Dex]. It will\n"
+            "mow down grass and flowers, then swagger\n"
+            "around with pride at its accomplishments."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6270,16 +6368,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_YELLOW,
-        .speciesName = _("由克希"),
+        .speciesName = _("[Uxie]"),
         .cryId = CRY_UXIE,
         .natDexNum = NATIONAL_DEX_UXIE,
-        .categoryName = _("知识"),
+        .categoryName = _("[Knowledge]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"据说，\n"
-			"由克希的诞生给人类带来了\n"
-			"令生活变得丰富多彩的智慧。"),
+            "Known as ”The Being of Knowledge,”\n"
+            "according to some sources, this [Pokémon]\n"
+            "provided people with the intelligence\n"
+            "necessary to solve various problems."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6349,16 +6448,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_PINK,
-        .speciesName = _("艾姆利多"),
+        .speciesName = _("[Mesprit]"),
         .cryId = CRY_MESPRIT,
         .natDexNum = NATIONAL_DEX_MESPRIT,
-        .categoryName = _("感情"),
+        .categoryName = _("[Emotion]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"沉睡在湖底，\n"
-			"但据说会灵魂出窍，\n"
-			"在水面上飞来飞去。"),
+            "Although it slumbers at the bottom of a\n"
+            "lake, its spirit is said to leave its body\n"
+            "and flitter on the water surface. It\n"
+            "taught humans of sorrow, pain, and joy."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6432,16 +6532,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("亚克诺姆"),
+        .speciesName = _("[Azelf]"),
         .cryId = CRY_AZELF,
         .natDexNum = NATIONAL_DEX_AZELF,
-        .categoryName = _("意志"),
+        .categoryName = _("[Willpower]"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-			"人们认为，\n"
-			"由克希、艾姆利多和亚克诺姆\n"
-			"是从同一个蛋里出生的宝可梦。"),
+            "It is known as the Being of Willpower.\n"
+            "This [Pokémon] is said to have endowed\n"
+            "humans with the determination needed to\n"
+            "do things."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -6509,16 +6610,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_TELEPATHY },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("帝牙卢卡"),
+        .speciesName = _("[Dialga]"),
         .cryId = CRY_DIALGA,
         .natDexNum = NATIONAL_DEX_DIALGA,
-        .categoryName = _("时间"),
+        .categoryName = _("[Temporal]"),
         .height = 54,
         .weight = 6830,
         .description = COMPOUND_STRING(
-			"由于帝牙卢卡的诞生，\n"
-			"时间才开始流动。\n"
-			"是有着这样传说的宝可梦。"),
+            "A [Pokémon] spoken of in legend.\n"
+            "It completely controls the flow of time.\n"
+            "It uses its power to travel at will\n"
+            "through the past and future."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 721,
@@ -6579,16 +6681,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_TELEPATHY },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("帝牙卢卡"),
+        .speciesName = _("[Dialga]"),
         .cryId = CRY_DIALGA,
         .natDexNum = NATIONAL_DEX_DIALGA,
-        .categoryName = _("时间"),
+        .categoryName = _("[Temporal]"),
         .height = 70,
         .weight = 8500,
         .description = COMPOUND_STRING(
-			"光明乃是促使形态变化的导火线。\n"
-			"其强大力量令人不得不认为\n"
-			"如此酷似创造神的姿态才是其真身。"),
+            "Radiant light caused [Dialga] to take on a\n"
+            "form bearing a striking resemblance to the\n"
+            "creator [Pokémon]. It wields such a colossal\n"
+            "strength that this might be its true form."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 721,
@@ -6654,15 +6757,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_TELEPATHY },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("帕路奇亚"),
+        .speciesName = _("[Palkia]"),
         .cryId = CRY_PALKIA,
         .natDexNum = NATIONAL_DEX_PALKIA,
-        .categoryName = _("空间"),
+        .categoryName = _("[Spatial]"),
         .height = 42,
         .weight = 3360,
         .description = COMPOUND_STRING(
-			"据说居住在平行排列的空间狭缝中，\n"
-			"是出现在神话中的宝可梦。"),
+            "[Palkia] has the ability to distort space.\n"
+            "Its total control over the boundaries of\n"
+            "space enable it to transport itself to\n"
+            "faraway places and other dimensions."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 650,
@@ -6723,16 +6828,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_TELEPATHY },
         .bodyColor = BODY_COLOR_PURPLE,
-        .speciesName = _("帕路奇亚"),
+        .speciesName = _("[Palkia]"),
         .cryId = CRY_PALKIA,
         .natDexNum = NATIONAL_DEX_PALKIA,
-        .categoryName = _("空间"),
+        .categoryName = _("[Spatial]"),
         .height = 63,
         .weight = 6600,
         .description = COMPOUND_STRING(
-			"翱翔天际的姿态令人联想起\n"
-			"万物的创造主。据推测，模仿创造主\n"
-			"的模样正是将其力化为己有的方法。"),
+            "It soars across the sky in a form that\n"
+            "resembles the creator of all things.\n"
+            "Perhaps this imitation of appearance is a\n"
+            "strategy for gaining [Arceus]'s powers."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 650,
@@ -6798,16 +6904,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_FLASH_FIRE, ABILITY_NONE, ABILITY_FLAME_BODY },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("席多蓝恩"),
+        .speciesName = _("[Heatran]"),
         .cryId = CRY_HEATRAN,
         .natDexNum = NATIONAL_DEX_HEATRAN,
-        .categoryName = _("火山口"),
+        .categoryName = _("[Lava Dome]"),
         .height = 17,
         .weight = 4300,
         .description = COMPOUND_STRING(
-			"栖息在火山的洞穴里。\n"
-			"用十字形的爪子钩住\n"
-			"墙壁和洞顶爬来爬去。"),
+            "Boiling blood, like magma, circulates\n"
+            "through its body. It dwells in volcanic\n"
+            "caves, using its cross-shaped feet\n"
+            "to crawl on ceilings and walls."),
         .pokemonScale = 259,
         .pokemonOffset = 1,
         .trainerScale = 290,
@@ -6873,22 +6980,23 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .friendship = 100,
         .growthRate = GROWTH_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
-        .abilities = { ABILITY_FLASH_FIRE, ABILITY_NONE, ABILITY_FLAME_BODY },
+        .abilities = { ABILITY_WATER_COMPACTION, ABILITY_WATER_COMPACTION, ABILITY_WATER_COMPACTION },
         .bodyColor = BODY_COLOR_BROWN,
-        .speciesName = _("席多蓝恩"),
+        .speciesName = _("[Heatran]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_HEATRAN_MEGA,
     #else
         .cryId = CRY_HEATRAN,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_HEATRAN,
-        .categoryName = _("火山口"),
+        .categoryName = _("[Lava Dome]"),
         .height = 28,
         .weight = 5700,
         .description = COMPOUND_STRING(
-			"据说它在火力全开时\n"
-			"体温会升高到100万度，\n"
-			"决不允许敌人靠近。"),
+            "It's said that if it goes all out, it\n"
+            "can heat its body up to temperatures\n"
+            "over 1.8 million degrees Fahrenheit.\n"
+            "This heat keeps enemies at bay."),
         .frontPic = gMonFrontPic_HeatranMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -6942,15 +7050,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SLOW_START, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("雷吉奇卡斯"),
+        .speciesName = _("[Regigigas]"),
         .cryId = CRY_REGIGIGAS,
         .natDexNum = NATIONAL_DEX_REGIGIGAS,
-        .categoryName = _("巨大"),
+        .categoryName = _("[Colossal]"),
         .height = 37,
         .weight = 4200,
         .description = COMPOUND_STRING(
-			"据说用特殊的冰山、岩石和熔岩\n"
-			"制作出了形似自己的宝可梦。"),
+            "There is an enduring legend that\n"
+            "states this [Pokémon] shaped [Regirock],\n"
+            "[Regice], and [Registeel] out of clay, ice,\n"
+            "and magma."),
         .pokemonScale = 256,
         .pokemonOffset = 2,
         .trainerScale = 610,
@@ -7018,16 +7128,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_PRESSURE, ABILITY_NONE, ABILITY_TELEPATHY },
         .bodyColor = BODY_COLOR_BLACK,
-        .speciesName = _("骑拉帝纳"),
+        .speciesName = _("[Giratina]"),
         .cryId = CRY_GIRATINA,
         .natDexNum = NATIONAL_DEX_GIRATINA,
-        .categoryName = _("反抗"),
+        .categoryName = _("[Renegade]"),
         .height = 45,
         .weight = 7500,
         .description = COMPOUND_STRING(
-			"因为性格粗暴而被驱逐，\n"
-			"一直待在毁坏的世界里，\n"
-			"静静地看着原来的世界。"),
+            "This [Pokémon] is said to live in a world\n"
+            "on the reverse side of ours, where common\n"
+            "knowledge is distorted and strange.\n"
+            "It was banished for its violence."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 614,
@@ -7089,16 +7200,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLACK,
-        .speciesName = _("骑拉帝纳"),
+        .speciesName = _("[Giratina]"),
         .cryId = CRY_GIRATINA,
         .natDexNum = NATIONAL_DEX_GIRATINA,
-        .categoryName = _("反抗"),
+        .categoryName = _("[Renegade]"),
         .height = 69,
         .weight = 6500,
         .description = COMPOUND_STRING(
-			"脚部随着形态变化而消失。\n"
-			"据推测，此宝可梦栖息于没有天地\n"
-			"之分的世界，然而没有手段能证明。"),
+            "[Giratina] loses its legs upon changing into\n"
+            "this form. It's believed it hails from a\n"
+            "world where the heavens and the earth\n"
+            "are as one."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 614,
@@ -7173,16 +7285,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_YELLOW,
-        .speciesName = _("克雷色利亚"),
+        .speciesName = _("[Cresselia]"),
         .cryId = CRY_CRESSELIA,
         .natDexNum = NATIONAL_DEX_CRESSELIA,
-        .categoryName = _("新月"),
+        .categoryName = _("[Lunar]"),
         .height = 15,
         .weight = 856,
         .description = COMPOUND_STRING(
-			"飞行的时候，\n"
-			"会从薄纱一样的翅膀中发出闪光粒子。\n"
-			"被称为新月的化身。"),
+            "Those who sleep holding one of\n"
+            "[Cresselia]'s feathers are assured of\n"
+            "joyful dreams. It is said to represent\n"
+            "the crescent moon."),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -7253,16 +7366,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FAIRY),
         .abilities = { ABILITY_HYDRATION, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("霏欧纳"),
+        .speciesName = _("[Phione]"),
         .cryId = CRY_PHIONE,
         .natDexNum = NATIONAL_DEX_PHIONE,
-        .categoryName = _("海洋"),
+        .categoryName = _("[Sea Drifter]"),
         .height = 4,
         .weight = 31,
         .description = COMPOUND_STRING(
-			"漂浮在温暖的海上。\n"
-			"无论漂得多远，\n"
-			"都一定会回到出生的地方。"),
+            "When the water warms, they inflate the\n"
+            "flotation sac on their heads and drift\n"
+            "languidly on the sea in packs.\n"
+            "It always returns to where it was born."),
         .pokemonScale = 491,
         .pokemonOffset = 12,
         .trainerScale = 256,
@@ -7329,15 +7443,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1, EGG_GROUP_FAIRY),
         .abilities = { ABILITY_HYDRATION, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("玛纳霏"),
+        .speciesName = _("[Manaphy]"),
         .cryId = CRY_MANAPHY,
         .natDexNum = NATIONAL_DEX_MANAPHY,
-        .categoryName = _("回游"),
+        .categoryName = _("[Seafaring]"),
         .height = 3,
         .weight = 14,
         .description = COMPOUND_STRING(
-			"如果使用与生俱来的神奇力量，\n"
-			"就可以和任何宝可梦心意相通。"),
+            "Water makes up 80% of its body.\n"
+            "It starts its life with a wondrous power\n"
+            "that permits it to bond with any kind\n"
+            "of [Pokémon]."),
         .pokemonScale = 530,
         .pokemonOffset = 13,
         .trainerScale = 256,
@@ -7409,16 +7525,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_BAD_DREAMS, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLACK,
         .noFlip = TRUE,
-        .speciesName = _("达克莱伊"),
+        .speciesName = _("[Darkrai]"),
         .cryId = CRY_DARKRAI,
         .natDexNum = NATIONAL_DEX_DARKRAI,
-        .categoryName = _("暗黑"),
+        .categoryName = _("[Pitch-Black]"),
         .height = 15,
         .weight = 505,
         .description = COMPOUND_STRING(
-			"拥有诱使人们进入\n"
-			"深度睡眠并做梦的能力。\n"
-			"在朔月的夜晚活动。"),
+            "It chases people and [Pokémon] from its\n"
+            "territory by causing them to experience\n"
+            "deep, nightmarish slumbers. However,\n"
+            "it means no harm."),
         .pokemonScale = 268,
         .pokemonOffset = 2,
         .trainerScale = 271,
@@ -7489,20 +7606,21 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_BAD_DREAMS, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLACK,
-        .speciesName = _("达克莱伊"),
+        .speciesName = _("[Darkrai]"),
     #if P_MODIFIED_MEGA_CRIES
         .cryId = CRY_DARKRAI_MEGA,
     #else
         .cryId = CRY_DARKRAI,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_DARKRAI,
-        .categoryName = _("梦魇"),
+        .categoryName = _("[Pitch-Black]"),
         .height = 30,
         .weight = 2400,
         .description = COMPOUND_STRING(
-			"黑暗力量会遮蔽太阳，\n"
-			"使周围全部陷入黑暗。\n"
-			"谁都无法逃离它的邪眼。"),
+            "Its dark power blocks out the sun,\n"
+            "plunging the surrounding area into\n"
+            "darkness. There is no escaping its\n"
+            "evil eye."),
         .frontPic = gMonFrontPic_DarkraiMega,
         .frontPicSize = MON_COORDS_SIZE(64, 64),
         .frontPicYOffset = 0,
@@ -7562,16 +7680,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_NATURAL_CURE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_GREEN,
-        .speciesName = _("谢米"),
+        .speciesName = _("[Shaymin]"),
         .cryId = CRY_SHAYMIN_LAND,
         .natDexNum = NATIONAL_DEX_SHAYMIN,
-        .categoryName = _("感谢"),
+        .categoryName = _("[Gratitude]"),
         .height = 2,
         .weight = 21,
         .description = COMPOUND_STRING(
-			"当人们欣喜于严冬随季节更替终结，\n"
-			"向上天奉献感谢之意时，此宝可梦\n"
-			"就会现身，令荒寂的大地开满鲜花。"),
+            "The flowers all over its body bloom if it is\n"
+            "lovingly hugged and senses gratitude. It\n"
+            "dissolves toxins in the air to transform\n"
+            "ruined land into a lush field of flowers."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -7640,15 +7759,17 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .abilities = { ABILITY_SERENE_GRACE, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_GREEN,
         .noFlip = TRUE,
-        .speciesName = _("谢米"),
+        .speciesName = _("[Shaymin]"),
         .cryId = CRY_SHAYMIN_SKY,
         .natDexNum = NATIONAL_DEX_SHAYMIN,
-        .categoryName = _("感谢"),
+        .categoryName = _("[Gratitude]"),
         .height = 4,
         .weight = 52,
         .description = COMPOUND_STRING(
-			"当嗅闻珍奇之花的香味时，\n"
-			"娇小的身体将在光辉中变成此形貌。"),
+            "Upon taking in the scent of a particular\n"
+            "rare flower, [Shaymin] is enveloped in light\n"
+            "and its tiny body transforms, confering\n"
+            "the power of flight upon it."),
         .pokemonScale = 682,
         .pokemonOffset = 24,
         .trainerScale = 256,
@@ -7730,10 +7851,10 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),                  \
         .abilities = { ABILITY_MULTITYPE, ABILITY_NONE, ABILITY_NONE },             \
         .bodyColor = BODY_COLOR_WHITE,                                              \
-        .speciesName = _("阿尔宙斯"),                                                 \
+        .speciesName = _("[Arceus]"),                                                 \
         .cryId = CRY_ARCEUS,                                                        \
         .natDexNum = NATIONAL_DEX_ARCEUS,                                           \
-        .categoryName = _("创造"),                                                 \
+        .categoryName = _("[Alpha]"),                                                 \
         .height = 32,                                                               \
         .weight = 3200,                                                             \
         .description = gArceusPokedexText,                                          \

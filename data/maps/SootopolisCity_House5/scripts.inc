@@ -10,8 +10,10 @@ SootopolisCity_House5_EventScript_Girl::
 	end
 
 SootopolisCity_House5_Text_SootopolisMtPyreConnection:
-    .string "似乎琉璃市与\n送神山之间存在着某种联系。\p我还在研究所工作的时候\n和同事一起做过这方面的调查。$"
+	.string "There appears to be some connection\n"
+	.string "between [Sootopolis] and [Mt. Pyre].\p"
+	.string "My friends and I did some research on\n"
+	.string "it at the lab where I used to work.$"
 
 SootopolisCity_House5_Text_BrotherUsedToStudySea:
-    .string "我哥哥曾经研究海洋。$"
-
+	.string "My big brother used to study the sea.$"

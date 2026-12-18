@@ -119,64 +119,100 @@ VictoryRoad_1F_EventScript_Katelynn::
 	end
 
 VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
-    .string "满充：嗨！{PLAYER}！\p没想到会在这里见到我吧！\p能走到这里都是\n多亏了你！\p{PLAYER}，那次输给你\n让我变得更强了……\p但这次我不会再输了！\p为了给了我勇气和力量的宝可梦们——\n我一定要赢！\p那么……开始吧！$"
+	.string "[Wally]: Hi! {PLAYER}!\p"
+	.string "I bet you're surprised to see me here!\p"
+	.string "I made it all the way here, and it's\n"
+	.string "all thanks to you!\p"
+	.string "{PLAYER}, losing to you that time\n"
+	.string "made me stronger!\p"
+	.string "But I'm not going to lose anymore!\p"
+	.string "I'm going to win! For the [Pokémon] who\n"
+	.string "gave me courage and strength!\p"
+	.string "Okay… Here I come!$"
 
 VictoryRoad_1F_Text_WallyEntranceDefeat:
-    .string "哇！\n{PLAYER}，你果然还是更强啊！$"
+	.string "Wow!\n"
+	.string "{PLAYER}, you are strong, after all!$"
 
 VictoryRoad_1F_Text_WallyPostEntranceBattle:
-    .string "满充：{PLAYER}，\n虽然今天还是没能赢你……\l但总有一天我一定会追上你的！$"
+	.string "[Wally]: I couldn't beat you today,\n"
+	.string "{PLAYER}, but one of these days, I'll\l"
+	.string "catch up to you!$"
 
 VictoryRoad_1F_Text_WallyIntro:
-    .string "满充：嗨！{PLAYER}！\p我比上一次变得更强了！\n想让你看看，{PLAYER}！\p那么……开始吧！$"
+	.string "[Wally]: Hi! {PLAYER}!\p"
+	.string "I've gotten stronger since that last\n"
+	.string "time! I wanted to show you, {PLAYER}!\p"
+	.string "Okay… Here I come!$"
 
 VictoryRoad_1F_Text_WallyDefeat:
-    .string "哇！\n{PLAYER}，你果然还是更强啊！$"
+	.string "Wow!\n"
+	.string "{PLAYER}, you are strong, after all!$"
 
 VictoryRoad_1F_Text_WallyPostBattle:
-    .string "满充：这次我还是赢不了你……\n但总有一天，{PLAYER}，\l我会追上你……\p然后挑战宝可梦联盟！$"
+	.string "[Wally]: I couldn't beat you this time,\n"
+	.string "too… But one of these days, {PLAYER},\l"
+	.string "I'm going to catch up to you…\p"
+	.string "And challenge the [Pokémon League]!$"
 
 VictoryRoad_1F_Text_EdgarIntro:
-    .string "我花了这么长时间到达这里，\n但这最后一段路实在是太长了……$"
+	.string "I've made it this far a couple times,\n"
+	.string "but the last stretch is so long…$"
 
 VictoryRoad_1F_Text_EdgarDefeat:
-    .string "我的梦想要再次终结了吗……$"
+	.string "My dream ends here again…$"
 
 VictoryRoad_1F_Text_EdgarPostBattle:
-    .string "既然好不容易来到这里，\n就顺着这势头冲向冠军吧！\l要说谁能做到的话，那就是你！$"
+	.string "You've made it this far. Keep the\n"
+	.string "momentum going and become the\l"
+	.string "[Champion]! If anyone can, it's you!$"
 
 VictoryRoad_1F_Text_AlbertIntro:
-    .string "我千里迢迢来这里可不是为了失败的。\n那是绝对不可能的事情！$"
+	.string "I didn't come all this way to lose now.\n"
+	.string "That possibility doesn't exist!$"
 
 VictoryRoad_1F_Text_AlbertDefeat:
-    .string "不可能……\n我输了？$"
+	.string "Impossible…\n"
+	.string "I lost?$"
 
 VictoryRoad_1F_Text_AlbertPostBattle:
-    .string "我输在了这里……\p这就是说我没有\n成为冠军的资格……$"
+	.string "I lost here…\p"
+	.string "That means I lack the qualifications\n"
+	.string "to become the [Champion]…$"
 
 VictoryRoad_1F_Text_HopeIntro:
-    .string "这条无尽却艰险的道路\n不愧于冠军之名。$"
+	.string "This seemingly infinite and harsh road\n"
+	.string "lives up to its name of [Victory].$"
 
 VictoryRoad_1F_Text_HopeDefeat:
-    .string "你的战斗风格真完美……$"
+	.string "Your battle style is fantastic…$"
 
 VictoryRoad_1F_Text_HopePostBattle:
-    .string "看起来你有成为\n冠军的潜力。$"
+	.string "You seem to have the potential for\n"
+	.string "becoming the [Champion].$"
 
 VictoryRoad_1F_Text_QuincyIntro:
-    .string "冠军之路是什么？\n如果你赢了，我会告诉你的！$"
+	.string "What is the [Victory Road]?\n"
+	.string "I'll tell you if you win!$"
 
 VictoryRoad_1F_Text_QuincyDefeat:
-    .string "嘿！\n干得漂亮！$"
+	.string "Okay!\n"
+	.string "Well done!$"
 
 VictoryRoad_1F_Text_QuincyPostBattle:
-    .string "顺利地通过这里——这是对所有想成为\n宝可梦冠军的训练家们的最终考验。\p这也是它被称作\n冠军之路的原因。$"
+	.string "Getting through here safely--that's\n"
+	.string "the final test for any [Trainer] aiming\l"
+	.string "to become the [Pokémon Champion].\p"
+	.string "That's why it's called the [Victory]\n"
+	.string "[Road].$"
 
 VictoryRoad_1F_Text_KatelynnIntro:
-    .string "我对来到这里的人\n没有什么话可说。上吧！$"
+	.string "I have nothing to say to anyone\n"
+	.string "that's come this far. Come on!$"
 
 VictoryRoad_1F_Text_KatelynnDefeat:
-    .string "太丢脸了……$"
+	.string "This is a disgrace…$"
 
 VictoryRoad_1F_Text_KatelynnPostBattle:
-    .string "唔，继续走吧。\n我不介意。$"
+	.string "Humph, go right on ahead.\n"
+	.string "See if I care.$"

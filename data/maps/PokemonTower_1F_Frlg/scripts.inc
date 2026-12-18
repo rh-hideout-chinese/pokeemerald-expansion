@@ -22,7 +22,7 @@ PokemonTower_1F_EventScript_Woman2::
 	lock
 	faceplayer
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, PokemonTower_1F_EventScript_Woman2MalePlayer
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, PokemonTower_1F_EventScript_Woman2MalePlayer
 	msgbox PokemonTower_1F_Text_ComeToPayRespectsGirl
 	release
 	end
@@ -37,31 +37,30 @@ PokemonTower_1F_EventScript_WorkerF::
 	end
 
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
-    .string "宝可梦塔是为了\n"
-    .string "纪念死去的宝可梦而建立的。$"
+	.string "[Pokémon Tower] was erected in the\n"
+	.string "memory of [Pokémon] that died.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsSon::
-    .string "你是来这里祈福的么？\p"
-    .string "孩子，\n"
-    .string "保佑你那颗爱着宝可梦的心。$"
+	.string "Did you come to pay respects?\p"
+	.string "Bless your [Pokémon]-loving heart,\n"
+	.string "son.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsGirl::
-    .string "你是来这里祈福的么？\p"
-    .string "孩子，\n"
-    .string "保佑你那颗爱着宝可梦的心。$"
+	.string "Did you come to pay respects?\p"
+	.string "Bless your [Pokémon]-loving heart,\n"
+	.string "girl.$"
 
 PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
-    .string "我来为我心爱的皮皮\n"
-    .string "的灵魂送别！\p"
-    .string "呜！\n"
-    .string "我止不住眼泪…$"
+	.string "I came to pray for my dearly\n"
+	.string "departed [Clefairy].\p"
+	.string "Sniff!\n"
+	.string "I'm awash in tears…$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-    .string "我的卡蒂狗…\n"
-    .string "你为什么死了？$"
+	.string "My [Growlithe]…\n"
+	.string "Why did you die?$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::
-    .string "我是通灵师。\p"
-    .string "有些灵魂喜欢搞恶作剧。\n"
-    .string "在塔的高层，我能感觉到它们。$"
-
+	.string "I am a [Channeler].\p"
+	.string "There are spirits up to mischief.\n"
+	.string "I sense them high in the [Tower].$"

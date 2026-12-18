@@ -22,38 +22,53 @@ MagmaHideout_2F_1R_EventScript_Grunt5::
 	end
 
 MagmaHideout_2F_1R_Text_Grunt14Intro:
-    .string "什么什么什么？\p只有熔岩队\n才准进来！\p但你没穿熔岩队的\n制服……\p你很可疑！\n和我对战吧！$"
+	.string "What, what, what?\p"
+	.string "Only [Team Magma] members are supposed\n"
+	.string "to be in here!\p"
+	.string "But you're not dressed in [Team Magma]'s\n"
+	.string "uniform…\p"
+	.string "You rouse my suspicion!\n"
+	.string "Battle with me!$"
 
 MagmaHideout_2F_1R_Text_Grunt14Defeat:
-    .string "呜哇……\n我作为熔岩队手下的尊严啊……$"
+	.string "Aiyiyi…\n"
+	.string "My pride as a [Team Magma] member…$"
 
 MagmaHideout_2F_1R_Text_Grunt14PostBattle:
-    .string "要是你怕冷的话，\n不如加入我们熔岩队吧。$"
+	.string "If you suffer from chills, you should\n"
+	.string "join [Team Magma].$"
 
 MagmaHideout_2F_1R_Text_Grunt3Intro:
-    .string "站住！\p你不会以为我会眼睁睁地站在这里，\n放你大摇大摆地过去吧？$"
+	.string "Hold it right there!\p"
+	.string "You don't really expect me to keep\n"
+	.string "my trap shut and let you waltz by me?$"
 
 MagmaHideout_2F_1R_Text_Grunt3Defeat:
-    .string "哇啊！\n我认输！$"
+	.string "Ooh wow!\n"
+	.string "I concede!$"
 
 MagmaHideout_2F_1R_Text_Grunt3PostBattle:
-    .string "早知道这样，\n还不如直接放你过去算了……$"
+	.string "Maybe it would've been better if I did\n"
+	.string "just let you go unchallenged…$"
 
 MagmaHideout_2F_1R_Text_Grunt4Intro:
-    .string "啊！\n有入侵者！$"
+	.string "Ahah!\n"
+	.string "An intruder!$"
 
 MagmaHideout_2F_1R_Text_Grunt4Defeat:
-    .string "哇啊啊！$"
+	.string "Graaah!$"
 
 MagmaHideout_2F_1R_Text_Grunt4PostBattle:
-    .string "都已经输了……\p我还有必要继续在这儿\n转圈巡逻吗？$"
+	.string "I've already lost.\p"
+	.string "Do I really need to keep running\n"
+	.string "around in a circle?$"
 
 MagmaHideout_2F_1R_Text_Grunt5Intro:
-    .string "哦，哦！\n有入侵者！$"
+	.string "Oh, oh!\n"
+	.string "An intruder!$"
 
 MagmaHideout_2F_1R_Text_Grunt5Defeat:
-    .string "切……$"
+	.string "Mutter…$"
 
 MagmaHideout_2F_1R_Text_Grunt5PostBattle:
-    .string "说实话，\n我本来就不擅长对战……$"
-
+	.string "Actually, I'm no expert at battling…$"

@@ -98,90 +98,90 @@ Route12_FishingHouse_EventScript_MagikarpRecordSignRecordSet::
 	end
 
 Route12_FishingHouse_Text_DoYouLikeToFish::
-    .string "我是钓鱼大师的\n"
-    .string "年轻弟弟。\p"
-    .string "我真的很爱钓鱼！\n"
-    .string "没有它我活不下去。\p"
-    .string "告诉我吧，你喜欢钓鱼吗？$"
+	.string "I'm the [Fishing Guru]'s younger\n"
+	.string "brother.\p"
+	.string "I simply looove fishing!\n"
+	.string "I can't bear to go without.\p"
+	.string "Tell me, do you like to fish?$"
 
 Route12_FishingHouse_Text_TakeThisAndFish::
-    .string "很好！我喜欢你的态度。\n"
-    .string "我认为我们能够成为朋友，\p"
-    .string "带上它，去钓鱼吧年轻的朋友！$"
+	.string "Grand! I like your style.\n"
+	.string "I think we can be friends.\p"
+	.string "Take this and fish, young friend!$"
 
 Route12_FishingHouse_Text_ReceivedSuperRod::
-    .string "{PLAYER}从钓鱼大师的弟弟那儿\n"
-    .string "得到了超级钓竿。$"
+	.string "{PLAYER} received a [Super Rod] from\n"
+	.string "the [Fishing Guru]'s brother.$"
 
 Route12_FishingHouse_Text_IfYouCatchBigMagikarpShowMe::
-    .string "钓鱼是人生的一种旅途。\n"
-    .string "它就像是最美的诗歌。\p"
-    .string "从海洋到河流 \n"
-    .string "快去吧，我的朋友，钓条大鱼给我看看！\p"
-    .string "现在，我还有一个请求。\p"
-    .string "如果你用破钓竿钓到了大鲤鱼王。\n"
-    .string "就给我看看吧，\p"
-    .string "我不但喜欢钓鱼\n"
-    .string "还喜欢看大的鲤鱼王。$"
+	.string "Fishing is a way of life!\n"
+	.string "It is like the finest poetry.\p"
+	.string "From the seas to rivers, go out\n"
+	.string "and land the big one, my friend.\p"
+	.string "Now, I have a request.\p"
+	.string "If you catch a big [Magikarp] \n"
+	.string "with that [Rod], I want to see it.\p"
+	.string "As much as I love to fish, I also\n"
+	.string "love seeing gigantic [Magikarp].$"
 
 Route12_FishingHouse_Text_OhThatsDisappointing::
-    .string "哦……\n"
-    .string "太令人失望了……$"
+	.string "Oh…\n"
+	.string "That's so disappointing…$"
 
 Route12_FishingHouse_Text_TryFishingBringMeMagikarp::
-    .string "嗨 {PLAYER}\n"
-    .string "你钓过鱼了吗？\p"
-    .string "尝试用超级钓竿在不同\n"
-    .string "的地方钓鱼吧。\p"
-    .string "在不同的地方你会\n"
-    .string "钓到不同的宝可梦。\p"
-    .string "还有，不要忘了带\n"
-    .string "大的鲤鱼王给我看喔。$"
+	.string "Hello there, {PLAYER}!\n"
+	.string "Have you been fishing?\p"
+	.string "Try fishing with the [Super Rod] in\n"
+	.string "any body of water.\p"
+	.string "You'll find different [Pokémon] in\n"
+	.string "different places.\p"
+	.string "Oh, and don't forget to bring me\n"
+	.string "gigantic [Magikarp].$"
 
 Route12_FishingHouse_Text_OhMagikarpAllowMeToSee::
-    .string "哦？{PLAYER}？\n"
-    .string "给我看看 那只鲤鱼王够不够大\p"
-    .string "给我看看 快！$"
+	.string "Oh? {PLAYER}?\n"
+	.string "Why, if it isn't a [Magikarp]!\p"
+	.string "Allow me to see it, quick!$"
 
 Route12_FishingHouse_Text_WhoaXSizeTakeThis::
-    .string "……哇！\n"
-    .string "{STR_VAR_2}！\p"
-    .string "在捕鱼方面\n"
-    .string "你的技能好棒啊！\p"
-    .string "我坚信，\n"
-    .string "这个一定会对你有用的。$"
+	.string "… … …Whoa!\n"
+	.string "{STR_VAR_2}!\p"
+	.string "You have a rare appreciation for\n"
+	.string "the fine, poetic aspects of fishing!\p"
+	.string "You must take this.\n"
+	.string "I insist!$"
 
 Route12_FishingHouse_Text_LookForwardToGreaterRecords::
-    .string "我希望能从你这儿\n"
-    .string "看到更好的记录。$"
+	.string "I'll look forward to seeing greater\n"
+	.string "records from you!$"
 
 Route12_FishingHouse_Text_HuhXSizeSameSizeAsLast::
-    .string "哼？\n"
-    .string "{STR_VAR_2}？\p"
-    .string "这和我以前看到过的\n"
-    .string "是一个尺寸。$"
+	.string "Huh?\n"
+	.string "{STR_VAR_2}?\p"
+	.string "This is the same size as the one\n"
+	.string "I saw before.$"
 
 Route12_FishingHouse_Text_HmmXSizeDoesntMeasureUp::
-    .string "呃……\n"
-    .string "这条只有{STR_VAR_2}。\p"
-    .string "它和你以前带来的那条\n"
-    .string "{STR_VAR_3}的，完全比不了……$"
+	.string "Hmm…\n"
+	.string "This one is {STR_VAR_2} long.\p"
+	.string "It doesn't measure up to the\n"
+	.string "{STR_VAR_3} one you brought before.$"
 
 Route12_FishingHouse_Text_DoesntLookLikeMagikarp::
-    .string "呃……这看起来不像是\n"
-    .string "一条鲤鱼王。$"
+	.string "Uh… That doesn't look much like\n"
+	.string "a [Magikarp].$"
 
 Route12_FishingHouse_Text_NoRoomForGift::
-    .string "哦，太不好了！\p"
-    .string "我要给你一件礼物，\n"
-    .string "但你身上没有足够的空间来放。$"
+	.string "Oh, no!\p"
+	.string "I had a gift for you, but you have\n"
+	.string "no room for it.$"
 
 Route12_FishingHouse_Text_MostGiganticMagikarpXSize::
-    .string "我曾见过的\n"
-    .string "最大的鲤鱼王……\p"
-    .string "{STR_VAR_3}！$"
+	.string "The most gigantic [Magikarp]\n"
+	.string "I have ever witnessed…\p"
+	.string "{STR_VAR_3}!$"
 
 Route12_FishingHouse_Text_BlankChartOfSomeSort::
-    .string "一张空白的图表。\p"
-    .string "空白的地方可以\n"
-    .string "做一些记录。$"
+	.string "It's a blank chart of some sort.\p"
+	.string "It has spaces for writing in\n"
+	.string "records of some kind.$"

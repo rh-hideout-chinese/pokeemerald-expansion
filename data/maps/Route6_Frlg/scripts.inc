@@ -6,75 +6,74 @@ Route6_EventScript_UndergroundPathSign::
 	end
 
 Route6_Text_RickyIntro::
-    .string "是谁？\n"
-    .string "竟敢偷听我们讲话！$"
+	.string "Who's there?\n"
+	.string "Quit listening in on us!$"
 
 Route6_Text_RickyDefeat::
-    .string "我老是赢不了！$"
+	.string "I just can't win!$"
 
 Route6_Text_RickyPostBattle::
-    .string "悄悄话……\n"
-    .string "悄悄话……$"
+	.string "Whisper…\n"
+	.string "Whisper…$"
 
 Route6_Text_NancyIntro::
-    .string "抱歉！\n"
-    .string "我们在讲悄悄话！$"
+	.string "Excuse me!\n"
+	.string "This is a private conversation!$"
 
 Route6_Text_NancyDefeat::
-    .string "唉！\n"
-    .string "我讨厌失败。$"
+	.string "Ugh!\n"
+	.string "I hate losing.$"
 
 Route6_Text_NancyPostBattle::
-    .string "悄悄话……\n"
-    .string "悄悄话……$"
+	.string "Whisper…\n"
+	.string "Whisper…$"
 
 Route6_Text_KeigoIntro::
-    .string "这外面没有什么虫子。$"
+	.string "There aren't many bugs out here.$"
 
 Route6_Text_KeigoDefeat::
-    .string "不！\n"
-    .string "你在开玩笑吧！$"
+	.string "No!\n"
+	.string "You're kidding!$"
 
 Route6_Text_KeigoPostBattle::
-    .string "我喜欢虫子，\n"
-    .string "所以我要回到常青森林。$"
+	.string "I like bugs, so I'm going back to\n"
+	.string "[Viridian Forest].$"
 
 Route6_Text_JeffIntro::
-    .string "呃？\n"
-    .string "你想跟我谈谈？$"
+	.string "Huh?\n"
+	.string "You want to talk to me?$"
 
 Route6_Text_JeffDefeat::
-    .string "太糟糕了……\n"
-    .string "我输掉了这场对决……$"
+	.string "This stinks…\n"
+	.string "I couldn't beat your challenge…$"
 
 Route6_Text_JeffPostBattle::
-    .string "我要带更多的宝可梦，\n"
-    .string "这样我才会有安全感。$"
+	.string "I should bring more [Pokémon] with\n"
+	.string "me. I'll feel safer that way.$"
 
 Route6_Text_IsabelleIntro::
-    .string "我？\n"
-    .string "好的，那就来吧！$"
+	.string "Me?\n"
+	.string "Well, okay. I'll play!$"
 
 Route6_Text_IsabelleDefeat::
-    .string "事情并没有进展……$"
+	.string "Things just didn't work…$"
 
 Route6_Text_IsabellePostBattle::
-    .string "我想变得更强。\n"
-    .string "你的秘诀是什么？$"
+	.string "I want to get stronger.\n"
+	.string "What's your secret?$"
 
 Route6_Text_ElijahIntro::
-    .string "我在这附近没见过你。\n"
-    .string "你厉害吗？$"
+	.string "I've never seen you around.\n"
+	.string "Are you good?$"
 
 Route6_Text_ElijahDefeat::
-    .string "你太厉害了！$"
+	.string "You're too good!$"
 
 Route6_Text_ElijahPostBattle::
-    .string "是我的宝可梦很弱？\n"
-    .string "还是我很差劲？\l"
-    .string "你觉得是哪个？$"
+	.string "Are my [Pokémon] weak?\n"
+	.string "Or, am I just bad?\l"
+	.string "Which do you think?$"
 
 Route6_Text_UndergroundPathSign::
-    .string "地下通道\n"
-    .string "华蓝市-枯叶市$"
-
+	.string "[Underground Path]\n"
+	.string "[Cerulean City] - [Vermilion City]$"

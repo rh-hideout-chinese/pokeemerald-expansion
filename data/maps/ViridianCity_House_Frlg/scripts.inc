@@ -24,18 +24,17 @@ ViridianCity_House_EventScript_NicknameSign::
 	end
 
 ViridianCity_House_Text_NicknamingIsFun::
-	.string "想一个昵称是很有乐趣的，\n"
-	.string "但是这并不容易。\p"
-	.string "一个聪明的名字很美好，\n"
-	.string "但是简单的名字更好记。$"
+	.string "Coming up with nicknames is fun,\n"
+	.string "but it's not so easy to do.\p"
+	.string "Clever names are nice, but simple\n"
+	.string "names are easier to remember.$"
 
 ViridianCity_House_Text_MyDaddyLovesMonsToo::
-	.string "我爸爸也喜欢宝可梦。$"
+	.string "My daddy loves [Pokémon], too.$"
 
 ViridianCity_House_Text_Speary::
-    .string "小烈：特唔$"
+	.string "[Speary]: Tetweet!$"
 
 ViridianCity_House_Text_SpearowNameSpeary::
-	.string "烈雀\n"
-	.string "名字：小烈$"
-
+	.string "[Spearow]\n"
+	.string "Name: [Speary]$"

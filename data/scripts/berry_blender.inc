@@ -1,149 +1,238 @@
 .set NUM_OPPONENTS, VAR_0x8009
 
 BerryBlender_Text_WantToMakePokeblocks:
-	.string "哦？想和我这个老头子\n一起制作些宝可方块吗？$"
+	.string "Oh? Did you want to make some {POKEBLOCK}[s]\n"
+	.string "with this old-timer?$"
 
 BerryBlender_Text_Excellent:
-	.string "非常好！$"
+	.string "Excellent!$"
 
 BerryBlender_Text_MadeOldTimerSad:
-	.string "哎呀……\n你让老头子伤心了……$"
+	.string "Oh…\n"
+	.string "You've made this old-timer sad…$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks:
-	.string "你知道怎么做宝可方块吧？$"
+	.string "Do you know how to make a {POKEBLOCK}?$"
 
 BerryBlender_Text_LetsBerryBlender:
-	.string "那么我们就开始吧！\p让我们混合树果！$"
+	.string "Let's get started, then!\p"
+	.string "Let's [Berry Blender]!$"
 
 BerryBlender_Text_ExplainBerryBlending:
-	.string "好吧，\n我来简单说明下。\p别担心，\n很简单的。\p当混合器的箭头转到你的标记时，\n按下A键就行。\p就这么简单。\n你试试就知道有多容易了。$"
+	.string "Okay, a little explanation, then.\p"
+	.string "Oh, don't worry, it's quite simple.\p"
+	.string "When the [Blender]'s arrow comes to\n"
+	.string "your marker, just press the A Button.\p"
+	.string "That's all you have to do.\n"
+	.string "You'll see how easy it is when you try.$"
 
 BerryBlender_Text_DontHaveAnyBerries:
-	.string "咦？\n你没有树果吗？\p没有树果的话，\n就做不了宝可方块啦。$"
+	.string "Oh?\n"
+	.string "You don't have any [Berries]?\p"
+	.string "If you don't have any [Berries],\n"
+	.string "you can't make any {POKEBLOCK}[s].$"
 
 BerryBlender_Text_CanHaveOneOfMyBerries:
-	.string "哎呀，这可不行啊。\p如果你不介意是剩下的，\n我可以给你一个我的树果。\p这样我们就能用树果混合器\n一起制作宝可方块了。$"
+	.string "Well, that won't do at all now, will it?\p"
+	.string "If you don't mind leftovers, you can\n"
+	.string "have one of my [Berries].\p"
+	.string "That way, we could make some {POKEBLOCK}[s]\n"
+	.string "together using the [Berry Blender].$"
 
 BerryBlender_Text_DontHaveAnyBerriesToSpare:
-	.string "要是我有剩下的树果，\n肯定会乐意给你一个……\p但今天实在没有多余的。\n我们改天再试吧。$"
+	.string "If I had some [Berries] left over,\n"
+	.string "I'd gladly give you one…\p"
+	.string "But, I don't have any to spare today.\n"
+	.string "We'll have to do this another time.$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
-	.string "但你的宝可方块盒已经满了。\p下次来找我之前，\n先用掉一些宝可方块吧。$"
+	.string "But your {POKEBLOCK} [Case] is full.\p"
+	.string "You should use some {POKEBLOCK}[s] before\n"
+	.string "you come see me again.$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "但你还没有宝可方块盒。\p先有个宝可方块盒\n再来找我吧。$"
+	.string "But you don't have a {POKEBLOCK} [Case].\p"
+	.string "You should get a {POKEBLOCK} [Case] and then\n"
+	.string "come see me.$"
 
 BerryBlender_Text_LetsGetBlendingAlready:
-	.string "我们赶快开始混合吧！$"
+	.string "Let's get blending already!$"
 
 BerryBlender_Text_WhatKindOfPokeblockWillIGet:
-	.string "我会得到什么样的宝可方块呢？\n真让人期待啊！$"
+	.string "I wonder what kind of {POKEBLOCK} I'll get?\n"
+	.string "This is so exciting!$"
 
 BerryBlender_Text_WantToBlendPokeblocksWithUs:
-	.string "嗨！想和我们一起\n制作宝可方块吗？$"
+	.string "Hi, there! Did you want to blend some\n"
+	.string "{POKEBLOCK}[s] with us?$"
 
 BerryBlender_Text_Okay:
-	.string "好的！$"
+	.string "Okay!$"
 
 BerryBlender_Text_ThatsTooBad:
-	.string "真遗憾……\p不过只要你想要混合，\n我们随时都在这里哦！$"
+	.string "That's too bad…\p"
+	.string "But we'll always be around whenever\n"
+	.string "you get the urge to blend!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks2:
-	.string "你肯定知道怎么制作\n宝可方块，对吧？$"
+	.string "Of course, you do know how to\n"
+	.string "blend {POKEBLOCK}[s], don't you?$"
 
 BerryBlender_Text_LetsBerryBlender2:
-	.string "那就开始吧！\p让我们来树果混合吧！$"
+	.string "Let's get started, then!\p"
+	.string "Let's [Berry Blender]!$"
 
 BerryBlender_Text_ExplainBerryBlending2:
-	.string "好的！\n让我来为你说明！\p当旋转的搅拌器箭头\n到达你的标记时，\l按下A键即可。\p就这么简单。\n很容易理解吧？$"
+	.string "Okay!\n"
+	.string "Let me explain it to you!\p"
+	.string "When the spinning [Blender]'s arrow\n"
+	.string "reaches your marker, just press\l"
+	.string "the A Button.\p"
+	.string "That's all it takes.\n"
+	.string "Pretty easy, don't you think?$"
 
 BerryBlender_Text_DontHaveAnyBerries2:
-	.string "啊，请稍等一下……\n你没有树果呢。\p没有树果的话就做不了\n宝可方块了……\p我们随时都在这里，\n等你找到树果再来混合吧。$"
+	.string "Oh, but wait a second here…\n"
+	.string "You don't have any [Berries].\p"
+	.string "You can't make any {POKEBLOCK}[s] without\n"
+	.string "[Berries]…\p"
+	.string "We'll always be around whenever you\n"
+	.string "get hold of some [Berries] to blend.$"
 
 BerryBlender_Text_PokeblockCaseIsFull2:
-	.string "啊，请稍等一下……\n你的宝可方块盒已经满了。\p你应该先用掉些宝可方块\n然后再回来。$"
+	.string "Oh, but wait a second here…\n"
+	.string "Your {POKEBLOCK} [Case] is full.\p"
+	.string "You should use some {POKEBLOCK}[S] and\n"
+	.string "then come back.$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "啊，请稍等一下……\n你还没有宝可方块盒呢。\p你应该先获得一个宝可方块盒\n然后再回来。$"
+	.string "Oh, but wait a second here…\n"
+	.string "You don't have a {POKEBLOCK} [Case].\p"
+	.string "You should get a {POKEBLOCK} [Case] and\n"
+	.string "then come back.$"
 
 @ Unused
 BerryBlender_Text_MakePokeblocksWithOurGroup:
-	.string "喔，你好！你想和我们小组\n"
-	.string "一起做宝可方块吗？$"
+	.string "Oh, hello! Did you want to make some\n"
+	.string "{POKEBLOCK}[s] with our little group?$"
 
 BerryBlender_Text_OhDear:
-	.string "哎呀！$"
+	.string "Oh, dear!$"
 
 BerryBlender_Text_LeftUsInShock:
-	.string "哎呀呀……\p你让我们大吃一惊呢！$"
+	.string "Oh, dear me…\p"
+	.string "You've left us in shock!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks3:
-	.string "你当然知道怎么制作\n宝可方块，对吧？$"
+	.string "Naturally, you know how to make\n"
+	.string "{POKEBLOCK}[s], don't you?$"
 
 BerryBlender_Text_LetsBerryBlender3:
-	.string "好呀，亲爱的！\n我们开始吧！\p让我们来树果混合吧！$"
+	.string "Okay, dear!\n"
+	.string "Let's get started!\p"
+	.string "Let's [Berry Blender]!$"
 
 BerryBlender_Text_ExplainBerryBlending3:
-	.string "哎呀！\p那我好好给你解释下。\p当搅拌器的箭头转到\n你的标记时，按下A键。\p就这么简单。\n是不是很容易？$"
+	.string "Oh, dear!\p"
+	.string "Then, I'll explain it to you nicely.\p"
+	.string "When the [Blender]'s arrow spins to\n"
+	.string "your marker, press the A Button.\p"
+	.string "That's all it takes.\n"
+	.string "Isn't it simple?$"
 
 BerryBlender_Text_DontHaveAnyBerries3:
-	.string "你没有树果，\n对吧？\p如果没有树果，\n就做不了宝可方块。\p我们一直在这里制作宝可方块，\n等你找到一两颗树果后\l我们再一起制作吧。$"
+	.string "You don't have any [Berries],\n"
+	.string "do you?\p"
+	.string "If you don't have any [Berries],\n"
+	.string "you can't make any {POKEBLOCK}[s].\p"
+	.string "We'll always be making {POKEBLOCK}[s] here,\n"
+	.string "so let's make some together when\l"
+	.string "you get a [Berry] or two.$"
 
 BerryBlender_Text_PokeblockCaseIsFull3:
-	.string "看起来你的宝可方块盒\n已经满了。\p你应该先用掉些宝可方块\n然后再回来。$"
+	.string "Your {POKEBLOCK} [Case] is full,\n"
+	.string "it looks like.\p"
+	.string "You should use some {POKEBLOCK}[S] up\n"
+	.string "and then come back.$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "看起来你还没有\n获得宝可方块盒呢。\p你需要先有个宝可方块盒\n再回来。$"
+	.string "You haven't gotten a {POKEBLOCK} [Case]\n"
+	.string "yet, it looks like.\p"
+	.string "You need to get a {POKEBLOCK} [Case] before\n"
+	.string "you come back.$"
 
 BerryBlender_Text_SetNewBlenderRecord:
-	.string "好吧！今天我要创造混合器\n速度的新纪录！$"
+	.string "Okay! Today's going to be the day that\n"
+	.string "I set a new [Blender] speed record!$"
 
 BerryBlender_Text_LookGoodAtBlendingJoinUs:
-	.string "哎呀！\n你看起来很擅长混合呢。\l要加入我们吗？$"
+	.string "Oh, dear!\n"
+	.string "You look as if you're good at blending.\l"
+	.string "Would you like to join us?$"
 
 BerryBlender_Text_MakeDeliciousPokeblocks:
-	.string "我要制作美味的宝可方块\n让我的宝可梦更可爱。$"
+	.string "I'm going to make delicious {POKEBLOCK}[s]\n"
+	.string "and make my [Pokémon] cuter.$"
 
 BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
-	.string "宝可方块将和朋友们一起\n用树果在树果混合器中制作。\p在和朋友连接前需要先写入记录，\n可以吗？$"
+	.string "{POKEBLOCK}[s] will be made with your friends \n"
+	.string "from [Berries] in the [Berry Blender].\p"
+	.string "Is it okay to save the game before\n"
+	.string "linking with your friends?$"
 
 BerryBlender_Text_SearchingForFriends:
-	.string "正在寻找你的朋友……\n"
-	.string "…… B键：取消$"
+	.string "Searching for your friends…\n"
+	.string "… … B Button: Cancel$"
 
 BerryBlender_Text_Player1Arrived:
-	.string "{STR_VAR_1}到了。$"
+	.string "{STR_VAR_1} arrived.$"
 
 BerryBlender_Text_Player1And2Arrived:
-	.string "{STR_VAR_1}和{STR_VAR_2}到了。$"
+	.string "{STR_VAR_1} and {STR_VAR_2} arrived.$"
 
 BerryBlender_Text_AllPlayersArrived:
-	.string "{STR_VAR_1}、{STR_VAR_2}和\n"
-	.string "{STR_VAR_3}到了。$"
+	.string "{STR_VAR_1}, {STR_VAR_2}, and\n"
+	.string "{STR_VAR_3} arrived.$"
 
 BerryBlender_Text_NoBerriesLink:
-	.string "你没有树果。\n无法使用树果混合器。$"
+	.string "You have no [Berries].\n"
+	.string "The [Berry Blender] can't be used.$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
-	.string "你的宝可方块盒已满。\n无法使用树果混合器。$"
+	.string "Your {POKEBLOCK} [Case] is full.\n"
+	.string "The [Berry Blender] can't be used.$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "你没有宝可方块盒。\n无法使用树果混合器。$"
+	.string "You don't have a {POKEBLOCK} [Case].\n"
+	.string "The [Berry Blender] can't be used.$"
 
 BerryBlender_Text_LoveMakingPokeblocks:
-	.string "我超喜欢制作宝可方块。\p总是随身带着树果。$"
+	.string "I love making {POKEBLOCK}[s].\p"
+	.string "I always have some [Berries] with me.$"
 
 BerryBlender_Text_MakePokeblocksUsingBerryBlender:
-	.string "如果你愿意，我们可以用树果混合器\n一起制作宝可方块。$"
+	.string "If you'd like, we could make some\n"
+	.string "{POKEBLOCK}[s] together using the\l"
+	.string "[Berry Blender].$"
 
 BerryBlender_Text_DontHaveAnyBerriesHaveOne:
-	.string "哦？\n你没有树果吗？\p哎呀，这可不行啊。\p如果你不介意是剩下的，\n我可以给你一个我的树果。$"
+	.string "Oh?\n"
+	.string "You don't have any [Berries]?\p"
+	.string "Well, that won't do at all now, will it?\p"
+	.string "If you don't mind leftovers, you can\n"
+	.string "have one of my [Berries].$"
 
 BerryBlender_Text_UseItToMakePokeblocksTogether:
-	.string "我们可以用它在树果混合器里\n一起制作宝可方块。$"
+	.string "We'll use it to make {POKEBLOCK}[s] together\n"
+	.string "using the [Berry Blender].$"
 
 BerryBlender_Text_DontHaveAnyBerriesNoneToSpare:
-	.string "哎呀？\n你身上没有树果吗？\p要是我有剩下的，\n一定乐意分你一颗……\p可惜今天我也没多余的。\n实在不好意思啊。$"
+	.string "Oh?\n"
+	.string "You don't have any [Berries]?\p"
+	.string "If I had some left over, I'd gladly\n"
+	.string "give you one…\p"
+	.string "But, I don't have any to spare today.\n"
+	.string "Sorry about that.$"
 
 BerryBlender_EventScript_BerryBlender1::
 	lockall

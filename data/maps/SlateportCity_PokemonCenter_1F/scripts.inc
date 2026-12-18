@@ -25,8 +25,15 @@ SlateportCity_PokemonCenter_1F_EventScript_Woman::
 	end
 
 SlateportCity_PokemonCenter_1F_Text_RaiseDifferentTypesOfPokemon:
-    .string "想要我指点一下如何对战吗？\p你应该用较平衡的方式\n培育多种宝可梦。\p仅仅培育一只强大的\n宝可梦并不够，\p如果它的属性被克制，\n对战会处于相当被动的局面。$"
+	.string "Want a tip for battling?\p"
+	.string "I'd say it's raising different kinds\n"
+	.string "of [Pokémon] in a balanced manner.\p"
+	.string "It's no good to make just one\n"
+	.string "[Pokémon] strong.\p"
+	.string "If it has a type disadvantage,\n"
+	.string "it might not stand a chance.$"
 
 SlateportCity_PokemonCenter_1F_Text_TradedMonWithFriend:
-    .string "我和朋友交换宝可梦。\p如果交换来的宝可梦带有道具，\n我会更加兴奋的！$"
-
+	.string "I trade [Pokémon] with my friends.\p"
+	.string "If a traded [Pokémon] is holding an\n"
+	.string "item, it makes me twice as happy!$"

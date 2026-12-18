@@ -460,95 +460,205 @@ MauvilleCity_EventScript_RegisterWallyCall::
 	end
 
 MauvilleCity_Text_UncleHesTooPeppy:
-    .string "叔叔：我想是宝可梦\n让那孩子打起精神来的……\l但他好像有点兴奋过头了……$"
+	.string "[Uncle]: It's because of [Pokémon] that\n"
+	.string "this boy's got more pep, I suppose…\l"
+	.string "But he's become a bit too peppy…$"
 
 MauvilleCity_Text_WallyWantToChallengeGym:
-    .string "满充：叔叔，拜托你了。\p我想挑战这个道馆，\n我想试试我变得多强了。\p可以吗？$"
+	.string "[Wally]: Aww, [Uncle], please?\p"
+	.string "I want to challenge this [Gym] and see\n"
+	.string "how much better I've become.\p"
+	.string "Please? May I, please?$"
 
 MauvilleCity_Text_UncleYourePushingIt:
-    .string "叔叔：等等，满充。\p自从你开始和宝可梦旅行以来，\n确实成长了不少。\p但你不觉得现在就挑战道馆\n也太勉强了吗？$"
+	.string "[Uncle]: Now hold on, [Wally].\p"
+	.string "Since you started living with [Pokémon],\n"
+	.string "you have grown quite a lot stronger.\p"
+	.string "But don't you think you're pushing it\n"
+	.string "to suddenly challenge a [Gym]?$"
 
 MauvilleCity_Text_WallyWeCanBeatAnyone:
-    .string "满充：才不勉强！\p只要和拉鲁拉丝齐心协力的话，\n我们不会输给任何人！$"
+	.string "[Wally]: I'm not pushing it.\p"
+	.string "If I combine forces with [Ralts],\n"
+	.string "we can beat anyone!$"
 
 MauvilleCity_Text_WallyWillYouBattleMe:
-    .string "满充：啊，{PLAYER}！\p我比之前见面时\n要强多了。\p{PLAYER}，\n我想让你和叔叔看看！\p{PLAYER}，拜托了，\n和我对战吧！$"
+	.string "[Wally]: Oh! Hi, {PLAYER}!\p"
+	.string "I've gotten a lot stronger since\n"
+	.string "we met.\p"
+	.string "{PLAYER}, I want you and my [Uncle] to\n"
+	.string "understand that.\p"
+	.string "{PLAYER}, please, will you have\n"
+	.string "a battle with me?$"
 
 MauvilleCity_Text_WallyMyUncleWontKnowImStrong:
-    .string "满充：唔……{PLAYER}，如果你不跟我对战，\n叔叔就不会知道\l我真的变强了……$"
+	.string "[Wally]: Oh… If you won't battle me,\n"
+	.string "{PLAYER}, my [Uncle] won't know that I've\l"
+	.string "become really strong.$"
 
 MauvilleCity_Text_UncleCanYouBattleWally:
-    .string "叔叔：你是{PLAYER}{KUN}吧？\n为了满充，\l能请你和来一场对战吗？\p我想他现在这样\n是没法听得进劝的。$"
+	.string "[Uncle]: {PLAYER}{KUN}, was it?\n"
+	.string "On [Wally]'s behalf, can I ask you to\l"
+	.string "battle with him just this once?\p"
+	.string "I don't think he's going to listen to\n"
+	.string "any reason the way he is now.$"
 
 MauvilleCity_Text_WallyPleaseBattleMe:
-    .string "满充：{PLAYER}，拜托了！\n和我对战吧！$"
+	.string "[Wally]: {PLAYER}, please!\n"
+	.string "Battle with me, please.$"
 
 MauvilleCity_Text_WallyHereICome:
-    .string "满充：{PLAYER}，谢谢！\p那么……我要上了！$"
+	.string "[Wally]: {PLAYER}, thank you.\p"
+	.string "Okay… Here I come!$"
 
 MauvilleCity_Text_WallyDefeat:
-    .string "满充：…… …… …… ……\p…… …… …… ……\p我输了……$"
+	.string "[Wally]: … … … … … … …\p"
+	.string "… … … … … … … …\p"
+	.string "I lost…$"
 
 MauvilleCity_Text_WallyIllGoBackToVerdanturf:
-    .string "满充：叔叔……\n我会回绿茵镇的……$"
+	.string "[Wally]: [Uncle]…\n"
+	.string "I'll go back to [Verdanturf]…$"
 
 MauvilleCity_Text_ThankYouNotEnoughToBattle:
-    .string "{PLAYER}，谢谢你。\n果然做训练家真的\l很不容易啊……\p光是拥有自己的宝可梦\n让它们对战还不够，\l还算不上是真正的训练家……$"
+	.string "{PLAYER}, thank you.\n"
+	.string "Being a [Trainer] is tough, isn't it?\p"
+	.string "It's not enough just to have [Pokémon]\n"
+	.string "and make them battle. That isn't what\l"
+	.string "being a real [Trainer] is about.$"
 
 MauvilleCity_Text_UncleNoNeedToBeDown:
-    .string "叔叔：满充，\n别这么沮丧。\p想想是什么激励着你\n要变得越来越强的？\p好了，我们回家吧，\n大家都在等你呢。$"
+	.string "[Uncle]: [Wally], there's no need to be so\n"
+	.string "down on yourself.\p"
+	.string "Why, what's keeping you from becoming\n"
+	.string "stronger and stronger?\p"
+	.string "Come on, let's go home.\n"
+	.string "Everyone's waiting for you.$"
 
 MauvilleCity_Text_UncleVisitUsSometime:
-    .string "叔叔：{PLAYER}{KUN}，我刚刚才想起来，\n你就是那位看着满充捕捉他的\l第一只宝可梦的训练家吧？\p有空的话，\n来绿茵镇转转好吗？\l我想满充也会很开心的。$"
+	.string "[Uncle]: {PLAYER}{KUN}, it just dawned on me\n"
+	.string "that you must be the [Trainer] who kept\l"
+	.string "an eye out for [Wally] when he caught\l"
+	.string "his [Pokémon].\p"
+	.string "Why don't you visit us in [Verdanturf]\n"
+	.string "sometime?\l"
+	.string "I'm sure [Wally] would enjoy it.$"
 
 
 MauvilleCity_Text_WallyPokenavCall:
-    .string "…… …… ……\n…… …… ……哔！\p满充：啊，{PLAYER}！\p我只是想告诉你\n我叔叔刚给我买了个宝可导航！\p现在我随时都\n可以联系你了，{PLAYER}！\p…… …… ……\n…… …… ……咔哒！$"
+	.string "… … … … … …\n"
+	.string "… … … … … Beep!\p"
+	.string "[Wally]: Oh, hello, {PLAYER}!\p"
+	.string "I just wanted to tell you that\n"
+	.string "my uncle bought me a [PokéNav]!\p"
+	.string "Now I can get in touch with you\n"
+	.string "anytime, {PLAYER}!\p"
+	.string "… … … … … …\n"
+	.string "… … … … … Click!$"
 
 MauvilleCity_Text_RegisteredWally:
-    .string "把满充\n登记到宝可导航里了。$"
+	.string "Registered [Wally]\n"
+	.string "in the [PokéNav].$"
 
 MauvilleCity_Text_ScottYouDidntHoldBack:
-    .string "亚希达：嘿嘿……\n刚才的对战我都看到了！\p那个叫满充的男孩\n是你的朋友吧？\p即便如此你还是全力以赴\n漂亮地取胜了！\p没错！这才是真正的\n宝可梦对战！\p我所欣赏的就是这样的训练家！\p…… …… ……\n我会继续为你加油的！$"
+	.string "[Scott]: Hehe…\n"
+	.string "I was watching that match!\p"
+	.string "You're friends with that boy [Wally],\n"
+	.string "aren't you?\p"
+	.string "But you didn't hold anything back\n"
+	.string "and beat him impressively.\p"
+	.string "Yeah! That's what a real [Pokémon]\n"
+	.string "battle is all about!\p"
+	.string "I idolize [Trainers] like that!\p"
+	.string "… … … … … …\n"
+	.string "I'll be cheering for you!$"
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
-    .string "铁旋：嗨，{PLAYER}{KUN}！\n你看起来挺精神嘛！\l不错，不错，啊哈哈哈哈！\p好！我决定了！\n{PLAYER}{KUN}，我需要帮助！\p紫堇市这里有一个\n叫做新紫堇的地下区域。\p{PLAYER}{KUN}，希望你能\n去那里关掉发电器。\p最近发电器的运转有些失控，\n现在那里不是很安全。\p给，这是进入\n新紫堇的钥匙。$"
+	.string "[Wattson]: Oh, {PLAYER}{KUN}!\n"
+	.string "You look like you have a lot of zip!\l"
+	.string "That's a good thing, wahahahaha!\p"
+	.string "Fine! I've decided!\n"
+	.string "I need a favor, {PLAYER}{KUN}!\p"
+	.string "[Mauville City] has an underground\n"
+	.string "sector called [New Mauville].\p"
+	.string "{PLAYER}{KUN}, I'd like you to go there and\n"
+	.string "switch off the [Generator].\p"
+	.string "The [Generator] has been running a bit\n"
+	.string "haywire. It's getting unsafe.\p"
+	.string "Here, this is the [Key] to get into\n"
+	.string "[New Mauville].$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
-    .string "铁旋：不用担心，\n这对你应该是小菜一碟。\p从110号道路用冲浪一小段\n就到新紫堇的入口了。\p那就这么说定了，我相信你！\n啊哈哈哈哈！$"
+	.string "[Wattson]: Don't you worry about it.\n"
+	.string "It won't be a challenge to you.\p"
+	.string "The entrance to [New Mauville] is just\n"
+	.string "a short [Surf] away from [Route] 110.\p"
+	.string "That's it, then, you have my trust!\n"
+	.string "Wahahahaha!$"
 
 MauvilleCity_Text_WattsonThanksTakeTM:
-    .string "铁旋：啊哈哈哈哈！\p我就知道，{PLAYER}{KUN}！\n我就知道叫你去肯定没问题！\p这是我的谢礼——\n十万伏特的招式学习器！\p来，收下它吧！$"
+	.string "[Wattson]: Wahahahaha!\p"
+	.string "I knew it, {PLAYER}{KUN}! I knew I'd made\n"
+	.string "the right choice asking you!\p"
+	.string "This is my thanks--a TM containing\n"
+	.string "[Thunderbolt]!\p"
+	.string "Go on, you've earned it!$"
 
 MauvilleCity_Text_WattsonYoungTakeCharge:
-    .string "铁旋：啊哈哈哈哈！\p我最喜欢看到年轻人\n挑起重担，引领这个时代！$"
+	.string "[Wattson]: Wahahahaha!\p"
+	.string "It pleases me to no end to see\n"
+	.string "the young step up and take charge!$"
 
 MauvilleCity_Text_NurseHurtMonBackToHealth:
-    .string "你知道吗，看着宝可梦对战\n真是太棒了……\p但如果你的宝可梦受了伤，\n就得赶快帮它治疗。$"
+	.string "You know, it's cool to have [Pokémon]\n"
+	.string "battles and stuff…\p"
+	.string "But if your [Pokémon] gets hurt,\n"
+	.string "you have to nurse it back to health.$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
-    .string "这个镇子的道路\n通向四面八方。\p因此在这里\n能见到各式各样的人。$"
+	.string "The roads of this town stretch north\n"
+	.string "and south, and east and west.\p"
+	.string "Because of that, we get all sorts of\n"
+	.string "people coming through.$"
 
 MauvilleCity_Text_RydelVeryGenerous:
-    .string "你去过风野的自行车行了吗？\p那里的主人风野\n是个很大方的人。$"
+	.string "Have you been to [Rydel's Cycles] yet?\p"
+	.string "[Rydel], the owner, is a very generous\n"
+	.string "man.$"
 
 MauvilleCity_Text_PokemonCanJumpYouOnBike:
-    .string "就算你骑着自行车，\n野生宝可梦也会跳出来袭击你。$"
+	.string "Even if you're riding a [Bike],\n"
+	.string "wild [Pokémon] could jump you.$"
 
 MauvilleCity_Text_CitySign:
-    .string "这里是紫堇市。\n“流光溢彩的欢乐城市！”$"
+	.string "[Mauville City]\n"
+	.string "“The bright and shiny city of fun!”$"
 
 MauvilleCity_Text_GymSign:
-    .string "紫堇市宝可梦道馆\n馆主：铁旋\l“开朗的电击大叔！”$"
+	.string "[Mauville City Pokémon Gym]\n"
+	.string "[Leader]: [Wattson]\l"
+	.string "“The cheerfully electrifying man!”$"
 
 MauvilleCity_Text_BikeShopSign:
-    .string "“骑车到砂石路上去，\n晃动爱车的灵魂！”\l风野自行车店$"
+	.string "“Ride in gravel and shake up your\n"
+	.string "soul!”\l"
+	.string "[Rydel's Cycles]$"
 
 MauvilleCity_Text_GameCornerSign:
-    .string "“大家的游乐场！”\n紫堇游戏城$"
+	.string "“The play spot for all!”\n"
+	.string "[Mauville Game Corner]$"
 
 MauvilleCity_Text_ExplainTV:
-    .string "嗨，你看电视了吗？\p最近电视台\n设立了很多新节目。\p电视太棒了，有一次我意外地\n发现我朋友上电视了。\p而且有时候电视台根本不告诉你\n你就会出现在荧屏上了。\p希望哪天我也\n能上电视，\p所以你要经常\n看电视哦。$"
+	.string "Hi, do you check out TV at all?\p"
+	.string "They've added a bunch of cool new\n"
+	.string "shows recently.\p"
+	.string "TV is so cool. I've seen my friends on\n"
+	.string "TV just out of the blue.\p"
+	.string "And, sometimes, they even put you on TV\n"
+	.string "without telling you.\p"
+	.string "I wish I would be on TV sometime.\p"
+	.string "That's why I think you should check\n"
+	.string "out TVs whenever you can.$"
 
 MauvilleCity_Text_BeenCheckingOutTV:
-    .string "嗨，你看过电视了吗？$"
+	.string "Hi, have you been checking out TVs?$"

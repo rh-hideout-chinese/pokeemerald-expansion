@@ -52,92 +52,131 @@ SootopolisCity_Gym_B1F_EventScript_Daphne::
 	end
 
 SootopolisCity_Gym_B1F_Text_AndreaIntro:
-    .string "给你看看我从馆主亚当那里\n学到的超凡的技术！$"
+	.string "I'll show you the sublime techniques\n"
+	.string "I learned from our [Leader Juan]!$"
 
 SootopolisCity_Gym_B1F_Text_AndreaDefeat:
-    .string "请原谅我，亚当……$"
+	.string "Please forgive me, [Juan]…$"
 
 SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
-    .string "看看踩碎所有地板后\n会发生什么吧。$"
+	.string "Watch what happens if you crack all\n"
+	.string "the floor tiles.$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
-    .string "你一路到这儿来，\n但却不可能见到亚当，\p因为你会输给我！$"
+	.string "You came all the way here, but you won't\n"
+	.string "get to see [Juan].\p"
+	.string "Not if you lose to me, you won't!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyDefeat:
-    .string "你真强！\n我被你可爱的外表骗过了！$"
+	.string "You're strong!\n"
+	.string "I was fooled by your cute looks!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyPostBattle:
-    .string "你也许能够躲过\n被亚当一击打倒的命运。$"
+	.string "You might be good enough to avoid\n"
+	.string "being wiped out in one hit by [Juan].$"
 
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
-    .string "亚当对战时的\n样子……\p我被那令人心醉的美丽吸引，\n才决定成为训练家。$"
+	.string "The sight of [Juan] conducting\n"
+	.string "a battle…\p"
+	.string "The very beauty of it compelled me to\n"
+	.string "become a [Trainer].$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
-    .string "你的对战比我\n更加美丽……$"
+	.string "You battled with more beauty than\n"
+	.string "I could muster…$"
 
 SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
-    .string "你的对战\n非常优雅。\p啊……跟宝可梦在一起\n真幸运。$"
+	.string "The grace you bring to battle is\n"
+	.string "fabulous.\p"
+	.string "Oh… I'm so fortunate to have found\n"
+	.string "[Pokémon].$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
-    .string "让我告诉你\n对战的严酷吧。$"
+	.string "I should teach you how harsh battles\n"
+	.string "can be.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieDefeat:
-    .string "啊，\n你很强。$"
+	.string "Oh.\n"
+	.string "You're strong.$"
 
 SootopolisCity_Gym_B1F_Text_ConniePostBattle:
-    .string "告诉你一件事吧。\p如果你想走到亚当那儿，\n就得在每块地板上走过一次。$"
+	.string "I'll tell you something good.\p"
+	.string "If you want to reach [Juan], you\n"
+	.string "need to walk on each floor tile once.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
-    .string "丰缘地区最高水平的\n宝可梦道馆……\p就是琉璃市道馆。$"
+	.string "The [Pokémon Gym] of the highest level\n"
+	.string "in the [Hoenn] region…\p"
+	.string "That's the [Sootopolis Gym].$"
 
 SootopolisCity_Gym_B1F_Text_BridgetDefeat:
-    .string "你的水平更高！$"
+	.string "What a high level you are!$"
 
 SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
-    .string "比起成为强大的道馆的一员，\n我想在其他地方训练会\l让你变得更强。\l但无论如何，那都更有趣一些。$"
+	.string "Rather than being satisfied by being\n"
+	.string "in a strong [Gym], I imagine training in\l"
+	.string "other places will make you stronger.\l"
+	.string "But above all, it looks more fun.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
-    .string "我和亚当一起\n训练宝可梦，\p别以为你能轻易打倒我。$"
+	.string "I train my [Pokémon] together with\n"
+	.string "[Juan].\p"
+	.string "Don't think I'm a pushover.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaDefeat:
-    .string "我被打败了……$"
+	.string "I was beaten…$"
 
 SootopolisCity_Gym_B1F_Text_OliviaPostBattle:
-    .string "看来你有潜力，\n为何不和我们一起训练呢？$"
+	.string "I think you have potential.\n"
+	.string "Why don't you stay and train with us?$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyIntro:
-    .string "优雅地滑过冰面，\n道路却没有交叉……\p能做到这一点的训练家\n才拥有最高雅的美丽！$"
+	.string "A graceful glide across the ice while\n"
+	.string "crossing no lines…\p"
+	.string "A [Trainer] putting on that performance\n"
+	.string "would be elegantly beautiful!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyDefeat:
-    .string "啊，打扰了。$"
+	.string "Well, excuse me?!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
-    .string "很明显，\n一个训练家有多强\l与年龄并无关系。$"
+	.string "This is really obvious, but how strong\n"
+	.string "you are as a [Trainer] has nothing to do\l"
+	.string "with how young or old you are.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
-    .string "当我和宝可梦在一起时，\n时光飞逝得连说声“呀”都来不及！$"
+	.string "When I'm with my [Pokémon], the time\n"
+	.string "flies by before you can say, “Oops!”$"
 
 SootopolisCity_Gym_B1F_Text_BethanyDefeat:
-    .string "呀！$"
+	.string "Oops!$"
 
 SootopolisCity_Gym_B1F_Text_BethanyPostBattle:
-    .string "真希望我能在说“呀”之前\n就忘记这场注定的失败！$"
+	.string "I wish I could forget about lost causes\n"
+	.string "before I can manage an “Oops!”$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaIntro:
-    .string "我的稀有宝可梦\n也会和我一起战斗。$"
+	.string "I can battle with really rare [Pokémon]\n"
+	.string "if you'd like.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaDefeat:
-    .string "哎呀！你仔细看过\n我的宝可梦了吗？$"
+	.string "Oh, there now! Did you have a good look\n"
+	.string "at my [Pokémon]?$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaPostBattle:
-    .string "我来到这道馆只因\n亚当会欣赏我亲爱的宝可梦。\p啊，如果我还年轻的时候\n就遇到了亚当多好……$"
+	.string "I came to this [Gym] because [Juan]\n"
+	.string "praised me for my darling [Pokémon].\p"
+	.string "Oh, if only I'd met [Juan] years ago\n"
+	.string "when I was younger…$"
 
 SootopolisCity_Gym_B1F_Text_BriannaIntro:
-    .string "嘻嘻……\n你那严肃的面孔真迷人。$"
+	.string "Giggle…\n"
+	.string "Your grim look is so charming.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaDefeat:
-    .string "呀，天啊，\n我太小看你了。$"
+	.string "Oh, dear.\n"
+	.string "I went much too easy on you.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaPostBattle:
-    .string "你根本碰不到亚当分毫，\n嘻嘻，我肯定……$"
-
+	.string "You couldn't lay a finger on [Juan],\n"
+	.string "I'm sure. Giggle…$"

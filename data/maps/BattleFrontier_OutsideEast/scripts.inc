@@ -231,97 +231,206 @@ BattleFrontier_OutsideEast_EventScript_Camper::
 	end
 
 BattleFrontier_OutsideEast_Text_BattleTowerSign:
-    .string "这里是对战塔！\n不断连胜！最强训练家！$"
+	.string "This is the [Battle Tower]!\n"
+	.string "Keep the win streak as the toughest\l"
+	.string "[Trainer]!$"
 
 BattleFrontier_OutsideEast_Text_BattlePalaceSign:
-    .string "这里是对战宫殿！\n好好注视！宝可梦对战！$"
+	.string "This is the [Battle Palace]!\n"
+	.string "Keep your eyes on [Pokémon] battles!$"
 
 BattleFrontier_OutsideEast_Text_BattleArenaSign:
-    .string "这里是对战竞技场！\n聚集吧！最强队伍！$"
+	.string "This is the [Battle Arena]!\n"
+	.string "Let the toughest teams gather!$"
 
 BattleFrontier_OutsideEast_Text_BattlePyramidSign:
-    .string "这里是对战金字塔！\n前进吧！探索式对战！$"
+	.string "This is the [Battle Pyramid]!\n"
+	.string "Advance through the Battle Quest!$"
 
 BattleFrontier_OutsideEast_Text_RankingHallSign:
-    .string "对战开拓区排名大厅\n关注最新的纪录！$"
+	.string "[Battle Frontier Ranking Hall]\n"
+	.string "Set your sights on new records!$"
 
 BattleFrontier_OutsideEast_Text_ExchangeCornerSign:
-    .string "对战点数兑换服务区\n兑换你的对战点数！$"
+	.string "[Battle Point Exchange Service Corner]\n"
+	.string "Exchange your Battle Points!$"
 
 BattleFrontier_OutsideEast_Text_BattleTowerFeelsSpecial:
-    .string "哇！\n好大！\p对战塔看起来很特别，\n和别的建筑都不同。$"
+	.string "Wow!\n"
+	.string "It's huge!\p"
+	.string "The [Battle Tower] feels special.\n"
+	.string "It's different from the others.$"
 
 BattleFrontier_OutsideEast_Text_ConquerLeagueAndFrontier:
-    .string "我的目标是征服整个\n对战开拓区和\l宝可梦联盟。\p如果成功了的话……\p我……我就去求我家隔壁\n的咪咪跟我做朋友！$"
+	.string "My grand ambition is to conquer both\n"
+	.string "the [Battle Frontier] and the [Pokémon]\l"
+	.string "[League].\p"
+	.string "And if my dream comes true…\p"
+	.string "I… I'm going to ask [Mimi] next door\n"
+	.string "if she will be friends with me!$"
 
 BattleFrontier_OutsideEast_Text_PyramidTooHarsh:
-    .string "对战金字塔实在是太难了！\n我想我是走不到最上层了。\p实在没有其他办法的话，\n也许我可以试试从外面爬上去……$"
+	.string "The [Battle Pyramid]'s too harsh!\n"
+	.string "I just can't make it to the top!\p"
+	.string "Since I'm out of options, maybe I can\n"
+	.string "climb the outside…$"
 
 BattleFrontier_OutsideEast_Text_ThriveInDarkness:
-    .string "我是在黑暗中长大的……\n是的……哪里最适合我？\l必然是对战金字塔……\p在黑暗中探索的时候\n你是不是也会陷入完全的绝望？$"
+	.string "I thrive in darkness…\n"
+	.string "Yes… What is worthy of me?\l"
+	.string "None other than the [Battle Pyramid]…\p"
+	.string "What say you to wandering in darkness\n"
+	.string "and in utter and total desperation?$"
 
 BattleFrontier_OutsideEast_Text_PutTogetherUltimateTeam:
-    .string "我一个星期没有睡觉了，\n但我已经找到了最强组合！\p我是绝对不会输的，我没开玩笑，\n我们的风暴会席卷对战竞技场！$"
+	.string "I didn't sleep for a week, but then\n"
+	.string "I put together the ultimate team!\p"
+	.string "I can't see myself losing, no joke.\n"
+	.string "We're storming the [Battle Arena]!$"
 
 BattleFrontier_OutsideEast_Text_DidScottBringYouHere:
-    .string "你也是亚希达带来的吗？\n那家伙到底是什么人？\p他好像总能发现\n天才训练家，不过……\p我从来没见过\n他跟别人对战。$"
+	.string "Did [Scott] bring you here, too?\n"
+	.string "What is it with that guy?\p"
+	.string "It sounds like he really does know\n"
+	.string "how to spot talented [Trainers], but…\p"
+	.string "I've never seen him battling in person\n"
+	.string "ever.$"
 
 BattleFrontier_OutsideEast_Text_BelieveInYouBuddy:
-    .string "兹格！\n我相信你能行的，伙计！\p我的小兹格赢了的话\n什么好东西都买给你！$"
+	.string "[Zigg]!\n"
+	.string "I believe in you, little buddy!\p"
+	.string "I'll make my little [Zigg] any favorite\n"
+	.string "tasty treats you like if you win!$"
 
 BattleFrontier_OutsideEast_Text_ZigzagoonLooksVacant:
-    .string "蛇纹熊看起来挺清闲……$"
+	.string "[Zigzagoon] looks vacant…$"
 
 BattleFrontier_OutsideEast_Text_PeopleCallMeBusybody:
-    .string "大家都说我爱管闲事，\n但我总是忍不住啊。\p你的帽子歪了！\n啊，天哪，地上有垃圾！\l哎呀，到晚饭时间了！\p真不知道我究竟能不能\n安静地看对战宫殿里的对战……$"
+	.string "People call me a busybody,\n"
+	.string "but I can't help it.\p"
+	.string "Your hat's on crooked!\n"
+	.string "Oh, no, trash on the ground!\l"
+	.string "Oops, it's almost dinnertime!\p"
+	.string "I don't know if I can stand to just\n"
+	.string "watch at the [Battle Palace]…$"
 
 BattleFrontier_OutsideEast_Text_OnceBeatGymLeader:
-    .string "也许我看起来不像那种人，\n但我确实打败过道馆馆主。\p哎，我是不是应该再做一些什么\n来保持我的荣誉？$"
+	.string "I may not look that impressive now,\n"
+	.string "but I once beat a [Gym Leader].\p"
+	.string "Who knows, maybe I should give it\n"
+	.string "another shot at glory.$"
 
 BattleFrontier_OutsideEast_Text_FastOnBikeAndBattles:
-    .string "我骑自行车很快，\n对战的时候也一样快。\p眨眼之间我就可以\n赢得对战！$"
+	.string "I'm fast on my [Bike], and that goes for\n"
+	.string "the way I battle, too.\p"
+	.string "I win matches in the blink of\n"
+	.string "an eye!$"
 
 BattleFrontier_OutsideEast_Text_BetterThanDaddyAtPokemon:
-    .string "对于宝可梦，我比爸爸\n还要更胜一筹。$"
+	.string "I'm better than my daddy\n"
+	.string "at [Pokémon].$"
 
 BattleFrontier_OutsideEast_Text_GoRackUpSomeWinsForDaddy:
-    .string "去吧，小甜心！\n为了爸爸取得胜利吧！\p你和你妈妈一样，\n绝对能够主导对战！$"
+	.string "Go on, my baby sweetie!\n"
+	.string "Go rack up some wins for Daddy!\p"
+	.string "You're just like your mother,\n"
+	.string "so you'll be dominating!$"
 
 BattleFrontier_OutsideEast_Text_HeardPrettyGirlAtBattleArena:
-    .string "这一路过来可真不容易！\n但我可是听说对战竞技场\l有个无比漂亮的女孩。\p结果你知道我只\n找到了什么吗？\p一大群满身汗臭的\n粗野武术家！$"
+	.string "It wasn't easy getting here,\n"
+	.string "but I'd heard about this knockout\l"
+	.string "pretty girl at the [Battle Arena].\p"
+	.string "Instead of her, do you know what\n"
+	.string "I found?\p"
+	.string "A whole teeming mob of sweaty,\n"
+	.string "stinky, and primitive martial artists!$"
 
 BattleFrontier_OutsideEast_Text_SometimesImportantOldManInThere:
-    .string "有时候能看到这位看上去\n明显是大人物的老人到这儿来，\p他的宝可梦真强，\n但他本人看起来很和善。$"
+	.string "I sometimes see this really important-\n"
+	.string "looking old man going in there.\p"
+	.string "He has these really awesome [Pokémon].\n"
+	.string "He seems really nice, though.$"
 
 BattleFrontier_OutsideEast_Text_LegendOfBattlePyramid:
-    .string "你听说过那个关于\n对战金字塔的传说吗？\p当一位勇敢的训练家到达\n金光闪闪的顶峰之时，\l就会有一个人出现在人群中。\p你知道这个传说吗？\n哈哈，你当然不知道！\l这是我刚刚编的！\p至于这是什么意思，\n那是，呃，不告诉你！$"
+	.string "Do you know it?\n"
+	.string "The legend of the [Battle Pyramid]?\p"
+	.string "When there comes a confident [Trainer]\n"
+	.string "reaching for the golden pinnacle,\l"
+	.string "there shall appear a man among men.\p"
+	.string "Don't know that legend?\n"
+	.string "Well, of course not!\l"
+	.string "I just made it up!\p"
+	.string "What's it supposed to mean?\n"
+	.string "That, my friend, I can't say!$"
 
 BattleFrontier_OutsideEast_Text_GotWipedOut:
-    .string "可恶！\n我以前从来没输过！\p但一到这里我就被\n毫不留情地打败了！\p然后还被人说我根本没有才能？！\n可恶！$"
+	.string "Man! Oh man!\n"
+	.string "I've never lost once before!\p"
+	.string "But I got wiped out with no saving\n"
+	.string "grace at all!\p"
+	.string "And then I'm told I don't have any\n"
+	.string "talent?! Man!$"
 
 BattleFrontier_OutsideEast_Text_ToughTrainerInBattleTower:
-    .string "这个人在挑战\n对战塔的时候\l碰上了个非常强的训练家。\p唉，现在他变成这样了……\p挑战对战塔的话\n一定要三思而后行。$"
+	.string "This guy ran into a horribly tough\n"
+	.string "[Trainer] while he was on the [Battle]\l"
+	.string "[Tower] challenge.\p"
+	.string "Now look at him…\p"
+	.string "You need to be cautious if you ever\n"
+	.string "decide to go to the [Battle Tower].$"
 
 BattleFrontier_OutsideEast_Text_EnoughBattlePointsForDoll:
-    .string "好了！\n终于攒够了对战点数！\p可以再换一个\n毛绒玩具了！$"
+	.string "Yes!\n"
+	.string "I've finally got enough Battle Points!\p"
+	.string "I guess I'll trade for another giant\n"
+	.string "plush [Doll]!$"
 
 BattleFrontier_OutsideEast_Text_LikeToHaveNameRecordedHere:
-    .string "啊哈哈！\n这里就是排名大厅！\p我要让历史记住我这个\n超级冠军，把我的名字记录在这里，\l让所有的子孙后代都能看到！$"
+	.string "Oh, yeah, okay!\n"
+	.string "So this is the [Ranking Hall]!\p"
+	.string "I'd like to go down in history as\n"
+	.string "a super champ and have my name\l"
+	.string "recorded here for posterity.$"
 
 BattleFrontier_OutsideEast_Text_CanDoAnythingWithYou:
-    .string "只要有你在身边，我会无往不利。$"
+	.string "With you by my side, I can do anything.$"
 
 BattleFrontier_OutsideEast_Text_PowerOfOurLoveWillOvercome:
-    .string "哦哦，亲爱的，你太棒了！\p哦哦，我再也等不及了！\p我们马上去挑战\n多人对战间吧！\p如果我们一起去对战沙龙，\n我们之间爱的力量一定会\l使我们战胜所有人。\p啊，亲爱的，在我们两人面前，\n一切都像推倒多米诺一样！$"
+	.string "Ooh, darling, you are so wonderful!\p"
+	.string "Ooh, I just can't wait anymore!\p"
+	.string "Let's go to a [Multi Battle Room]\n"
+	.string "right this instant!\p"
+	.string "If we get together in the [Battle Salon],\n"
+	.string "the power of our love will overcome\l"
+	.string "everyone we meet.\p"
+	.string "Why, before us, darling, everything\n"
+	.string "will topple like dominoes!$"
 
 BattleFrontier_OutsideEast_Text_FrontierNotExclusivelyForToughTrainers:
-    .string "对战开拓区并不是\n强大的训练家专属的，\p似乎很多拥有特别能力的人\n也在被邀请的行列。\p那个亚希达……\p他建造这个地方一定有着\n远大的目标……$"
+	.string "The [Battle Frontier] isn't exclusively\n"
+	.string "for tough [Trainers].\p"
+	.string "Many people with special abilities\n"
+	.string "have been invited, it seems.\p"
+	.string "That man [Scott]…\p"
+	.string "He may have built this place to serve\n"
+	.string "a bigger objective…$"
 
 BattleFrontier_OutsideEast_Text_OddTreeHereSeemsToWiggle:
-    .string "打扰一下，年轻人，\n你的视力还可以吧？\p我刚才看到那边有棵奇怪的树\n好像在摇摆。$"
+	.string "Excuse me, young one.\n"
+	.string "Have you good eyesight?\p"
+	.string "There is an odd tree past here, and to\n"
+	.string "my tired eyes it seems to wiggle.$"
 
 BattleFrontier_OutsideEast_Text_OnceAnOddTreePastHere:
-    .string "打扰一下，年轻人，\n你的记忆力还可以吧？\p我好像记得那边曾经\n有棵奇怪的树。$"
+	.string "Excuse me, young one.\n"
+	.string "Have you a good memory?\p"
+	.string "I have this feeling there once was\n"
+	.string "an odd tree past here.$"
 
 BattleFrontier_OutsideEast_Text_StickyMonWithLongTail:
-    .string "我……\n我看见了！\p是一只举着长长尾巴的\n小小的宝可梦！\p刚才它藏在一块大石头底下，\n还一直偷偷地盯着我看！$"
+	.string "I…\n"
+	.string "I saw it!\p"
+	.string "There was a sticky sort of a [Pokémon]\n"
+	.string "with a long tail up ahead!\p"
+	.string "It was hiding under a boulder, and\n"
+	.string "it kept staring at me!$"

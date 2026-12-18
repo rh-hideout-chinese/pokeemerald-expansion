@@ -42,52 +42,52 @@ PokemonTower_5F_EventScript_Janae::
 	end
 
 PokemonTower_5F_Text_RestHereInPurifiedSpace::
-    .string "过来，孩子！\n"
-    .string "我已经净化了这里！\l"
-    .string "在这里回复体力吧。$"
+	.string "Come, child!\n"
+	.string "I have purified this space.\l"
+	.string "You can rest here.$"
 
 PokemonTower_5F_Text_TammyIntro::
-    .string "给……我……\n"
-    .string "你的……全部……$"
+	.string "Give…me…\n"
+	.string "your…all…$"
 
 PokemonTower_5F_Text_TammyDefeat::
-    .string "呼！$"
+	.string "Gasp!$"
 
 PokemonTower_5F_Text_TammyPostBattle::
-    .string "我被控制了。$"
+	.string "I was under possession.$"
 
 PokemonTower_5F_Text_RuthIntro::
-    .string "你……应该……\n"
-    .string "加入……我们……$"
+	.string "You…shall…\n"
+	.string "join…us…$"
 
 PokemonTower_5F_Text_RuthDefeat::
-    .string "真是一场恶梦！$"
+	.string "What a nightmare!$"
 
 PokemonTower_5F_Text_RuthPostBattle::
-    .string "我有些失态了。$"
+	.string "I was possessed.$"
 
 PokemonTower_5F_Text_KarinaIntro::
-    .string "僵尸！$"
+	.string "Zombies!$"
 
 PokemonTower_5F_Text_KarinaDefeat::
-    .string "哈？$"
+	.string "Ha?$"
 
 PokemonTower_5F_Text_KarinaPostBattle::
-    .string "我恢复了理智。$"
+	.string "I regained my senses.$"
 
 PokemonTower_5F_Text_JanaeIntro::
-    .string "恩……\n"
-    .string "啊……$"
+	.string "Urgah…\n"
+	.string "Urff…$"
 
 PokemonTower_5F_Text_JanaeDefeat::
-    .string "哇！$"
+	.string "Whoo!$"
 
 PokemonTower_5F_Text_JanaePostBattle::
-    .string "尽管我在山上不断地修行\n"
-    .string "却还是堕入了邪念……$"
+	.string "I fell to evil spirits despite my\n"
+	.string "training in the mountains…$"
 
 PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed::
-    .string "进入了净化和被保护的区域。\p"
-    .string "{PLAYER}的宝可梦\n"
-    .string "全都恢复了体力。$"
-
+	.string "Entered the purified and protected\n"
+	.string "zone.\p"
+	.string "{PLAYER}'s [Pokémon] were fully\n"
+	.string "healed.$"

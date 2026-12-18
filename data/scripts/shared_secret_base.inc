@@ -202,14 +202,14 @@ SecretBase_EventScript_SkittyTV::
 	end
 
 SecretBase_Text_SmallIndentInWall::
-	.string "墙上有个凹洞。$"
+	.string "There's a small indent in the wall.$"
 
 SecretBase_Text_IndentUseSecretPower::
-	.string "墙上有个凹洞。\p"
-	.string "使用秘密之力吗？$"
+	.string "There's a small indent in the wall.\p"
+	.string "Use the [Secret Power]?$"
 
 SecretBase_Text_DiscoveredSmallCavern::
-	.string "发现一个小洞穴！$"
+	.string "Discovered a small cavern!$"
 
 SecretBase_Text_WantToMakeYourSecretBaseHere:
-	.string "想在这里建造秘密基地吗？$"
+	.string "Want to make your [Secret Base] here?$"

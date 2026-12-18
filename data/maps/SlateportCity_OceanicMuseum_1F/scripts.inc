@@ -223,80 +223,155 @@ SlateportCity_OceanicMuseum_1F_Movement_FamiliarGruntExitNorth:
 	step_end
 
 SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter:
-    .string "欢迎来到海洋科学博物馆。\p参观费是¥50。\n您要参观吗？$"
+	.string "Welcome to the [Oceanic Museum].\p"
+	.string "The entrance fee is ¥50.\n"
+	.string "Would you like to enter?$"
 
 SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself:
-    .string "祝您愉快。$"
+	.string "Please enjoy yourself.$"
 
 SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
-    .string "嗯？很抱歉，\n您似乎没有带够钱。$"
+	.string "Oh? I'm sorry, but you don't seem to\n"
+	.string "have enough money.$"
 
 SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
-    .string "哦？您和刚刚离开的那些人\n是一起的吗？\p只剩下您一个了，\n您最好快些赶上他们！$"
+	.string "Oh? You're with that group that\n"
+	.string "went in earlier?\p"
+	.string "You're the only one who's late.\n"
+	.string "You'd better go catch up to them!$"
 
 SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
-    .string "我们海洋队永远\n站在正义的一方！$"
+	.string "We, [Team Aqua], exist for the good\n"
+	.string "of all!$"
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
-    .string "上面要我们在这儿集合，\n所以我们都来了，但是……\p老大还没来。$"
+	.string "We were told to assemble here,\n"
+	.string "so we did, but…\p"
+	.string "Our [Boss], the linchpin, isn't here.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
-    .string "如果偷走这儿的东西，\n能让我一夜暴富吗？$"
+	.string "If I ripped off the stuff here,\n"
+	.string "would it make me rich?$"
 
 SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
-    .string "我觉得在这里\n我会做出些坏事来……$"
+	.string "What I learn here, I can put to use on\n"
+	.string "nefarious deeds…$"
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
-    .string "如果不是那些蠢货在卡那兹市\n搞砸了，我们怎么会到这儿来！$"
+	.string "If our goons didn't bungle things\n"
+	.string "in [Rustboro], we wouldn't be here!$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-    .string "我没带够¥50，从接待员那儿\n混进来花了不少时间。$"
+	.string "I didn't have ¥50, so it took a long\n"
+	.string "time getting by the receptionist.$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
-    .string "我想了解大海，\n把那些知识融入我的对战中。$"
+	.string "I want to learn about the sea and\n"
+	.string "use that knowledge for battling.$"
 
 SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
-    .string "一看到大海\n我就会感到头晕！\p对我来说，楠木馆长\n是最大的榜样！$"
+	.string "I get all giddy and gooey when\n"
+	.string "I see the sea!\p"
+	.string "For me, [Capt. Stern] is the number\n"
+	.string "one role model!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
-    .string "大海一望无际，\n无限深沉……\p里面一定还有很多\n我们所不知道的宝可梦。$"
+	.string "The sea is vast without end, and\n"
+	.string "infinitely deep…\p"
+	.string "There must be many [Pokémon] that\n"
+	.string "we don't know about.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
-    .string "我想要只海中的宝可梦。\p抱着它们的感觉\n一定很奇妙。$"
+	.string "I want a sea [Pokémon].\p"
+	.string "I think it would feel cool and nice\n"
+	.string "to hug.$"
 
 SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
-    .string "哎呀！\n你在这儿干什么？\p我？我是之前被你狠狠教训过的\n海洋队队员，记得吗？\l就在卡绿隧道那里？\p这个给你！\n原谅我吧！$"
+	.string "Aiyeeeh!\n"
+	.string "What are you doing here?\p"
+	.string "Me? I'm the [Team Aqua] member\n"
+	.string "you thumped before, remember?\l"
+	.string "Back in [Rusturf Tunnel]?\p"
+	.string "Here, take this!\n"
+	.string "You have to forgive me!$"
 
 SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain:
-    .string "比起我来，\n这个招式学习器更适合你。\p希望下次不要再见面了！\n啊哈哈哈！$"
+	.string "That TM, it suits you more than it\n"
+	.string "does me.\p"
+	.string "Hope I never see you again!\n"
+	.string "Wahahaha!$"
 
 SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis:
-    .string "啊噢，拜托了！\n拿着这个，放我走吧！$"
+	.string "Awww, come on!\n"
+	.string "You have to take this and let me go!$"
 
 SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
-    .string "蓝色的液体在\n玻璃容器中盘旋着。\p“利用风力人工制造\n漩涡的实验”。$"
+	.string "A blue fluid is spiraling inside\n"
+	.string "a glass vessel.\p"
+	.string "“This is an experiment to create a\n"
+	.string "[Whirlpool] artificially using wind.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment:
-    .string "一个红色的球\n在玻璃容器里上下跳动。\p“利用球的浮力\n模拟攀瀑的实验”。$"
+	.string "A red ball is bobbing up and down\n"
+	.string "inside a glass vessel.\p"
+	.string "“This is an experiment simulating a\n"
+	.string "[Waterfall] using the ball's buoyancy.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
-    .string "海底土壤的\n样品。\p“生物遗骸沉到\n海洋底部，经过多年\l形成沉积层。\p研究这些地层，\n能够揭示出远古的历史”。$"
+	.string "It's a sample of soil from the ocean\n"
+	.string "floor.\p"
+	.string "“Over many years, the remains of\n"
+	.string "life-forms settle at the bottom of\l"
+	.string "the sea, making sedimentary layers.\p"
+	.string "“By analyzing these layers, the\n"
+	.string "ancient past is revealed.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
-    .string "海滩沙子的样品。\p“河流冲下\n高山上的石块，在颠簸中\l粉碎成小石子，\p最后成为海滩上\n松散的沙粒”。$"
+	.string "It's a sample of beach sand.\p"
+	.string "“Stones from mountains are washed\n"
+	.string "down by rivers where they are\l"
+	.string "chipped and ground down.\p"
+	.string "“They are reduced to grains and end\n"
+	.string "up as sand on beaches.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
-    .string "“海洋小常识 1\n为什么海水是蓝的？\p光分成多种颜色。\p穿过海水时，\n大部分光失去了颜色。\p但蓝色光能留住颜色，\n所以海水看上去就成了蓝色。”$"
+	.string "“[Oceanic Minifact 1]\n"
+	.string "Why is seawater blue?\p"
+	.string "“Light is composed of many colors.\p"
+	.string "“When light passes through water,\n"
+	.string "most kinds of light lose color.\p"
+	.string "“However, blue light retains its\n"
+	.string "color, making the sea appear blue.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
-    .string "“海洋小常识 2\n为什么海水是咸的？\p“海水中溶解的盐\n以钠离子和氯离子的形式存在。\p这些离子由礁石分离，\n被雨水冲进大海。\p溶解的盐慢慢聚集，\n使海水变咸。”$"
+	.string "“[Oceanic Minifact 2]\n"
+	.string "Why is the sea salty?\p"
+	.string "“Seawater contains dissolved salt in\n"
+	.string "the form of sodium and chlorine ions.\p"
+	.string "“These ions leech out of rocks\n"
+	.string "and are carried out to sea by rain.\p"
+	.string "“The concentration of dissolved salt\n"
+	.string "makes the sea salty.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
-    .string "“海洋小常识 3\n大陆和海洋哪个更大？\p海洋占据星球上70%的\n地表，剩下的是大陆。\p因此海洋的面积\n是大陆的两倍以上。”$"
+	.string "“[Oceanic Minifact 3]\n"
+	.string "Which is bigger? The sea or land?\p"
+	.string "“The sea covers about 70% of\n"
+	.string "the planet, and the rest is land.\p"
+	.string "“The sea is therefore more than twice\n"
+	.string "the size of land.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_FossilDisplay:
-    .string "有波浪形突起的化石。\p“洋底的泥土经过\n潮汐的冲刷，\p表面留下了\n凹凸不平的痕迹。\p泥土变成化石后，\n就形成了波纹石。”$"
+	.string "It's a fossil with wavy ridges on it.\p"
+	.string "“Soil on the ocean floor gets scoured\n"
+	.string "by the tide.\p"
+	.string "“The flowing seawater marks the soil\n"
+	.string "with small ridges and valleys.\p"
+	.string "“If this soil becomes fossilized, it is\n"
+	.string "called a ripple mark.”$"
 
 SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine:
-    .string "半球型的玻璃罩下面\n有奇怪的机器在运转。\p也许是用来测量\n什么东西的深度的……$"
-
+	.string "A strange machine is rotating under\n"
+	.string "a glass dome.\p"
+	.string "Maybe it's for measuring the depth\n"
+	.string "of something…$"

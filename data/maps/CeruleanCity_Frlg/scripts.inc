@@ -358,177 +358,178 @@ CeruleanCity_EventScript_GymSign::
 	end
 
 CeruleanCity_Text_RivalIntro::
-    .string "{RIVAL} 哟！是{PLAYER}啊！\p"
-    .string "你还在这里\n"
-    .string "独自徘徊么？\p"
-    .string "我可是做得很好！我收服了一群\n"
-    .string "既强壮又聪明的宝可梦！\p"
-    .string "来吧，让我看看你收服了什么！\n"
-    .string "{PLAYER}$"
+	.string "{RIVAL}: Yo! {PLAYER}!\p"
+	.string "You're still struggling along back\n"
+	.string "here?\p"
+	.string "I'm doing great! I caught a bunch\n"
+	.string "of strong and smart [Pokémon]!\p"
+	.string "Here, let me see what you caught,\n"
+	.string "{PLAYER}!$"
 
 CeruleanCity_Text_RivalDefeat::
-    .string "嘿！\n"
-    .string "放松点！\l"
-    .string "你已经赢了！$"
+	.string "Hey!\n"
+	.string "Take it easy!\l"
+	.string "You won already!$"
 
 CeruleanCity_Text_RivalPostBattle::
-    .string "{RIVAL}：嘿，你猜怎么着？\p"
-    .string "我去了趟正辉的家，叫他让我\n"
-    .string "看了他稀有的宝可梦。\p"
-    .string "这样就使我的宝可梦图鉴\n"
-    .string "增加了好多数据！\p"
-    .string "毕竟啊正辉作为一个怪兽狂\n"
-    .string "在全世界都很有名。\p"
-    .string "就是他开发了\n"
-    .string "宝可梦存储系统。\p"
-    .string "既然你正在使用他的系统\n"
-    .string "就应该去好好谢谢他。\p"
-    .string "好了我得走了。\n"
-    .string "下次再见咯！$"
+	.string "{RIVAL}: Hey, guess what?\p"
+	.string "I went to [Bill]'s and got him to\n"
+	.string "show me his rare [Pokémon].\p"
+	.string "That added a lot of pages to my\n"
+	.string "[Pokédex]!\p"
+	.string "After all, [Bill]'s world famous as a\n"
+	.string "[Pokémaniac].\p"
+	.string "He invented the [Pokémon] Storage\n"
+	.string "System on PC, too.\p"
+	.string "Since you're using his system,\n"
+	.string "you should go thank him.\p"
+	.string "Well, I better get rolling!\n"
+	.string "Smell ya later!$"
 
 CeruleanCity_Text_OhRightLittlePresentAsFavor::
-    .string "噢对了。\p"
-    .string "看到你总是不声不响的跟在我身后。\n"
-    .string "我有些不好意思。不，我是真心的。\p"
-    .string "所以呐，我要送你一个\n"
-    .string "小小的礼物。$"
+	.string "Oh, yeah, right.\p"
+	.string "I feel sorry for you. No, really.\n"
+	.string "You're always plodding behind me.\p"
+	.string "So here, I'll give you a little\n"
+	.string "present as a favor.$"
 
 CeruleanCity_Text_ExplainFameCheckerSmellYa::
-    .string "虽然这个东西废话很多……\n"
-    .string "但是东西本身倒不坏。\p"
-    .string "我不需要它是因为\n"
-    .string "我才不喜欢和别人唠唠叨叨的。\p"
-    .string "现在我可是真的要走了，\n"
-    .string "有缘再会了！$"
+	.string "A chatty gossip like you…\n"
+	.string "That thing's perfect.\p"
+	.string "I don't need it because I don't\n"
+	.string "give a hoot about others.\p"
+	.string "All right, this time I really am\n"
+	.string "gone. Smell ya!$"
 
 CeruleanCity_Text_GruntIntro::
-    .string "嘿！给我站住！\n"
-    .string "这里可不是你的院子！\p"
-    .string "……什么？\n"
-    .string "我是干什么的\p"
-    .string "我是路过打酱油的！\n"
-    .string "……你不相信我？{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
+	.string "Hey! Stay out!\n"
+	.string "It's not your yard!\p"
+	.string "…Huh?\n"
+	.string "Me?\p"
+	.string "I'm an innocent bystander!\n"
+	.string "Don't you believe me?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
 
 CeruleanCity_Text_GruntDefeat::
-    .string "成员：别打了！我投降！\n"
-    .string "我会马上离开的！$"
+	.string "[Grunt]: Stop! I give up!\n"
+	.string "I'll leave quietly!$"
 
 CeruleanCity_Text_OkayIllReturnStolenTM::
-    .string "……我懂了。\n"
-    .string "我会把我偷的技能交出来的。$"
+	.string "…Okay.\n"
+	.string "I'll return the TM I stole.$"
 
 CeruleanCity_Text_RecoveredTM28FromGrunt::
-    .string "{PLAYER}从火箭队队员那里\n"
-    .string "获得了TM28$"
+	.string "{PLAYER} recovered TM28 from\n"
+	.string "the [Team Rocket Grunt].$"
 
 CeruleanCity_Text_BetterGetMovingBye::
-    .string "我想我最好得撤了！\n"
-    .string "再见！$"
+	.string "I better get moving!\n"
+	.string "Bye!$"
 
 CeruleanCity_Text_MakeRoomForThisCantRun::
-    .string "赶快把你的包腾出地方！\n"
-    .string "给了你这个我才能走！$"
+	.string "Make room for this!\n"
+	.string "I can't run until I give it to you!$"
 
 CeruleanCity_Text_TrainerLifeIsToughIsntIt::
-    .string "你也是一个训练家对不对？\p"
-    .string "收集，战斗……\n"
-    .string "这是一条艰辛的路啊，可不是吗？$"
+	.string "You're a [Trainer], too?\p"
+	.string "Collecting, battling…\n"
+	.string "It's a tough life, isn't it?$"
 
 CeruleanCity_Text_YouCanCutDownSmallTrees::
-    .string "你知道用居合斩能\n"
-    .string "砍倒细小的树吗？\p"
-    .string "就算是那个商店面前的小树\n"
-    .string "也可以用居合斩砍倒。\p"
-    .string "我认为有条路在那附近。$"
+	.string "Did you know that you can [Cut] down\n"
+	.string "small trees?\p"
+	.string "Even that small tree in front of\n"
+	.string "the shop can be [Cut] down.\p"
+	.string "I think there's a way around it,\n"
+	.string "though.$"
 
 CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree::
-    .string "如果那只呆壳兽不在这里的话\n"
-    .string "你就能用居合斩砍倒那边的小树了。\p"
-    .string "这样一来，\n"
-    .string "你就可以到另一边去了。\p"
-    .string "虽然也有办法绕路过去。$"
+	.string "If that [Slowbro] wasn't there, you\n"
+	.string "could [Cut] down the small tree.\p"
+	.string "That way, you could get to the\n"
+	.string "other side.\p"
+	.string "I think there's a way around it,\n"
+	.string "though.$"
 
 CeruleanCity_Text_PokemonEncyclopediaAmusing::
-    .string "你在做关于宝可梦的百科全书吧？\n"
-    .string "听起来真厉害啊。$"
+	.string "You're making an encyclopedia on\n"
+	.string "[Pokémon]? That sounds amusing.$"
 
 CeruleanCity_Text_PeopleHereWereRobbed::
-    .string "这家人被抢了。\p"
-    .string "很明显这种十恶不赦的事\n"
-    .string "背后又有火箭队在作怪！\p"
-    .string "甚至我们的警力集结\n"
-    .string "起来都敌不过火箭队！$"
+	.string "The people here were robbed.\p"
+	.string "It's obvious that [Team Rocket] is\n"
+	.string "behind this most heinous crime!\p"
+	.string "Even our [Police Force] has\n"
+	.string "trouble with the [Rockets]!$"
 
 CeruleanCity_Text_SlowbroUseSonicboom::
-    .string "好！呆壳兽！\n"
-    .string "使用音爆！$"
+	.string "Okay! [Slowbro]!\n"
+	.string "Use [Sonic Boom]!$"
 
 CeruleanCity_Text_SlowbroPayAttention::
-    .string "来吧，呆壳兽，注意了！$"
+	.string "Come on, [Slowbro], pay attention!$"
 
 CeruleanCity_Text_SlowbroPunch::
-    .string "呆壳兽，给我狠狠地攻击！$"
+	.string "[Slowbro], punch!$"
 
 CeruleanCity_Text_NoYouBlewItAgain::
-    .string "不！\n"
-    .string "你又搞砸了！$"
+	.string "No!\n"
+	.string "You blew it again!$"
 
 CeruleanCity_Text_SlowbroWithdraw::
-    .string "呆壳兽 撤退$"
+	.string "[Slowbro], [Withdraw]!$"
 
 CeruleanCity_Text_HardToControlMonsObedience::
-    .string "不对！那样不对！\n"
-    .string "想要控制好宝可梦是很困难的！\p"
-    .string "你的宝可梦对你信赖与否\n"
-    .string "取决于你作为一名训练家的能力。$"
+	.string "No! That's wrong!\n"
+	.string "It's so hard to control [Pokémon]!\p"
+	.string "Your [Pokémon]'s obedience depends\n"
+	.string "on your abilities as a [Trainer].$"
 
 CeruleanCity_Text_SlowbroTookSnooze::
-    .string "呆壳兽打起了盹……$"
+	.string "[Slowbro] took a snooze…$"
 
 CeruleanCity_Text_SlowbroLoafingAround::
-    .string "呆壳兽在四处闲逛……$"
+	.string "[Slowbro] is loafing around…$"
 
 CeruleanCity_Text_SlowbroTurnedAway::
-    .string "呆壳兽躲得远远的……$"
+	.string "[Slowbro] turned away…$"
 
 CeruleanCity_Text_SlowbroIgnoredOrders::
-    .string "被呆壳兽无视了……$"
+	.string "[Slowbro] ignored orders…$"
 
 CeruleanCity_Text_WantBrightRedBicycle::
-    .string "我想要一辆红色的自行车。\p"
-    .string "有了它我就会把它放在家里，\n"
-    .string "这样它就不会被弄脏了。$"
+	.string "I want a bright red bicycle.\p"
+	.string "I'll keep it at home, so it won't\n"
+	.string "get dirty.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-    .string "从这里进去就是华蓝洞窟了。\p"
-    .string "那只强大得恐怖的宝可梦\n"
-    .string "就栖息在这里面。\p"
-    .string "只有那些特别的训练家\n"
-    .string "才能够被允许入内。\p"
-    .string "如果你成为了\n"
-    .string "宝可梦联盟\l"
-    .string "的联盟冠军。\p"
-    .string "才有足够的\n"
-    .string "实力进去挑战。$"
+	.string "This is [Cerulean Cave].\p"
+	.string "Horribly strong [Pokémon] live inside\n"
+	.string "there.\p"
+	.string "It takes a very special [Trainer] to\n"
+	.string "be allowed inside there.\p"
+	.string "You'd have to be strong enough to\n"
+	.string "become the [Pokémon League]\l"
+	.string "[Champion] for starters.\p"
+	.string "And, you would have to have\n"
+	.string "made a great achievement.$"
 
 CeruleanCity_Text_CitySign::
-    .string "华蓝市\n"
-    .string "被蓝色所环绕着的\l"
-    .string "神秘城市$"
+	.string "[Cerulean City]\n"
+	.string "A Mysterious, Blue Aura Surrounds\l"
+	.string "It$"
 
 CeruleanCity_Text_TrainerTipsHeldItems::
-    .string "训练家贴士\p"
-    .string "一只宝可梦只可以装备\n"
-    .string "一个道具。\p"
-    .string "其中一些道具\n"
-    .string "甚至能在战斗使用。$"
+	.string "[Trainer Tips]\p"
+	.string "A [Pokémon] can be made to hold\n"
+	.string "an item.\p"
+	.string "Some items can even be used by\n"
+	.string "the holding [Pokémon] in battle.$"
 
 CeruleanCity_Text_BikeShopSign::
-    .string "轻松愉快的在草地和洞窟间驰骋！\n"
-    .string "自行车行$"
+	.string "Grass and caves handled easily!\n"
+	.string "[Bike Shop]$"
 
 CeruleanCity_Text_GymSign::
-    .string "华蓝市宝可梦道馆\n"
-    .string "馆主：小霞\l"
-    .string "男孩子气的美人鱼！$"
-
+	.string "[Cerulean City Pokémon Gym]\n"
+	.string "[Leader]: [Misty]\l"
+	.string "The Tomboyish Mermaid!$"

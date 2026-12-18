@@ -51,29 +51,68 @@ AquaHideout_1F_EventScript_Grunt1Defeated::
 	end
 
 AquaHideout_1F_Text_OurBossIsSnatchingSomething:
-    .string "什么？什么？\n你找海洋队做什么？\p我们的老大不在这里！\n他去找一些很重要的东西了！\p……\n他去哪了？\p哇哈哈！你以为我会告诉你\n这么重要的事吗？$"
+	.string "What? What? What do you want with \n"
+	.string "[Team Aqua]?\p"
+	.string "Our [Boss] isn't here! He's gone off to\n"
+	.string "snatch something important!\p"
+	.string "… …\n"
+	.string "Where did he go?\p"
+	.string "Wahaha! Do you really think I'd tell\n"
+	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_WhereMightMagmaHideoutBe:
-    .string "什么？什么？\n你是熔岩队的人吗？\p我听说熔岩队试图\n在他们的基地里唤醒\l一只不得了的宝可梦，\p但是他们的基地在哪里呢？$"
+	.string "What? What?\n"
+	.string "Are you a [Team Magma] grunt?\p"
+	.string "I hear that [Team Magma] is trying to\n"
+	.string "awaken an awesome [Pokémon] at their\l"
+	.string "[Hideout].\p"
+	.string "But where might their [Hideout] be?$"
 
 AquaHideout_1F_Text_BossWentToJackASubmarine:
-    .string "什么？什么？\n你找海洋队做什么？\p我们的老大不在这里！\n他去抢潜水艇了！\p……\n他去哪了？\p哇哈哈！你以为我会告诉你\n这么重要的事吗？$"
+	.string "What? What? What do you want with \n"
+	.string "[Team Aqua]?\p"
+	.string "Our [Boss] isn't here!\n"
+	.string "He's gone off to jack a submarine!\p"
+	.string "… …\n"
+	.string "Where did he go?\p"
+	.string "Wahaha! Do you really think I'd tell\n"
+	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_BossIsOnRoute122:
-    .string "什么？什么？\n你找海洋队做什么？\p我们的老大不在这里！\n他到122号水路上的送神山去了！\p……\n他去干什么？\p哇哈哈！你以为我会告诉你\n这么重要的事吗？$"
+	.string "What? What? What do you want with \n"
+	.string "[Team Aqua]?\p"
+	.string "Our [Boss] isn't here! He's on his way to\n"
+	.string "[Mt. Pyre] on [Route 122]!\p"
+	.string "… …\n"
+	.string "Why did he go?\p"
+	.string "Wahaha! Do you really think I'd tell\n"
+	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_TeamMagmaAtMtChimney:
-    .string "什么？什么？\n你是熔岩队的人吗？\p我听说熔岩队正在烟囱山\n寻找一只极其可怕的宝可梦。\p那宝可梦到底是什么样子啊？$"
+	.string "What? What?\n"
+	.string "Are you a [Team Magma] grunt?\p"
+	.string "I hear that [Team Magma] is after\n"
+	.string "an awesome [Pokémon] at [Mt. Chimney].\p"
+	.string "But what is that [Pokémon] like?$"
 
 AquaHideout_1F_Text_BossIsInSlateportCity:
-    .string "什么？什么？\n你找海洋队做什么？\p我们的老大不在这里！\n他到凯那市去了！\p……\n他去干什么？\p哇哈哈！你以为我会告诉你\n这么重要的事吗？$"
+	.string "What? What? What do you want with\n"
+	.string "[Team Aqua]?\p"
+	.string "Our [Boss] isn't here!\n"
+	.string "He's on his way to [Slateport City]!\p"
+	.string "… …\n"
+	.string "Why did he go?\p"
+	.string "Wahaha! Do you really think I'd tell\n"
+	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_Grunt1Intro:
-    .string "哎咦咦咦！\n发现可疑人物！$"
+	.string "Ayiyiyi!\n"
+	.string "Suspicious character spotted!$"
 
 AquaHideout_1F_Text_Grunt1Defeat:
-    .string "咕啊啊啊……\n我输了！$"
+	.string "Grrrrr…\n"
+	.string "I lost it!$"
 
 AquaHideout_1F_Text_Grunt1PostBattle:
-    .string "虽然为组织吃了败仗，\n但我的任务完成了……$"
-
+	.string "I took the loss for the [Team],\n"
+	.string "but I did my job…$"

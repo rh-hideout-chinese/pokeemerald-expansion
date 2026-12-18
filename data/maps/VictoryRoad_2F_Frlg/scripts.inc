@@ -77,60 +77,59 @@ VictoryRoad_2F_EventScript_Vincent::
 	end
 
 VictoryRoad_2F_Text_DawsonIntro::
-    .string "如果你能从这里通过，\n"
-    .string "你就可以去见四天王。$"
+	.string "If you can get through here,\n"
+	.string "you can go meet the [Elite Four].$"
 
 VictoryRoad_2F_Text_DawsonDefeat::
-    .string "不！\n"
-    .string "令人难以置信！$"
+	.string "No!\n"
+	.string "Unbelievable!$"
 
 VictoryRoad_2F_Text_DawsonPostBattle::
-    .string "要是谈起宝可梦方面的知识，\n"
-    .string "我绝对比你强！$"
+	.string "I can beat you when it comes to\n"
+	.string "knowledge about [Pokémon]!$"
 
 VictoryRoad_2F_Text_DaisukeIntro::
-    .string "这里就是冠军之路。\n"
-    .string "这是训练家的最终试炼！$"
+	.string "This here is [Victory Road].\n"
+	.string "It's the final test for [Trainers]!$"
 
 VictoryRoad_2F_Text_DaisukeDefeat::
-    .string "阿嚏！$"
+	.string "Atcho!$"
 
 VictoryRoad_2F_Text_DaisukePostBattle::
-    .string "当你被卡住的时候，\n"
-    .string "试着移动一些在周围的巨石。$"
+	.string "If you get stuck, try moving some\n"
+	.string "boulders around.$"
 
 VictoryRoad_2F_Text_NelsonIntro::
-    .string "啊，你想挑战\n"
-    .string "四天王吗？$"
+	.string "Ah, so you wish to challenge the\n"
+	.string "[Elite Four]?$"
 
 VictoryRoad_2F_Text_NelsonDefeat::
-    .string "我败给你了！$"
+	.string "You got me!$"
 
 VictoryRoad_2F_Text_NelsonPostBattle::
-    .string "{RIVAL}到此一游。$"
+	.string "{RIVAL} also came through here.$"
 
 VictoryRoad_2F_Text_VincentIntro::
-    .string "来吧！\n"
-    .string "我会击垮你！$"
+	.string "Come on!\n"
+	.string "I'll whip you!$"
 
 VictoryRoad_2F_Text_VincentDefeat::
-    .string "我被击垮了！$"
+	.string "I got whipped!$"
 
 VictoryRoad_2F_Text_VincentPostBattle::
-    .string "你获得了进入\n"
-    .string "冠军之路的权利……$"
+	.string "You earned the right to be on\n"
+	.string "[Victory Road]…$"
 
 VictoryRoad_2F_Text_GregoryIntro::
-    .string "冠军之路很艰难吗？$"
+	.string "Is [Victory Road] too tough?$"
 
 VictoryRoad_2F_Text_GregoryDefeat::
-    .string "干得好！$"
+	.string "Well done!$"
 
 VictoryRoad_2F_Text_GregoryPostBattle::
-    .string "许多训练家放弃在\n"
-    .string "这里的挑战，回老家结婚去了。$"
+	.string "Many [Trainers] give up their\n"
+	.string "challenge here and go home.$"
 
 @ Unused, old text for Moltres
 VictoryRoad_2F_Text_Gyaoo::
 	.string "ギヤーオ！$"
-

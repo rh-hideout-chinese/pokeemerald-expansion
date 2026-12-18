@@ -6,157 +6,158 @@ Route14_EventScript_RouteSign::
 	end
 
 Route14_Text_CarterIntro::
-    .string "要想让你的宝可梦学到更强劲\n"
-    .string "的技能就要善用技能机。$"
+	.string "You need to use TMs to teach good\n"
+	.string "moves to [Pokémon].$"
 
 Route14_Text_CarterDefeat::
-    .string "不是很好。$"
+	.string "Not good enough quite yet.$"
 
 Route14_Text_CarterPostBattle::
-    .string "你已经得到秘传机了吗？宝可梦不会\n"
-    .string "轻易忘记从上面学得的技能。$"
+	.string "You have some HMs, right? [Pokémon]\n"
+	.string "can't forget those moves easily.$"
 
 Route14_Text_MitchIntro::
-    .string "我的鸟类宝可梦已经\n"
-    .string "备战完毕。$"
+	.string "My bird [Pokémon] should be ready\n"
+	.string "for battle.$"
 
 Route14_Text_MitchDefeat::
-    .string "看来还是没准备好！$"
+	.string "Not ready yet!$"
 
 Route14_Text_MitchPostBattle::
-    .string "我的鸟系宝可梦需要\n"
-    .string "学习更强的技能。$"
+	.string "My bird [Pokémon] need to learn\n"
+	.string "better moves.$"
 
 Route14_Text_BeckIntro::
-    .string "玉虹百货大楼\n"
-    .string "出售技能学习机。\p"
-    .string "技能学习机并不是十分稀少，\n"
-    .string "但是拥有它的人也不多。$"
+	.string "They have TMs on sale at the\n"
+	.string "[Celadon Dept. Store].\p"
+	.string "TMs aren't really rare, but not\n"
+	.string "many people have HMs.$"
 
 Route14_Text_BeckDefeat::
-    .string "啊，你这家伙！$"
+	.string "Aww, bummer!$"
 
 Route14_Text_BeckPostBattle::
-    .string "让宝可梦学习与它自身属性\n"
-    .string "相符的技能。\p"
-    .string "这样技能的强劲会有显著提升。$"
+	.string "Try teaching [Pokémon] a move that's\n"
+	.string "the same type as it.\p"
+	.string "That apparently boosts the power\n"
+	.string "of the move.$"
 
 Route14_Text_MarlonIntro::
-    .string "你教过你的鸟系宝可梦\n"
-    .string "如何飞翔了吗？\p"
-    .string "你可以跟它一同在天空中\n"
-    .string "翱翔！$"
+	.string "Have you taught your bird [Pokémon]\n"
+	.string "how to [Fly]?\p"
+	.string "You'll be able to soar with it into\n"
+	.string "the sky!$"
 
 Route14_Text_MarlonDefeat::
-    .string "在火焰中击落它！$"
+	.string "Shot down in flames!$"
 
 Route14_Text_MarlonPostBattle::
-    .string "鸟系宝可梦是我最钟爱的。\n"
-    .string "任何其他的宝可梦都让我兴趣索然。$"
+	.string "Bird [Pokémon] are my one true love.\n"
+	.string "I don't want to raise anything else.$"
 
 Route14_Text_DonaldIntro::
-    .string "你听说过传说中\n"
-    .string "飞行的幻影吗？$"
+	.string "Have you heard the legend of the\n"
+	.string "winged mirages?$"
 
 Route14_Text_DonaldDefeat::
-    .string "为什么？\n"
-    .string "为什么我会输？$"
+	.string "Why?\n"
+	.string "Why'd I lose?$"
 
 Route14_Text_DonaldPostBattle::
-    .string "飞行的幻影指的是\n"
-    .string "传说中的鸟系宝可梦。\p"
-    .string "有三只：急冻鸟，\n"
-    .string "闪电鸟和火焰鸟。$"
+	.string "Well, the winged mirages are the\n"
+	.string "legendary bird [Pokémon].\p"
+	.string "There are three of them: [Articuno],\n"
+	.string "[Zapdos], and [Moltres].$"
 
 Route14_Text_BennyIntro::
-    .string "我没有进去过，不过没关系。\n"
-    .string "我们出发吧！$"
+	.string "I'm not into it, but okay.\n"
+	.string "Let's go!$"
 
 Route14_Text_BennyDefeat::
-    .string "我知道它！$"
+	.string "I knew it!$"
 
 Route14_Text_BennyPostBattle::
-    .string "输与赢……\n"
-    .string "在宽广的天空下皆是浮云。$"
+	.string "Winning, losing… It's insignificant\n"
+	.string "under this huge sky.$"
 
 Route14_Text_LukasIntro::
-    .string "来吧，开战。\n"
-    .string "擂鼓，呐喊，冲锋！$"
+	.string "C'mon, c'mon.\n"
+	.string "Let's go, let's go, let's go!$"
 
 Route14_Text_LukasDefeat::
-    .string "啊啊啊！\n"
-    .string "输了！我输掉了！$"
+	.string "Arrg!\n"
+	.string "Lost! Get lost!$"
 
 Route14_Text_LukasPostBattle::
-    .string "啊？什么？怎么了？\n"
-    .string "你还想干嘛？$"
+	.string "What, what, what?\n"
+	.string "What do you want still?$"
 
 Route14_Text_IsaacIntro::
-    .string "我想打发点时间。\n"
-    .string "少废话，开打吧。$"
+	.string "I need to burn some time.\n"
+	.string "Shut up and battle.$"
 
 Route14_Text_IsaacDefeat::
-    .string "什么？\n"
-    .string "你！？$"
+	.string "What?\n"
+	.string "You!?$"
 
 Route14_Text_IsaacPostBattle::
-    .string "培育宝可梦真是个累赘。$"
+	.string "Raising [Pokémon] is a drag, man.$"
 
 Route14_Text_GeraldIntro::
-    .string "这里地方很宽敞，\n"
-    .string "所以我们就骑车过来了。$"
+	.string "We ride out here because of the\n"
+	.string "wide-open spaces.$"
 
 Route14_Text_GeraldDefeat::
-    .string "失败了！$"
+	.string "Wipeout!$"
 
 Route14_Text_GeraldPostBattle::
-    .string "你把你的宝可梦培育得这么厉害，\n"
-    .string "实在太酷了。\p"
-    .string "速度即是力量！\n"
-    .string "看来你已经领悟到了！$"
+	.string "It's cool you made your [Pokémon] so\n"
+	.string "strong.\p"
+	.string "Might is right!\n"
+	.string "And you know it!$"
 
 Route14_Text_MalikIntro::
-    .string "宝可梦对战？\n"
-    .string "太激动了！来吧！$"
+	.string "[Pokémon] battle?\n"
+	.string "Cool! Rumble!$"
 
 Route14_Text_MalikDefeat::
-    .string "被吹走了！$"
+	.string "Blown away!$"
 
 Route14_Text_MalikPostBattle::
-    .string "你知道谁是胜者，\n"
-    .string "不是你就是我！$"
+	.string "You know who'd win, you and me\n"
+	.string "one-on-one!$"
 
 Route14_Text_RouteSign::
-    .string "14号道路\n"
-    .string "往西到浅红市$"
+	.string "[Route 14]\n"
+	.string "West to [Fuchsia City]$"
 
 Route14_Text_KiriIntro::
-    .string "阿雾：惠娜，我们一起试试，\n"
-    .string "两个人一起胜率会更高点。$"
+	.string "[Kiri]: [Jan], let's try really,\n"
+	.string "really hard together.$"
 
 Route14_Text_KiriDefeat::
-    .string "阿雾：呜，呜……\n"
-    .string "我们输了么？$"
+	.string "[Kiri]: Whimper…\n"
+	.string "We lost, didn't we?$"
 
 Route14_Text_KiriPostBattle::
-    .string "阿雾：是因为我太弱的关系么？$"
+	.string "[Kiri]: Did we lose because of me?$"
 
 Route14_Text_KiriNotEnoughMons::
-    .string "阿雾：如果你有两只宝可梦\n"
-    .string "我们就可以战斗啦。$"
+	.string "[Kiri]: We can battle if you have\n"
+	.string "two [Pokémon].$"
 
 Route14_Text_JanIntro::
-    .string "惠娜：走吧，阿雾！\n"
-    .string "我们得再度投入修炼！$"
+	.string "[Jan]: [Kiri], here we go!\n"
+	.string "We have to try hard!$"
 
 Route14_Text_JanDefeat::
-    .string "惠娜：不！\n"
-    .string "这不公平！$"
+	.string "[Jan]: Eeeeh!\n"
+	.string "No fair!$"
 
 Route14_Text_JanPostBattle::
-    .string "惠娜：阿雾，别哭了！\n"
-    .string "我们下次要更加努力才行。$"
+	.string "[Jan]: [Kiri], don't cry!\n"
+	.string "We'll just try harder next time.$"
 
 Route14_Text_JanNotEnoughMons::
-    .string "惠娜：你想战斗吗？\n"
-    .string "你没有足够的宝可梦。$"
+	.string "[Jan]: You want to battle?\n"
+	.string "You don't have enough [Pokémon].$"

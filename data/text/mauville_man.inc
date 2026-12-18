@@ -1,54 +1,63 @@
 @ Only contains the text for the Mauville Man named Giddy. The rest is in scripts/mauville_man.inc
 GiddyText_SoPretty::
-    .string " 非常漂亮！$"
+	.string " so pretty!$"
 
 GiddyText_SoDarling::
-    .string " 太迷人了！$"
+	.string " so darling!$"
 
 GiddyText_SoRelaxed::
-    .string " 太悠闲了！$"
+	.string " so relaxed!$"
 
 GiddyText_SoSunny::
-    .string " 太愉快了！$"
+	.string " so sunny!$"
 
 GiddyText_SoDesirable::
-    .string " 太合意的了！$"
+	.string " so desirable!$"
 
 GiddyText_SoExciting::
-    .string " 太令人激动！$"
+	.string " so exciting!$"
 
 GiddyText_SoAmusing::
-    .string " 太有意思了！$"
+	.string " so amusing!$"
 
 GiddyText_SoMagical::
-    .string " 太不可思议！$"
+	.string " so magical!$"
 
 GiddyText_Is::
-    .string " 是$"
+	.string " is$"
 
 GiddyText_DontYouAgree::
-    .string "\n你同意吗？$"
+	.string "\n"
+	.string "Don't you agree?$"
 
 GiddyText_ISoWantToGoOnAVacation::
-    .string "我很想去旅行。\n你知道什么好去处吗？$"
+	.string "I so want to go on a vacation.\n"
+	.string "Would you happen to know a nice place?$"
 
 GiddyText_IBoughtCrayonsWith120Colors::
-    .string "我买了一套120色的蜡笔！\n你不觉得很棒吗？$"
+	.string "I bought crayons with 120 colors!\n"
+	.string "Don't you think that's nice?$"
 
 GiddyText_WouldntItBeNiceIfWeCouldFloat::
-    .string "你不觉得，\n漂浮在一片泡泡云上很舒服吗？$"
+	.string "Wouldn't it be nice if we could float\n"
+	.string "away on a cloud of bubbles?$"
 
 GiddyText_WhenYouWriteOnASandyBeach::
-    .string "你在沙滩上写好字，\n不久就会被冲掉的。真扫兴。$"
+	.string "When you write on a sandy beach,\n"
+	.string "they wash away. It makes me sad.$"
 
 GiddyText_WhatsTheBottomOfTheSeaLike::
-    .string "海底是个什么样子？\n我真想去一次，一次就好！$"
+	.string "What's the bottom of the sea like?\n"
+	.string "Just once I would so love to go!$"
 
 GiddyText_WhenYouSeeTheSettingSunDoesIt::
-    .string "当你看到夕阳的时候，\n是不是会想回家？$"
+	.string "When you see the setting sun, does it\n"
+	.string "make you want to go home?$"
 
 GiddyText_LyingBackInTheGreenGrass::
-    .string "往草地上这么一躺……\n哦，太，太棒了！$"
+	.string "Lying back in the green grass…\n"
+	.string "Oh, it's so, so nice!$"
 
 GiddyText_SecretBasesAreSoWonderful::
-    .string "秘密基地真是太棒了！\n你不觉得刺激吗？$"
+	.string "[Secret Bases] are so wonderful!\n"
+	.string "Can't you feel the excitement?$"

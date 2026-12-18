@@ -255,91 +255,94 @@ BerryTree_EventScript_PlantBerry::
 	return
 
 BerryTree_Text_ItsSoftLoamySoil:
-    .string "这是松软的土地。$"
+	.string "It's soft, loamy soil.$"
 
 BerryTree_Text_WantToPlant:
-    .string "这是松软的土地。\n"
-    .string "想要种植一个树果吗？$"
+	.string "It's soft, loamy soil.\n"
+	.string "Want to plant a [Berry]?$"
 
 BerryTree_Text_PlantedOneBerry:
-    .string "{PLAYER}在松软的土地上\n种植了{STR_VAR_1}。$"
+	.string "{PLAYER} planted one {STR_VAR_1} in\n"
+	.string "the soft, loamy soil.$"
 
 BerryTree_Text_BerryGrowthStage1:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "种有{STR_VAR_1}的地方！$"
+	.string "This is where you planted the\n{STR_VAR_1}!$"
 .else
-	.string "种有{STR_VAR_1}的地方！$"
+	.string "One {STR_VAR_1} was planted here.$"
 .endif
 
 BerryTree_Text_BerryGrowthStage2:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "{STR_VAR_1}正在发芽中！$"
+	.string "The {STR_VAR_1} is sprouting!$"
 .else
-	.string "{STR_VAR_1}已经发芽了。$"
+	.string "{STR_VAR_1} has sprouted.$"
 .endif
 
 BerryTree_Text_BerryGrowthStage3:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "{STR_VAR_1}的幼苗长得很漂亮！$"
+	.string "The {STR_VAR_1}'s seedling is growing well!$"
 .else
-	.string "{STR_VAR_1}正在变得更高。$"
+	.string "This {STR_VAR_1} plant is growing taller.$"
 .endif
 
 BerryTree_Text_BerryGrowthStageTrunk:
-	.string "{STR_VAR_1}的枝干变大了！$"
+	.string "The {STR_VAR_1}'s trunk is getting bigger!$"
 
 BerryTree_Text_BerryGrowthStageBudding:
-	.string "{STR_VAR_1}发芽了！$"
+	.string "The {STR_VAR_1} tree has buds!$"
 
 BerryTree_Text_BerryGrowthStage4:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "{STR_VAR_1}开花了！$"
+	.string "The {STR_VAR_1} tree is in bloom!$"
 .else
-	.string "{STR_VAR_1}的花正在{STR_VAR_2}盛开\n。"
+	.string "These {STR_VAR_1} flowers are blooming\n"
+	.string "{STR_VAR_2}.$"
 .endif
 
 BerryTree_Text_CareAdverbGreat:
-    .string "非常美丽地$"
+	.string "very beautifully$"
 
 BerryTree_Text_CareAdverbPoor:
-    .string "可爱地$"
+	.string "cutely$"
 
 BerryTree_Text_CareAdverbGood:
-    .string "漂亮地$"
+	.string "prettily$"
 
 BerryTree_Text_WantToPick:
-    .string "你找到了{STR_VAR_2}个{STR_VAR_1}！\p"
-    .string "要摘下\n"
-    .string "{STR_VAR_1}吗？$"
+	.string "You found {STR_VAR_2} {STR_VAR_1}!\p"
+	.string "Do you want to pick the\n"
+	.string "{STR_VAR_1}?$"
 
 BerryTree_Text_PickedTheBerry:
-    .string "{PLAYER}摘下了{STR_VAR_2}个{STR_VAR_1}。$"
+	.string "{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}.$"
 
 BerryTree_Text_PutAwayBerry:
-    .string "{PLAYER}将{STR_VAR_1}\n"
-    .string "放入包包的树果口袋中。\p"
-    .string "这里变回了松软的土地。$"
+	.string "{PLAYER} put away the {STR_VAR_1}\n"
+	.string "in the [Bag]'s [Berries Pocket].\p"
+	.string "The soil returned to its soft and\n"
+	.string "loamy state.$"
 
 BerryTree_Text_BerryPocketFull:
-    .string "因为包包的树果口袋已满。\p"
-    .string "所以放弃了摘取{STR_VAR_1}。$"
+	.string "The [Bag]'s [Berries Pocket] is full.\p"
+	.string "The {STR_VAR_1} couldn't be taken.$"
 
 BerryTree_Text_BerryLeftUnpicked:
-    .string "{PLAYER}没有摘下\n"
-    .string "{STR_VAR_1}。$"
+	.string "{PLAYER} left the {STR_VAR_1}\n"
+	.string "unpicked.$"
 
 BerryTree_Text_WantToWater:
-    .string "要用吼吼鲸喷壶给{STR_VAR_1}\n"
-    .string "浇水吗？$"
+	.string "Want to water the {STR_VAR_1} with the\n"
+	.string "[Wailmer Pail]?$"
 
 BerryTree_Text_WateredTheBerry:
-    .string "{PLAYER}给{STR_VAR_1}浇了水。$"
+	.string "{PLAYER} watered the {STR_VAR_1}.$"
 
 BerryTree_Text_PlantIsDelighted:
-    .string "它好像挺开心的！$"
+	.string "The plant seems to be delighted.$"
 
 BerryTree_Text_ExclamationPoint:
-	.string "！$"
+	.string "!$"
 
 .if OW_BERRY_MUTATIONS == TRUE
 BerryTree_EventScript_CheckBerryFullyGrown_Mutation:
@@ -376,28 +379,29 @@ BerryTree_EventScript_PickBerry_Mutation::
 	end
 
 BerryTree_Text_WantToPick_Mutation:
-	.string "你找到了{STR_VAR_2}、{STR_VAR_1}\n"
-	.string "与一个 {STR_VAR_3}！\p"
-	.string "你想要摘下它们吗？？$"
+	.string "You found {STR_VAR_2} {STR_VAR_1}\n"
+	.string "and 1 {STR_VAR_3}!\p"
+	.string "Do you want to pick them?$"
 
 BerryTree_Text_BerryLeftUnpicked_Mutation:
-    .string "{PLAYER} 离开了 {STR_VAR_1}\n"
-    .string "并且 {STR_VAR_3} 没有被采摘。$"
+	.string "{PLAYER} left the {STR_VAR_1}\n"
+	.string "and the {STR_VAR_3} unpicked.$"
 
 BerryTree_Text_BerryPocketFull_Mutation:
-    .string "包包的果实袋已满。\p"
-    .string "{STR_VAR_1} 和 {STR_VAR_3} 无法\n"
-	 .string "被采摘。$"
+	.string "The [Bag]'s [Berries Pocket] is full.\p"
+	.string "The {STR_VAR_1} and the\n"
+	.string "{STR_VAR_3} couldn't be taken.$"
 
 BerryTree_Text_PickedTheBerry_Mutation:
-    .string "{PLAYER} 采摘了 {STR_VAR_2} 个 {STR_VAR_1}\n"
-    .string "和 {STR_VAR_3}。$"
+	.string "{PLAYER} picked the {STR_VAR_2} {STR_VAR_1}\n"
+	.string "and the {STR_VAR_3}.$"
 
 BerryTree_Text_PutAwayBerry_Mutation:
-    .string "{PLAYER} 将 {STR_VAR_1}\n"
-    .string "和 {STR_VAR_3} 放入包包的\n"
-	.string "果实袋中。土壤恢复了其\n"
-    .string "柔软和肥沃的状态。$"
+	.string "{PLAYER} put away the {STR_VAR_1}\n"
+	.string "and the {STR_VAR_3} in the [Bag]'s\l"
+	.string "[Berries Pocket].\p"
+	.string "The soil returned to its soft and\n"
+	.string "loamy state.$"
 .endif
 
 .if OW_BERRY_MULCH_USAGE == TRUE
@@ -409,12 +413,12 @@ BerryTree_EventScript_UseMulch::
 	return
 
 BerryTree_Text_WantToMulch:
-    .string "这是松软的土壤。\n"
-    .string "要撒些肥料吗？$"
+	.string "It's soft, loamy soil.\n"
+	.string "Put down some fertilizer?$"
 
 BerryTree_Text_ScatteredMulch:
-    .string "{PLAYER} 撒下了 {STR_VAR_1}的种子\n"
-    .string "在松软的壤土上。$"
+	.string "{PLAYER} scattered the {STR_VAR_1}\n"
+	.string "on the soft, loamy soil.$"
 .endif
 
 .if OW_BERRY_WEEDS == TRUE
@@ -436,11 +440,11 @@ BerryTree_EventScript_PullOutWeed::
 	return
 
 BerryTree_Text_WeedIsGrowing:
-	.string "这里长了杂草。\n"
-	.string "要拔掉它吗？$"
+	.string "A weed is growing here.\n"
+	.string "Do you want to pull it out?$"
 
 BerryTree_Text_PulledOutTheWeed:
-	.string "{PLAYER} 拔掉了杂草！$"
+	.string "{PLAYER} pulled out the weed!$"
 .endif
 
 .if OW_BERRY_PESTS == TRUE
@@ -457,5 +461,5 @@ BerryTree_EventScript_EncounterPests::
 	return
 
 BerryTree_Text_APokemonAppeared:
-	.string "一只宝可梦跳出来了！$"
+	.string "A Pokémon appeared!$"
 .endif

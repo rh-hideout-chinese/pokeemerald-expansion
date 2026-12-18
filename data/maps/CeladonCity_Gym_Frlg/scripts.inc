@@ -84,144 +84,153 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 CeladonCity_Gym_Text_ErikaIntro::
-    .string "你好……\n"
-    .string "真是个好天气，对吧？\l"
-    .string "太舒服了……\p"
-    .string "……啊，亲爱的……\n"
-    .string "我刚才一定是睡着了，欢迎你。\p"
-    .string "我是莉佳。\n"
-    .string "玉虹的道馆馆主。\p"
-    .string "我还是一名花道师。\p"
-    .string "所以我的宝可梦全是草属性的。\p"
-    .string "……啊，不好意思，我没注意到\n"
-    .string "你是来挑战我的。\p"
-    .string "来吧，不过我是不会输的。{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Hello…\n"
+	.string "Lovely weather, isn't it?\l"
+	.string "It's so pleasant…\p"
+	.string "…Oh, dear…\n"
+	.string "I must have dozed off. Welcome.\p"
+	.string "My name is [Erika].\n"
+	.string "I am the [Leader] of [Celadon Gym].\p"
+	.string "I am a student of the art of\n"
+	.string "flower arranging.\p"
+	.string "My [Pokémon] are solely of the\n"
+	.string "[Grass] type.\p"
+	.string "…Oh, I'm sorry, I had no idea that\n"
+	.string "you wished to challenge me.\p"
+	.string "Very well, but I shall not lose.{PLAY_BGM MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 CeladonCity_Gym_Text_ErikaDefeat::
-    .string "啊！\n"
-    .string "我认输了。\l"
-    .string "你真是太强了。\p"
-    .string "我必须授予你彩虹徽章。$"
+	.string "Oh!\n"
+	.string "I concede defeat.\l"
+	.string "You are remarkably strong.\p"
+	.string "I must confer on you the\n"
+	.string "[Rainbow Badge].$"
 
 CeladonCity_Gym_Text_ErikaPostBattle::
-    .string "你在收集宝可梦？\n"
-    .string "真是一项了不起的工程啊！\p"
-    .string "我从不收集不可爱的宝可梦。$"
+	.string "You are cataloging [Pokémon]?\n"
+	.string "I must say I'm impressed.\p"
+	.string "I would never collect [Pokémon] if\n"
+	.string "they were unattractive.$"
 
 CeladonCity_Gym_Text_ExplainRainbowBadgeTakeThis::
-    .string "彩虹徽章可以让50级以下的\n"
-    .string "宝可梦听从你的指挥。\p"
-    .string "它也可以让你的宝可梦在战斗中\n"
-    .string "和战斗外都能使用怪力。\p"
-    .string "也请你收下这个。$"
+	.string "The [Rainbow Badge] will make\n"
+	.string "[Pokémon] up to Lv. 50 obey.\p"
+	.string "It also allows [Pokémon] to use\n"
+	.string "[Strength] in and out of battle.\p"
+	.string "Please also take this with you.$"
 
 CeladonCity_Gym_Text_ReceivedTM19FromErika::
-    .string "{PLAYER}从莉佳那里获得了TM19。$"
+	.string "{PLAYER} received TM19\n"
+	.string "from [Erika].$"
 
 CeladonCity_Gym_Text_ExplainTM19::
-    .string "TM19是终极吸取。\p"
-    .string "这个技能造成伤害的一半\n"
-    .string "会被你的宝可梦吸收过来回复体力。\p"
-    .string "难道你不认为\n"
-    .string "这是个非常棒的技能吗？$"
+	.string "TM19 contains [Giga Drain].\p"
+	.string "Half the damage it inflicts is\n"
+	.string "drained to heal your [Pokémon].\p"
+	.string "Wouldn't you agree that it's a\n"
+	.string "wonderful move?$"
 
 CeladonCity_Gym_Text_ShouldMakeRoomForThis::
-    .string "你的背包满了。$"
+	.string "You should make room for this.$"
 
 CeladonCity_Gym_Text_KayIntro::
-    .string "我要给你介绍一下这个道馆。\p"
-    .string "只有真正的淑女才被允许进入！$"
+	.string "I should tell you about this [Gym].\p"
+	.string "Only real ladies are allowed in\n"
+	.string "here!$"
 
 CeladonCity_Gym_Text_KayDefeat::
-    .string "你太粗鲁了！$"
+	.string "You're too rough!$"
 
 CeladonCity_Gym_Text_KayPostBattle::
-    .string "啊啊！\n"
-    .string "我真希望莉佳好好教训你一下！$"
+	.string "Bleaah!\n"
+	.string "I hope [Erika] wipes you out!$"
 
 CeladonCity_Gym_Text_BridgetIntro::
-    .string "唔，你好。\n"
-    .string "我正无聊呢。$"
+	.string "Oh, welcome.\n"
+	.string "I was getting bored.$"
 
 CeladonCity_Gym_Text_BridgetDefeat::
-    .string "我化的妆！$"
+	.string "My makeup!$"
 
 CeladonCity_Gym_Text_BridgetPostBattle::
-    .string "草属性宝可梦对水属性很有优势。\p"
-    .string "它们对岩石属性和地面属性宝可梦\n"
-    .string "也是强大的存在。$"
+	.string "[Grass]-type [Pokémon] are tough\n"
+	.string "against the [Water] type.\p"
+	.string "They also have an edge on [Rock]-\n"
+	.string "and [Ground]-type [Pokémon].$"
 
 CeladonCity_Gym_Text_TinaIntro::
-    .string "……你之前是在偷看这里吗？$"
+	.string "…Weren't you peeking in here\n"
+	.string "earlier?$"
 
 CeladonCity_Gym_Text_TinaDefeat::
-    .string "你让我大开眼界！$"
+	.string "You're an eye-opener!$"
 
 CeladonCity_Gym_Text_TinaPostBattle::
-    .string "啊，你是在看莉佳……\n"
-    .string "不是看我……$"
+	.string "Oh, you were looking at [Erika]…\n"
+	.string "You weren't looking at me…$"
 
 CeladonCity_Gym_Text_TamiaIntro::
-    .string "喂，喂！\n"
-    .string "看看我的宝可梦！\p"
-    .string "我喜欢草属性。\n"
-    .string "它们培育起来很容易。$"
+	.string "Look, look!\n"
+	.string "See my [Pokémon]!\p"
+	.string "I like the [Grass] type.\n"
+	.string "I like how they're easy to raise.$"
 
 CeladonCity_Gym_Text_TamiaDefeat::
-    .string "不！$"
+	.string "No!$"
 
 CeladonCity_Gym_Text_TamiaPostBattle::
-    .string "我们在道馆里只使用草属性宝可梦。\p"
-    .string "至于为什么嘛，\n"
-    .string "我们也用它们来插花的！$"
+	.string "We only use [Grass]-type [Pokémon] at\n"
+	.string "our [Gym].\p"
+	.string "Why? We also use them for making\n"
+	.string "flower arrangements!$"
 
 CeladonCity_Gym_Text_LisaIntro::
-    .string "嘿，你好！\p"
-    .string "我们不欢迎虫属性和火属性宝可梦！$"
+	.string "Oh, hey!\p"
+	.string "We don't like [Bug]- or [Fire]-type\n"
+	.string "[Pokémon] in here!$"
 
 CeladonCity_Gym_Text_LisaDefeat::
-    .string "啊！\n"
-    .string "你！$"
+	.string "Oh!\n"
+	.string "You!$"
 
 CeladonCity_Gym_Text_LisaPostBattle::
-    .string "我们的馆主莉佳很文静，\n"
-    .string "她在这一带可非常出名。$"
+	.string "Our [Leader Erika] might be quiet,\n"
+	.string "but she's famous around here.$"
 
 CeladonCity_Gym_Text_LoriIntro::
-    .string "很高兴见到你。\n"
-    .string "我的兴趣是训练宝可梦。$"
+	.string "Pleased to meet you.\n"
+	.string "My hobby is [Pokémon] training.$"
 
 CeladonCity_Gym_Text_LoriDefeat::
-    .string "啊！\n"
-    .string "棒极了！$"
+	.string "Oh!\n"
+	.string "Splendid!$"
 
 CeladonCity_Gym_Text_LoriPostBattle::
-    .string "我马上要去相亲。\n"
-    .string "所以必须得保持礼貌，\l"
-    .string "特别是要对战的时候。$"
+	.string "I have a blind date coming up.\n"
+	.string "I have to learn to be polite,\l"
+	.string "especially if I have to battle.$"
 
 CeladonCity_Gym_Text_MaryIntro::
-    .string "欢迎来到玉虹道馆！\p"
-    .string "你最好不要\n"
-    .string "小瞧了这里的小姐们。$"
+	.string "Welcome to [Celadon Gym]!\p"
+	.string "You'd better not underestimate\n"
+	.string "the nice ladies here.$"
 
 CeladonCity_Gym_Text_MaryDefeat::
-    .string "啊！\n"
-    .string "输了！$"
+	.string "Oh!\n"
+	.string "Beaten!$"
 
 CeladonCity_Gym_Text_MaryPostBattle::
-    .string "我没带上我最厉害的宝可梦。\n"
-    .string "下次等着瞧！$"
+	.string "I didn't bring my best [Pokémon].\n"
+	.string "Wait until next time!$"
 
 CeladonCity_Gym_Text_GymStatue::
-    .string "玉虹宝可梦道馆\n"
-    .string "馆主：莉佳\p"
-    .string "获胜训练家：\n"
-    .string "{RIVAL}$"
+	.string "[Celadon Pokémon Gym]\n"
+	.string "[Leader]: [Erika]\p"
+	.string "[Winning Trainers]:\n"
+	.string "{RIVAL}$"
 
 CeladonCity_Gym_Text_GymStatuePlayerWon::
-    .string "玉虹宝可梦道馆\n"
-    .string "馆主：莉佳\p"
-    .string "获胜训练家：\n"
-    .string "{RIVAL}，{PLAYER}$"
-
+	.string "[Celadon Pokémon Gym]\n"
+	.string "[Leader]: [Erika]\p"
+	.string "[Winning Trainers]:\n"
+	.string "{RIVAL}, {PLAYER}$"

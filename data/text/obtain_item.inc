@@ -1,47 +1,57 @@
 gText_ObtainedTheItem::
-    .string "{PLAYER}\n获得了{STR_VAR_2}！$"
+	.string "Obtained the {STR_VAR_2}!$"
 
 gText_TheBagIsFull::
-    .string "包包满了………$"
+	.string "The [Bag] is full…$"
 
 gText_PutItemInPocket::
-    .string "{PLAYER}把{STR_VAR_2}\n放入了{STR_VAR_3}口袋里。$"
+	.string "{PLAYER} put away the {STR_VAR_2}\n"
+	.string "in the {STR_VAR_3} [Pocket].$"
 
 gText_PlayerFoundOneItem::
-    .string "{PLAYER}\n找到了{STR_VAR_2}！$"
+	.string "{PLAYER} found one {STR_VAR_2}!$"
 
 gText_TooBadBagIsFull::
-    .string "太遗憾了！\n包包满了……$"
+	.string "Too bad!\n"
+	.string "The [Bag] is full…$"
 
 gText_PlayerPutItemInBag::
-    .string "{PLAYER}把{STR_VAR_2}\n放入了包包里。$"
+	.string "{PLAYER} put away the {STR_VAR_2}\n"
+	.string "in the [Bag].$"
 
 gText_ObtainedTheDecor::
-    .string "获得了{STR_VAR_2}！$"
+	.string "Obtained the {STR_VAR_2}!$"
 
 gText_NoRoomLeftForAnother::
-    .string "太遗憾了！{STR_VAR_2}的\n数量已满，没法再携带了！$"
+	.string "Too bad! There's no room left for\n"
+	.string "another {STR_VAR_2}…$"
 
 gText_TheDecorWasTransferredToThePC::
-    .string "{STR_VAR_2}\n传送到电脑里了。$"
+	.string "The {STR_VAR_2} was transferred\n"
+	.string "to the PC.$"
 
 gText_ObtainedTheItems::
-	.string "{PLAYER}\n获得了{STR_VAR_1}个{STR_VAR_2}！$"
+	.string "Obtained {STR_VAR_1} {STR_VAR_2}!$"
 
 gText_PlayerFoundItems::
-	.string "{PLAYER}\n找到了{STR_VAR_1}个{STR_VAR_2}！$"
+	.string "{PLAYER} found {STR_VAR_1} {STR_VAR_2}!$"
 
 gText_PutCoinsAwayInCoinCase::
-	.string "{PLAYER}将代币放入了\n代币盒中。$"
+	.string "{PLAYER} put the [Coins] away in\n"
+	.string "the [Coin Case].$"
 
 gText_FoundXCoins::
-	.string "{PLAYER}找到了\n{STR_VAR_1}枚{STR_VAR_2}！$"
+	.string "{PLAYER} found\n"
+	.string "{STR_VAR_1} {STR_VAR_2}!$"
 
 gText_FoundXItems::
-	.string "{PLAYER}找到了\n{STR_VAR_1}个{STR_VAR_2}！$"
+	.string "{PLAYER} found\n"
+	.string "{STR_VAR_1} {STR_VAR_2}(s)!$"
 
 gText_CoinCaseIsFull::
-	.string "太遗憾了！\n代币盒已满……$"
+	.string "Too bad!\n"
+	.string "The [Coin Case] is full…$"
 
 gText_NothingToPutThemIn::
-	.string "太遗憾了！\n没有可以放入的物品……$"
+	.string "Too bad!\n"
+	.string "There's nothing to put them in…$"

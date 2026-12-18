@@ -63,55 +63,54 @@ RocketHideout_B1F_EventScript_RemoveBarrier::
 	return
 
 RocketHideout_B1F_Text_Grunt1Intro::
-    .string "你是谁？\n"
-    .string "你是怎么进来的？$"
+	.string "Who are you?\n"
+	.string "How did you get here?$"
 
 RocketHideout_B1F_Text_Grunt1Defeat::
-    .string "啊！\n"
-    .string "被打败了！$"
+	.string "Oww!\n"
+	.string "Beaten!$"
 
 RocketHideout_B1F_Text_Grunt1PostBattle::
-    .string "该死……是你瞧不起\n"
-    .string "火箭队的吧？$"
+	.string "Blast it… You're dissing [Team]\n"
+	.string "[Rocket], aren't you?$"
 
 RocketHideout_B1F_Text_Grunt2Intro::
-    .string "就是你闯入了火箭队\n"
-    .string "的总部吧？太不像话了！$"
+	.string "You broke into [Team Rocket]'s\n"
+	.string "operation? What nerve!$"
 
 RocketHideout_B1F_Text_Grunt2Defeat::
-    .string "隆隆！$"
+	.string "Boom!$"
 
 RocketHideout_B1F_Text_Grunt2PostBattle::
-    .string "我们不会轻易放过\n"
-    .string "你的，小子！$"
+	.string "You're not going to get away with\n"
+	.string "this, brat!$"
 
 RocketHideout_B1F_Text_Grunt3Intro::
-    .string "发现入侵者！$"
+	.string "Intruder alert!$"
 
 RocketHideout_B1F_Text_Grunt3Defeat::
-    .string "我做不到！$"
+	.string "I can't do it!$"
 
 RocketHideout_B1F_Text_Grunt3PostBattle::
-    .string "西尔佛观测镜？哼！\n"
-    .string "我不知道它在哪里。$"
+	.string "[Silph Scope]? Humph!\n"
+	.string "I don't know where it is.$"
 
 RocketHideout_B1F_Text_Grunt4Intro::
-    .string "你为什么来这里？$"
+	.string "Why did you come here?$"
 
 RocketHideout_B1F_Text_Grunt4Defeat::
-    .string "不可能！$"
+	.string "This won't do!$"
 
 RocketHideout_B1F_Text_Grunt4PostBattle::
-    .string "好吧，我说……\n"
-    .string "乘电梯去见我们的老大吧。$"
+	.string "Okay, I'll talk…\n"
+	.string "Take the elevator to see my [Boss].$"
 
 RocketHideout_B1F_Text_Grunt5Intro::
-    .string "你迷路了吗，小老鼠？$"
+	.string "Are you lost, you little mouse?$"
 
 RocketHideout_B1F_Text_Grunt5Defeat::
-    .string "为什么……？$"
+	.string "Why…?$"
 
 RocketHideout_B1F_Text_Grunt5PostBattle::
-    .string "喔不，那阵骚动不知怎的\n"
-    .string "打开了门！$"
-
+	.string "Uh-oh, that ruckus somehow opened\n"
+	.string "the door!$"

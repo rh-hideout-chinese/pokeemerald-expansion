@@ -40,14 +40,24 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 	end
 
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
-    .string "欢迎来到中药店，\n这里出售便宜而有效的药！$"
+	.string "Welcome to the [Herb Shop], home of\n"
+	.string "effective and inexpensive medicine!$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
-    .string "你是来釜炎镇\n买中药的吗？\p不错，我喜欢你！\p这个给你吧！$"
+	.string "You've come to look at herbal medicine\n"
+	.string "in [Lavaridge]?\p"
+	.string "That's rather commendable.\p"
+	.string "I like you! Take this!$"
 
 LavaridgeTown_HerbShop_Text_ExplainCharcoal:
-    .string "我给你的木炭是用来\n煮中药的，\p如果给宝可梦的话\n也会出现些奇妙的事情，\p它能增强火属性招式的\n威力。$"
+	.string "That [Charcoal] I gave you, it's used\n"
+	.string "for making herbal medicine.\p"
+	.string "It also does wonders when held by\n"
+	.string "a [Pokémon].\p"
+	.string "It intensifies the power of [Fire]-type\n"
+	.string "moves.$"
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-    .string "中药的效果极佳，\n但那会让宝可梦讨厌你。\l它实在太苦了！$"
-
+	.string "Herbal medicine works impressively well.\n"
+	.string "But your [Pokémon] will dislike you for it.\l"
+	.string "It must be horribly bitter!$"

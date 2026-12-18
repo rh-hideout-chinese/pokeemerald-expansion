@@ -15,11 +15,10 @@ SilphCo_1F_EventScript_FloorSign::
 	end
 
 SilphCo_1F_Text_WelcomePresidentInBoardroom::
-    .string "欢迎光临。\p"
-    .string "总裁在11F的\n"
-    .string "会议室。$"
+	.string "Welcome.\p"
+	.string "The [President] is in the boardroom\n"
+	.string "on 11F.$"
 
 SilphCo_1F_Text_FloorSign::
-    .string "西尔佛公司总部\n"
-    .string "1层$"
-
+	.string "[Silph Co. Head Office]\n"
+	.string "1F$"

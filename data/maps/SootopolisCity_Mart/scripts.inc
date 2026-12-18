@@ -53,14 +53,22 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 	end
 
 SootopolisCity_Mart_Text_PPUpIsGreat:
-    .string "PP提升剂真不错！\p它能提升宝可梦招式的\nPP值。$"
+	.string "[PP Up] is great!\p"
+	.string "It raises the [Power Points], the PP,\n"
+	.string "of a [Pokémon] move.$"
 
 SootopolisCity_Mart_Text_TooScaryOutside:
-    .string "发……\n发生了什么？\p我很想知道，\n但我不敢出去。$"
+	.string "What…\n"
+	.string "What is happening?\p"
+	.string "I really want to know, but it's too\n"
+	.string "scary to go outside.$"
 
 SootopolisCity_Mart_Text_FullRestoreItemOfDreams:
-    .string "知道全复药吗？\p它能完全恢复体力！\n清除所有异常状态！\p简直是梦一样的道具！$"
+	.string "Do you know [Full Restore]?\p"
+	.string "Full restoration of HP!\n"
+	.string "Eradication of all status problems!\p"
+	.string "It's truly an item of your dreams!$"
 
 SootopolisCity_Mart_Text_DidSomethingAwaken:
-    .string "这种天气……\n有什么觉醒了吗？$"
-
+	.string "This weather…\n"
+	.string "Did something awaken?$"

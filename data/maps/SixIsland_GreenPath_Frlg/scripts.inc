@@ -10,23 +10,22 @@ SixIsland_GreenPath_EventScript_LeftRouteSign::
 	end
 
 SixIsland_GreenPath_Text_JaclynIntro::
-    .string "……呃？\p"
-    .string "我正在想像着我的房子，\n"
-    .string "就瞬间移动到这儿来了？$"
+	.string "…Huh?\p"
+	.string "I was envisioning my house, but\n"
+	.string "this is where I [Teleport]?$"
 
 SixIsland_GreenPath_Text_JaclynDefeat::
-    .string "大错特错了！$"
+	.string "Big boo-boo!$"
 
 SixIsland_GreenPath_Text_JaclynPostBattle::
-    .string "我太三心二意了！\p"
-    .string "我必须集中精力来瞬间移动\n"
-    .string "到我的房子！$"
+	.string "I am so scatterbrained!\p"
+	.string "I need to focus so I can [Teleport]\n"
+	.string "properly to my house!$"
 
 SixIsland_GreenPath_Text_LeftRouteSign::
-    .string "绿之步道\n"
-    .string "前方标志之林$"
+	.string "[Green Path]\n"
+	.string "[Pattern Bush Ahead]$"
 
 SixIsland_GreenPath_Text_RightRouteSign::
-    .string "绿之步道\n"
-    .string "畅想绿色，保持自然的纯净！$"
-
+	.string "[Green Path]\n"
+	.string "Think Green, Keep Nature Clean!$"

@@ -48,13 +48,13 @@ LavaridgeTown_EventScript_RivalGiveGoGoggles::
 	call_if_ne VAR_0x8008, 9, LavaridgeTown_EventScript_RivalExitHerbShop
 	delay 20
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, LavaridgeTown_EventScript_PlayMayMusic
-	call_if_eq VAR_RESULT, FEMALE, LavaridgeTown_EventScript_PlayBrendanMusic
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LavaridgeTown_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LavaridgeTown_EventScript_PlayBrendanMusic
 	call_if_eq VAR_0x8008, 9, LavaridgeTown_EventScript_RivalApproachPlayer1
 	call_if_ne VAR_0x8008, 9, LavaridgeTown_EventScript_RivalApproachPlayer2
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, LavaridgeTown_EventScript_MayGiveGoGoggles
-	goto_if_eq VAR_RESULT, FEMALE, LavaridgeTown_EventScript_BrendanGiveGoGoggles
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LavaridgeTown_EventScript_MayGiveGoGoggles
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LavaridgeTown_EventScript_BrendanGiveGoGoggles
 	end
 
 LavaridgeTown_EventScript_MayGiveGoGoggles::
@@ -274,59 +274,132 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
-    .string "小遥：{PLAYER}{KUN}！好久不见！\p哦？看来我去温泉的时候\n你已经拿到釜炎镇道馆徽章了。\p你一定得到了不少\n优秀的宝可梦……\l不，我想还是因为你培育得好。\p我想我可以把这个给你。$"
+	.string "[May]: {PLAYER}{KUN}! Long time no see!\p"
+	.string "Oh? While I visited the hot springs,\n"
+	.string "you got the [Lavaridge Gym Badge].\p"
+	.string "You must have collected\n"
+	.string "good [Pokémon]…\l"
+	.string "No, I believe you raised some.\p"
+	.string "I guess it would be okay for you to\n"
+	.string "have this.$"
 
 LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
-    .string "小遥：有这个GOGO护目镜的话，\n就能穿越111号道路上的沙漠了。\p不过，{PLAYER}{KUN}居然在\n挑战道馆……\p是不想输给我吧？\n你为此真的很努力呢！\p{PLAYER}{KUN}，我现在打算\n去橙华市道馆挑战你爸爸了！\p回头见！$"
+	.string "[May]: With those [Go-Goggles], you'll\n"
+	.string "have no trouble getting through the\l"
+	.string "desert near [Route 111].\p"
+	.string "But, wow, {PLAYER}{KUN}…\n"
+	.string "Challenging [Gyms]…\p"
+	.string "You're trying hard because you don't\n"
+	.string "want to lose to me, I bet!\p"
+	.string "{PLAYER}{KUN}, I think I should challenge\n"
+	.string "your dad in [Petalburg Gym].\p"
+	.string "See you again!$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-    .string "小悠：{PLAYER}，好久不见了，\n还顺利吗？\p唔……\n你收集了不少徽章了啊。\p那好，\n这个也给你吧。$"
+	.string "[Brendan]: {PLAYER}, hey, it's been a while.\n"
+	.string "How's it going?\p"
+	.string "Hmm…\n"
+	.string "That's a decent collection of [Badges].\p"
+	.string "All right, then.\n"
+	.string "You may as well have this.$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
-    .string "小悠：如果要去111号道路上\n的沙漠就带上它吧。\p那里应该也有一些\n沙漠特有的宝可梦，\l你可以去找找看。\p至于我……\n我打算去挑战橙华市的\l道馆馆主千里。\p{PLAYER}，你爸爸和你不一样，\n他看上去相当厉害！\p再见啦！$"
+	.string "[Brendan]: Keep those with you if you're\n"
+	.string "planning on going into that desert near\l"
+	.string "[Route 111].\p"
+	.string "There should be some [Pokémon] that\n"
+	.string "are exclusively desert-dwellers.\l"
+	.string "You might look around for those.\p"
+	.string "As for me…\n"
+	.string "I'm considering challenging [Norman],\l"
+	.string "the [Gym Leader] of [Petalburg].\p"
+	.string "Unlike you, {PLAYER}, your dad looks like\n"
+	.string "he really is tough.\p"
+	.string "See you around!$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-    .string "我这儿有个蛋。\p我本来指望用温泉边温暖的沙子\n盖起它来会孵化的，\l但看来这样还不够……\p听说最好能\n让它跟宝可梦\l在一起。\p你是个训练家对吗？\n而且你的宝可梦看上去活力十足。\p怎么样？\n你愿意带上这个蛋孵化它吗？$"
+	.string "I have here an [Egg].\p"
+	.string "I'd hoped to hatch it by covering it in\n"
+	.string "hot sand by the hot springs.\l"
+	.string "But that doesn't seem to be enough…\p"
+	.string "I've heard it would be best if it were\n"
+	.string "kept together with [Pokémon] and\l"
+	.string "carried about.\p"
+	.string "You are a [Trainer], yes?\n"
+	.string "And your [Pokémon] radiate vitality.\p"
+	.string "So, what say you?\n"
+	.string "Will you take this [Egg] to hatch?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-    .string "好！希望你能带上\n这个蛋一起旅行！$"
+	.string "Good! I hope you'll walk plenty with\n"
+	.string "this here [Egg]!$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
-    .string "{PLAYER}得到蛋。$"
+	.string "{PLAYER} received the [Egg].$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-    .string "嗯？你带了太多宝可梦，\n没法再带上这个蛋了……$"
+	.string "Oh? You've too many [Pokémon].\n"
+	.string "There's no room for this [Egg]…$"
 
 LavaridgeTown_Text_AsYouWishThen:
-    .string "那么请便吧……\p如果你改变主意了，\n再来这儿找我。$"
+	.string "As you wish, then…\p"
+	.string "If you have a change of heart about\n"
+	.string "hatching this [Egg], I will be here.$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-    .string "有时宝可梦培育屋里\n会发现蛋，\p至少传闻中是这样。$"
+	.string "Every so often, an [Egg] will be found at\n"
+	.string "the [Pokémon Day Care].\p"
+	.string "Or at least that's how the rumor goes.$"
 
 LavaridgeTown_Text_HotSpringsNeverRunDry:
-    .string "我们不断地汲取热水，\n但温泉却从未干涸，\p很神奇不是吗？\p这些温泉都很接近活火山，\n地下水脉被岩浆加热，\l从地表冒出来，\l就形成了温泉。$"
+	.string "We draw as much hot water as we need,\n"
+	.string "and yet the hot springs never run dry.\p"
+	.string "Isn't it magical?\p"
+	.string "These hot springs appear near active\n"
+	.string "volcanoes. Veins of water under the\l"
+	.string "ground are heated by magma to well up\l"
+	.string "as hot springs.$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
-    .string "埋在沙里的感觉……\n哎……\p说不出的温暖美妙……\p呃？呀！啊噢！\p有宝可梦咬了我！$"
+	.string "Being buried in this hot sand is…\n"
+	.string "Sigh…\p"
+	.string "So warm and heavenly…\p"
+	.string "Eh? Gyaah! Ouch!\p"
+	.string "A [Pokémon] nipped my backside!$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
-    .string "你喜欢温泉吗？\p对像你这样的年轻人来说\n还真是少见。$"
+	.string "Oh, you like hot springs, do you?\p"
+	.string "That's surprising for one as young\n"
+	.string "as you.$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
-    .string "我每天都来泡温泉，因为我也想成为\n亚莎那样既漂亮又强大的道馆馆主。$"
+	.string "I bathe in the hot springs every day.\p"
+	.string "I want to become a beautiful and strong\n"
+	.string "[Gym Leader] like [Flannery].$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings:
-    .string "如果把宝可梦放进温泉，\n它就会变得很奇怪。\p哈，有时候可能变成电气浴，\n或者泡沫浴，甚至岩浆浴……$"
+	.string "If people put [Pokémon] in hot springs,\n"
+	.string "it might be seriously strange.\p"
+	.string "Why, it might be an electric bath, or\n"
+	.string "a bubble bath, or even a lava bath…$"
 
 LavaridgeTown_Text_HotSpringsClaims:
-    .string "据说温泉可以放松\n紧张的神经，\l减轻身体的疲劳，\l解决感情问题，\l还能增加财运……$"
+	.string "They're claiming that these hot springs\n"
+	.string "are good for calming nervous tension,\l"
+	.string "relieving aching muscles, solving\l"
+	.string "romantic problems, and attracting\l"
+	.string "money…$"
 
 LavaridgeTown_Text_TownSign:
-    .string "这里是釜炎镇。\n“宝可梦中心、温泉、绝妙的场所。”$"
+	.string "[Lavaridge Town]\p"
+	.string "“[Pokémon Center Hot Springs]\n"
+	.string "An excellent place for relaxing!”$"
 
 LavaridgeTown_Text_GymSign:
-    .string "釜炎镇宝可梦道馆\n馆主：亚莎\l“热情似火的女性！”$"
+	.string "[Lavaridge Town Pokémon Gym]\n"
+	.string "[Leader]: [Flannery]\l"
+	.string "“One with a fiery passion that burns!”$"
 
 LavaridgeTown_Text_HerbShopSign:
-    .string "宝可梦中药店\n“良药苦口。”$"
-
+	.string "[Pokémon Herb Shop]\n"
+	.string "“Bitter taste--better cure!”$"

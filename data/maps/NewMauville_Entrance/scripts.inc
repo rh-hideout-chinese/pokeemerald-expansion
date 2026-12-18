@@ -47,11 +47,11 @@ NewMauville_Entrance_EventScript_DontOpenDoor::
 	end
 
 NewMauville_Entrance_Text_DoorIsLocked:
-    .string "门锁住了。$"
+	.string "The door is locked.$"
 
 NewMauville_Entrance_Text_UseBasementKey:
-    .string "使用地下钥匙吗？$"
+	.string "Use the [Basement Key]?$"
 
 NewMauville_Entrance_Text_UsedBasementKey:
-    .string "{PLAYER}使用了地下钥匙。\p门打开了！$"
-
+	.string "{PLAYER} used the [Basement Key].\p"
+	.string "The door opened!$"

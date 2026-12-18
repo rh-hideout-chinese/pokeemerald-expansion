@@ -65,11 +65,22 @@ EverGrandeCity_SidneysRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
-    .string "欢迎你，挑战者！\n我是四天王中的花月。\p我喜欢你的神情。\n我猜这会是一场精彩的战斗吧。\l很好！看起来很棒！\p好！让我们还有你们，来一起好好享受\n只有在宝可梦联盟才能体验的对战吧！$"
+	.string "Welcome, challenger!\n"
+	.string "I'm [Sidney] of the [Elite Four].\p"
+	.string "I like that look you're giving me.\n"
+	.string "I guess you'll give me a good match.\l"
+	.string "That's good! Looking real good!\p"
+	.string "All right! You and me, let's enjoy\n"
+	.string "a battle that can only be staged\l"
+	.string "here in the [Pokémon League]!$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
-    .string "嗯，你觉得如何？我输了！\n嗯，不过这很有趣，所以也无所谓。$"
+	.string "Well, how do you like that? I lost!\n"
+	.string "Eh, it was fun, so it doesn't matter.$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
-    .string "好，\n听听我这个失败者的话。\p你已经具备了前进所需的一切。\n现在，继续去下一个房间\l享受你的下一场战斗吧！$"
-
+	.string "Well, listen to what this loser has\n"
+	.string "to say.\p"
+	.string "You've got what it takes to go far.\n"
+	.string "Now, go on to the next room and enjoy\l"
+	.string "your next battle!$"

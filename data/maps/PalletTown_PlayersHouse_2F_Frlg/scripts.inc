@@ -29,12 +29,11 @@ PalletTown_PlayersHouse_2F_EventScript_Sign::
 	end
 
 PalletTown_PlayersHouse_2F_Text_PlayedWithNES::
-    .string "{PLAYER}在玩红白机。\p"
-    .string "……好的！\n"
-    .string "开始吧！$"
+	.string "{PLAYER} played with the NES.\p"
+	.string "…Okay!\n"
+	.string "It's time to go!$"
 
 PalletTown_PlayersHouse_2F_Text_PressLRForHelp::
-    .string "一份贴士……\p"
-    .string "如果你有问题的话就看帮助！\n"
-    .string "按L或R键！$"
-
+	.string "It's a posted notice…\p"
+	.string "If you're confused, ask for [Help]!\n"
+	.string "Press the L or R Button!$"

@@ -698,37 +698,63 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-    .string "我家满充去哪儿了？\p我们得马上出发\n去绿茵镇了……$"
+	.string "Where has our [Wally] gone?\p"
+	.string "We have to leave for [Verdanturf Town]\n"
+	.string "very soon…$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
-    .string "嗨！莫非你是……\n新人训练家？\p你知道一位训练家来到\n新城镇时首先要做什么吗？\p他们会去看看那里\n有什么样的道馆。$"
+	.string "Hiya! Are you maybe…\n"
+	.string "A rookie [Trainer]?\p"
+	.string "Do you know what [Pokémon Trainers]\n"
+	.string "do when they reach a new town?\p"
+	.string "They first check what kind of [Gym]\n"
+	.string "is in the town.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-    .string "看到了吗？这就是橙华市的道馆。$"
+	.string "See? This is [Petalburg City]'s [Gym].$"
 
 PetalburgCity_Text_ThisIsGymSign:
-    .string "这是道馆的标志。\n想要去道馆，找它就对了。$"
+	.string "This is the [Gym]'s sign. Look for it\n"
+	.string "whenever you're looking for a [Gym].$"
 
 PetalburgCity_Text_WaterReflection:
-    .string "我的脸倒映在水面上。\p那也许是张充满希望的笑脸……\p又或是在恐惧中挣扎的\n一张忧郁而沉默的脸……\p你的脸在水里会是什么样？$"
+	.string "My face is reflected in the water.\p"
+	.string "It's a shining grin full of hope…\p"
+	.string "Or it could be a look of somber silence\n"
+	.string "struggling with fear…\p"
+	.string "What do you see reflected in your face?$"
 
 PetalburgCity_Text_FullPartyExplanation:
-    .string "假如你已经带了6只宝可梦，\n那么再捕捉1只的话……\p就会通过电脑传送到盒子里。$"
+	.string "Let's say you have six [Pokémon].\n"
+	.string "If you catch another one…\p"
+	.string "It is automatically sent to a [Storage]\n"
+	.string "[Box] over a PC connection.$"
 
 PetalburgCity_Text_GymSign:
-    .string "橙华市宝可梦道馆\n馆主：千里\l“追求强大力量的男人！”$"
+	.string "[Petalburg City Pokémon Gym]\n"
+	.string "[Leader]: [Norman]\l"
+	.string "“A man in pursuit of power!”$"
 
 PetalburgCity_Text_CitySign:
-    .string "这里是橙华市。\n“人与自然沟通的城市。”$"
+	.string "[Petalburg City]\n"
+	.string "“Where people mingle with nature.”$"
 
 PetalburgCity_Text_WallyHouseSign:
-    .string "满充的家$"
+	.string "[Wally's House]$"
 
 PetalburgCity_Text_AreYouATrainer:
-    .string "打扰了！\p看你的打扮，\n是个宝可梦训练家吧？$"
+	.string "Excuse me!\p"
+	.string "Let me guess, from the way you're\n"
+	.string "dressed, are you a [Pokémon Trainer]?$"
 
 PetalburgCity_Text_WellMaybeNot:
-    .string "…… …… ……\p嗯，也不一定。\n衣服看起来挺干净的……\p可能是个新人训练家，\n或者只个普通的孩子。$"
+	.string "… … … … … …\p"
+	.string "Well, maybe not.\n"
+	.string "Your clothes aren't all that dirty.\p"
+	.string "You're either a rookie [Trainer],\n"
+	.string "or maybe you're just an ordinary kid.$"
 
 PetalburgCity_Text_ImLookingForTalentedTrainers:
-    .string "抱歉，占用你的时间了。\n我在这儿是为了\p寻找天才训练家。$"
+	.string "I'm roaming the land in search of\n"
+	.string "talented [Trainers].\p"
+	.string "I'm sorry to have taken your time.$"

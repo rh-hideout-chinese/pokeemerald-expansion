@@ -14,19 +14,18 @@ CeladonCity_DepartmentStore_1F_EventScript_FloorSign::
 	end
 
 CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore::
-	.string "你好！\n"
-	.string "欢迎光临玉虹百货大楼。\p"
-	.string "右边的告示板\n"
-	.string "罗列了商场的布局。$"
+	.string "Hello!\n"
+	.string "Welcome to [Celadon Dept. Store].\p"
+	.string "The board on the right describes\n"
+	.string "the store layout.$"
 
 CeladonCity_DepartmentStore_1F_Text_FloorDescriptions::
-	.string "一楼：服务台\p"
-	.string "二楼：训练家商店\p"
-	.string "三楼：电玩商店\p"
-	.string "四楼：神秘的礼物\p"
-	.string "五楼：药店\p"
-	.string "天台：自动售货机$"
+	.string "1F: [Service Counter]\p"
+	.string "2F: [Trainer's Market]\p"
+	.string "3F: [TV Game Shop]\p"
+	.string "4F: [Wise Man Gifts]\p"
+	.string "5F: [Drugstore]\p"
+	.string "[Rooftop Square]: [Vending Machines]$"
 
 CeladonCity_DepartmentStore_1F_Text_ServiceCounter::
-	.string "一楼：服务台$"
-
+	.string "1F: [Service Counter]$"

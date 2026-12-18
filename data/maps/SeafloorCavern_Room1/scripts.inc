@@ -12,20 +12,24 @@ SeafloorCavern_Room1_EventScript_Grunt2::
 	end
 
 SeafloorCavern_Room1_Text_Grunt1Intro:
-    .string "小鬼别在这里碍事！\n赶紧回家去！$"
+	.string "We don't need a kid around!\n"
+	.string "Go on home already!$"
 
 SeafloorCavern_Room1_Text_Grunt1Defeat:
-    .string "我想回家了……$"
+	.string "I want to go home…$"
 
 SeafloorCavern_Room1_Text_Grunt1PostBattle:
-    .string "好想升职当干部，\n那样就能使唤小卒们了……$"
+	.string "I want to get a promotion so I can\n"
+	.string "boss around the [Grunts]…$"
 
 SeafloorCavern_Room1_Text_Grunt2Intro:
-    .string "那潜水艇……里面也太窄了！\n挤得真难受！$"
+	.string "That submarine… It's tiny inside.\n"
+	.string "I'm sore all over!$"
 
 SeafloorCavern_Room1_Text_Grunt2Defeat:
-    .string "失败让我更难受！$"
+	.string "Losing makes me sore!$"
 
 SeafloorCavern_Room1_Text_Grunt2PostBattle:
-    .string "我们抢来的那潜水艇\n坐起来简直折磨人！\l里面挤得要命！$"
-
+	.string "That submarine we jacked, man,\n"
+	.string "it's brutal as a ride.\l"
+	.string "It's way too tight in there!$"

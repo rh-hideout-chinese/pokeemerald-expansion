@@ -81,24 +81,24 @@ SevenIsland_SevaultCanyon_House_EventScript_Chansey::
 	end
 
 SevenIsland_SevaultCanyon_House_Text_ChanseyDanceJoinIn::
-    .string "跳跃吧，舞动吧！\n"
-    .string "吉利蛋舞！\p"
-    .string "你也一起来跳吧！\n"
-    .string "跳跃吧，舞动吧！$"
+	.string "Dance, dance!\n"
+	.string "[Chansey] Dance!\p"
+	.string "You join in, too!\n"
+	.string "Dance, dance!$"
 
 SevenIsland_SevaultCanyon_House_Text_WouldYouLikeToDance::
-    .string "你也要一起跳吗？$"
+	.string "Would you like to dance?$"
 
 SevenIsland_SevaultCanyon_House_Text_ComeOnDance::
-    .string "来吧，跳吧！$"
+	.string "Come on, dance!$"
 
 SevenIsland_SevaultCanyon_House_Text_DancedChanseyDance::
-    .string "{PLAYER}跳了吉利蛋舞！$"
+	.string "{PLAYER} danced the [Chansey] Dance!$"
 
 SevenIsland_SevaultCanyon_House_Text_YoureAllChipperNow::
-    .string "啊哈哈哈哈！\p"
-    .string "好了，你现在充满了活力了！\n"
-    .string "祝你一切顺利！$"
+	.string "Ahahahaha!\p"
+	.string "There, you're all chipper now!\n"
+	.string "Lucky!$"
 
 SevenIsland_SevaultCanyon_House_Text_Chansey::
-    .string "吉利蛋：琴茜！琴茜！$"
+	.string "[Chansey]: Chansi! Chansi!$"

@@ -7,11 +7,19 @@ MagmaHideout_3F_2R_EventScript_Grunt10::
 	end
 
 MagmaHideout_3F_2R_Text_Grunt10Intro:
-    .string "我明白老大所说的话。\n但说实话——\p又是挖掘超古代宝可梦\n又是抢夺别人的陨石……\p是不是有些做过头了。\n你怎么想？$"
+	.string "I understand everything our leader\n"
+	.string "says. But you know what?\p"
+	.string "Doing stuff like digging up a super-\n"
+	.string "ancient [Pokémon] and ripping off\l"
+	.string "someone's [Meteorite]…\p"
+	.string "I think we're going a little too far.\n"
+	.string "What do you think?$"
 
 MagmaHideout_3F_2R_Text_Grunt10Defeat:
-    .string "果然……\n确实做得不太对。$"
+	.string "Yeah, I think we are doing something\n"
+	.string "wrong somehow.$"
 
 MagmaHideout_3F_2R_Text_Grunt10PostBattle:
-    .string "说实话，\n输给你后我反而清醒了许多。\p下次见到老大的时候，\n我打算问个明白。$"
-
+	.string "You know, losing to you cleared my mind.\p"
+	.string "The next time I see our leader,\n"
+	.string "I'm going to ask him about what we do.$"

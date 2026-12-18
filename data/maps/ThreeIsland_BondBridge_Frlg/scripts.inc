@@ -10,98 +10,102 @@ ThreeIsland_BondBridge_EventScript_BondBridgeSign::
 	end
 
 ThreeIsland_BondBridge_Text_NikkiIntro::
-    .string "大海的咸湿气息……\n"
-    .string "冲击着我的心灵。$"
+	.string "The salty tang of the sea…\n"
+	.string "It tickles my heart.$"
 
 ThreeIsland_BondBridge_Text_NikkiDefeat::
-    .string "闻啊，闻啊……\n"
-    .string "我闻到了不愉快的气息……$"
+	.string "…Sniff, sniff…\n"
+	.string "Something smells unpleasant…$"
 
 ThreeIsland_BondBridge_Text_NikkiPostBattle::
-    .string "也许那难闻的气味是\n"
-    .string "你的宝可梦身体的气味……$"
+	.string "Perhaps that reek is your sweaty\n"
+	.string "[Pokémon]'s body odor…$"
 
 ThreeIsland_BondBridge_Text_VioletIntro::
-    .string "你这么急是要去哪儿？$"
+	.string "Where are you off to in such\n"
+	.string "a hurry?$"
 
 ThreeIsland_BondBridge_Text_VioletDefeat::
-    .string "你培育了一些很棒的宝可梦。$"
+	.string "You're raising some wonderful\n"
+	.string "[Pokémon].$"
 
 ThreeIsland_BondBridge_Text_VioletPostBattle::
-    .string "如果你沿着这条路一直走，\n"
-    .string "你最终将到达树果森林。$"
+	.string "If you keep going this way, you'll\n"
+	.string "eventually reach [Berry Forest].$"
 
 ThreeIsland_BondBridge_Text_AmiraIntro::
-    .string "我妈妈让我\n"
-    .string "只能带着游泳圈游泳。$"
+	.string "My mommy said that I can't swim\n"
+	.string "without my float ring.$"
 
 ThreeIsland_BondBridge_Text_AmiraDefeat::
-    .string "哇！\n"
-    .string "哇！$"
+	.string "Waaah!\n"
+	.string "Waaah!$"
 
 ThreeIsland_BondBridge_Text_AmiraPostBattle::
-    .string "今年我一定要学会\n"
-    .string "如何游泳！$"
+	.string "This year, I'm going to finally\n"
+	.string "learn how to swim!$"
 
 ThreeIsland_BondBridge_Text_AlexisIntro::
-    .string "耶，呀！\n"
-    .string "宝可梦！$"
+	.string "Yay, yay!\n"
+	.string "[Pokémon]!$"
 
 ThreeIsland_BondBridge_Text_AlexisDefeat::
-    .string "发生了什么？$"
+	.string "What happens now?$"
 
 ThreeIsland_BondBridge_Text_AlexisPostBattle::
-    .string "我刚刚赢了吗？\n"
-    .string "还是输了？$"
+	.string "Did I just win?\n"
+	.string "Or did I lose?$"
 
 ThreeIsland_BondBridge_Text_TishaIntro::
-    .string "噢，不，不要来这儿！\n"
-    .string "拜托了，离我远一点！$"
+	.string "Oh, no, don't come here!\n"
+	.string "Please, stay away from me!$"
 
 ThreeIsland_BondBridge_Text_TishaDefeat::
-    .string "好的，你赢了！\n"
-    .string "现在能离开了吧？$"
+	.string "Okay, you've won!\n"
+	.string "Now will you please go away?$"
 
 ThreeIsland_BondBridge_Text_TishaPostBattle::
-    .string "有一只宝可梦咬坏了我的泳衣。\p"
-    .string "我现在不能从水中出来了！$"
+	.string "A [Pokémon] bit through my \n"
+	.string "swimsuit.\p"
+	.string "I can't get out of the water!$"
 
 ThreeIsland_BondBridge_Text_JoyIntro::
-    .string "由井：我们要告诉你\n"
-    .string "我们最喜爱的宝可梦是什么！$"
+	.string "[Joy]: We'll teach you what our\n"
+	.string "favorite [Pokémon] is!$"
 
 ThreeIsland_BondBridge_Text_JoyDefeat::
-    .string "由井：噢……\n"
-    .string "理子！$"
+	.string "[Joy]: Ohh…\n"
+	.string "[Meg]!$"
 
 ThreeIsland_BondBridge_Text_JoyPostBattle::
-    .string "由井：那很有趣吧？\n"
-    .string "我希望我们能再次战斗！$"
+	.string "[Joy]: Wasn't that fun?\n"
+	.string "I hope we can battle again!$"
 
 ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
-    .string "由井：我真的想和理子一起战斗。\p"
-    .string "一只宝可梦是不够的。$"
+	.string "[Joy]: I really want to battle with\n"
+	.string "[Meg].\p"
+	.string "One [Pokémon] isn't enough.$"
 
 ThreeIsland_BondBridge_Text_MegIntro::
-    .string "理子：我们将向你展示\n"
-    .string "我们最喜爱的宝可梦。$"
+	.string "[Meg]: We'll show you our favorite\n"
+	.string "[Pokémon].$"
 
 ThreeIsland_BondBridge_Text_MegDefeat::
-    .string "理子：噢……\n"
-    .string "由井！$"
+	.string "[Meg]: Ohh…\n"
+	.string "[Joy]!$"
 
 ThreeIsland_BondBridge_Text_MegPostBattle::
-    .string "理子：由井，那很有趣吧？$"
+	.string "[Meg]: [Joy], wasn't that fun?$"
 
 ThreeIsland_BondBridge_Text_MegNotEnoughMons::
-    .string "理子：我想和由井一起战斗。\p"
-    .string "一只宝可梦是不够的。$"
+	.string "[Meg]: I want to battle together\n"
+	.string "with [Joy].\p"
+	.string "One [Pokémon] isn't enough.$"
 
 ThreeIsland_BondBridge_Text_BerryForestAhead::
-    .string "前方是树果森林$"
+	.string "[Berry Forest Ahead]$"
 
 ThreeIsland_BondBridge_Text_BondBridgeSign::
-    .string "索桥\n"
-    .string "当你经过时请保持安静。\p"
-    .string "前方是树果森林$"
-
+	.string "[Bond Bridge]\n"
+	.string "Please be quiet when crossing.\p"
+	.string "[Berry Forest Ahead]$"

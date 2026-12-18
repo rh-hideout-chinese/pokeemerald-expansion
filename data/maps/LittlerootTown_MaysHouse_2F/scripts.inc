@@ -18,7 +18,7 @@ LittlerootTown_MaysHouse_2F_EventScript_CheckShouldUpdateMayPos::
 
 LittlerootTown_MaysHouse_2F_EventScript_TryUpdateMayPos::
 	checkplayergender
-	goto_if_eq VAR_RESULT, FEMALE, LittlerootTown_MaysHouse_2F_EventScript_Ret
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_MaysHouse_2F_EventScript_Ret
 	goto_if_ge VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 2, LittlerootTown_MaysHouse_2F_EventScript_Ret
 	setobjectxyperm LOCALID_RIVALS_HOUSE_2F_RIVAL, 8, 2
 	setobjectmovementtype LOCALID_RIVALS_HOUSE_2F_RIVAL, MOVEMENT_TYPE_FACE_UP
@@ -29,7 +29,7 @@ LittlerootTown_MaysHouse_2F_EventScript_Ret::
 
 LittlerootTown_MaysHouse_2F_EventScript_CheckSetReadyToMeetMay::
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, LittlerootTown_MaysHouse_2F_EventScript_SetReadyToMeetMay
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_MaysHouse_2F_EventScript_SetReadyToMeetMay
 	return
 
 LittlerootTown_MaysHouse_2F_EventScript_SetReadyToMeetMay::
@@ -42,7 +42,7 @@ LittlerootTown_MaysHouse_2F_OnWarp:
 
 LittlerootTown_MaysHouse_2F_EventScript_CheckInitDecor::
 	checkplayergender
-	goto_if_eq VAR_RESULT, FEMALE, SecretBase_EventScript_InitDecorations
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, SecretBase_EventScript_InitDecorations
 	end
 
 LittlerootTown_MaysHouse_2F_EventScript_RivalsPokeBall::
@@ -237,8 +237,8 @@ RivalsHouse_2F_EventScript_Rival::
 	lockall
 	goto_if_set FLAG_MET_RIVAL_LILYCOVE, RivalsHouse_2F_EventScript_RivalPostLilycove
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, RivalsHouse_2F_EventScript_May
-	goto_if_eq VAR_RESULT, FEMALE, RivalsHouse_2F_EventScript_Brendan
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, RivalsHouse_2F_EventScript_May
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, RivalsHouse_2F_EventScript_Brendan
 	end
 
 RivalsHouse_2F_EventScript_May::
@@ -255,8 +255,8 @@ RivalsHouse_2F_EventScript_RivalPostLilycove::
 	applymovement VAR_LAST_TALKED, Common_Movement_FacePlayer
 	waitmovement 0
 	checkplayergender
-	call_if_eq VAR_RESULT, MALE, RivalsHouse_2F_EventScript_MayPostLilycove
-	call_if_eq VAR_RESULT, FEMALE, RivalsHouse_2F_EventScript_BrendanPostLilycove
+	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, RivalsHouse_2F_EventScript_MayPostLilycove
+	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, RivalsHouse_2F_EventScript_BrendanPostLilycove
 	setflag FLAG_MET_RIVAL_IN_HOUSE_AFTER_LILYCOVE
 	releaseall
 	end
@@ -282,8 +282,8 @@ RivalsHouse_2F_EventScript_BrendanWhereShouldIGoNext::
 LittlerootTown_MaysHouse_2F_EventScript_PC::
 	lockall
 	checkplayergender
-	goto_if_eq VAR_RESULT, MALE, LittlerootTown_MaysHouse_2F_EventScript_CheckRivalsPC
-	goto_if_eq VAR_RESULT, FEMALE, LittlerootTown_MaysHouse_2F_EventScript_CheckPlayersPC
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_MaysHouse_2F_EventScript_CheckRivalsPC
+	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_MaysHouse_2F_EventScript_CheckPlayersPC
 	end
 
 LittlerootTown_MaysHouse_2F_EventScript_CheckRivalsPC::
@@ -308,28 +308,89 @@ LittlerootTown_MaysHouse_2F_EventScript_TurnOffPlayerPC::
 	end
 
 RivalsHouse_2F_Text_MayWhoAreYou:
-    .string "哎？\n你……你是谁？\p…… …… …… ……\n…… …… …… ……\p哦，你就是{PLAYER}{KUN}吧。\n你今天刚搬过来对吧？\p我……我是小遥，\n请多关照！\p我……\n我的梦想是和全世界的\l宝可梦当朋友。\p爸爸……小田卷博士\n说过你的事，{PLAYER}{KUN}，\p我一直想着要是我们能\n成为好朋友就好了，{PLAYER}{KUN}。\p啊，明明才第一次和你说话，\n我居然一直在自言自语。\p嘿嘿……\p糟糕！我忘了！\p我还得去帮爸爸捕捉\n野生宝可梦！\p{PLAYER}{KUN}，回头见！$"
+	.string "Huh?\n"
+	.string "Who… Who are you?\p"
+	.string "… … … … … … … …\n"
+	.string "… … … … … … … …\p"
+	.string "Oh, you're {PLAYER}{KUN}.\n"
+	.string "So your move was today.\p"
+	.string "Um… I'm [May].\n"
+	.string "Glad to meet you!\p"
+	.string "I…\n"
+	.string "I have this dream of becoming friends\l"
+	.string "with [Pokémon] all over the world.\p"
+	.string "I… I heard about you, {PLAYER}{KUN}, from\n"
+	.string "my dad, [Prof. Birch].\p"
+	.string "I was hoping that you would be nice,\n"
+	.string "{PLAYER}{KUN}, and that we could be friends.\p"
+	.string "Oh, this is silly, isn't it?\n"
+	.string "I… I've just met you, {PLAYER}{KUN}.\p"
+	.string "Eheheh…\p"
+	.string "Oh, no! I forgot!\p"
+	.string "I was supposed to go help Dad catch\n"
+	.string "some wild [Pokémon]!\p"
+	.string "{PLAYER}{KUN}, I'll catch you later!$"
 
 RivalsHouse_2F_Text_MayGettingReady:
-    .string "宝可梦的体力完全回复了……\n道具也都准备好了，还有……$"
+	.string "[Pokémon] fully restored!\n"
+	.string "Items ready, and…$"
 
 RivalsHouse_2F_Text_BrendanWhoAreYou:
-    .string "嗨！\n你……\p你是谁？\p哦，你是刚搬到隔壁的\n{PLAYER}吧？\p想不到原来是个女孩。\p爸爸……小田卷博士说\n新来的邻居是道馆馆主的孩子，\l我还以为是男孩呢。\p我是小悠，\n今天起就是邻居了，请多关照！\p啊？{PLAYER}你还没有\n宝可梦吗？\p要我替你捉一只吗？\p啊，可恶，差点忘了……\p我还得去帮爸爸\n捉野生宝可梦。\p得准备出发了，\n{PLAYER}{KUN}，下次再聊吧！$"
+	.string "Hey!\n"
+	.string "You…\p"
+	.string "Who are you?\p"
+	.string "Oh, you're {PLAYER}, aren't you?\n"
+	.string "Moved in next door, right?\p"
+	.string "I didn't know that you're a girl.\p"
+	.string "Dad, [Prof. Birch], said that our new\n"
+	.string "next-door neighbor is a [Gym Leader]'s\l"
+	.string "kid, so I assumed you'd be a guy.\p"
+	.string "My name's [Brendan].\n"
+	.string "So, hi, neighbor!\p"
+	.string "Huh? Hey, {PLAYER}, don't you have\n"
+	.string "a [Pokémon]?\p"
+	.string "Do you want me to go catch you one?\p"
+	.string "Aw, darn, I forgot…\p"
+	.string "I'm supposed to go help my dad catch\n"
+	.string "some wild [Pokémon].\p"
+	.string "Some other time, okay?$"
 
 RivalsHouse_2F_Text_BrendanGettingReady:
-    .string "宝可梦的体力完全回复了……\n道具也都打包好了，还有……$"
+	.string "[Pokémon] fully restored…\n"
+	.string "Items all packed, and…$"
 
 RivalsHouse_2F_Text_ItsRivalsPokeBall:
-    .string "是{RIVAL}的精灵球！\p最好不要乱动。$"
+	.string "It's {RIVAL}'s [Pok]é [Ball]!\p"
+	.string "Better leave it right where it is.$"
 
 RivalsHouse_2F_Text_MayJustCheckingMyPokedex:
-    .string "小遥：{PLAYER}{KUN}！\p我在看我的宝可梦图鉴呢。\p有很多我看见却\n没捕捉的宝可梦，\p还有些我想\n可能会进化。\p不知道下面该\n去哪儿捕捉宝可梦呢？$"
+	.string "[May]: {PLAYER}{KUN}!\p"
+	.string "I was just checking my [Pokédex].\p"
+	.string "There's still a lot of [Pokémon] that\n"
+	.string "I've seen but haven't caught.\p"
+	.string "And there are many others that\n"
+	.string "I think will evolve.\p"
+	.string "I wonder where I should go catch\n"
+	.string "some [Pokémon] next?$"
 
 RivalsHouse_2F_Text_MayWhereShouldIGoNext:
-    .string "小遥：不知道下面该\n去哪儿捕捉宝可梦呢？\p如果我们能偶然遇上，\n那会很有趣吧，{PLAYER}{KUN}？$"
+	.string "[May]: I wonder where I should go catch\n"
+	.string "some [Pokémon] next?\p"
+	.string "Wouldn't it be funny if we ran into each\n"
+	.string "other, {PLAYER}{KUN}?$"
 
 RivalsHouse_2F_Text_BrendanJustCheckingMyPokedex:
-    .string "小悠：嗨，{PLAYER}，\p我在检查我的宝可梦图鉴。\p我还有不少宝可梦要捕捉，\n但现在这样\l进展也不错。\p看着这宝可梦图鉴就觉得它好像\n在催我回草丛里去。$"
+	.string "[Brendan]: Hey, it's {PLAYER}.\p"
+	.string "I was just checking out my [Pokédex].\p"
+	.string "There are still many [Pokémon] that\n"
+	.string "I need to catch, I know, but this\l"
+	.string "is looking pretty good.\p"
+	.string "Checking this [Pokédex] out gives me\n"
+	.string "the urge to hit the road again.$"
 
 RivalsHouse_2F_Text_BrendanWhereShouldIGoNext:
-    .string "小悠：我正在头疼下面\n要去哪儿捉宝可梦。\p喂，{PLAYER}，我如果能在找\n宝可梦时碰见你，\l可以和你来场小小的对战。$"
+	.string "[Brendan]: I'm having a hard time deciding\n"
+	.string "where I should catch [Pokémon] next.\p"
+	.string "Hey, {PLAYER}, if I see you while I'm out\n"
+	.string "catching [Pokémon], I can pitch you a\l"
+	.string "battle if you'd like.$"

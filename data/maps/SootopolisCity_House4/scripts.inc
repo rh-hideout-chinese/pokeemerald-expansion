@@ -20,11 +20,19 @@ SootopolisCity_House4_EventScript_Azumarill::
 	end
 
 SootopolisCity_House4_Text_AncientTreasuresWaitingInSea:
-    .string "听着，我要告诉你\n一些好事。\p据说这附近的海里\n有一座古代遗迹，\p那里面一定有\n等待被发掘的宝藏。$"
+	.string "Listen up, and I'll tell you something\n"
+	.string "good.\p"
+	.string "There's supposed to be an ancient\n"
+	.string "ruin in the sea around here.\p"
+	.string "There could be treasures just waiting\n"
+	.string "to be discovered down there.$"
 
 SootopolisCity_House4_Text_StrollUnderwaterWithPokemon:
-    .string "古代的宝藏……\p如果真的有当然好，\n但就算没有，\l和宝可梦一起进行一次\l海底旅行也不错。$"
+	.string "Ancient treasures…\p"
+	.string "It would be nice if they existed, but\n"
+	.string "even if they didn't, it would be so\l"
+	.string "beautiful to take an underwater\l"
+	.string "stroll with my [Pokémon].$"
 
 SootopolisCity_House4_Text_Azumarill:
-    .string "玛力露丽：马鹿马鹿。$"
-
+	.string "[Azumarill]: Marurii.$"

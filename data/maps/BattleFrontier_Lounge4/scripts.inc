@@ -14,11 +14,16 @@ BattleFrontier_Lounge4_EventScript_Man::
 	end
 
 BattleFrontier_Lounge4_Text_WonderIfInterviewsAiring:
-    .string "不知道今天会不会有关于强大训练家\n的电视采访？$"
+	.string "I wonder if they'll be airing interviews\n"
+	.string "with tough [Trainers] today?$"
 
 BattleFrontier_Lounge4_Text_IfIOpenedRestaurantHere:
-    .string "在这儿开个饭馆的话\n肯定能挣大钱吧。$"
+	.string "If I opened a restaurant here,\n"
+	.string "it'd make money for sure.$"
 
 BattleFrontier_Lounge4_Text_NeedBreatherAfterBattles:
-    .string "呼……\p那么紧张的对战之后，\n我得稍微休息一下了……\p但即使是现在，我脑子里也会\n一直设计着对战策略。$"
-
+	.string "Whew…\p"
+	.string "I need to take a breather after\n"
+	.string "some intense battles…\p"
+	.string "But even now, I never take a break\n"
+	.string "from plotting strategy and combos.$"

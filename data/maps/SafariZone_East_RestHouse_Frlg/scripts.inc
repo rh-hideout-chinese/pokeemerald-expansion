@@ -14,14 +14,13 @@ SafariZone_East_RestHouse_EventScript_BaldingMan::
 	end
 
 SafariZone_East_Text_HowManyDidYouCatch::
-    .string "你抓了多少？\n"
-    .string "我干得精疲力竭了！$"
+	.string "How many did you catch?\n"
+	.string "I'm bushed from the effort!$"
 
 SafariZone_East_Text_CaughtChanseyAllWorthwhile::
-    .string "我抓住了一只吉利蛋！\p"
-    .string "一切努力都是值得的。$"
+	.string "I caught a [Chansey]!\p"
+	.string "That makes this all worthwhile.$"
 
 SafariZone_East_Text_TiredFromAllTheFun::
-    .string "哇哇！\n"
-    .string "我终于也从兴奋中疲倦下来了！$"
-
+	.string "Whew!\n"
+	.string "I'm tired from all the fun!$"

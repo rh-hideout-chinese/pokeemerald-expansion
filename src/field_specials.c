@@ -172,21 +172,21 @@ static u16 SampleResortGorgeousReward(void);
 static void Task_ShakeScreen(u8 taskId);
 static void Task_EndScreenShake(u8 taskId);
 
-static const u8 sText_BigGuy[] = _("大哥哥");
-static const u8 sText_BigGirl[] = _("大姐姐");
-static const u8 sText_Son[] = _("儿子");
-static const u8 sText_Daughter[] = _("女儿");
-static const u8 sText_99TimesPlus[] = _("99次+");
-static const u8 sText_1MinutePlus[] = _("1分+");
-static const u8 sText_SpaceSeconds[] = _("秒");
-static const u8 sText_SpaceTimes[] = _("次");
+static const u8 sText_BigGuy[] = _("Big guy");
+static const u8 sText_BigGirl[] = _("Big girl");
+static const u8 sText_Son[] = _("son");
+static const u8 sText_Daughter[] = _("daughter");
+static const u8 sText_99TimesPlus[] = _("99 times +");
+static const u8 sText_1MinutePlus[] = _("1 minute +");
+static const u8 sText_SpaceSeconds[] = _(" seconds");
+static const u8 sText_SpaceTimes[] = _(" time(s)");
 
-static const u8 sText_Wallace[] = _("米可利");
-static const u8 sText_Steven[] = _("大吾");
-static const u8 sText_Brawly[] = _("藤树");
-static const u8 sText_Winona[] = _("娜琪");
-static const u8 sText_Phoebe[] = _("芙蓉");
-static const u8 sText_Glacia[] = _("波妮");
+static const u8 sText_Wallace[] = _("[Wallace]");
+static const u8 sText_Steven[] = _("[Steven]");
+static const u8 sText_Brawly[] = _("[Brawly]");
+static const u8 sText_Winona[] = _("[Winona]");
+static const u8 sText_Phoebe[] = _("[Phoebe]");
+static const u8 sText_Glacia[] = _("[Glacia]");
 
 void Special_ShowDiploma(void)
 {
@@ -960,7 +960,7 @@ u8 GetPlayerTrainerIdOnesDigit(void)
 
 void GetPlayerBigGuyGirlString(void)
 {
-    if (gSaveBlock2Ptr->playerGender == MALE)
+    if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
         StringCopy(gStringVar1, sText_BigGuy);
     else
         StringCopy(gStringVar1, sText_BigGirl);
@@ -968,7 +968,7 @@ void GetPlayerBigGuyGirlString(void)
 
 void GetRivalSonDaughterString(void)
 {
-    if (gSaveBlock2Ptr->playerGender == MALE)
+    if (gSaveBlock2Ptr->playerGender == TRAINER_GENDER_MALE)
         StringCopy(gStringVar1, sText_Daughter);
     else
         StringCopy(gStringVar1, sText_Son);
@@ -1362,6 +1362,7 @@ void SpawnCameraObject(void)
                                                   gSaveBlock1Ptr->pos.y + MAP_OFFSET,
                                                   ELEVATION_DEFAULT);
     gObjectEvents[obj].invisible = TRUE;
+	gObjectEvents[obj].disableFloorGroundEffects = TRUE;
     CameraObjectSetFollowedSpriteId(gObjectEvents[obj].spriteId);
 }
 
@@ -2509,89 +2510,89 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
     },
     [SCROLL_MULTI_GLASS_WORKSHOP_VENDOR] =
     {
-        COMPOUND_STRING("蓝色玻璃哨"),
-        COMPOUND_STRING("黄色玻璃哨"),
-        COMPOUND_STRING("红色玻璃哨"),
-        COMPOUND_STRING("白色玻璃哨"),
-        COMPOUND_STRING("黑色玻璃哨"),
-        COMPOUND_STRING("漂亮椅子"),
-        COMPOUND_STRING("漂亮桌子"),
+        COMPOUND_STRING("[Blue Flute]"),
+        COMPOUND_STRING("[Yellow Flute]"),
+        COMPOUND_STRING("[Red Flute]"),
+        COMPOUND_STRING("[White Flute]"),
+        COMPOUND_STRING("[Black Flute]"),
+        COMPOUND_STRING("[Pretty Chair]"),
+        COMPOUND_STRING("[Pretty Desk]"),
         gText_Exit
     },
     [SCROLL_MULTI_POKEMON_FAN_CLUB_RATER] =
     {
-        COMPOUND_STRING("1点"),
-        COMPOUND_STRING("10点"),
-        COMPOUND_STRING("20点"),
-        COMPOUND_STRING("30点"),
-        COMPOUND_STRING("40点"),
-        COMPOUND_STRING("50点"),
-        COMPOUND_STRING("60点"),
-        COMPOUND_STRING("70点"),
-        COMPOUND_STRING("80点"),
-        COMPOUND_STRING("90点"),
-        COMPOUND_STRING("100点"),
-        COMPOUND_STRING("？")
+        COMPOUND_STRING("0 pts"),
+        COMPOUND_STRING("10 pts"),
+        COMPOUND_STRING("20 pts"),
+        COMPOUND_STRING("30 pts"),
+        COMPOUND_STRING("40 pts"),
+        COMPOUND_STRING("50 pts"),
+        COMPOUND_STRING("60 pts"),
+        COMPOUND_STRING("70 pts"),
+        COMPOUND_STRING("80 pts"),
+        COMPOUND_STRING("90 pts"),
+        COMPOUND_STRING("100 pts"),
+        COMPOUND_STRING("?")
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_1] =
     {
-        COMPOUND_STRING("飞吻海报{CLEAR_TO 94}16BP"),
-        COMPOUND_STRING("亲吻坐垫{CLEAR_TO 94}32BP"),
-        COMPOUND_STRING("迷唇娃玩偶{CLEAR_TO 94}32BP"),
-        COMPOUND_STRING("波克比玩偶{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("喵喵玩偶{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("皮皮玩偶{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("百变怪{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("火球鼠玩偶{CLEAR_TO 94}80BP"),
-        COMPOUND_STRING("菊草叶玩偶{CLEAR_TO 94}80BP"),
-        COMPOUND_STRING("小锯鳄玩偶{CLEAR_TO 94}80BP"),
+        COMPOUND_STRING("[Kiss Poster]{CLEAR_TO 94}16BP"),
+        COMPOUND_STRING("[Kiss Cushion]{CLEAR_TO 94}32BP"),
+        COMPOUND_STRING("[Smoochum Doll]{CLEAR_TO 94}32BP"),
+        COMPOUND_STRING("[Togepi Doll]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[Meowth Doll]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[Clefairy Doll]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[Ditto Doll]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[Cyndaquil Doll]{CLEAR_TO 94}80BP"),
+        COMPOUND_STRING("[Chikorita Doll]{CLEAR_TO 94}80BP"),
+        COMPOUND_STRING("[Totodile Doll]{CLEAR_TO 94}80BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_2] =
     {
-        COMPOUND_STRING("拉普拉斯玩偶{CLEAR_TO 88}128BP"),
-        COMPOUND_STRING("卡比兽玩偶{CLEAR_TO 88}128BP"),
-        COMPOUND_STRING("妙蛙花玩偶{CLEAR_TO 88}256BP"),
-        COMPOUND_STRING("喷火龙玩偶{CLEAR_TO 88}256BP"),
-        COMPOUND_STRING("水箭龟玩偶{CLEAR_TO 88}256BP"),
+        COMPOUND_STRING("[Lapras Doll]{CLEAR_TO 88}128BP"),
+        COMPOUND_STRING("[Snorlax Doll]{CLEAR_TO 88}128BP"),
+        COMPOUND_STRING("[Venusaur Doll]{CLEAR_TO 88}256BP"),
+        COMPOUND_STRING("[Charizard Doll]{CLEAR_TO 88}256BP"),
+        COMPOUND_STRING("[Blastoise Doll]{CLEAR_TO 88}256BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_VITAMIN_VENDOR] =
     {
-        COMPOUND_STRING("攻击增强剂{CLEAR_TO 100}1BP"),
-        COMPOUND_STRING("特攻增强剂{CLEAR_TO 100}1BP"),
-        COMPOUND_STRING("防御增强剂{CLEAR_TO 100}1BP"),
-        COMPOUND_STRING("特防增强剂{CLEAR_TO 100}1BP"),
-        COMPOUND_STRING("速度增强剂{CLEAR_TO 100}1BP"),
-        COMPOUND_STRING("HP增强剂{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("[Protein]{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("[Calcium]{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("[Iron]{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("[Zinc]{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("[Carbos]{CLEAR_TO 100}1BP"),
+        COMPOUND_STRING("[HP Up]{CLEAR_TO 100}1BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_HOLD_ITEM_VENDOR] =
     {
-        COMPOUND_STRING("吃剩的东西{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("白色香草{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("先制之爪{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("心灵香草{CLEAR_TO 94}48BP"),
-        COMPOUND_STRING("光粉{CLEAR_TO 94}64BP"),
-        COMPOUND_STRING("讲究头带{CLEAR_TO 94}64BP"),
-        COMPOUND_STRING("王者之证{CLEAR_TO 94}64BP"),
-        COMPOUND_STRING("气势头带{CLEAR_TO 94}64BP"),
-        COMPOUND_STRING("焦点镜{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("[Leftovers]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[White Herb]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[Quick Claw]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[Mental Herb]{CLEAR_TO 94}48BP"),
+        COMPOUND_STRING("[Bright Powder]{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("[Choice Band]{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("[King's Rock]{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("[Focus Band]{CLEAR_TO 94}64BP"),
+        COMPOUND_STRING("[Scope Lens]{CLEAR_TO 94}64BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BERRY_POWDER_VENDOR] =
     {
-        COMPOUND_STRING("元气粉{CLEAR_TO 114}{FONT_SMALL}50"),
-        COMPOUND_STRING("元气根{CLEAR_TO 114}{FONT_SMALL}80"),
-        COMPOUND_STRING("万能粉{CLEAR_TO 114}{FONT_SMALL}50"),
-        COMPOUND_STRING("复活草{CLEAR_TO 108}{FONT_SMALL}300"),
-        COMPOUND_STRING("攻击增强剂{CLEAR_TO 99}{FONT_SMALL}1000"),
-        COMPOUND_STRING("防御增强剂{CLEAR_TO 99}{FONT_SMALL}1000"),
-        COMPOUND_STRING("速度增强剂{CLEAR_TO 99}{FONT_SMALL}1000"),
-        COMPOUND_STRING("特攻增强剂{CLEAR_TO 99}{FONT_SMALL}1000"),
-        COMPOUND_STRING("特防增强剂{CLEAR_TO 99}{FONT_SMALL}1000"),
-        COMPOUND_STRING("HP增强剂{CLEAR_TO 99}{FONT_SMALL}1000"),
-        COMPOUND_STRING("PP提升剂{CLEAR_TO 99}{FONT_SMALL}3000"),
+        COMPOUND_STRING("[Energy Powder]{CLEAR_TO 114}{FONT_SMALL}50"),
+        COMPOUND_STRING("[Energy Root]{CLEAR_TO 114}{FONT_SMALL}80"),
+        COMPOUND_STRING("[Heal Powder]{CLEAR_TO 114}{FONT_SMALL}50"),
+        COMPOUND_STRING("[Revival Herb]{CLEAR_TO 108}{FONT_SMALL}300"),
+        COMPOUND_STRING("[Protein]{CLEAR_TO 99}{FONT_SMALL}1,000"),
+        COMPOUND_STRING("[Iron]{CLEAR_TO 99}{FONT_SMALL}1,000"),
+        COMPOUND_STRING("[Carbos]{CLEAR_TO 99}{FONT_SMALL}1,000"),
+        COMPOUND_STRING("[Calcium]{CLEAR_TO 99}{FONT_SMALL}1,000"),
+        COMPOUND_STRING("[Zinc]{CLEAR_TO 99}{FONT_SMALL}1,000"),
+        COMPOUND_STRING("[HP Up]{CLEAR_TO 99}{FONT_SMALL}1,000"),
+        COMPOUND_STRING("[PP Up]{CLEAR_TO 99}{FONT_SMALL}3,000"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_RECEPTIONIST] =
@@ -2609,30 +2610,30 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
     },
     [SCROLL_MULTI_BF_MOVE_TUTOR_1] =
     {
-        COMPOUND_STRING("生蛋{CLEAR_TO 78}16BP"),
-        COMPOUND_STRING("地球上投{CLEAR_TO 78}24BP"),
-        COMPOUND_STRING("食梦{CLEAR_TO 78}24BP"),
-        COMPOUND_STRING("百万吨重拳{CLEAR_TO 78}24BP"),
-        COMPOUND_STRING("百万吨重踢{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("泰山压顶{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("岩崩{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("双倍奉还{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("电磁波{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("剑舞{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Soft-Boiled]{CLEAR_TO 78}16BP"),
+        COMPOUND_STRING("[Seismic Toss]{CLEAR_TO 78}24BP"),
+        COMPOUND_STRING("[Dream Eater]{CLEAR_TO 78}24BP"),
+        COMPOUND_STRING("[Mega Punch]{CLEAR_TO 78}24BP"),
+        COMPOUND_STRING("[Mega Kick]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Body Slam]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Rock Slide]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Counter]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Thunder Wave]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Swords Dance]{CLEAR_TO 78}48BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_MOVE_TUTOR_2] =
     {
-        COMPOUND_STRING("变圆{CLEAR_TO 78}16BP"),
-        COMPOUND_STRING("打鼾{CLEAR_TO 78}24BP"),
-        COMPOUND_STRING("掷泥{CLEAR_TO 78}24BP"),
-        COMPOUND_STRING("高速星星{CLEAR_TO 78}24BP"),
-        COMPOUND_STRING("冰冻之风{CLEAR_TO 78}24BP"),
-        COMPOUND_STRING("挺住{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("自我暗示{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("冰冻拳{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("雷电拳{CLEAR_TO 78}48BP"),
-        COMPOUND_STRING("火焰拳{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Defense Curl]{CLEAR_TO 78}16BP"),
+        COMPOUND_STRING("[Snore]{CLEAR_TO 78}24BP"),
+        COMPOUND_STRING("[Mud-Slap]{CLEAR_TO 78}24BP"),
+        COMPOUND_STRING("[Swift]{CLEAR_TO 78}24BP"),
+        COMPOUND_STRING("[Icy Wind]{CLEAR_TO 78}24BP"),
+        COMPOUND_STRING("[Endure]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Psych Up]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Ice Punch]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Thunder Punch]{CLEAR_TO 78}48BP"),
+        COMPOUND_STRING("[Fire Punch]{CLEAR_TO 78}48BP"),
         gText_Exit
     },
     [SCROLL_MULTI_SS_TIDAL_DESTINATION] =
@@ -2911,7 +2912,7 @@ void SetBattleTowerLinkPlayerGfx(void)
     u8 i;
     for (i = 0; i < 2; i++)
     {
-        if (gLinkPlayers[i].gender == MALE)
+        if (gLinkPlayers[i].gender == TRAINER_GENDER_MALE)
             VarSet(VAR_OBJ_GFX_ID_F - i, PLAYER_AVATAR_GFX_MALE_NORMAL);
         else
             VarSet(VAR_OBJ_GFX_ID_F - i, PLAYER_AVATAR_GFX_FEMALE_NORMAL);
@@ -4572,7 +4573,7 @@ void EnterCode(void)
 
 void GetCodeFeedback(void)
 {
-    static const u8 sText_SampleCode[] = _("示例代码");
+    static const u8 sText_SampleCode[] = _("SampleCode");
     if (!StringCompare(gStringVar2, sText_SampleCode))
         gSpecialVar_Result = 1;
     else
@@ -5321,7 +5322,7 @@ static void Task_ElevatorShake(u8 taskId)
     }
 }
 
-static const u8 sText_NowOn[] = _("当前：");
+static const u8 sText_NowOn[] = _("Now on:");
 
 void DrawElevatorCurrentFloorWindow(void)
 {

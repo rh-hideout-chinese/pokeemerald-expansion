@@ -27,47 +27,64 @@ VictoryRoad_B1F_EventScript_Halle::
 	end
 
 VictoryRoad_B1F_Text_SamuelIntro:
-    .string "一想到我离宝可梦联盟\n越来越近了……\p我开始有些怯场的感觉了……$"
+	.string "The thought that I'm getting closer to\n"
+	.string "the [Pokémon League]…\p"
+	.string "I'm getting stage fright…$"
 
 VictoryRoad_B1F_Text_SamuelDefeat:
-    .string "我什么也做不了……$"
+	.string "I couldn't do a thing…$"
 
 VictoryRoad_B1F_Text_SamuelPostBattle:
-    .string "宝可梦联盟又变得\n遥远了……好失望……$"
+	.string "The [Pokémon League] became distant\n"
+	.string "again… What a letdown…$"
 
 VictoryRoad_B1F_Text_ShannonIntro:
-    .string "想要通过宝可梦联盟\n的考验，你必须信任你的\l宝可梦。$"
+	.string "To win your way through the [Pokémon]\n"
+	.string "[League], you need the trust of your\l"
+	.string "[Pokémon].$"
 
 VictoryRoad_B1F_Text_ShannonDefeat:
-    .string "是你们之间的信赖\n将你们紧紧联系在一起。$"
+	.string "Your relationship is based on\n"
+	.string "solid trust.$"
 
 VictoryRoad_B1F_Text_ShannonPostBattle:
-    .string "形影不离，患难与共，\n宝可梦和训练家的信任会逐渐增强。$"
+	.string "By being together all the time, trust\n"
+	.string "grows between [Pokémon] and [Trainers].$"
 
 VictoryRoad_B1F_Text_MichelleIntro:
-    .string "这里不是终点，这只是通向\n宝可梦联盟的道路上的一个小站。$"
+	.string "This isn't the goal. It's only a place\n"
+	.string "on the way to the [Pokémon League].$"
 
 VictoryRoad_B1F_Text_MichelleDefeat:
-    .string "就是这样！$"
+	.string "That's the way!$"
 
 VictoryRoad_B1F_Text_MichellePostBattle:
-    .string "你一定会干得很好的！\n你的宝可梦都那么渴望着胜利！$"
+	.string "You'll do fine, for sure!\n"
+	.string "Your [Pokémon] are all eager to go!$"
 
 VictoryRoad_B1F_Text_MitchellIntro:
-    .string "我的宝可梦的士气已经\n达到了顶点！$"
+	.string "My [Pokémon] are cosmically\n"
+	.string "awe inspiring!$"
 
 VictoryRoad_B1F_Text_MitchellDefeat:
-    .string "我从来没见过像你这样的人。$"
+	.string "I've never met anyone like you before.$"
 
 VictoryRoad_B1F_Text_MitchellPostBattle:
-    .string "就算在战斗之外，我也能感受到\n从你和你的宝可梦身上\l散发出的力量。$"
+	.string "Even outside of battle, I sense\n"
+	.string "incredible power emanating from you\l"
+	.string "and your [Pokémon].$"
 
 VictoryRoad_B1F_Text_HalleIntro:
-    .string "好了，别那么紧张！\n放松，放松一点！$"
+	.string "Okay, no need to get your back up!\n"
+	.string "Relax, let's take it easy!$"
 
 VictoryRoad_B1F_Text_HalleDefeat:
-    .string "哇啊！\n漂亮！$"
+	.string "Whoa!\n"
+	.string "Wonderful!$"
 
 VictoryRoad_B1F_Text_HallePostBattle:
-    .string "尽管这里的确是\n冠军之路，\p但它与你之前所经过的道路\n并无太大不同。\p试着去享受你之后\n将会遇到的一切吧！$"
-
+	.string "Sure, this is [Victory Road].\p"
+	.string "But it's not all that different from\n"
+	.string "the path you've taken so far.\p"
+	.string "Try to enjoy things the rest of\n"
+	.string "the way!$"

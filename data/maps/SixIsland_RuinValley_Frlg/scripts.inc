@@ -42,87 +42,89 @@ SixIsland_RuinValley_EventScript_IgnoreDottedHoleDoor::
 	end
 
 SixIsland_RuinValley_Text_CantFigureOutHowToGetInside::
-    .string "我弄不明白我是怎样\n"
-    .string "进来的。$"
+	.string "I can't figure out how I'm supposed\n"
+	.string "to get inside.$"
 
 SixIsland_RuinValley_Text_IFoundThisPlace::
-    .string "告诉你吧，是我找到了这个地方。\p"
-    .string "别一脸嫉妒地看着我，好吗？$"
+	.string "Let me tell you, I found this\n"
+	.string "place.\p"
+	.string "Don't look so envious, will you?$"
 
 SixIsland_RuinValley_Text_CheckDoorMoreThoroughly::
-    .string "这扇门动都没动一下。\n"
-    .string "再认真检查一遍吧？$"
+	.string "The door doesn't budge at all.\n"
+	.string "Check it more thoroughly?$"
 
 SixIsland_RuinValley_Text_LeftDoorAlone::
-    .string "{PLAYER}不管这扇门了。$"
+	.string "{PLAYER} left the door alone.$"
 
 SixIsland_RuinValley_Text_SeveralDotsOnTheDoor::
-    .string "仔细观察，发现门上\n"
-    .string "有几个代码。$"
+	.string "On closer inspection, there are\n"
+	.string "several dots on the door…$"
 
 SixIsland_RuinValley_Text_DoorIsOpen::
-    .string "门打开了。$"
+	.string "The door is open.$"
 
 SixIsland_RuinValley_Text_StanlyIntro::
-    .string "在这个世界上显然还有\n"
-    .string "很多秘密是没有解开的。$"
+	.string "There appear to be many secrets\n"
+	.string "still unsolved in this world.$"
 
 SixIsland_RuinValley_Text_StanlyDefeat::
-    .string "嗯……$"
+	.string "Hmm…$"
 
 SixIsland_RuinValley_Text_StanlyPostBattle::
-    .string "我建议你在某一天\n"
-    .string "也来思考一下\l"
-    .string "这个世界的未解之谜。$"
+	.string "I suggest to you that you, too,\n"
+	.string "give a thought to the secrets and\l"
+	.string "mysteries of our world once a day.$"
 
 SixIsland_RuinValley_Text_FosterIntro::
-    .string "我很好奇，是什么\n"
-    .string "驱使你来这儿的？$"
+	.string "I'm curious, what compelled you to\n"
+	.string "come here?$"
 
 SixIsland_RuinValley_Text_FosterDefeat::
-    .string "离上次战斗已经过去很久了，\n"
-    .string "我的直觉早没了。$"
+	.string "It's been so long since I battled,\n"
+	.string "my instincts are off.$"
 
 SixIsland_RuinValley_Text_FosterPostBattle::
-    .string "在七岛有几个遗址\p"
-    .string "大部分都可以追溯至\n"
-    .string "很久很久以前了。$"
+	.string "There are several ruins on the\n"
+	.string "[Sevii Islands].\p"
+	.string "The majority of them date back\n"
+	.string "a long way.$"
 
 SixIsland_RuinValley_Text_LarryIntro::
-    .string "据说在这座岛上\n"
-    .string "有一些神秘的石头。\p"
-    .string "我怀疑它们与\n"
-    .string "这些遗址有关$"
+	.string "It's been said that there are\n"
+	.string "mysterious stones on this island.\p"
+	.string "I suspect it has something to do\n"
+	.string "with the ruins here.$"
 
 SixIsland_RuinValley_Text_LarryDefeat::
-    .string "噢，太有趣了。$"
+	.string "Oh, interesting.$"
 
 SixIsland_RuinValley_Text_LarryPostBattle::
-    .string "那些遗址……\p"
-    .string "我想我没有这个运气\n"
-    .string "找到方法进去。$"
+	.string "Those ruins over there…\p"
+	.string "I haven't had any luck in finding\n"
+	.string "how I can get inside.$"
 
 SixIsland_RuinValley_Text_DarylIntro::
-    .string "和你战斗一场，太兴奋了！$"
+	.string "A battle with you, so high up!$"
 
 SixIsland_RuinValley_Text_DarylDefeat::
-    .string "噢，失败太容易换来\n"
-    .string "心碎的感觉了！$"
+	.string "Oh, the heartbreak of losing so\n"
+	.string "easily to you!$"
 
 SixIsland_RuinValley_Text_DarylPostBattle::
-    .string "体验攀岩的乐趣！$"
+	.string "Experience the joy of climbing!$"
 
 SixIsland_RuinValley_Text_HectorIntro::
-    .string "在这个地区\n"
-    .string "我对这块陆地实在太熟悉了。$"
+	.string "I'm pretty familiar with the land\n"
+	.string "around these parts.$"
 
 SixIsland_RuinValley_Text_HectorDefeat::
-    .string "你不需要这么上进。\n"
-    .string "我很高兴地告诉你。$"
+	.string "You don't need to be so pushy.\n"
+	.string "I'll be happy to tell you.$"
 
 SixIsland_RuinValley_Text_HectorPostBattle::
-    .string "通往遗址的门……\n"
-    .string "在外面有一些奇怪的\l"
-    .string "花纹刻在上面。\p"
-    .string "不过，\n"
-    .string "我不知道它们代表什么。$"
+	.string "The door to the ruins…\n"
+	.string "It has these strange patterns\l"
+	.string "engraved on the outside.\p"
+	.string "I don't know what they mean,\n"
+	.string "though.$"

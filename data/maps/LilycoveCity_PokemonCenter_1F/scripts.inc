@@ -49,11 +49,17 @@ LilycoveCity_PokemonCenter_1F_EventScript_ManiacBadTeamGone::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
-    .string "我想知道世界上\n有多少种宝可梦。\p穿越海洋和远方的人\n交换宝可梦一定不错。$"
+	.string "I wonder how many kinds of [Pokémon]\n"
+	.string "there are in the world.\p"
+	.string "It'd be great to cross seas and\n"
+	.string "trade [Pokémon] with people far away.$"
 
 LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
-    .string "我听说过那些\n偷宝可梦抢陨石的\l恶徒的事情。$"
+	.string "I've been hearing about some rotten\n"
+	.string "scoundrels who steal [Pokémon] and rip\l"
+	.string "off [Meteorites].$"
 
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
-    .string "那些偷宝可梦\n抢陨石的恶徒……\p最近在这附近没看到他们。$"
-
+	.string "Those rotten scoundrels who steal\n"
+	.string "[Pokémon] and rip off [Meteorites]…\p"
+	.string "I haven't seen them around recently.$"

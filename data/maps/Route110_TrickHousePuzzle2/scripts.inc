@@ -100,32 +100,41 @@ Route110_TrickHousePuzzle2_EventScript_Georgia::
 	end
 
 Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
-    .string "{PLAYER}在门上写下\n密码。\p“戏法大王十分聪颖”\n…… …… …… ……\p锁“咔嗒”一声开了！$"
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“[Trick Master] is smart.”\n"
+	.string "… … … … … … … …\p"
+	.string "The lock clicked open!$"
 
 Route110_TrickHousePuzzle2_Text_TedIntro:
-    .string "哪个开关能填补哪个洞？$"
+	.string "Which switch closes which hole?$"
 
 Route110_TrickHousePuzzle2_Text_TedDefeat:
-    .string "对战之后，\n我更加迷茫了！$"
+	.string "After that battle, I'm even more\n"
+	.string "confused!$"
 
 Route110_TrickHousePuzzle2_Text_TedPostBattle:
-    .string "能请你帮我按下\n所有的开关吗？$"
+	.string "Can I get you to push all the buttons\n"
+	.string "for me?$"
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
-    .string "啊，这是你第二次\n挑战戏法屋！$"
+	.string "Oh! You're on your second [Trick House]\n"
+	.string "challenge!$"
 
 Route110_TrickHousePuzzle2_Text_PaulDefeat:
-    .string "你也很擅长对战是吗？$"
+	.string "You're good at battling too?$"
 
 Route110_TrickHousePuzzle2_Text_PaulPostBattle:
-    .string "这房子里的谜题都是\n戏法大王一个人做成的。$"
+	.string "The [Trick Master] rigged all the tricks\n"
+	.string "in this house all by himself.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
-    .string "我希望有一天能开设自己的道馆，\n所以，我要学习怎样设计谜题。$"
+	.string "I want to make my own [Gym] one day.\n"
+	.string "So, I'm studying how to set traps.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
-    .string "我对对战的学习还不足！$"
+	.string "I didn't study battling enough!$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
-    .string "你真强，不是吗？\n也许你已经有道馆馆主的实力了！$"
-
+	.string "You're strong, aren't you?\n"
+	.string "Maybe even enough to be a [Gym Leader]!$"

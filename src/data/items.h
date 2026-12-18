@@ -25,8 +25,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = gQuestionMarksItemName,
         .price = 0,
-        .description = COMPOUND_STRING(
-			"无"),
+        .description = COMPOUND_STRING("?????"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_UNCATEGORIZED,
         .type = ITEM_USE_BAG_MENU,
@@ -39,11 +38,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STRANGE_BALL] =
     {
-        .name = ITEM_NAME("奇异球"),
+        .name = ITEM_NAME("[Strange Ball]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"与众不同的球。\n"
-			"穿越时空而来。"),
+            "A [Ball] that has\n"
+            "traveled across\n"
+            "space and time."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -54,12 +54,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKE_BALL] =
     {
-        .name = ITEM_NAME("精灵球"),
+        .name = ITEM_NAME("[Poké Ball]"),
         .price = 200,
         .description = COMPOUND_STRING(
-			"用于投向野生宝可\n"
-			"梦并将其捕捉的球\n"
-			"。"),
+            "A tool used for\n"
+            "catching wild\n"
+            "[Pokémon]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -70,12 +70,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GREAT_BALL] =
     {
-        .name = ITEM_NAME("超级球"),
+        .name = ITEM_NAME("[Great Ball]"),
         .price = 600,
         .description = COMPOUND_STRING(
-			"比精灵球更容易捉\n"
-			"到宝可梦的，性能\n"
-			"还算不错的球。"),
+            "A good [Ball] with a\n"
+            "higher catch rate\n"
+            "than a [Poké Ball]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -86,12 +86,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ULTRA_BALL] =
     {
-        .name = ITEM_NAME("高级球"),
+        .name = ITEM_NAME("[Ultra Ball]"),
         .price = (I_PRICE >= GEN_7) ? 800 : 1200,
         .description = COMPOUND_STRING(
-			"比超级球更容易捉\n"
-			"到宝可梦的，性能\n"
-			"非常不错的球。"),
+            "A better [Ball] with\n"
+            "a higher catch rate\n"
+            "than a [Great Ball]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -102,12 +102,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MASTER_BALL] =
     {
-        .name = ITEM_NAME("大师球"),
+        .name = ITEM_NAME("[Master Ball]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"必定能捉到野生宝\n"
-			"可梦的，性能最好\n"
-			"的球。"),
+            "The best [Ball] that\n"
+            "catches a [Pokémon]\n"
+            "without fail."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -118,12 +118,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PREMIER_BALL] =
     {
-        .name = ITEM_NAME("纪念球"),
+        .name = ITEM_NAME("[Premier Ball]"),
         .price = (I_PRICE >= GEN_7) ? 20 : 200,
         .description = COMPOUND_STRING(
-			"有点珍贵的球。特\n"
-			"制出来的某种纪念\n"
-			"品。"),
+            "A rare [Ball] made\n"
+            "in commemoration\n"
+            "of some event."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -134,12 +134,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEAL_BALL] =
     {
-        .name = ITEM_NAME("治愈球"),
+        .name = ITEM_NAME("[Heal Ball]"),
         .price = 300,
         .description = COMPOUND_STRING(
-			"有点温柔的球。能\n"
-			"回复捉到宝可梦的\n"
-			"HP并治愈异常。"),
+            "A remedial [Ball]\n"
+            "that restores\n"
+            "caught [Pokémon]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -150,12 +150,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NET_BALL] =
     {
-        .name = ITEM_NAME("捕网球"),
+        .name = ITEM_NAME("[Net Ball]"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。能容易地捕捉水\n"
-			"或虫属性宝可梦。"),
+            "A [Ball] that works\n"
+            "well on [Water]- and\n"
+            "[Bug]-type [Pokémon]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -166,12 +166,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NEST_BALL] =
     {
-        .name = ITEM_NAME("巢穴球"),
+        .name = ITEM_NAME("[Nest Ball]"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。野生宝可梦越弱\n"
-			"越容易捕捉。"),
+            "A [Ball] that works\n"
+            "better on weaker\n"
+            "[Pokémon]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -182,12 +182,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DIVE_BALL] =
     {
-        .name = ITEM_NAME("潜水球"),
+        .name = ITEM_NAME("[Dive Ball]"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉生活在\n"
-			"水世界的宝可梦。"),
+            "A [Ball] that works\n"
+            "better on [Pokémon]\n"
+        #if B_DIVE_BALL_MODIFIER >= GEN_4
+            "in the water."),
+        #else
+            "on the ocean floor."),
+        #endif
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -198,12 +202,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DUSK_BALL] =
     {
-        .name = ITEM_NAME("黑暗球"),
+        .name = ITEM_NAME("[Dusk Ball]"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易在夜晚或洞\n"
-			"窟等捕捉宝可梦。"),
+            "A [Ball] that works\n"
+            "better at night\n"
+            "or in dark places."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -214,12 +218,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TIMER_BALL] =
     {
-        .name = ITEM_NAME("计时球"),
+        .name = ITEM_NAME("[Timer Ball]"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。回合数越多会越\n"
-			"容易捕捉。"),
+            "A [Ball] that gains\n"
+            "power in battles\n"
+            "taking many turns."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -230,12 +234,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_QUICK_BALL] =
     {
-        .name = ITEM_NAME("先机球"),
+        .name = ITEM_NAME("[Quick Ball]"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。战斗开始使用容\n"
-			"易捉到宝可梦。"),
+            "A [Ball] that works\n"
+            "better at the\n"
+            "start of a battle."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -246,12 +250,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REPEAT_BALL] =
     {
-        .name = ITEM_NAME("重复球"),
+        .name = ITEM_NAME("[Repeat Ball]"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉曾捉到\n"
-			"过的宝可梦。"),
+            "A [Ball] that works\n"
+            "better on [Pokémon]\n"
+            "caught before."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -262,12 +266,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUXURY_BALL] =
     {
-        .name = ITEM_NAME("豪华球"),
+        .name = ITEM_NAME("[Luxury Ball]"),
         .price = (I_PRICE >= GEN_8) ? 3000 : 1000,
         .description = COMPOUND_STRING(
-			"住着十分惬意的球\n"
-			"。捉到宝可梦变得\n"
-			"容易亲密。"),
+            "A cozy [Ball] that\n"
+            "makes [Pokémon]\n"
+            "quickly friendly."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -278,12 +282,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LEVEL_BALL] =
     {
-        .name = ITEM_NAME("等级球"),
+        .name = ITEM_NAME("[Level Ball]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。宝可梦等级越低\n"
-			"越容易捕捉。"),
+            "A [Ball] that works\n"
+            "better on lower-\n"
+            "level [Pokémon]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -294,12 +298,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LURE_BALL] =
     {
-        .name = ITEM_NAME("诱饵球"),
+        .name = ITEM_NAME("[Lure Ball]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉用钓竿\n"
-			"钓上来的宝可梦。"),
+            "A [Ball] that works\n"
+            "better on [Pokémon]\n"
+            "hooked by a [rod]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -310,12 +314,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MOON_BALL] =
     {
-        .name = ITEM_NAME("月亮球"),
+        .name = ITEM_NAME("[Moon Ball]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉用月之\n"
-			"石进化的宝可梦。"),
+            "A [Ball] that works\n"
+            "better on [Moon]\n"
+            "[Stone] evolvers."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -326,12 +330,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FRIEND_BALL] =
     {
-        .name = ITEM_NAME("友友球"),
+        .name = ITEM_NAME("[Friend Ball]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。捉到宝可梦会立\n"
-			"刻变得亲密起来。"),
+            "A [Ball] that makes\n"
+            "caught [Pokémon]\n"
+            "more friendly."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -342,12 +346,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LOVE_BALL] =
     {
-        .name = ITEM_NAME("甜蜜球"),
+        .name = ITEM_NAME("[Love Ball]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉性别不\n"
-			"同的宝可梦。"),
+            "A [Ball] that works\n"
+            "better on the\n"
+            "opposite gender."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -358,12 +362,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAST_BALL] =
     {
-        .name = ITEM_NAME("速度球"),
+        .name = ITEM_NAME("[Fast Ball]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉速度很\n"
-			"快的宝可梦。"),
+            "A [Ball] that works\n"
+            "better on fast\n"
+            "[Pokémon]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -374,12 +378,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEAVY_BALL] =
     {
-        .name = ITEM_NAME("沉重球"),
+        .name = ITEM_NAME("[Heavy Ball]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉沉重的\n"
-			"宝可梦。"),
+            "A [Ball] that works\n"
+            "better on very\n"
+            "heavy [Pokémon]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -390,12 +394,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DREAM_BALL] =
     {
-        .name = ITEM_NAME("梦境球"),
+        .name = ITEM_NAME("[Dream Ball]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"有点与众不同的球\n"
-			"。容易捕捉睡眠状\n"
-			"态的宝可梦。"),
+        #if B_DREAM_BALL_MODIFIER >= GEN_8
+            "A [Ball] that works\n"
+            "better on [Pokémon]\n"
+            "that are asleep."),
+        #else
+            "A special [Ball] that\n"
+            "appears in the\n"
+            "[Entree Forest]."),
+        #endif
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -406,12 +416,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SAFARI_BALL] =
     {
-        .name = ITEM_NAME("狩猎球"),
+        .name = ITEM_NAME("[Safari Ball]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"曾在狩猎地带以及\n"
-			"大湿地被使用。是\n"
-			"一种特殊的球。"),
+            "A special [Ball] that\n"
+            "is used only in the\n"
+            "[Safari Zone]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -422,12 +432,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SPORT_BALL] =
     {
-        .name = ITEM_NAME("竞赛球"),
+        .name = ITEM_NAME("[Sport Ball]"),
         .price = (I_PRICE <= GEN_3 || I_PRICE >= GEN_9) ? 0 : 300,
         .description = COMPOUND_STRING(
-			"曾在城都地区的捕\n"
-			"虫大赛上使用的特\n"
-			"殊的球。"),
+            "A special [Ball] that\n"
+            "is used in the [Bug-]\n"
+            "[Catching Contest]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -438,11 +448,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PARK_BALL] =
     {
-        .name = ITEM_NAME("公园球"),
+        .name = ITEM_NAME("[Park Ball]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"在伙伴公园里使用\n"
-			"的特殊的球。"),
+            "A special [Poké Ball]\n"
+            "for the [Pal Park]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -453,12 +463,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BEAST_BALL] =
     {
-        .name = ITEM_NAME("究极球"),
+        .name = ITEM_NAME("[Beast Ball]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"为究极异兽制作的\n"
-			"特殊精灵球。很难\n"
-			"捕捉其他宝可梦。"),
+            "A special [Poké Ball]\n"
+            "designed to catch\n"
+            "[Ultra Beasts]."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -469,12 +479,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHERISH_BALL] =
     {
-        .name = ITEM_NAME("贵重球"),
+        .name = ITEM_NAME("[Cherish Ball]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"相当珍贵的球。特\n"
-			"制出来的某种纪念\n"
-			"品。"),
+            "A rare [Ball] crafted\n"
+            "to commemorate a\n"
+            "special occasion."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
@@ -487,13 +497,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POTION] =
     {
-        .name = ITEM_NAME("伤药"),
+        .name = ITEM_NAME("[Potion]"),
         .price = (I_PRICE >= GEN_7) ? 200 : 300,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"喷雾式伤药。能让\n"
-			"宝可梦回复20H\n"
-			"P。"),
+            "Restores the HP of\n"
+            "a [Pokémon] by\n"
+            "20 points."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -507,13 +517,17 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SUPER_POTION] =
     {
-        .name = ITEM_NAME("好伤药"),
+        .name = ITEM_NAME("[Super Potion]"),
         .price = 700,
         .holdEffectParam = 60,
         .description = COMPOUND_STRING(
-			"喷雾式伤药。能让\n"
-			"宝可梦回复60H\n"
-			"P。"),
+            "Restores the HP of\n"
+            "a [Pokémon] by\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "60 points."),
+        #else
+            "50 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -527,13 +541,17 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HYPER_POTION] =
     {
-        .name = ITEM_NAME("厉害伤药"),
+        .name = ITEM_NAME("[Hyper Potion]"),
         .price = (I_PRICE >= GEN_2 && I_PRICE <= GEN_6) ? 1200 : 1500,
         .holdEffectParam = 120,
         .description = COMPOUND_STRING(
-			"喷雾式伤药。能让\n"
-			"宝可梦回复120\n"
-			"HP。"),
+            "Restores the HP of\n"
+            "a [Pokémon] by\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "120 points."),
+        #else
+            "200 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -547,13 +565,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_POTION] =
     {
-        .name = ITEM_NAME("全满药"),
+        .name = ITEM_NAME("[Max Potion]"),
         .price = 2500,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-			"喷雾式伤药。能让\n"
-			"宝可梦回复所有H\n"
-			"P。"),
+            "Fully restores the\n"
+            "HP of a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -567,13 +584,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FULL_RESTORE] =
     {
-        .name = ITEM_NAME("全复药"),
+        .name = ITEM_NAME("[Full Restore]"),
         .price = 3000,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的所\n"
-			"有HP并治愈所有\n"
-			"异常状态。"),
+            "Fully restores the\n"
+            "HP and status of a\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -587,12 +604,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REVIVE] =
     {
-        .name = ITEM_NAME("活力碎片"),
+        .name = ITEM_NAME("[Revive]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 1500,
         .description = COMPOUND_STRING(
-			"能让1只陷入昏厥\n"
-			"的宝可梦复活，并\n"
-			"回复一半HP。"),
+            "Revives a fainted\n"
+            "[Pokémon] with half\n"
+            "its HP."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -606,12 +623,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_REVIVE] =
     {
-        .name = ITEM_NAME("活力块"),
+        .name = ITEM_NAME("[Max Revive]"),
         .price = 4000,
         .description = COMPOUND_STRING(
-			"能让1只陷入昏厥\n"
-			"的宝可梦重获生\n"
-			"机并回复所有HP。"),
+            "Revives a fainted\n"
+            "[Pokémon] with all\n"
+            "its HP."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -625,13 +642,17 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FRESH_WATER] =
     {
-        .name = ITEM_NAME("美味之水"),
+        .name = ITEM_NAME("[Fresh Water]"),
         .price = 200,
         .holdEffectParam = 30,
         .description = COMPOUND_STRING(
-			"富含矿物质的水。\n"
-			"能让宝可梦回复3\n"
-			"0HP。"),
+            "A mineral water\n"
+            "that restores HP\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "by 30 points."),
+        #else
+            "by 50 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -645,13 +666,17 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SODA_POP] =
     {
-        .name = ITEM_NAME("劲爽汽水"),
+        .name = ITEM_NAME("[Soda Pop]"),
         .price = 300,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-			"翻腾着气泡的汽水\n"
-			"。能让宝可梦回复\n"
-			"50HP。"),
+            "A fizzy soda drink\n"
+            "that restores HP\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "by 50 points."),
+        #else
+            "by 60 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -665,13 +690,17 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LEMONADE] =
     {
-        .name = ITEM_NAME("果汁牛奶"),
+        .name = ITEM_NAME("[Lemonade]"),
         .price = (I_PRICE >= GEN_7) ? 400 : 350,
         .holdEffectParam = 70,
         .description = COMPOUND_STRING(
-			"非常香甜的牛奶。\n"
-			"能让宝可梦回复7\n"
-			"0HP。"),
+            "A very sweet drink\n"
+            "that restores HP\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "by 70 points."),
+        #else
+            "by 80 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -685,13 +714,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MOOMOO_MILK] =
     {
-        .name = ITEM_NAME("哞哞鲜奶"),
+        .name = ITEM_NAME("[Moomoo Milk]"),
         .price = (I_PRICE >= GEN_7) ? 600 : 500,
         .holdEffectParam = 100,
         .description = COMPOUND_STRING(
-			"营养百分百的牛奶\n"
-			"。能让宝可梦回复\n"
-			"100HP。"),
+            "A nutritious milk\n"
+            "that restores HP\n"
+            "by 100 points."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -705,12 +734,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ENERGY_POWDER] =
     {
-        .name = ITEM_NAME("元气粉"),
+        .name = ITEM_NAME("[Energy Powder]"),
         .price = 500,
         .description = COMPOUND_STRING(
-			"非常苦的药粉。能\n"
-			"让宝可梦回复60\n"
-			"HP。"),
+            "A bitter powder\n"
+            "that restores HP\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "by 60 points."),
+        #else
+            "by 50 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -724,12 +757,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ENERGY_ROOT] =
     {
-        .name = ITEM_NAME("元气根"),
+        .name = ITEM_NAME("[Energy Root]"),
         .price = (I_PRICE >= GEN_7) ? 1200 : 800,
         .description = COMPOUND_STRING(
-			"非常苦的根。能让\n"
-			"宝可梦回复120\n"
-			"HP。"),
+            "A bitter root\n"
+            "that restores HP\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "by 120 points."),
+        #else
+            "by 200 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -743,12 +780,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEAL_POWDER] =
     {
-        .name = ITEM_NAME("万能粉"),
+        .name = ITEM_NAME("[Heal Powder]"),
         .price = (I_PRICE >= GEN_7) ? 300 : 450,
         .description = COMPOUND_STRING(
-			"非常苦的药粉。能\n"
-			"治愈宝可梦的所有\n"
-			"异常状态。"),
+            "A bitter powder\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -762,12 +799,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REVIVAL_HERB] =
     {
-        .name = ITEM_NAME("复活草"),
+        .name = ITEM_NAME("[Revival Herb]"),
         .price = 2800,
         .description = COMPOUND_STRING(
-			"非常苦的药草。能\n"
-			"让1只昏厥的宝可\n"
-			"梦回复所有HP。"),
+            "A very bitter herb\n"
+            "that revives a\n"
+            "fainted [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -781,12 +818,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ANTIDOTE] =
     {
-        .name = ITEM_NAME("解毒药"),
+        .name = ITEM_NAME("[Antidote]"),
         .price = (I_PRICE >= GEN_7) ? 200 : 100,
         .description = COMPOUND_STRING(
-			"喷雾式药水。能治\n"
-			"愈宝可梦的中毒状\n"
-			"态。"),
+            "Heals a poisoned\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -800,12 +836,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PARALYZE_HEAL] =
     {
-        .name = ITEM_NAME("解麻药"),
+        .name = ITEM_NAME("[Paralyze Heal]"),
         .price = (I_PRICE == GEN_7) ? 300 : 200,
         .description = COMPOUND_STRING(
-			"喷雾式药水。能治\n"
-			"愈宝可梦的麻痹状\n"
-			"态。"),
+            "Heals a paralyzed\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -819,7 +854,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BURN_HEAL] =
     {
-        .name = ITEM_NAME("灼伤药"),
+        .name = ITEM_NAME("[Burn Heal]"),
     #if I_PRICE >= GEN_8
         .price = 200,
     #elif I_PRICE == GEN_7
@@ -828,9 +863,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 250,
     #endif
         .description = COMPOUND_STRING(
-			"喷雾式药水。能治\n"
-			"愈宝可梦的灼伤状\n"
-			"态。"),
+            "Heals [Pokémon]\n"
+            "of a burn."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -844,7 +878,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_HEAL] =
     {
-        .name = ITEM_NAME("解冻药"),
+        .name = ITEM_NAME("[Ice Heal]"),
     #if I_PRICE >= GEN_8
         .price = 200,
     #elif I_PRICE == GEN_7
@@ -853,9 +887,13 @@ const struct ItemInfo gItemsInfo[] =
         .price = 250,
     #endif
         .description = COMPOUND_STRING(
-			"喷雾式药水。能治\n"
-			"愈宝可梦的冰冻状\n"
-			"态。"),
+        #if B_USE_FROSTBITE
+            "Heals [Pokémon]\n"
+            "of frostbite."),
+        #else
+            "Defrosts a frozen\n"
+            "[Pokémon]."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -869,7 +907,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AWAKENING] =
     {
-        .name = ITEM_NAME("解眠药"),
+        .name = ITEM_NAME("[Awakening]"),
     #if (I_PRICE >= GEN_8 || I_PRICE == GEN_1)
         .price = 200,
     #elif I_PRICE == GEN_7
@@ -878,9 +916,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 250,
     #endif
         .description = COMPOUND_STRING(
-			"喷雾式药水。能治\n"
-			"愈宝可梦的睡眠状\n"
-			"态。"),
+            "Awakens a sleeping\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -894,12 +931,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FULL_HEAL] =
     {
-        .name = ITEM_NAME("万灵药"),
+        .name = ITEM_NAME("[Full Heal]"),
         .price = (I_PRICE >= GEN_7) ? 400 : 600,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "Heals all the\n"
+            "status problems of\n"
+            "one [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -913,13 +950,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ETHER] =
     {
-        .name = ITEM_NAME("PP单项小补剂"),
+        .name = ITEM_NAME("[Ether]"),
         .price = (I_PRICE >= GEN_2) ? 1200 : 1,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"能让宝可梦学会的\n"
-			"其中1个招式回复\n"
-			"10PP。"),
+            "Restores the PP\n"
+            "of a selected move\n"
+            "by 10."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU_MOVES,
@@ -933,13 +970,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_ETHER] =
     {
-        .name = ITEM_NAME("PP单项全补剂"),
+        .name = ITEM_NAME("[Max Ether]"),
         .price = (I_PRICE >= GEN_2) ? 2000 : 1,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-			"能让宝可梦学会的\n"
-			"其中1个招式回复\n"
-			"所有PP。"),
+            "Fully restores the\n"
+            "PP of a selected\n"
+            "move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU_MOVES,
@@ -953,13 +990,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELIXIR] =
     {
-        .name = ITEM_NAME("PP多项小补剂"),
+        .name = ITEM_NAME("[Elixir]"),
         .price = (I_PRICE >= GEN_2) ? 3000 : 1,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"能让宝可梦学会的\n"
-			"4个招式各回复1\n"
-			"0PP。"),
+            "Restores the PP\n"
+            "of all moves by 10."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -973,13 +1009,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_ELIXIR] =
     {
-        .name = ITEM_NAME("PP多项全补剂"),
+        .name = ITEM_NAME("[Max Elixir]"),
         .price = (I_PRICE >= GEN_2) ? 4500 : 1,
         .holdEffectParam = 255,
         .description = COMPOUND_STRING(
-			"能让宝可梦学会的\n"
-			"4个招式回复所有\n"
-			"PP。"),
+            "Fully restores the\n"
+            "PP of a [Pokémon]'s\n"
+            "moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PP_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -993,14 +1029,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BERRY_JUICE] =
     {
-        .name = ITEM_NAME("树果汁"),
+        .name = ITEM_NAME("[Berry Juice]"),
         .price = 100,
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"100%树果果汁\n"
-			"。能让宝可梦回复\n"
-			"20HP。"),
+            "A 100% pure juice\n"
+            "that restores HP\n"
+            "by 20 points."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1014,12 +1050,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SACRED_ASH] =
     {
-        .name = ITEM_NAME("圣灰"),
+        .name = ITEM_NAME("[Sacred Ash]"),
+        .pluralName = ITEM_PLURAL_NAME("[Sacred Ashes]"),
         .price = (I_PRICE >= GEN_7) ? 50000 : 200,
         .description = COMPOUND_STRING(
-			"能让陷入昏厥的全\n"
-			"部宝可梦回复所有\n"
-			"HP。"),
+            "Fully revives and\n"
+            "restores all\n"
+            "fainted [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1032,13 +1069,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SWEET_HEART] =
     {
-        .name = ITEM_NAME("心形甜点"),
+        .name = ITEM_NAME("[Sweet Heart]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 100,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"非常甜腻的巧克力\n"
-			"。能让宝可梦回复\n"
-			"20HP。"),
+            "A sweet chocolate\n"
+            "that restores HP\n"
+            "by 20 points."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1052,12 +1089,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_HONEY] =
     {
-        .name = ITEM_NAME("极巨甜蜜"),
+        .name = ITEM_NAME("[Max Honey]"),
+        .pluralName = ITEM_PLURAL_NAME("[Max Honey]"),
         .price = 8000,
         .description = COMPOUND_STRING(
-			"能让1只陷入昏厥\n"
-			"的宝可梦重获生\n"
-			"机并回复所有HP。"),
+            "Revives a fainted\n"
+            "[Pokémon] with all\n"
+            "its HP."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1073,12 +1111,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PEWTER_CRUNCHIES] =
     {
-        .name = ITEM_NAME("深灰米果"),
+        .name = ITEM_NAME("[Pewter Crunchies]"),
+        .pluralName = ITEM_PLURAL_NAME("[Pewter Crunchies]"),
         .price = 250,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1092,12 +1131,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAGE_CANDY_BAR] =
     {
-        .name = ITEM_NAME("愤怒馒头"),
+        .name = ITEM_NAME("[Rage Candy Bar]"),
         .price = (I_PRICE >= GEN_7) ? 350 : 300,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1111,12 +1150,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LAVA_COOKIE] =
     {
-        .name = ITEM_NAME("釜炎仙贝"),
+        .name = ITEM_NAME("[Lava Cookie]"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-			"釜炎特产的仙贝。\n"
-			"能治愈宝可梦的所\n"
-			"有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1130,12 +1169,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_OLD_GATEAU] =
     {
-        .name = ITEM_NAME("森之羊羹"),
+        .name = ITEM_NAME("[Old Gateau]"),
+        .pluralName = ITEM_PLURAL_NAME("[Old Gateaux]"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1149,12 +1189,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CASTELIACONE] =
     {
-        .name = ITEM_NAME("飞云冰淇淋"),
+        .name = ITEM_NAME("[Casteliacone]"),
         .price = (I_PRICE >= GEN_7) ? 350 : 100,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1168,12 +1208,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUMIOSE_GALETTE] =
     {
-        .name = ITEM_NAME("密阿雷格雷派饼"),
+        .name = ITEM_NAME("[Lumiose Galette]"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1187,12 +1227,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHALOUR_SABLE] =
     {
-        .name = ITEM_NAME("娑罗沙布蕾"),
+        .name = ITEM_NAME("[Shalour Sable]"),
         .price = (I_PRICE >= GEN_7) ? 350 : 200,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1206,12 +1246,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BIG_MALASADA] =
     {
-        .name = ITEM_NAME("大马拉萨达"),
+        .name = ITEM_NAME("[Big Malasada]"),
         .price = 350,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -1227,12 +1267,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HP_UP] =
     {
-        .name = ITEM_NAME("HP增强剂"),
+        .name = ITEM_NAME("[HP Up]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-			"宝可梦的营养饮料\n"
-			"。能提高宝可梦的\n"
-			"HP的基础点数。"),
+            "Raises the base HP\n"
+            "of one [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1245,12 +1284,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PROTEIN] =
     {
-        .name = ITEM_NAME("攻击增强剂"),
+        .name = ITEM_NAME("[Protein]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-			"宝可梦的营养饮料\n"
-			"。能提高宝可梦的\n"
-			"攻击的基础点数。"),
+            "Raises the base\n"
+            "[Attack] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1263,12 +1302,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_IRON] =
     {
-        .name = ITEM_NAME("防御增强剂"),
+        .name = ITEM_NAME("[Iron]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-			"宝可梦的营养饮料\n"
-			"。能提高宝可梦的\n"
-			"防御的基础点数。"),
+            "Raises the base\n"
+            "[Defense] stat of\n"
+            "one [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1281,12 +1320,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CALCIUM] =
     {
-        .name = ITEM_NAME("特攻增强剂"),
+        .name = ITEM_NAME("[Calcium]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-			"宝可梦的营养饮料\n"
-			"。能提高宝可梦的\n"
-			"特攻的基础点数。"),
+            "Raises the base\n"
+            "[Sp. Atk] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1299,12 +1338,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ZINC] =
     {
-        .name = ITEM_NAME("特防增强剂"),
+        .name = ITEM_NAME("[Zinc]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-			"宝可梦的营养饮料\n"
-			"。能提高宝可梦的\n"
-			"特防的基础点数。"),
+            "Raises the base\n"
+            "[Sp. Def] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1317,12 +1356,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CARBOS] =
     {
-        .name = ITEM_NAME("速度增强剂"),
+        .name = ITEM_NAME("[Carbos]"),
+        .pluralName = ITEM_PLURAL_NAME("[Carbos]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-			"宝可梦的营养饮料\n"
-			"。能提高宝可梦的\n"
-			"速度的基础点数。"),
+            "Raises the base\n"
+            "[Speed] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1335,7 +1375,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PP_UP] =
     {
-        .name = ITEM_NAME("PP提升剂"),
+        .name = ITEM_NAME("[PP Up]"),
     #if I_PRICE >= GEN_7
         .price = 10000,
     #elif I_PRICE >= GEN_2
@@ -1344,9 +1384,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 1,
     #endif
         .description = COMPOUND_STRING(
-			"能让宝可梦学会的\n"
-			"其中1个招式PP\n"
-			"最大值少量提高。"),
+            "Raises the maximum\n"
+            "PP of a selected\n"
+            "move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1359,12 +1399,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PP_MAX] =
     {
-        .name = ITEM_NAME("PP极限提升剂"),
+        .name = ITEM_NAME("[PP Max]"),
+        .pluralName = ITEM_PLURAL_NAME("[PP Maxes]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 9800,
         .description = COMPOUND_STRING(
-			"能将宝可梦学会的\n"
-			"其中1个招式PP\n"
-			"最大值提至最高。"),
+            "Raises the PP of a\n"
+            "move to its maximum\n"
+            "points."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_DRINK,
         .type = ITEM_USE_PARTY_MENU,
@@ -1379,12 +1420,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEALTH_FEATHER] =
     {
-        .name = ITEM_NAME("体力之羽"),
+        .name = ITEM_NAME("[Health Feather]"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的HP的\n"
-			"基础点数。"),
+            "Raises the base HP\n"
+            "of one [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1397,12 +1437,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MUSCLE_FEATHER] =
     {
-        .name = ITEM_NAME("肌力之羽"),
+        .name = ITEM_NAME("[Muscle Feather]"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的攻击\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Attack] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1415,12 +1455,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RESIST_FEATHER] =
     {
-        .name = ITEM_NAME("抵抗之羽"),
+        .name = ITEM_NAME("[Resist Feather]"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的防御\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Defense] stat of\n"
+            "one [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1433,12 +1473,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GENIUS_FEATHER] =
     {
-        .name = ITEM_NAME("智力之羽"),
+        .name = ITEM_NAME("[Genius Feather]"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的特攻\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Sp. Atk] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1451,12 +1491,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CLEVER_FEATHER] =
     {
-        .name = ITEM_NAME("精神之羽"),
+        .name = ITEM_NAME("[Clever Feather]"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的特防\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Sp. Def] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1469,12 +1509,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SWIFT_FEATHER] =
     {
-        .name = ITEM_NAME("瞬发之羽"),
+        .name = ITEM_NAME("[Swift Feather]"),
         .price = (I_PRICE >= GEN_7) ? 300 : 3000,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的速度\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Speed] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_FEATHER,
         .type = ITEM_USE_PARTY_MENU,
@@ -1489,7 +1529,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ABILITY_CAPSULE] =
     {
-        .name = ITEM_NAME("特性胶囊"),
+        .name = ITEM_NAME("[Ability Capsule]"),
     #if I_PRICE >= GEN_9
         .price = 100000,
     #elif I_PRICE >= GEN_7
@@ -1499,9 +1539,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"能让有着2种特性\n"
-			"的宝可梦特性变为\n"
-			"另一种的胶囊。"),
+            "A capsule that\n"
+            "allows a [Pokémon] to\n"
+            "switch [Abilities]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_PARTY_MENU,
@@ -1512,13 +1552,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ABILITY_PATCH] =
     {
-        .name = ITEM_NAME("特性膏药"),
+        .name = ITEM_NAME("[Ability Patch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Ability Patches]"),
         .price = (I_PRICE >= GEN_9) ? 250000 : 20,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"可以改变宝可梦特\n"
-			"性的膏药。其特性\n"
-			"会变为稀有特性。"),
+            "Changes a regular\n"
+            "[Ability] to a\n"
+            "rarer [Ability]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_PARTY_MENU,
@@ -1531,12 +1572,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LONELY_MINT] =
     {
-        .name = ITEM_NAME("怕寂寞薄荷"),
+        .name = ITEM_NAME("[Lonely Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，攻\n"
-			"击会易于提高，而\n"
-			"防御则难以提高。"),
+            "When smelled, it\n"
+            "raises [Attack] and\n"
+            "lowers [Defense]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1549,12 +1590,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ADAMANT_MINT] =
     {
-        .name = ITEM_NAME("固执薄荷"),
+        .name = ITEM_NAME("[Adamant Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，攻\n"
-			"击会易于提高，而\n"
-			"特攻则难以提高。"),
+            "When smelled, it\n"
+            "raises [Attack] and\n"
+            "lowers [Sp. Atk]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1567,12 +1608,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NAUGHTY_MINT] =
     {
-        .name = ITEM_NAME("顽皮薄荷"),
+        .name = ITEM_NAME("[Naughty Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，攻\n"
-			"击容易提高，而特\n"
-			"防则难以提高。"),
+            "When smelled, it\n"
+            "raises [Attack] and\n"
+            "lowers [Sp. Def]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1585,12 +1626,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BRAVE_MINT] =
     {
-        .name = ITEM_NAME("勇敢薄荷"),
+        .name = ITEM_NAME("[Brave Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，攻\n"
-			"击容易提高，而速\n"
-			"度则难以提高。"),
+            "When smelled, it\n"
+            "raises [Attack] and\n"
+            "lowers [Speed]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1603,12 +1644,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BOLD_MINT] =
     {
-        .name = ITEM_NAME("大胆薄荷"),
+        .name = ITEM_NAME("[Bold Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，防\n"
-			"御容易提高，而攻\n"
-			"击则难以提高。"),
+            "When smelled, it\n"
+            "raises [Defense] and\n"
+            "lowers [Attack]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1621,12 +1662,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_IMPISH_MINT] =
     {
-        .name = ITEM_NAME("淘气薄荷"),
+        .name = ITEM_NAME("[Impish Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，防\n"
-			"御容易提高，而特\n"
-			"攻则难以提高。"),
+            "When smelled, it\n"
+            "raises [Defense] and\n"
+            "lowers [Sp. Atk]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1639,12 +1680,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LAX_MINT] =
     {
-        .name = ITEM_NAME("乐天薄荷"),
+        .name = ITEM_NAME("[Lax Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，防\n"
-			"御容易提高，而特\n"
-			"防则难以提高。"),
+            "When smelled, it\n"
+            "raises [Defense] and\n"
+            "lowers [Sp. Def]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1657,12 +1698,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELAXED_MINT] =
     {
-        .name = ITEM_NAME("悠闲薄荷"),
+        .name = ITEM_NAME("[Relaxed Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，防\n"
-			"御容易提高，而速\n"
-			"度则难以提高。"),
+            "When smelled, it\n"
+            "raises [Defense] and\n"
+            "lowers [Speed]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1675,12 +1716,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MODEST_MINT] =
     {
-        .name = ITEM_NAME("内敛薄荷"),
+        .name = ITEM_NAME("[Modest Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"攻容易提高，而攻\n"
-			"击则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Atk] and\n"
+            "lowers [Attack]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1693,12 +1734,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MILD_MINT] =
     {
-        .name = ITEM_NAME("慢吞吞薄荷"),
+        .name = ITEM_NAME("[Mild Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"攻容易提高，而防\n"
-			"御则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Atk] and\n"
+            "lowers [Defense]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1711,12 +1752,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RASH_MINT] =
     {
-        .name = ITEM_NAME("马虎薄荷"),
+        .name = ITEM_NAME("[Rash Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"攻容易提高，而特\n"
-			"防则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Atk] and\n"
+            "lowers [Sp. Def]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1729,12 +1770,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_QUIET_MINT] =
     {
-        .name = ITEM_NAME("冷静薄荷"),
+        .name = ITEM_NAME("[Quiet Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"攻容易提高，而速\n"
-			"度则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Atk] and\n"
+            "lowers [Speed]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1747,12 +1788,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CALM_MINT] =
     {
-        .name = ITEM_NAME("温和薄荷"),
+        .name = ITEM_NAME("[Calm Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"防容易提高，而攻\n"
-			"击则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Def] and\n"
+            "lowers [Attack]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1765,12 +1806,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GENTLE_MINT] =
     {
-        .name = ITEM_NAME("温顺薄荷"),
+        .name = ITEM_NAME("[Gentle Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"防容易提高，而防\n"
-			"御则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Def] and\n"
+            "lowers [Defense]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1783,12 +1824,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CAREFUL_MINT] =
     {
-        .name = ITEM_NAME("慎重薄荷"),
+        .name = ITEM_NAME("[Careful Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"防容易提高，而特\n"
-			"攻则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Def] and\n"
+            "lowers [Sp. Atk]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1801,12 +1842,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SASSY_MINT] =
     {
-        .name = ITEM_NAME("自大薄荷"),
+        .name = ITEM_NAME("[Sassy Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，特\n"
-			"防容易提高，而速\n"
-			"度则难以提高。"),
+            "When smelled, it\n"
+            "raises [Sp. Def] and\n"
+            "lowers [Speed]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1819,12 +1860,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TIMID_MINT] =
     {
-        .name = ITEM_NAME("胆小薄荷"),
+        .name = ITEM_NAME("[Timid Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，速\n"
-			"度容易提高，而攻\n"
-			"击则难以提高。"),
+            "When smelled, it\n"
+            "raises [Speed] and\n"
+            "lowers [Attack]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1837,12 +1878,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HASTY_MINT] =
     {
-        .name = ITEM_NAME("急躁薄荷"),
+        .name = ITEM_NAME("[Hasty Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，速\n"
-			"度容易提高，而防\n"
-			"御则难以提高。"),
+            "When smelled, it\n"
+            "raises [Speed] and\n"
+            "lowers [Defense]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1855,12 +1896,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_JOLLY_MINT] =
     {
-        .name = ITEM_NAME("爽朗薄荷"),
+        .name = ITEM_NAME("[Jolly Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，速\n"
-			"度容易提高，而特\n"
-			"攻则难以提高。"),
+            "When smelled, it\n"
+            "raises [Speed] and\n"
+            "lowers [Sp. Atk]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1873,12 +1914,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NAIVE_MINT] =
     {
-        .name = ITEM_NAME("天真薄荷"),
+        .name = ITEM_NAME("[Naive Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，速\n"
-			"度容易提高，而特\n"
-			"防则难以提高。"),
+            "When smelled, it\n"
+            "raises [Speed] and\n"
+            "lowers [Sp. Def]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1891,11 +1932,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SERIOUS_MINT] =
     {
-        .name = ITEM_NAME("认真薄荷"),
+        .name = ITEM_NAME("[Serious Mint]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 20,
         .description = COMPOUND_STRING(
-			"宝可梦闻了后，能\n"
-			"力全方位提高。"),
+            "When smelled, it\n"
+            "makes a [Pokémon]'s\n"
+            "stats grow equally."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NATURE_MINT,
         .type = ITEM_USE_PARTY_MENU,
@@ -1910,12 +1952,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RARE_CANDY] =
     {
-        .name = ITEM_NAME("神奇糖果"),
+        .name = ITEM_NAME("[Rare Candy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rare Candies]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 4800,
         .description = COMPOUND_STRING(
-			"充满能量的糖果。\n"
-			"给宝可梦后，等级\n"
-			"会提高1。"),
+            "Raises the level\n"
+            "of a [Pokémon] by\n"
+            "one."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -1928,13 +1971,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXP_CANDY_XS] =
     {
-        .name = ITEM_NAME("经验糖果XS"),
+        .name = ITEM_NAME("[Exp. Candy XS]"),
+        .pluralName = ITEM_PLURAL_NAME("[Exp. Candies XS]"),
         .price = 20,
         .holdEffectParam = EXP_100,
         .description = COMPOUND_STRING(
-			"充满能量的糖果。\n"
-			"给宝可梦后，可增\n"
-			"加一点点经验值。"),
+            "Grants a very small\n"
+            "amount of [Exp.] to\n"
+            "a single [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -1947,13 +1991,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXP_CANDY_S] =
     {
-        .name = ITEM_NAME("经验糖果S"),
+        .name = ITEM_NAME("[Exp. Candy S]"),
+        .pluralName = ITEM_PLURAL_NAME("[Exp. Candies S]"),
         .price = 240,
         .holdEffectParam = EXP_800,
         .description = COMPOUND_STRING(
-			"充满能量的糖果。\n"
-			"给宝可梦后，可增\n"
-			"加少许经验值。"),
+            "Grants a small\n"
+            "amount of [Exp.] to\n"
+            "a single [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -1966,13 +2011,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXP_CANDY_M] =
     {
-        .name = ITEM_NAME("经验糖果M"),
+        .name = ITEM_NAME("[Exp. Candy M]"),
+        .pluralName = ITEM_PLURAL_NAME("[Exp. Candies M]"),
         .price = 1000,
         .holdEffectParam = EXP_3000,
         .description = COMPOUND_STRING(
-			"充满能量的糖果。\n"
-			"给宝可梦后，可增\n"
-			"加经验值。"),
+            "Grants a moderate\n"
+            "amount of [Exp.] to\n"
+            "a single [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -1985,13 +2031,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXP_CANDY_L] =
     {
-        .name = ITEM_NAME("经验糖果L"),
+        .name = ITEM_NAME("[Exp. Candy L]"),
+        .pluralName = ITEM_PLURAL_NAME("[Exp. Candies L]"),
         .price = 3000,
         .holdEffectParam = EXP_10000,
         .description = COMPOUND_STRING(
-			"充满能量的糖果。\n"
-			"给宝可梦后，可增\n"
-			"加许多经验值。"),
+            "Grants a large\n"
+            "amount of [Exp.] to\n"
+            "a single [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2004,13 +2051,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXP_CANDY_XL] =
     {
-        .name = ITEM_NAME("经验糖果XL"),
+        .name = ITEM_NAME("[Exp. Candy XL]"),
+        .pluralName = ITEM_PLURAL_NAME("[Exp. Candies XL]"),
         .price = 10000,
         .holdEffectParam = EXP_30000,
         .description = COMPOUND_STRING(
-			"充满能量的糖果。\n"
-			"给宝可梦后，可增\n"
-			"加大量经验值。"),
+            "Grants a very large\n"
+            "amount of [Exp.] to\n"
+            "a single [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2023,12 +2071,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DYNAMAX_CANDY] =
     {
-        .name = ITEM_NAME("极巨糖果"),
+        .name = ITEM_NAME("[Dynamax Candy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Dynamax Candies]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"充满能量的糖果。\n"
-			"给宝可梦后，极巨\n"
-			"化等级能提高1。"),
+            "Raises the [Dynamax]\n"
+            "[Level] of a single\n"
+            "[Pokémon] by one."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_LEVEL_UP_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -2042,12 +2091,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLUE_FLUTE] =
     {
-        .name = ITEM_NAME("蓝色玻璃哨"),
+        .name = ITEM_NAME("[Blue Flute]"),
         .price = (I_PRICE >= GEN_7) ? 20 : 100,
         .description = COMPOUND_STRING(
-			"以蓝色玻璃制成的\n"
-			"哨子。可以治愈睡\n"
-			"眠状态。"),
+            "A glass flute that\n"
+            "awakens sleeping\n"
+            "[Pokémon]."),
         .notConsumed = TRUE,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2062,12 +2111,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_YELLOW_FLUTE] =
     {
-        .name = ITEM_NAME("黄色玻璃哨"),
+        .name = ITEM_NAME("[Yellow Flute]"),
         .price = (I_PRICE >= GEN_7) ? 20 : 300,
         .description = COMPOUND_STRING(
-			"以黄色玻璃制成的\n"
-			"哨子。可以治愈混\n"
-			"乱状态。"),
+            "A glass flute that\n"
+            "snaps [Pokémon]\n"
+            "out of confusion."),
         .notConsumed = TRUE,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2082,12 +2131,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RED_FLUTE] =
     {
-        .name = ITEM_NAME("红色玻璃哨"),
+        .name = ITEM_NAME("[Red Flute]"),
         .price = (I_PRICE >= GEN_7) ? 20 : 200,
         .description = COMPOUND_STRING(
-			"以红色玻璃制成的\n"
-			"哨子。可以治愈着\n"
-			"迷状态。"),
+            "A glass flute that\n"
+            "snaps [Pokémon]\n"
+            "out of attraction."),
         .notConsumed = TRUE,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2104,13 +2153,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLACK_FLUTE] =
     {
-        .name = ITEM_NAME("黑色玻璃哨"),
+        .name = ITEM_NAME("[Black Flute]"),
         .price = (I_PRICE >= GEN_7) ? 20 : 400,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-			"以黑色玻璃制成的\n"
-			"哨子。更容易遇到\n"
-			"强大的宝可梦。"),
+            "A glass flute that\n"
+            "keeps away wild\n"
+            "[Pokémon]."),
         .notConsumed = TRUE,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2123,13 +2172,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WHITE_FLUTE] =
     {
-        .name = ITEM_NAME("白色玻璃哨"),
+        .name = ITEM_NAME("[White Flute]"),
         .price = (I_PRICE >= GEN_7) ? 20 : 500,
         .holdEffectParam = 150,
         .description = COMPOUND_STRING(
-			"以白色玻璃制成的\n"
-			"哨子。更容易遇到\n"
-			"弱小的宝可梦。"),
+            "A glass flute that\n"
+            "lures wild [Pokémon]."),
         .notConsumed = TRUE,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FLUTE,
@@ -2144,13 +2192,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REPEL] =
     {
-        .name = ITEM_NAME("除虫喷雾"),
+        .name = ITEM_NAME("[Repel]"),
         .price = (I_PRICE >= GEN_7) ? 400 : 350,
         .holdEffectParam = 100,
         .description = COMPOUND_STRING(
-			"使用后一段时间内\n"
-			"，弱小的野生宝可\n"
-			"梦将不会出现。"),
+            "Repels weak wild\n"
+            "[Pokémon] for 100\n"
+            "steps."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2162,13 +2210,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SUPER_REPEL] =
     {
-        .name = ITEM_NAME("白银喷雾"),
+        .name = ITEM_NAME("[Super Repel]"),
         .price = (I_PRICE >= GEN_7) ? 700 : 500,
         .holdEffectParam = 200,
         .description = COMPOUND_STRING(
-			"弱小的野生宝可梦\n"
-			"将不会出现。效果\n"
-			"比除虫喷雾持久。"),
+            "Repels weak wild\n"
+            "[Pokémon] for 200\n"
+            "steps."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2180,13 +2228,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_REPEL] =
     {
-        .name = ITEM_NAME("黄金喷雾"),
+        .name = ITEM_NAME("[Max Repel]"),
         .price = (I_PRICE >= GEN_7) ? 900 : 700,
         .holdEffectParam = 250,
         .description = COMPOUND_STRING(
-			"弱小的野生宝可梦\n"
-			"将不会出现。效果\n"
-			"比白银喷雾持久。"),
+            "Repels weak wild\n"
+            "[Pokémon] for 250\n"
+            "steps."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2198,13 +2246,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LURE] =
     {
-        .name = ITEM_NAME("引虫香水"),
+        .name = ITEM_NAME("[Lure]"),
         .price = 400,
         .holdEffectParam = 100,
         .description = COMPOUND_STRING(
-			"使用该香水后一段\n"
-			"时间内，稀有宝可\n"
-			"梦会更容易出现。"),
+            "Makes [Pokémon] more\n"
+            "likely to appear\n"
+            "for 100 steps."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2217,13 +2265,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SUPER_LURE] =
     {
-        .name = ITEM_NAME("白银香水"),
+        .name = ITEM_NAME("[Super Lure]"),
         .price = 700,
         .holdEffectParam = 200,
         .description = COMPOUND_STRING(
-			"使用后稀有宝可梦\n"
-			"会更易出现。效果\n"
-			"比引虫香水持久。"),
+            "Makes [Pokémon] more\n"
+            "likely to appear\n"
+            "for 200 steps."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2236,13 +2284,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_LURE] =
     {
-        .name = ITEM_NAME("黄金香水"),
+        .name = ITEM_NAME("[Max Lure]"),
         .price = 900,
         .holdEffectParam = 250,
         .description = COMPOUND_STRING(
-			"使用后稀有宝可梦\n"
-			"会更易出现。效果\n"
-			"比白银香水持久。"),
+            "Makes [Pokémon] more\n"
+            "likely to appear\n"
+            "for 250 steps."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_BAG_MENU,
@@ -2255,11 +2303,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ESCAPE_ROPE] =
     {
-        .name = ITEM_NAME("离洞绳"),
+        .name = ITEM_NAME("[Escape Rope]"),
         .description = COMPOUND_STRING(
-			"结实的长绳。可从\n"
-			"洞窟或迷宫中脱身\n"
-			"。能够反复使用。"),
+            "Use to escape\n"
+            "instantly from a\n"
+            "cave or a dungeon."),
     #if I_KEY_ESCAPE_ROPE >= GEN_8
         .price = 0,
         .importance = 1,
@@ -2280,12 +2328,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_X_ATTACK] =
     {
-        .name = ITEM_NAME("力量强化"),
+        .name = ITEM_NAME("[X Attack]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 500,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大幅提高战斗中宝\n"
-			"可梦攻击的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises the\n"
+            "[Attack] stat\n"
+            "during one battle."),
+        #else
+            "Raises the stat\n"
+            "[Attack] during one\n"
+            "battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2299,12 +2354,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_X_DEFENSE] =
     {
-        .name = ITEM_NAME("防御强化"),
+        .name = ITEM_NAME("[X Defense]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 550,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大幅提高战斗中宝\n"
-			"可梦防御的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises the\n"
+            "[Defense] stat\n"
+            "during one battle."),
+        #else
+            "Raises the stat\n"
+            "[Defense] during one\n"
+            "battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2318,12 +2380,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_X_SP_ATK] =
     {
-        .name = ITEM_NAME("特攻强化"),
+        .name = ITEM_NAME("[X Sp. Atk]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 350,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大幅提高战斗中宝\n"
-			"可梦特攻的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises the\n"
+            "[Sp. Atk] stat\n"
+            "during one battle."),
+        #else
+            "Raises the stat\n"
+            "[Sp. Atk] during one\n"
+            "battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2337,12 +2406,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_X_SP_DEF] =
     {
-        .name = ITEM_NAME("特防强化"),
+        .name = ITEM_NAME("[X Sp. Def]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 350,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大幅提高战斗中宝\n"
-			"可梦特防的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises the\n"
+            "[Sp. Def] stat\n"
+            "during one battle."),
+        #else
+            "Raises the stat\n"
+            "[Sp. Def] during one\n"
+            "battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2356,12 +2432,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_X_SPEED] =
     {
-        .name = ITEM_NAME("速度强化"),
+        .name = ITEM_NAME("[X Speed]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 350,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大幅提高战斗中宝\n"
-			"可梦速度的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises the\n"
+            "[Speed] stat\n"
+            "during one battle."),
+        #else
+            "Raises the stat\n"
+            "[Speed] during one\n"
+            "battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2375,12 +2458,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_X_ACCURACY] =
     {
-        .name = ITEM_NAME("命中强化"),
+        .name = ITEM_NAME("[X Accuracy]"),
+        .pluralName = ITEM_PLURAL_NAME("[X Accuracies]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 950,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大幅提高战斗中宝\n"
-			"可梦命中的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises\n"
+            "accuracy during\n"
+            "one battle."),
+        #else
+            "Raises accuracy\n"
+            "of moves\n"
+            "during one battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2394,12 +2485,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DIRE_HIT] =
     {
-        .name = ITEM_NAME("要害攻击"),
+        .name = ITEM_NAME("[Dire Hit]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 650,
         .description = COMPOUND_STRING(
-			"击中要害的几率会\n"
-			"大幅提高。只能使\n"
-			"用1次。"),
+            "Raises the\n"
+            "critical-hit ratio\n"
+            "during one battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2413,12 +2504,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GUARD_SPEC] =
     {
-        .name = ITEM_NAME("能力防守"),
+        .name = ITEM_NAME("[Guard Spec.]"),
+        .pluralName = ITEM_PLURAL_NAME("[Guard Specs.]"),
         .price = (I_PRICE >= GEN_7) ? 1500 : 700,
         .description = COMPOUND_STRING(
-			"在战斗中，5回合\n"
-			"内不让我方能力降\n"
-			"低的道具。"),
+            "Prevents stat\n"
+            "lowering when\n"
+            "used in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_X_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2432,7 +2524,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKE_DOLL] =
     {
-        .name = ITEM_NAME("皮皮玩偶"),
+        .name = ITEM_NAME("[Poké Doll]"),
     #if I_PRICE >= GEN_8
         .price = 300,
     #elif I_PRICE == GEN_7
@@ -2441,9 +2533,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 1000,
     #endif
         .description = COMPOUND_STRING(
-			"能吸引宝可梦注\n"
-			"意。在野生宝可梦\n"
-			"的战斗中能逃走。"),
+            "Use to flee from\n"
+            "any battle with\n"
+            "a wild [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_BATTLE_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2456,12 +2548,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLUFFY_TAIL] =
     {
-        .name = ITEM_NAME("向尾喵的尾巴"),
+        .name = ITEM_NAME("[Fluffy Tail]"),
         .price = (I_PRICE >= GEN_7) ? 100 : 1000,
         .description = COMPOUND_STRING(
-			"能吸引宝可梦注\n"
-			"意。在野生宝可梦\n"
-			"的战斗中能逃走。"),
+            "Use to flee from\n"
+            "any battle with\n"
+            "a wild [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_BATTLE_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2474,12 +2566,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKE_TOY] =
     {
-        .name = ITEM_NAME("宝可尾草"),
+        .name = ITEM_NAME("[Poké Toy]"),
         .price = (I_PRICE >= GEN_7) ? 100 : 1000,
         .description = COMPOUND_STRING(
-			"能吸引宝可梦注\n"
-			"意。在野生宝可梦\n"
-			"的战斗中能逃走。"),
+            "Use to flee from\n"
+            "any battle with\n"
+            "a wild [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_BATTLE_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -2492,12 +2584,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAX_MUSHROOMS] =
     {
-        .name = ITEM_NAME("极巨菇菇"),
+        .name = ITEM_NAME("[Max Mushrooms]"),
+        .pluralName = ITEM_PLURAL_NAME("[Max Mushrooms]"),
         .price = 8000,
         .description = COMPOUND_STRING(
-			"有某种神奇力量的\n"
-			"蘑菇，能改变宝可\n"
-			"梦极巨化的样子。"),
+            "Mushrooms that\n"
+            "raise all stats\n"
+            "during one battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_BATTLE_ITEM,
         .type = B_X_ITEMS_CROSSUSE ? ITEM_USE_BATTLER : ITEM_USE_BAG_MENU,
@@ -2512,12 +2605,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BOTTLE_CAP] =
     {
-        .name = ITEM_NAME("银色王冠"),
+        .name = ITEM_NAME("[Bottle Cap]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 5000,
         .description = COMPOUND_STRING(
-			"银色的美丽王冠。\n"
-			"有些人收到它会很\n"
-			"高兴。"),
+            "A beautiful bottle\n"
+            "cap that gives off\n"
+            "a silver gleam."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2529,12 +2622,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GOLD_BOTTLE_CAP] =
     {
-        .name = ITEM_NAME("金色王冠"),
+        .name = ITEM_NAME("[Gold Bottle Cap]"),
         .price = (I_PRICE >= GEN_9) ? 60000 : 10000,
         .description = COMPOUND_STRING(
-			"金色的美丽王冠。\n"
-			"有些人收到它会很\n"
-			"高兴。"),
+            "A beautiful bottle\n"
+            "cap that gives off\n"
+            "a golden gleam."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2546,12 +2639,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NUGGET] =
     {
-        .name = ITEM_NAME("金珠"),
+        .name = ITEM_NAME("[Nugget]"),
         .price = 10000 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"闪着金光，以纯金\n"
-			"制成的珠子。可以\n"
-			"在商店高价出售。"),
+            "A nugget of pure\n"
+            "gold. Can be sold at\n"
+            "a high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2563,7 +2656,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BIG_NUGGET] =
     {
-        .name = ITEM_NAME("巨大金珠"),
+        .name = ITEM_NAME("[Big Nugget]"),
     #if I_PRICE >= GEN_7
         .price = 40000 * TREASURE_FACTOR,
     #elif I_PRICE == GEN_6
@@ -2572,9 +2665,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-			"以纯金制成闪着金\n"
-			"光的大珠子。可以\n"
-			"在商店高价出售。"),
+            "A big nugget of\n"
+            "gold. Can be sold at\n"
+            "a high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2586,12 +2679,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TINY_MUSHROOM] =
     {
-        .name = ITEM_NAME("小蘑菇"),
+        .name = ITEM_NAME("[Tiny Mushroom]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"珍稀的小蘑菇。在\n"
-			"一些爱好者中有着\n"
-			"相当高的人气。"),
+            "A plain mushroom\n"
+            "that would sell\n"
+            "at a cheap price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2603,12 +2696,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BIG_MUSHROOM] =
     {
-        .name = ITEM_NAME("大蘑菇"),
+        .name = ITEM_NAME("[Big Mushroom]"),
         .price = 5000 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"珍稀的大蘑菇。\n"
-			"在一些爱好者\n"
-			"中非常有人气。"),
+            "A rare mushroom\n"
+            "that would sell at a\n"
+            "high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2620,7 +2713,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BALM_MUSHROOM] =
     {
-        .name = ITEM_NAME("芳香蘑菇"),
+        .name = ITEM_NAME("[Balm Mushroom]"),
     #if I_PRICE >= GEN_7
         .price = 15000 * TREASURE_FACTOR,
     #elif I_PRICE == GEN_6
@@ -2629,9 +2722,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-			"珍稀的大蘑菇。\n"
-			"在一些爱好者\n"
-			"中非常有人气。"),
+            "Gives off a nice\n"
+            "fragrance. It would\n"
+            "sell at a high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2643,12 +2736,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PEARL] =
     {
-        .name = ITEM_NAME("珍珠"),
+        .name = ITEM_NAME("[Pearl]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR: 1400,
         .description = COMPOUND_STRING(
-			"散发着光泽且有点\n"
-			"小的珍珠。可以在\n"
-			"商店低价出售。"),
+            "A pretty pearl\n"
+            "that would sell at a\n"
+            "cheap price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2660,12 +2753,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BIG_PEARL] =
     {
-        .name = ITEM_NAME("大珍珠"),
+        .name = ITEM_NAME("[Big Pearl]"),
         .price = (I_PRICE >= GEN_7) ? 8000 * TREASURE_FACTOR: 7500,
         .description = COMPOUND_STRING(
-			"散发着光泽且相当\n"
-			"大颗的珍珠。可以\n"
-			"在商店高价出售。"),
+            "A lovely large pearl\n"
+            "that would sell at a\n"
+            "high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2677,7 +2770,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PEARL_STRING] =
     {
-        .name = ITEM_NAME("丸子珍珠"),
+        .name = ITEM_NAME("[Pearl String]"),
     #if I_PRICE >= GEN_8
         .price = 20000 * TREASURE_FACTOR,
     #elif I_PRICE == GEN_7
@@ -2688,9 +2781,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-			"散发着光泽且非常\n"
-			"大颗的珍珠。可以\n"
-			"在商店高价出售。"),
+            "Very large pearls\n"
+            "that would sell at a\n"
+            "high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2702,12 +2795,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STARDUST] =
     {
-        .name = ITEM_NAME("星星沙子"),
+        .name = ITEM_NAME("[Stardust]"),
         .price = (I_PRICE >= GEN_7) ? 3000 * TREASURE_FACTOR: 2000,
         .description = COMPOUND_STRING(
-			"手感细腻且美丽的\n"
-			"红色沙子。可以在\n"
-			"商店低价出售。"),
+            "Beautiful red sand.\n"
+            "Can be sold at a\n"
+            "high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2719,12 +2812,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STAR_PIECE] =
     {
-        .name = ITEM_NAME("星星碎片"),
+        .name = ITEM_NAME("[Star Piece]"),
         .price = (I_PRICE >= GEN_7) ? 12000 * TREASURE_FACTOR: 9800,
         .description = COMPOUND_STRING(
-			"闪红光且十分美丽\n"
-			"的宝石碎片。可以\n"
-			"在商店高价出售。"),
+            "A red gem shard.\n"
+            "It would sell for a\n"
+            "very high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2736,7 +2829,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_COMET_SHARD] =
     {
-        .name = ITEM_NAME("彗星碎片"),
+        .name = ITEM_NAME("[Comet Shard]"),
     #if I_PRICE >= GEN_8
         .price = 25000 * TREASURE_FACTOR,
     #elif I_PRICE == GEN_7
@@ -2747,9 +2840,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
     #endif
         .description = COMPOUND_STRING(
-			"彗星临近时掉落到\n"
-			"地表的碎片。可以\n"
-			"在商店高价出售。"),
+            "A fallen shard of\n"
+            "a comet. It would\n"
+            "sell at a high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2761,11 +2854,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHOAL_SALT] =
     {
-        .name = ITEM_NAME("浅滩海盐"),
+        .name = ITEM_NAME("[Shoal Salt]"),
         .price = 20,
         .description = COMPOUND_STRING(
-			"在浅滩洞穴这地方\n"
-			"找到的海盐。"),
+            "Salt obtained from\n"
+            "deep inside the\n"
+            "[Shoal Cave]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2777,11 +2871,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHOAL_SHELL] =
     {
-        .name = ITEM_NAME("浅滩贝壳"),
+        .name = ITEM_NAME("[Shoal Shell]"),
         .price = 20,
         .description = COMPOUND_STRING(
-			"在浅滩洞穴这地方\n"
-			"找到的贝壳。"),
+            "A seashell found\n"
+            "deep inside the\n"
+            "[Shoal Cave]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2793,11 +2888,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RED_SHARD] =
     {
-        .name = ITEM_NAME("红色碎片"),
+        .name = ITEM_NAME("[Red Shard]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-			"好像是以前制作\n"
-			"的某道具的碎片。"),
+            "A shard from an\n"
+            "ancient item. Can\n"
+            "be sold cheaply."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2809,11 +2905,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLUE_SHARD] =
     {
-        .name = ITEM_NAME("蓝色碎片"),
+        .name = ITEM_NAME("[Blue Shard]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-			"好像是以前制作\n"
-			"的某道具的碎片。"),
+            "A shard from an\n"
+            "ancient item. Can\n"
+            "be sold cheaply."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2825,11 +2922,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_YELLOW_SHARD] =
     {
-        .name = ITEM_NAME("黄色碎片"),
+        .name = ITEM_NAME("[Yellow Shard]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-			"好像是以前制作\n"
-			"的某道具的碎片。"),
+            "A shard from an\n"
+            "ancient item. Can\n"
+            "be sold cheaply."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2841,11 +2939,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GREEN_SHARD] =
     {
-        .name = ITEM_NAME("绿色碎片"),
+        .name = ITEM_NAME("[Green Shard]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .description = COMPOUND_STRING(
-			"好像是以前制作\n"
-			"的某道具的碎片。"),
+            "A shard from an\n"
+            "ancient item. Can\n"
+            "be sold cheaply."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2857,12 +2956,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEART_SCALE] =
     {
-        .name = ITEM_NAME("心之鳞片"),
+        .name = ITEM_NAME("[Heart Scale]"),
         .price = 100,
         .description = COMPOUND_STRING(
-			"有着美丽心形外形\n"
-			"的珍稀鳞片。有些\n"
-			"人收到会很高兴。"),
+            "A lovely scale.\n"
+            "It is coveted by\n"
+            "collectors."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2874,7 +2973,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HONEY] =
     {
-        .name = ITEM_NAME("甜甜蜜"),
+        .name = ITEM_NAME("[Honey]"),
+        .pluralName = ITEM_PLURAL_NAME("[Honey]"),
     #if I_PRICE >= GEN_8
         .price = 900,
     #elif I_PRICE == GEN_7
@@ -2883,9 +2983,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 100,
     #endif
         .description = COMPOUND_STRING(
-			"宝可梦采集的清甜\n"
-			"芬芳的花蜜。可在\n"
-			"商店里廉价出售。"),
+            "A sweet honey that\n"
+            "attracts wild\n"
+            "[Pokémon] when used."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_FIELD,
@@ -2897,12 +2997,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RARE_BONE] =
     {
-        .name = ITEM_NAME("贵重骨头"),
+        .name = ITEM_NAME("[Rare Bone]"),
         .price = (I_PRICE >= GEN_7) ? 5000 * TREASURE_FACTOR: 10000,
         .description = COMPOUND_STRING(
-			"在考古学上非常贵\n"
-			"重的骨头。可以在\n"
-			"商店高价出售。"),
+            "A bone for study\n"
+            "that would sell at a\n"
+            "high price."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2914,12 +3014,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ODD_KEYSTONE] =
     {
-        .name = ITEM_NAME("楔石"),
+        .name = ITEM_NAME("[Odd Keystone]"),
         .price = 2100,
         .description = COMPOUND_STRING(
-			"保护石之塔的重要\n"
-			"石头。有时能从石\n"
-			"头里听到声音。"),
+            "A vital item. Voices\n"
+            "can be heard from\n"
+            "it occasionally."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2931,12 +3031,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PRETTY_FEATHER] =
     {
-        .name = ITEM_NAME("美丽之羽"),
+        .name = ITEM_NAME("[Pretty Feather]"),
         .price = (I_PRICE >= GEN_7) ? 1000 * TREASURE_FACTOR: 200,
         .description = COMPOUND_STRING(
-			"仅仅只是漂亮，没\n"
-			"有任何效果，极其\n"
-			"普通的羽毛。"),
+            "A regular feather\n"
+            "that has no effect\n"
+            "on [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -2948,11 +3048,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELIC_COPPER] =
     {
-        .name = ITEM_NAME("古代铜币"),
+        .name = ITEM_NAME("[Relic Copper]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"约3000年前的\n"
-			"文明使用的铜币。"),
+            "A copper coin used\n"
+            "by a civilization\n"
+            "3,000 years ago."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -2964,11 +3065,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELIC_SILVER] =
     {
-        .name = ITEM_NAME("古代银币"),
+        .name = ITEM_NAME("[Relic Silver]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"约3000年前的\n"
-			"文明使用的银币。"),
+            "A silver coin used\n"
+            "by a civilization\n"
+            "3,000 years ago."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -2980,11 +3082,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELIC_GOLD] =
     {
-        .name = ITEM_NAME("古代金币"),
+        .name = ITEM_NAME("[Relic Gold]"),
         .price = (I_PRICE >= GEN_6) ? 60000 : 0,
         .description = COMPOUND_STRING(
-			"约3000年前的\n"
-			"文明使用的金币。"),
+            "A gold coin used\n"
+            "by a civilization\n"
+            "3,000 years ago."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -2996,11 +3099,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELIC_VASE] =
     {
-        .name = ITEM_NAME("古代之壶"),
+        .name = ITEM_NAME("[Relic Vase]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"约3000年前的\n"
-			"文明制造的壶。"),
+            "A fragile vase made\n"
+            "by a civilization\n"
+            "3,000 years ago."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3012,11 +3116,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELIC_BAND] =
     {
-        .name = ITEM_NAME("古代手镯"),
+        .name = ITEM_NAME("[Relic Band]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"约3000年前的\n"
-			"文明制造的手镯。"),
+            "A bracelet made\n"
+            "by a civilization\n"
+            "3,000 years ago."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3028,11 +3133,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELIC_STATUE] =
     {
-        .name = ITEM_NAME("古代石像"),
+        .name = ITEM_NAME("[Relic Statue]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"约3000年前的\n"
-			"文明制造的石像。"),
+            "A stone figure made\n"
+            "by a civilization\n"
+            "3,000 years ago."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3044,11 +3150,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RELIC_CROWN] =
     {
-        .name = ITEM_NAME("古代王冠"),
+        .name = ITEM_NAME("[Relic Crown]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"约3000年前的\n"
-			"文明制造的王冠。"),
+            "A heavy crown made\n"
+            "by a civilization\n"
+            "3,000 years ago."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3060,12 +3167,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STRANGE_SOUVENIR] =
     {
-        .name = ITEM_NAME("神秘摆设"),
+        .name = ITEM_NAME("[Strange Souvenir]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 10,
         .description = COMPOUND_STRING(
-			"据说是模仿古时候\n"
-			"被称为守护神宝可\n"
-			"梦而制作的摆设。"),
+            "An ornament that\n"
+            "depicts a [Pokémon]\n"
+            "from [Alola]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3079,11 +3186,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HELIX_FOSSIL] =
     {
-        .name = ITEM_NAME("贝壳化石"),
+        .name = ITEM_NAME("[Helix Fossil]"),
         .description = COMPOUND_STRING(
-			"很久以前的古代宝\n"
-			"可梦的化石。好像\n"
-			"是贝壳的一部分。"),
+            "A piece of an\n"
+            "ancient marine\n"
+            "[Pokémon]'s seashell."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -3102,11 +3209,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DOME_FOSSIL] =
     {
-        .name = ITEM_NAME("甲壳化石"),
+        .name = ITEM_NAME("[Dome Fossil]"),
         .description = COMPOUND_STRING(
-			"很久以前的古代宝\n"
-			"可梦的化石。好像\n"
-			"是甲壳的一部分。"),
+            "A piece of an\n"
+            "ancient marine\n"
+            "[Pokémon]'s shell."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -3125,11 +3232,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_OLD_AMBER] =
     {
-        .name = ITEM_NAME("秘密琥珀"),
+        .name = ITEM_NAME("[Old Amber]"),
         .description = COMPOUND_STRING(
-			"封存着古代宝可梦\n"
-			"遗传基因的琥珀，\n"
-			"透着点红色。"),
+            "A stone containing\n"
+            "the genes of an\n"
+            "ancient [Pokémon]."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = 1000,
         .pocket = POCKET_ITEMS,
@@ -3148,11 +3255,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROOT_FOSSIL] =
     {
-        .name = ITEM_NAME("根状化石"),
+        .name = ITEM_NAME("[Root Fossil]"),
         .description = COMPOUND_STRING(
-			"很久以前栖息在\n"
-			"海里的古代宝\n"
-			"可梦的化石。"),
+            "A fossil of an\n"
+            "ancient, seafloor-\n"
+            "dwelling [Pokémon]."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -3171,11 +3278,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CLAW_FOSSIL] =
     {
-        .name = ITEM_NAME("爪子化石"),
+        .name = ITEM_NAME("[Claw Fossil]"),
         .description = COMPOUND_STRING(
-			"很久以前栖息在\n"
-			"海里的古代宝\n"
-			"可梦的化石。"),
+            "A fossil of an\n"
+            "ancient, seafloor-\n"
+            "dwelling [Pokémon]."),
     #if I_KEY_FOSSILS >= GEN_4
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .pocket = POCKET_ITEMS,
@@ -3194,12 +3301,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ARMOR_FOSSIL] =
     {
-        .name = ITEM_NAME("盾甲化石"),
+        .name = ITEM_NAME("[Armor Fossil]"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .description = COMPOUND_STRING(
-			"很久以前的古代宝\n"
-			"可梦的化石。好像\n"
-			"是领饰的一部分。"),
+            "A part of an\n"
+            "ancient land\n"
+            "[Pokémon]'s collar."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3211,12 +3318,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SKULL_FOSSIL] =
     {
-        .name = ITEM_NAME("头盖化石"),
+        .name = ITEM_NAME("[Skull Fossil]"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .description = COMPOUND_STRING(
-			"很久以前的古代宝\n"
-			"可梦的化石。好像\n"
-			"是头部的一部分。"),
+            "A part of an\n"
+            "ancient land\n"
+            "[Pokémon]'s head."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3228,12 +3335,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_COVER_FOSSIL] =
     {
-        .name = ITEM_NAME("背盖化石"),
+        .name = ITEM_NAME("[Cover Fossil]"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .description = COMPOUND_STRING(
-			"很久以前的古代宝\n"
-			"可梦的化石。好像\n"
-			"是后背的一部分。"),
+            "A part of an\n"
+            "ancient sea\n"
+            "[Pokémon]'s back."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3245,12 +3352,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PLUME_FOSSIL] =
     {
-        .name = ITEM_NAME("羽毛化石"),
+        .name = ITEM_NAME("[Plume Fossil]"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .description = COMPOUND_STRING(
-			"据说是鸟宝可梦祖\n"
-			"先的化石。好像是\n"
-			"翅膀的一部分。"),
+            "A part of an\n"
+            "ancient sky\n"
+            "[Pokémon]'s wing."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3262,12 +3369,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_JAW_FOSSIL] =
     {
-        .name = ITEM_NAME("颚之化石"),
+        .name = ITEM_NAME("[Jaw Fossil]"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .description = COMPOUND_STRING(
-			"很久以前的古代宝\n"
-			"可梦的化石。好像\n"
-			"是巨颚的一部分。"),
+            "A piece of an\n"
+            "ancient land\n"
+            "[Pokémon]'s jaw."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3279,12 +3386,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SAIL_FOSSIL] =
     {
-        .name = ITEM_NAME("鳍之化石"),
+        .name = ITEM_NAME("[Sail Fossil]"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .description = COMPOUND_STRING(
-			"很久以前古代宝可\n"
-			"梦的化石。好像是\n"
-			"头鳍的一部分。"),
+            "An impression of an\n"
+            "ancient land\n"
+            "[Pokémon]'s skin sail."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3296,12 +3403,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FOSSILIZED_BIRD] =
     {
-        .name = ITEM_NAME("化石鸟"),
+        .name = ITEM_NAME("[Fossilized Bird]"),
         .price = 5000,
         .description = COMPOUND_STRING(
-			"远古时代宝可梦化\n"
-			"石残片。本来面目\n"
-			"至今是未解之谜。"),
+            "A fossil of an\n"
+            "ancient, sky-\n"
+            "soaring [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3313,12 +3420,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FOSSILIZED_FISH] =
     {
-        .name = ITEM_NAME("化石鱼"),
+        .name = ITEM_NAME("[Fossilized Fish]"),
+        .pluralName = ITEM_PLURAL_NAME("[Fossilized Fish]"),
         .price = 5000,
         .description = COMPOUND_STRING(
-			"很久以前栖息在\n"
-			"海里的古代宝\n"
-			"可梦的化石。"),
+            "A fossil of an\n"
+            "ancient, sea-\n"
+            "dwelling [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3330,12 +3438,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FOSSILIZED_DRAKE] =
     {
-        .name = ITEM_NAME("化石龙"),
+        .name = ITEM_NAME("[Fossilized Drake]"),
         .price = 5000,
         .description = COMPOUND_STRING(
-			"远古时代宝可梦化\n"
-			"石残片。本来面目\n"
-			"至今是未解之谜。"),
+            "A fossil of an\n"
+            "ancient, land-\n"
+            "roaming [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3347,12 +3455,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FOSSILIZED_DINO] =
     {
-        .name = ITEM_NAME("化石海兽"),
+        .name = ITEM_NAME("[Fossilized Dino]"),
         .price = 5000,
         .description = COMPOUND_STRING(
-			"很久以前栖息在\n"
-			"海里的古代宝\n"
-			"可梦的化石。"),
+            "A fossil of an\n"
+            "ancient, sea-\n"
+            "dwelling [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -3366,12 +3474,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROWTH_MULCH] =
     {
-        .name = ITEM_NAME("速速肥"),
+        .name = ITEM_NAME("[Growth Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Growth Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "Speeds up [Berry]\n"
+            "growth, but dries\n"
+            "the soil faster."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3384,12 +3500,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DAMP_MULCH] =
     {
-        .name = ITEM_NAME("湿湿肥"),
+        .name = ITEM_NAME("[Damp Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Damp Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "Causes the soil to\n"
+            "dry slower, but\n"
+            "slows [Berry] growth."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3402,12 +3526,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STABLE_MULCH] =
     {
-        .name = ITEM_NAME("久久肥"),
+        .name = ITEM_NAME("[Stable Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Stable Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "Extends the time\n"
+            "ripened [Berries]\n"
+            "remain on plants."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3420,12 +3552,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GOOEY_MULCH] =
     {
-        .name = ITEM_NAME("粘粘肥"),
+        .name = ITEM_NAME("[Gooey Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Gooey Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "Ups the times new\n"
+            "plants grow where\n"
+            "mature ones withered."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3438,12 +3578,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RICH_MULCH] =
     {
-        .name = ITEM_NAME("硕果肥"),
+        .name = ITEM_NAME("[Rich Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rich Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "A fertilizer for\n"
+            "growing [Berries] that\n"
+            "increases the harvest."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3456,12 +3604,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SURPRISE_MULCH] =
     {
-        .name = ITEM_NAME("吃惊肥"),
+        .name = ITEM_NAME("[Surprise Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Surprise Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "A fertilizer for\n"
+            "growing [Berries] that\n"
+            "causes mutations."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3474,12 +3630,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BOOST_MULCH] =
     {
-        .name = ITEM_NAME("劲劲肥"),
+        .name = ITEM_NAME("[Boost Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Boost Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "Increases the [Berry]\n"
+            "harvest that can be\n"
+            "grown by watering."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3492,12 +3656,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AMAZE_MULCH] =
     {
-        .name = ITEM_NAME("超效肥"),
+        .name = ITEM_NAME("[Amaze Mulch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Amaze Mulch]"),
         .price = 200,
+    #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
-			"培育树果时的肥料\n"
-			"。但完全不适合丰\n"
-			"缘的土壤。"),
+            "A fertilizer with the\n"
+            "effects of [Rich], [Boost],\n"
+            "and [Surprise Mulch]."),
+    #else
+        .description = COMPOUND_STRING(
+            "It appears to be\n"
+            "unsuitable for\n"
+            "the soil."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3519,11 +3691,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RED_APRICORN] =
     {
-        .name = ITEM_NAME("红球果"),
+        .name = ITEM_NAME("[Red Apricorn]"),
         .price = APRICORN_PRICE,
         .description = COMPOUND_STRING(
-			"红色的球果。有种\n"
-			"刺鼻的气味。"),
+            "A red [Apricorn].\n"
+            "It assails your\n"
+            "nostrils."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3534,11 +3707,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLUE_APRICORN] =
     {
-        .name = ITEM_NAME("蓝球果"),
+        .name = ITEM_NAME("[Blue Apricorn]"),
         .price = APRICORN_PRICE,
         .description = COMPOUND_STRING(
-			"蓝色的球果。略有\n"
-			"一股青草的香味。"),
+            "A blue [Apricorn].\n"
+            "It smells a bit\n"
+            "like grass."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3549,11 +3723,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_YELLOW_APRICORN] =
     {
-        .name = ITEM_NAME("黄球果"),
+        .name = ITEM_NAME("[Yellow Apricorn]"),
         .price = APRICORN_PRICE,
         .description = COMPOUND_STRING(
-			"黄色的球果。有种\n"
-			"清爽的香味。"),
+            "A yellow [Apricorn].\n"
+            "It has a light,\n"
+            "refreshing scent."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3564,12 +3739,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GREEN_APRICORN] =
     {
-        .name = ITEM_NAME("绿球果"),
+        .name = ITEM_NAME("[Green Apricorn]"),
         .price = APRICORN_PRICE,
         .description = COMPOUND_STRING(
-			"绿色的球果。有种\n"
-			"焦香的香味，非常\n"
-			"神奇。"),
+            "A green [Apricorn].\n"
+            "It has an aromatic,\n"
+            "mysterious scent."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3580,12 +3755,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PINK_APRICORN] =
     {
-        .name = ITEM_NAME("粉球果"),
+        .name = ITEM_NAME("[Pink Apricorn]"),
         .price = APRICORN_PRICE,
         .description = COMPOUND_STRING(
-			"粉红色的球果。有\n"
-			"种甜甜的，好闻的\n"
-			"香味。"),
+            "A pink [Apricorn].\n"
+            "It has a nice,\n"
+            "sweet scent."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3596,11 +3771,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WHITE_APRICORN] =
     {
-        .name = ITEM_NAME("白球果"),
+        .name = ITEM_NAME("[White Apricorn]"),
         .price = APRICORN_PRICE,
         .description = COMPOUND_STRING(
-			"白色的球果。没有\n"
-			"任何气味。"),
+            "A white [Apricorn].\n"
+            "It doesn't smell\n"
+            "like anything."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3611,11 +3787,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLACK_APRICORN] =
     {
-        .name = ITEM_NAME("黑球果"),
+        .name = ITEM_NAME("[Black Apricorn]"),
         .price = APRICORN_PRICE,
         .description = COMPOUND_STRING(
-			"黑色的球果。有种\n"
-			"无法形容的气味。"),
+            "A black [Apricorn].\n"
+            "Its scent is\n"
+            "indescribable."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GROWTH,
         .type = ITEM_USE_BAG_MENU,
@@ -3626,12 +3803,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WISHING_PIECE] =
     {
-        .name = ITEM_NAME("许愿星块"),
+        .name = ITEM_NAME("[Wishing Piece]"),
         .price = 20,
         .description = COMPOUND_STRING(
-			"投掷到宝可梦的巢\n"
-			"穴里会吸引极巨化\n"
-			"宝可梦。"),
+            "Throw one into a\n"
+            "den to attract a\n"
+            "[Dynamax Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3643,12 +3820,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GALARICA_TWIG] =
     {
-        .name = ITEM_NAME("伽勒豆蔻枝"),
+        .name = ITEM_NAME("[Galarica Twig]"),
         .price = 20 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"伽勒豆蔻的枝条。\n"
-			"可以用来制作某种\n"
-			"宝可梦的饰品。"),
+            "A twig from a tree\n"
+            "called [Galarica]\n"
+            "that grows in [Galar]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -3660,11 +3837,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ARMORITE_ORE] =
     {
-        .name = ITEM_NAME("铠甲矿石"),
+        .name = ITEM_NAME("[Armorite Ore]"),
+        .pluralName = ITEM_PLURAL_NAME("[Armorite Ore]"),
         .price = 20,
         .description = COMPOUND_STRING(
-			"能够在铠岛找出的\n"
-			"珍稀石头。"),
+            "Rare ore that\n"
+            "can be obtained on\n"
+            "the [Isle of Armor]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -3676,11 +3855,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DYNITE_ORE] =
     {
-        .name = ITEM_NAME("极矿石"),
+        .name = ITEM_NAME("[Dynite Ore]"),
+        .pluralName = ITEM_PLURAL_NAME("[Dynite Ore]"),
         .price = 20,
         .description = COMPOUND_STRING(
-			"能够在王冠雪原找\n"
-			"出的珍稀石头。"),
+            "Mysterious ore\n"
+            "obtained in\n"
+            "the [Max Lair]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -3694,12 +3875,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ORANGE_MAIL] =
     {
-        .name = ITEM_NAME("橙色邮件"),
+        .name = ITEM_NAME("[Orange Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Orange Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有蛇纹熊的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Zigzagoon]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3711,12 +3893,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HARBOR_MAIL] =
     {
-        .name = ITEM_NAME("港口邮件"),
+        .name = ITEM_NAME("[Harbor Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Harbor Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有长翅鸥的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Wingull]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3728,12 +3911,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GLITTER_MAIL] =
     {
-        .name = ITEM_NAME("闪亮邮件"),
+        .name = ITEM_NAME("[Glitter Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Glitter Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有皮卡丘的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Pikachu]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3745,12 +3929,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MECH_MAIL] =
     {
-        .name = ITEM_NAME("机械邮件"),
+        .name = ITEM_NAME("[Mech Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Mech Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有小磁怪的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Magnemite]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3762,12 +3947,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WOOD_MAIL] =
     {
-        .name = ITEM_NAME("木纹邮件"),
+        .name = ITEM_NAME("[Wood Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Wood Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有懒人獭的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Slakoth]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3779,12 +3965,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WAVE_MAIL] =
     {
-        .name = ITEM_NAME("波涛邮件"),
+        .name = ITEM_NAME("[Wave Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Wave Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有吼吼鲸的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Wailmer]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3796,12 +3983,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BEAD_MAIL] =
     {
-        .name = ITEM_NAME("珠宝邮件"),
+        .name = ITEM_NAME("[Bead Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Bead Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"能显示持有者的\n"
-			"信纸，可以让宝可\n"
-			"梦携带。"),
+            "[Mail] featuring a\n"
+            "sketch of the\n"
+            "holding [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3813,12 +4001,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHADOW_MAIL] =
     {
-        .name = ITEM_NAME("影子邮件"),
+        .name = ITEM_NAME("[Shadow Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Shadow Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有夜巡灵的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Duskull]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3830,12 +4019,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TROPIC_MAIL] =
     {
-        .name = ITEM_NAME("热带邮件"),
+        .name = ITEM_NAME("[Tropic Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Tropic Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有美丽花的信纸\n"
-			"，可以让宝可梦携\n"
-			"带。"),
+            "A [Bellossom]-print\n"
+            "[Mail] to be held by\n"
+            "a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3847,12 +4037,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DREAM_MAIL] =
     {
-        .name = ITEM_NAME("梦境邮件"),
+        .name = ITEM_NAME("[Dream Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Dream Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"能显示持有者的\n"
-			"信纸，可以让宝可\n"
-			"梦携带。"),
+            "[Mail] featuring a\n"
+            "sketch of the\n"
+            "holding [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3864,12 +4055,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAB_MAIL] =
     {
-        .name = ITEM_NAME("奇迹邮件"),
+        .name = ITEM_NAME("[Fab Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Fab Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"一张华丽的信纸，\n"
-			"可以让宝可梦携带\n"
-			"。"),
+            "A gorgeous-print\n"
+            "[Mail] to be held\n"
+            "by a [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3881,12 +4073,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RETRO_MAIL] =
     {
-        .name = ITEM_NAME("复古邮件"),
+        .name = ITEM_NAME("[Retro Mail]"),
+        .pluralName = ITEM_PLURAL_NAME("[Retro Mail]"),
         .price = 50,
         .description = COMPOUND_STRING(
-			"印有三种宝可梦的\n"
-			"信纸，可以让宝可\n"
-			"梦携带。"),
+            "[Mail] featuring the\n"
+            "drawings of three\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MAIL,
         .type = ITEM_USE_MAIL,
@@ -3900,12 +4093,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_STONE] =
     {
-        .name = ITEM_NAME("火之石"),
+        .name = ITEM_NAME("[Fire Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -3918,12 +4111,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_STONE] =
     {
-        .name = ITEM_NAME("水之石"),
+        .name = ITEM_NAME("[Water Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -3936,12 +4129,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_THUNDER_STONE] =
     {
-        .name = ITEM_NAME("雷之石"),
+        .name = ITEM_NAME("[Thunder Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -3954,12 +4147,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LEAF_STONE] =
     {
-        .name = ITEM_NAME("叶之石"),
+        .name = ITEM_NAME("[Leaf Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -3972,12 +4165,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_STONE] =
     {
-        .name = ITEM_NAME("冰之石"),
+        .name = ITEM_NAME("[Ice Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -3990,12 +4183,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SUN_STONE] =
     {
-        .name = ITEM_NAME("日之石"),
+        .name = ITEM_NAME("[Sun Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4008,7 +4201,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MOON_STONE] =
     {
-        .name = ITEM_NAME("月之石"),
+        .name = ITEM_NAME("[Moon Stone]"),
     #if I_PRICE >= GEN_7
         .price = 3000,
     #elif I_PRICE >= GEN_4
@@ -4019,9 +4212,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 1,
     #endif
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4034,12 +4227,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHINY_STONE] =
     {
-        .name = ITEM_NAME("光之石"),
+        .name = ITEM_NAME("[Shiny Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4052,12 +4245,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DUSK_STONE] =
     {
-        .name = ITEM_NAME("暗之石"),
+        .name = ITEM_NAME("[Dusk Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4070,12 +4263,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DAWN_STONE] =
     {
-        .name = ITEM_NAME("觉醒之石"),
+        .name = ITEM_NAME("[Dawn Stone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些特定宝\n"
-			"可梦进化的\n"
-			"神奇石头。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_STONE,
         .type = ITEM_USE_PARTY_MENU,
@@ -4088,12 +4281,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SWEET_APPLE] =
     {
-        .name = ITEM_NAME("甜甜苹果"),
+        .name = ITEM_NAME("[Sweet Apple]"),
         .price = 2200,
         .description = COMPOUND_STRING(
-			"这种甜美的苹果可\n"
-			"以使特定的宝可梦\n"
-			"进化。"),
+            "A peculiar apple\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4106,12 +4299,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TART_APPLE] =
     {
-        .name = ITEM_NAME("酸酸苹果"),
+        .name = ITEM_NAME("[Tart Apple]"),
         .price = 2200,
         .description = COMPOUND_STRING(
-			"这种酸酸的苹果可\n"
-			"以使特定的宝可梦\n"
-			"进化。"),
+            "A peculiar apple\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4124,12 +4317,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CRACKED_POT] =
     {
-        .name = ITEM_NAME("破裂的茶壶"),
+        .name = ITEM_NAME("[Cracked Pot]"),
         .price = 1600,
         .description = COMPOUND_STRING(
-			"这个神奇的茶壶虽\n"
-			"有破裂，可以使特\n"
-			"定的宝可梦进化。"),
+            "A peculiar teapot\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4142,12 +4335,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHIPPED_POT] =
     {
-        .name = ITEM_NAME("缺损的茶壶"),
+        .name = ITEM_NAME("[Chipped Pot]"),
         .price = 38000,
         .description = COMPOUND_STRING(
-			"这个神奇的茶壶虽\n"
-			"有缺陷，可以使特\n"
-			"定的宝可梦进化。"),
+            "A peculiar teapot\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4160,12 +4353,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GALARICA_CUFF] =
     {
-        .name = ITEM_NAME("伽勒豆蔻手环"),
+        .name = ITEM_NAME("[Galarica Cuff]"),
         .price = (I_PRICE >= GEN_9) ? 3000 : 6000,
         .description = COMPOUND_STRING(
-			"用伽勒豆蔻枝编的\n"
-			"手环。伽勒尔呆呆\n"
-			"兽戴上会很开心。"),
+            "A cuff that\n"
+            "makes [Galarian]\n"
+            "[Slowpoke] happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4178,12 +4371,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GALARICA_WREATH] =
     {
-        .name = ITEM_NAME("伽勒豆蔻花圈"),
+        .name = ITEM_NAME("[Galarica Wreath]"),
         .price = (I_PRICE >= GEN_9) ? 3000 : 6000,
         .description = COMPOUND_STRING(
-			"用伽勒豆蔻枝编的\n"
-			"花冠。伽勒尔呆呆\n"
-			"兽戴上会很开心。"),
+            "A wreath that\n"
+            "makes [Galarian]\n"
+            "[Slowpoke] happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -4196,13 +4389,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_SCALE] =
     {
-        .name = ITEM_NAME("龙之鳞片"),
+        .name = ITEM_NAME("[Dragon Scale]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"又硬又坚固的鳞片\n"
-			"。龙属性宝可梦有\n"
-			"时会携带它。"),
+            "A strange scale\n"
+            "held by [Dragon]-\n"
+            "type [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4215,12 +4408,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_UPGRADE] =
     {
-        .name = ITEM_NAME("升级数据"),
+        .name = ITEM_NAME("[Upgrade]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"内部储存了各种信\n"
-			"息的透明机器。西\n"
-			"尔佛公司制造。"),
+            "A peculiar box made\n"
+            "by [Silph Co.]"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4233,12 +4425,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PROTECTOR] =
     {
-        .name = ITEM_NAME("护具"),
+        .name = ITEM_NAME("[Protector]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"某种护具。非常坚\n"
-			"硬而且沉重。某种\n"
-			"宝可梦很喜欢它。"),
+            "A protective item.\n"
+            "It is loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4251,12 +4443,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTIRIZER] =
     {
-        .name = ITEM_NAME("电力增幅器"),
+        .name = ITEM_NAME("[Electirizer]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"积蓄着庞大电气力\n"
-			"量的箱子。某种宝\n"
-			"可梦很喜欢它。"),
+            "A box of electric\n"
+            "energy loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4269,12 +4461,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAGMARIZER] =
     {
-        .name = ITEM_NAME("熔岩增幅器"),
+        .name = ITEM_NAME("[Magmarizer]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"积蓄着庞大熔岩能\n"
-			"量的箱子。某种宝\n"
-			"可梦很喜欢它。"),
+            "A box of magma\n"
+            "energy loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4287,12 +4479,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DUBIOUS_DISC] =
     {
-        .name = ITEM_NAME("可疑补丁"),
+        .name = ITEM_NAME("[Dubious Disc]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"内部储存了奇怪信\n"
-			"息的透明机器。制\n"
-			"造者不明。"),
+            "A transparent\n"
+            "device overflowing\n"
+            "with dubious data."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4305,12 +4497,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REAPER_CLOTH] =
     {
-        .name = ITEM_NAME("灵界之布"),
+        .name = ITEM_NAME("[Reaper Cloth]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"蕴含着惊人强大灵\n"
-			"力的布。某种宝可\n"
-			"梦很喜欢它。"),
+            "A cloth imbued with\n"
+            "energy loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4323,7 +4515,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PRISM_SCALE] =
     {
-        .name = ITEM_NAME("美丽鳞片"),
+        .name = ITEM_NAME("[Prism Scale]"),
     #if I_PRICE >= GEN_9
         .price = 3000,
     #elif I_PRICE >= GEN_7
@@ -4332,9 +4524,9 @@ const struct ItemInfo gItemsInfo[] =
         .price = 500,
     #endif
         .description = COMPOUND_STRING(
-			"能让某些宝可梦进\n"
-			"化的神奇鳞片。散\n"
-			"发着虹色光辉。"),
+            "A mysterious scale\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4347,12 +4539,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WHIPPED_DREAM] =
     {
-        .name = ITEM_NAME("泡沫奶油"),
+        .name = ITEM_NAME("[Whipped Dream]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"松软起着泡的有点\n"
-			"甜的奶油。某种宝\n"
-			"可梦很喜欢它。"),
+            "A soft and sweet\n"
+            "treat loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4365,12 +4557,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SACHET] =
     {
-        .name = ITEM_NAME("香袋"),
+        .name = ITEM_NAME("[Sachet]"),
         .price = (I_PRICE >= GEN_7) ? 2000 * TREASURE_FACTOR : 2100,
         .description = COMPOUND_STRING(
-			"装着散发香气的香\n"
-			"料的袋子。某种宝\n"
-			"可梦很喜欢它。"),
+            "A sachet with\n"
+            "perfumes loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4383,12 +4575,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_OVAL_STONE] =
     {
-        .name = ITEM_NAME("浑圆之石"),
+        .name = ITEM_NAME("[Oval Stone]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 2100,
         .description = COMPOUND_STRING(
-			"能让某些宝可梦进\n"
-			"化的神奇石头。像\n"
-			"珠子一般圆润。"),
+            "Makes certain\n"
+            "species of [Pokémon]\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -4401,12 +4593,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STRAWBERRY_SWEET] =
     {
-        .name = ITEM_NAME("草莓糖饰"),
+        .name = ITEM_NAME("[Strawberry Sweet]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"草莓形状的工艺糖\n"
-			"果。小仙奶非常喜\n"
-			"欢。"),
+            "Strawberry-shaped\n"
+            "sweet. When held by\n"
+            "[Milcery], it's happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4418,12 +4610,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LOVE_SWEET] =
     {
-        .name = ITEM_NAME("爱心糖饰"),
+        .name = ITEM_NAME("[Love Sweet]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"爱心形状的工艺糖\n"
-			"果。小仙奶非常喜\n"
-			"欢。"),
+            "A heart-shaped\n"
+            "sweet. When held by\n"
+            "[Milcery], it's happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4435,12 +4627,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BERRY_SWEET] =
     {
-        .name = ITEM_NAME("野莓糖饰"),
+        .name = ITEM_NAME("[Berry Sweet]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"浆果形状的工艺糖\n"
-			"果。小仙奶非常喜\n"
-			"欢。"),
+            "A berry-shaped\n"
+            "sweet. When held by\n"
+            "[Milcery], it's happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4452,12 +4644,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CLOVER_SWEET] =
     {
-        .name = ITEM_NAME("幸运草糖饰"),
+        .name = ITEM_NAME("[Clover Sweet]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"四叶草形状的工艺\n"
-			"糖果。小仙奶非常\n"
-			"喜欢。"),
+            "A clover-shaped\n"
+            "sweet. When held by\n"
+            "[Milcery], it's happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4469,12 +4661,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLOWER_SWEET] =
     {
-        .name = ITEM_NAME("花朵糖饰"),
+        .name = ITEM_NAME("[Flower Sweet]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"花朵形状的工艺糖\n"
-			"果。小仙奶非常喜\n"
-			"欢。"),
+            "A flower-shaped\n"
+            "sweet. When held by\n"
+            "[Milcery], it's happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4486,12 +4678,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STAR_SWEET] =
     {
-        .name = ITEM_NAME("星星糖饰"),
+        .name = ITEM_NAME("[Star Sweet]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"星星形状的工艺糖\n"
-			"果。小仙奶非常喜\n"
-			"欢。"),
+            "A star-shaped\n"
+            "sweet. When held by\n"
+            "[Milcery], it's happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4503,12 +4695,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RIBBON_SWEET] =
     {
-        .name = ITEM_NAME("蝴蝶结糖饰"),
+        .name = ITEM_NAME("[Ribbon Sweet]"),
         .price = 500 * TREASURE_FACTOR,
         .description = COMPOUND_STRING(
-			"蝴蝶结形状的工艺\n"
-			"糖果。小仙奶非常\n"
-			"喜欢。"),
+            "A ribbon-shaped\n"
+            "sweet. When held by\n"
+            "[Milcery], it's happy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4520,13 +4712,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EVERSTONE] =
     {
-        .name = ITEM_NAME("不变之石"),
+        .name = ITEM_NAME("[Everstone]"),
         .price = (I_PRICE >= GEN_7) ? 3000 : 200,
         .holdEffect = HOLD_EFFECT_PREVENT_EVOLVE,
         .description = COMPOUND_STRING(
-			"携带后，宝可梦在\n"
-			"此期间不会进化的\n"
-			"神奇石头。"),
+            "A wondrous hold\n"
+            "item that prevents\n"
+            "evolution."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -4540,13 +4732,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RED_NECTAR] =
     {
-        .name = ITEM_NAME("朱红色花蜜"),
+        .name = ITEM_NAME("[Red Nectar]"),
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"颜色鲜艳的花蜜。\n"
-			"可以改变特定\n"
-			"宝可梦的样子。"),
+            "Flower nectar that\n"
+            "changes the form\n"
+            "of certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4558,13 +4750,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_YELLOW_NECTAR] =
     {
-        .name = ITEM_NAME("金黄色花蜜"),
+        .name = ITEM_NAME("[Yellow Nectar]"),
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"颜色鲜艳的花蜜。\n"
-			"可以改变特定\n"
-			"宝可梦的样子。"),
+            "Flower nectar that\n"
+            "changes the form\n"
+            "of certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4576,13 +4768,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PINK_NECTAR] =
     {
-        .name = ITEM_NAME("桃粉色花蜜"),
+        .name = ITEM_NAME("[Pink Nectar]"),
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"颜色鲜艳的花蜜。\n"
-			"可以改变特定\n"
-			"宝可梦的样子。"),
+            "Flower nectar that\n"
+            "changes the form\n"
+            "of certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4594,13 +4786,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PURPLE_NECTAR] =
     {
-        .name = ITEM_NAME("兰紫色花蜜"),
+        .name = ITEM_NAME("[Purple Nectar]"),
         .price = 300,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"颜色鲜艳的花蜜。\n"
-			"可以改变特定\n"
-			"宝可梦的样子。"),
+            "Flower nectar that\n"
+            "changes the form\n"
+            "of certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_NECTAR,
         .type = ITEM_USE_PARTY_MENU,
@@ -4614,14 +4806,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLAME_PLATE] =
     {
-        .name = ITEM_NAME("火球石板"),
+        .name = ITEM_NAME("[Flame Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"火属性的石板。携\n"
-			"带后，火招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Fire]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4634,14 +4826,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SPLASH_PLATE] =
     {
-        .name = ITEM_NAME("水滴石板"),
+        .name = ITEM_NAME("[Splash Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"水属性的石板。携\n"
-			"带后，水招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Water]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4654,14 +4846,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ZAP_PLATE] =
     {
-        .name = ITEM_NAME("雷电石板"),
+        .name = ITEM_NAME("[Zap Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"电属性的石板。携\n"
-			"带后，电招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "boosts [Electric]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4674,14 +4866,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEADOW_PLATE] =
     {
-        .name = ITEM_NAME("碧绿石板"),
+        .name = ITEM_NAME("[Meadow Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"草属性的石板。携\n"
-			"带后，草招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Grass]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4694,14 +4886,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICICLE_PLATE] =
     {
-        .name = ITEM_NAME("冰柱石板"),
+        .name = ITEM_NAME("[Icicle Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"冰属性的石板。携\n"
-			"带后，冰招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Ice]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4714,14 +4906,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIST_PLATE] =
     {
-        .name = ITEM_NAME("拳头石板"),
+        .name = ITEM_NAME("[Fist Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"格斗属性的石板。\n"
-			"携带后，格斗招式\n"
-			"威力会增强。"),
+            "A held item that\n"
+            "boosts [Fighting]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4734,14 +4926,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TOXIC_PLATE] =
     {
-        .name = ITEM_NAME("剧毒石板"),
+        .name = ITEM_NAME("[Toxic Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"毒属性的石板。携\n"
-			"带后，毒招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Poison]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4754,14 +4946,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EARTH_PLATE] =
     {
-        .name = ITEM_NAME("大地石板"),
+        .name = ITEM_NAME("[Earth Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"地面属性的石板。\n"
-			"携带后，地面招式\n"
-			"威力会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Ground]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4774,14 +4966,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SKY_PLATE] =
     {
-        .name = ITEM_NAME("蓝天石板"),
+        .name = ITEM_NAME("[Sky Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"飞行属性的石板。\n"
-			"携带后，飞行招式\n"
-			"威力会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Flying]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4794,14 +4986,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MIND_PLATE] =
     {
-        .name = ITEM_NAME("神奇石板"),
+        .name = ITEM_NAME("[Mind Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"超能属性的石板。\n"
-			"携带后，超能招式\n"
-			"威力会增强。"),
+            "A held item that\n"
+            "boosts [Psychic]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4814,14 +5006,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_INSECT_PLATE] =
     {
-        .name = ITEM_NAME("玉虫石板"),
+        .name = ITEM_NAME("[Insect Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"虫属性的石板。携\n"
-			"带后，虫招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Bug]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4834,14 +5026,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STONE_PLATE] =
     {
-        .name = ITEM_NAME("岩石石板"),
+        .name = ITEM_NAME("[Stone Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"岩石属性的石板。\n"
-			"携带后，岩石招式\n"
-			"威力会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Rock]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4854,14 +5046,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SPOOKY_PLATE] =
     {
-        .name = ITEM_NAME("妖怪石板"),
+        .name = ITEM_NAME("[Spooky Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"幽灵属性的石板。\n"
-			"携带后，幽灵招式\n"
-			"威力会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Ghost]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4874,14 +5066,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRACO_PLATE] =
     {
-        .name = ITEM_NAME("龙之石板"),
+        .name = ITEM_NAME("[Draco Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"龙属性的石板。携\n"
-			"带后，龙招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Dragon]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4894,14 +5086,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DREAD_PLATE] =
     {
-        .name = ITEM_NAME("恶颜石板"),
+        .name = ITEM_NAME("[Dread Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"恶属性的石板。携\n"
-			"带后，恶招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Dark]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4914,14 +5106,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_IRON_PLATE] =
     {
-        .name = ITEM_NAME("钢铁石板"),
+        .name = ITEM_NAME("[Iron Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"钢属性的石板。携\n"
-			"带后，钢招式威力\n"
-			"会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Steel]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4934,14 +5126,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PIXIE_PLATE] =
     {
-        .name = ITEM_NAME("妖精石板"),
+        .name = ITEM_NAME("[Pixie Plate]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_PLATE,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"妖精属性的石板。\n"
-			"携带后，妖精招式\n"
-			"威力会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Fairy]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_PLATE,
         .type = ITEM_USE_BAG_MENU,
@@ -4956,13 +5148,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DOUSE_DRIVE] =
     {
-        .name = ITEM_NAME("水流卡带"),
+        .name = ITEM_NAME("[Douse Drive]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-			"携带后，盖诺赛克\n"
-			"特的某招式就会变\n"
-			"为水属性。"),
+            "Changes [Techno]\n"
+            "[Blast] to a\n"
+            "[Water]-type move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -4975,13 +5167,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHOCK_DRIVE] =
     {
-        .name = ITEM_NAME("闪电卡带"),
+        .name = ITEM_NAME("[Shock Drive]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-			"携带后，盖诺赛克\n"
-			"特的某招式就会变\n"
-			"为电属性。"),
+            "Changes [Techno]\n"
+            "[Blast] to an\n"
+            "[Electric] move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -4994,13 +5186,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BURN_DRIVE] =
     {
-        .name = ITEM_NAME("火焰卡带"),
+        .name = ITEM_NAME("[Burn Drive]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-			"携带后，盖诺赛克\n"
-			"特的某招式就会变\n"
-			"为火属性。"),
+            "Changes [Techno]\n"
+            "[Blast] to a\n"
+            "[Fire]-type move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -5013,13 +5205,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHILL_DRIVE] =
     {
-        .name = ITEM_NAME("冰冻卡带"),
+        .name = ITEM_NAME("[Chill Drive]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 1000,
         .holdEffect = HOLD_EFFECT_DRIVE,
         .description = COMPOUND_STRING(
-			"携带后，盖诺赛克\n"
-			"特的某招式就会变\n"
-			"为冰属性。"),
+            "Changes [Techno]\n"
+            "[Blast] to an\n"
+            "[Ice]-type move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_DRIVE,
         .type = ITEM_USE_BAG_MENU,
@@ -5034,14 +5226,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_MEMORY] =
     {
-        .name = ITEM_NAME("火焰存储碟"),
+        .name = ITEM_NAME("[Fire Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Fire Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有火数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Fire]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5054,14 +5247,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_MEMORY] =
     {
-        .name = ITEM_NAME("清水存储碟"),
+        .name = ITEM_NAME("[Water Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Water Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有水数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Water]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5074,14 +5268,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_MEMORY] =
     {
-        .name = ITEM_NAME("电子存储碟"),
+        .name = ITEM_NAME("[Electric Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Electric Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有电数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Electric]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5094,14 +5289,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASS_MEMORY] =
     {
-        .name = ITEM_NAME("青草存储碟"),
+        .name = ITEM_NAME("[Grass Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Grass Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有草数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Grass]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5114,14 +5310,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_MEMORY] =
     {
-        .name = ITEM_NAME("冰雪存储碟"),
+        .name = ITEM_NAME("[Ice Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Ice Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有冰数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Ice]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5134,14 +5331,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIGHTING_MEMORY] =
     {
-        .name = ITEM_NAME("战斗存储碟"),
+        .name = ITEM_NAME("[Fighting Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Fighting Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有格斗数据的存\n"
-			"储碟。某宝可梦携\n"
-			"带后属性会变化。"),
+            "Contains [Fighting]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5154,14 +5352,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISON_MEMORY] =
     {
-        .name = ITEM_NAME("毒存储碟"),
+        .name = ITEM_NAME("[Poison Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Poison Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有毒数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Poison]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5174,14 +5373,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROUND_MEMORY] =
     {
-        .name = ITEM_NAME("大地存储碟"),
+        .name = ITEM_NAME("[Ground Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Ground Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有地面数据的存\n"
-			"储碟。某宝可梦携\n"
-			"带后属性会变化。"),
+            "Contains [Ground]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5194,14 +5394,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLYING_MEMORY] =
     {
-        .name = ITEM_NAME("飞翔存储碟"),
+        .name = ITEM_NAME("[Flying Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Flying Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有飞行数据的存\n"
-			"储碟。某宝可梦携\n"
-			"带后属性会变化。"),
+            "Contains [Flying]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5214,14 +5415,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_MEMORY] =
     {
-        .name = ITEM_NAME("精神存储碟"),
+        .name = ITEM_NAME("[Psychic Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Psychic Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有超能数据的存\n"
-			"储碟。某宝可梦携\n"
-			"带后属性会变化。"),
+            "Contains [Psychic]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5234,14 +5436,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BUG_MEMORY] =
     {
-        .name = ITEM_NAME("虫子存储碟"),
+        .name = ITEM_NAME("[Bug Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Bug Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有虫数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Bug]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5254,14 +5457,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROCK_MEMORY] =
     {
-        .name = ITEM_NAME("岩石存储碟"),
+        .name = ITEM_NAME("[Rock Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rock Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有岩石数据的存\n"
-			"储碟。某宝可梦携\n"
-			"带后属性会变化。"),
+            "Contains [Rock]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5274,14 +5478,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GHOST_MEMORY] =
     {
-        .name = ITEM_NAME("幽灵存储碟"),
+        .name = ITEM_NAME("[Ghost Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Ghost Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有幽灵数据的存\n"
-			"储碟。某宝可梦携\n"
-			"带后属性会变化。"),
+            "Contains [Ghost]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5294,14 +5499,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_MEMORY] =
     {
-        .name = ITEM_NAME("龙存储碟"),
+        .name = ITEM_NAME("[Dragon Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Dragon Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有龙数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Dragon]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5314,14 +5520,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARK_MEMORY] =
     {
-        .name = ITEM_NAME("黑暗存储碟"),
+        .name = ITEM_NAME("[Dark Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Dark Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有恶数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Dark]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5334,14 +5541,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEEL_MEMORY] =
     {
-        .name = ITEM_NAME("钢铁存储碟"),
+        .name = ITEM_NAME("[Steel Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Steel Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有钢数据的存储\n"
-			"碟。某宝可梦携带\n"
-			"后属性会变化。"),
+            "Contains [Steel]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5354,14 +5562,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_MEMORY] =
     {
-        .name = ITEM_NAME("妖精存储碟"),
+        .name = ITEM_NAME("[Fairy Memory]"),
+        .pluralName = ITEM_PLURAL_NAME("[Fairy Memories]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_MEMORY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"装有妖精数据的存\n"
-			"储碟。某宝可梦携\n"
-			"带后属性会变化。"),
+            "Contains [Fairy]-\n"
+            "type data. Changes\n"
+            "[Silvally]'s type."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEMORY,
         .type = ITEM_USE_BAG_MENU,
@@ -5374,12 +5583,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RUSTED_SWORD] =
     {
-        .name = ITEM_NAME("腐朽的剑"),
+        .name = ITEM_NAME("[Rusted Sword]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"据说很久以前英雄\n"
-			"的剑。而现在早已\n"
-			"变得锈迹斑斑。"),
+            "A hero used this\n"
+            "sword to halt a\n"
+            "terrible disaster."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5390,12 +5599,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RUSTED_SHIELD] =
     {
-        .name = ITEM_NAME("腐朽的盾"),
+        .name = ITEM_NAME("[Rusted Shield]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"据说很久以前英雄\n"
-			"的盾。而现在早已\n"
-			"变得锈迹斑斑。"),
+            "A hero used this\n"
+            "shield to halt a\n"
+            "terrible disaster."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5408,13 +5617,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RED_ORB] =
     {
-        .name = ITEM_NAME("朱红色宝珠"),
+        .name = ITEM_NAME("[Red Orb]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_PRIMAL_ORB,
         .description = COMPOUND_STRING(
-			"散发着红色光辉的\n"
-			"宝珠。据说和丰缘\n"
-			"传说渊源颇深。"),
+            "A red, glowing orb\n"
+            "said to contain an\n"
+            "ancient power."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5425,13 +5634,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLUE_ORB] =
     {
-        .name = ITEM_NAME("靛蓝色宝珠"),
+        .name = ITEM_NAME("[Blue Orb]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_PRIMAL_ORB,
         .description = COMPOUND_STRING(
-			"散发着蓝色光辉的\n"
-			"宝珠。据说和丰缘\n"
-			"传说渊源颇深。"),
+            "A blue, glowing orb\n"
+            "said to contain an\n"
+            "ancient power."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -5444,13 +5653,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_VENUSAURITE] =
     {
-        .name = ITEM_NAME("妙蛙花进化石"),
+        .name = ITEM_NAME("[Venusaurite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让妙蛙花携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Venusaur] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5462,13 +5671,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHARIZARDITE_X] =
     {
-        .name = ITEM_NAME("喷火龙进化石X"),
+        .name = ITEM_NAME("[Charizardite X]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让喷火龙携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Charizard] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5480,13 +5689,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHARIZARDITE_Y] =
     {
-        .name = ITEM_NAME("喷火龙进化石Y"),
+        .name = ITEM_NAME("[Charizardite Y]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让喷火龙携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Charizard] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5498,13 +5707,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLASTOISINITE] =
     {
-        .name = ITEM_NAME("水箭龟进化石"),
+        .name = ITEM_NAME("[Blastoisinite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让水箭龟携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Blastoise] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5516,13 +5725,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BEEDRILLITE] =
     {
-        .name = ITEM_NAME("大针蜂进化石"),
+        .name = ITEM_NAME("[Beedrillite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"大针蜂携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Beedrill] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5534,13 +5743,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PIDGEOTITE] =
     {
-        .name = ITEM_NAME("大比鸟进化石"),
+        .name = ITEM_NAME("[Pidgeotite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让大比鸟携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Pidgeot] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5552,13 +5761,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ALAKAZITE] =
     {
-        .name = ITEM_NAME("胡地进化石"),
+        .name = ITEM_NAME("[Alakazite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让胡地携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Alakazam] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5570,13 +5779,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SLOWBRONITE] =
     {
-        .name = ITEM_NAME("呆壳兽进化石"),
+        .name = ITEM_NAME("[Slowbronite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让呆壳兽携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Slowbro] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5588,13 +5797,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GENGARITE] =
     {
-        .name = ITEM_NAME("耿鬼进化石"),
+        .name = ITEM_NAME("[Gengarite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让耿鬼携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Gengar] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5606,13 +5815,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KANGASKHANITE] =
     {
-        .name = ITEM_NAME("袋兽进化石"),
+        .name = ITEM_NAME("[Kangaskhanite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让袋兽携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Kangaskhan] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5624,13 +5833,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PINSIRITE] =
     {
-        .name = ITEM_NAME("凯罗斯进化石"),
+        .name = ITEM_NAME("[Pinsirite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让凯罗斯携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Pinsir] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5642,13 +5851,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GYARADOSITE] =
     {
-        .name = ITEM_NAME("暴鲤龙进化石"),
+        .name = ITEM_NAME("[Gyaradosite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让暴鲤龙携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Gyarados] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5660,13 +5869,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AERODACTYLITE] =
     {
-        .name = ITEM_NAME("化石翼龙进化石"),
+        .name = ITEM_NAME("[Aerodactylite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让化石翼龙携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Aerodactyl] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5678,13 +5887,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEWTWONITE_X] =
     {
-        .name = ITEM_NAME("超梦进化石X"),
+        .name = ITEM_NAME("[Mewtwonite X]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让超梦携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Mewtwo] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5696,13 +5905,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEWTWONITE_Y] =
     {
-        .name = ITEM_NAME("超梦进化石Y"),
+        .name = ITEM_NAME("[Mewtwonite Y]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让超梦携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Mewtwo] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5714,13 +5923,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AMPHAROSITE] =
     {
-        .name = ITEM_NAME("电龙进化石"),
+        .name = ITEM_NAME("[Ampharosite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让电龙带后，在战\n"
-			"斗时就能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Ampharos] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5732,13 +5941,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEELIXITE] =
     {
-        .name = ITEM_NAME("大钢蛇进化石"),
+        .name = ITEM_NAME("[Steelixite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让大钢蛇携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Steelix] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5750,13 +5959,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCIZORITE] =
     {
-        .name = ITEM_NAME("巨钳螳螂进化石"),
+        .name = ITEM_NAME("[Scizorite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让巨钳螳螂携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Scizor] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5768,13 +5977,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HERACRONITE] =
     {
-        .name = ITEM_NAME("赫拉克罗斯进化石"),
+        .name = ITEM_NAME("[Heracronite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让赫拉克罗斯携带\n"
-			"后，在战斗时能超\n"
-			"级进化的超级石。"),
+            "This stone enables\n"
+            "[Heracross] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5786,13 +5995,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HOUNDOOMINITE] =
     {
-        .name = ITEM_NAME("黑鲁加进化石"),
+        .name = ITEM_NAME("[Houndoominite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让黑鲁加携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Houndoom] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5804,13 +6013,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TYRANITARITE] =
     {
-        .name = ITEM_NAME("班基拉斯进化石"),
+        .name = ITEM_NAME("[Tyranitarite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让班基拉斯携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Tyranitar] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5822,13 +6031,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCEPTILITE] =
     {
-        .name = ITEM_NAME("蜥蜴王进化石"),
+        .name = ITEM_NAME("[Sceptilite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让蜥蜴王携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Sceptile] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5840,13 +6049,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLAZIKENITE] =
     {
-        .name = ITEM_NAME("火焰鸡进化石"),
+        .name = ITEM_NAME("[Blazikenite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让火焰鸡携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Blaziken] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5858,13 +6067,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SWAMPERTITE] =
     {
-        .name = ITEM_NAME("巨沼怪进化石"),
+        .name = ITEM_NAME("[Swampertite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让巨沼怪携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Swampert] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5876,13 +6085,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GARDEVOIRITE] =
     {
-        .name = ITEM_NAME("沙奈朵进化石"),
+        .name = ITEM_NAME("[Gardevoirite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让沙奈朵携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Gardevoir] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5894,13 +6103,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SABLENITE] =
     {
-        .name = ITEM_NAME("勾魂眼进化石"),
+        .name = ITEM_NAME("[Sablenite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让勾魂眼携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Sableye] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5912,13 +6121,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAWILITE] =
     {
-        .name = ITEM_NAME("大嘴娃进化石"),
+        .name = ITEM_NAME("[Mawilite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让大嘴娃携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Mawile] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5930,13 +6139,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AGGRONITE] =
     {
-        .name = ITEM_NAME("波士可多拉进化石"),
+        .name = ITEM_NAME("[Aggronite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让波士可多拉携带\n"
-			"后，在战斗时能超\n"
-			"级进化的超级石。"),
+            "This stone enables\n"
+            "[Aggron] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5948,13 +6157,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEDICHAMITE] =
     {
-        .name = ITEM_NAME("恰雷姆进化石"),
+        .name = ITEM_NAME("[Medichamite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让恰雷姆携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Medicham] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5966,13 +6175,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MANECTITE] =
     {
-        .name = ITEM_NAME("雷电兽进化石"),
+        .name = ITEM_NAME("[Manectite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让雷电兽携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Manectric] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -5984,13 +6193,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHARPEDONITE] =
     {
-        .name = ITEM_NAME("巨牙鲨进化石"),
+        .name = ITEM_NAME("[Sharpedonite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让巨牙鲨携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Sharpedo] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6002,13 +6211,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CAMERUPTITE] =
     {
-        .name = ITEM_NAME("喷火驼进化石"),
+        .name = ITEM_NAME("[Cameruptite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"喷火驼携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Camerupt] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6020,13 +6229,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ALTARIANITE] =
     {
-        .name = ITEM_NAME("七夕青鸟进化石"),
+        .name = ITEM_NAME("[Altarianite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让七夕青鸟携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Altaria] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6038,13 +6247,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BANETTITE] =
     {
-        .name = ITEM_NAME("诅咒娃娃进化石"),
+        .name = ITEM_NAME("[Banettite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让诅咒娃娃携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Banette] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6056,13 +6265,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ABSOLITE] =
     {
-        .name = ITEM_NAME("阿勃梭鲁进化石"),
+        .name = ITEM_NAME("[Absolite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让阿勃梭鲁携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Absol] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6074,13 +6283,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GLALITITE] =
     {
-        .name = ITEM_NAME("冰鬼护进化石"),
+        .name = ITEM_NAME("[Glalitite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让冰鬼护携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Glalie] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6092,13 +6301,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SALAMENCITE] =
     {
-        .name = ITEM_NAME("暴飞龙进化石"),
+        .name = ITEM_NAME("[Salamencite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"暴飞龙携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Salamence] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6110,13 +6319,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_METAGROSSITE] =
     {
-        .name = ITEM_NAME("巨金怪进化石"),
+        .name = ITEM_NAME("[Metagrossite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让巨金怪携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Metagross] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6128,13 +6337,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LATIASITE] =
     {
-        .name = ITEM_NAME("拉帝亚斯进化石"),
+        .name = ITEM_NAME("[Latiasite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让拉帝亚斯携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Latias] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6146,13 +6355,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LATIOSITE] =
     {
-        .name = ITEM_NAME("拉帝欧斯进化石"),
+        .name = ITEM_NAME("[Latiosite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让拉帝欧斯携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Latios] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6164,13 +6373,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LOPUNNITE] =
     {
-        .name = ITEM_NAME("长耳兔进化石"),
+        .name = ITEM_NAME("[Lopunnite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"长耳兔携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Lopunny] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6182,13 +6391,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GARCHOMPITE] =
     {
-        .name = ITEM_NAME("烈咬陆鲨进化石"),
+        .name = ITEM_NAME("[Garchompite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让烈咬陆鲨携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Garchomp] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6200,13 +6409,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUCARIONITE] =
     {
-        .name = ITEM_NAME("路卡利欧进化石"),
+        .name = ITEM_NAME("[Lucarionite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让路卡利欧携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Lucario] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6218,13 +6427,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ABOMASITE] =
     {
-        .name = ITEM_NAME("暴雪王进化石"),
+        .name = ITEM_NAME("[Abomasite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让暴雪王携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Abomasnow] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6236,13 +6445,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GALLADITE] =
     {
-        .name = ITEM_NAME("艾路雷朵进化石"),
+        .name = ITEM_NAME("[Galladite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让艾路雷朵携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Gallade] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6254,13 +6463,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AUDINITE] =
     {
-        .name = ITEM_NAME("差不多娃娃进化石"),
+        .name = ITEM_NAME("[Audinite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让差不多娃娃携带\n"
-			"后，在战斗时能超\n"
-			"级进化的超级石。"),
+            "This stone enables\n"
+            "[Audino] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6272,13 +6481,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DIANCITE] =
     {
-        .name = ITEM_NAME("蒂安希进化石"),
+        .name = ITEM_NAME("[Diancite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让蒂安希携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Diancie] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6290,13 +6499,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CLEFABLITE] =
     {
-        .name = ITEM_NAME("皮可西进化石"),
+        .name = ITEM_NAME("[Clefablite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让皮可西携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Clefable] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6308,13 +6517,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_VICTREEBELITE] =
     {
-        .name = ITEM_NAME("大食花进化石"),
+        .name = ITEM_NAME("[Victreebelite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让大食花携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Victreebel] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6326,13 +6535,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STARMINITE] =
     {
-        .name = ITEM_NAME("宝石海星进化石"),
+        .name = ITEM_NAME("[Starminite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让宝石海星携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Starmie] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6344,13 +6553,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGONINITE] =
     {
-        .name = ITEM_NAME("快龙进化石"),
+        .name = ITEM_NAME("[Dragoninite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让快龙携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Dragonite] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6362,13 +6571,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEGANIUMITE] =
     {
-        .name = ITEM_NAME("大竺葵进化石"),
+        .name = ITEM_NAME("[Meganiumite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让大竺葵携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Meganium] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6380,13 +6589,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FERALIGITE] =
     {
-        .name = ITEM_NAME("大力鳄进化石"),
+        .name = ITEM_NAME("[Feraligite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让大力鳄携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Feraligatr] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6398,13 +6607,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SKARMORITE] =
     {
-        .name = ITEM_NAME("盔甲鸟进化石"),
+        .name = ITEM_NAME("[Skarmorite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让盔甲鸟携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Skarmory] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6416,13 +6625,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FROSLASSITE] =
     {
-        .name = ITEM_NAME("雪妖女进化石"),
+        .name = ITEM_NAME("[Froslassite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让雪妖女携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Froslass] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6434,13 +6643,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EMBOARITE] =
     {
-        .name = ITEM_NAME("炎武王进化石"),
+        .name = ITEM_NAME("[Emboarite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让炎武王携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Emboar] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6452,13 +6661,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXCADRITE] =
     {
-        .name = ITEM_NAME("龙头地鼠进化石"),
+        .name = ITEM_NAME("[Excadrite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让龙头地鼠携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Excadrill] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6470,13 +6679,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCOLIPITE] =
     {
-        .name = ITEM_NAME("蜈蚣王进化石"),
+        .name = ITEM_NAME("[Scolipite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让蜈蚣王携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Scolipede] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6488,13 +6697,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCRAFTINITE] =
     {
-        .name = ITEM_NAME("头巾混混进化石"),
+        .name = ITEM_NAME("[Scraftinite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让头巾混混携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Scrafty] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6506,13 +6715,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EELEKTROSSITE] =
     {
-        .name = ITEM_NAME("麻麻鳗鱼王进化石"),
+        .name = ITEM_NAME("[Eelektrossite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让麻麻鳗鱼王携带\n"
-			"后，在战斗时能超\n"
-			"级进化的超级石。"),
+            "This stone enables\n"
+            "[Eelektross] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6524,13 +6733,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHANDELURITE] =
     {
-        .name = ITEM_NAME("水晶灯火灵进化石"),
+        .name = ITEM_NAME("[Chandelurite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让水晶灯火灵携带\n"
-			"后，在战斗时能超\n"
-			"级进化的超级石。"),
+            "This stone enables\n"
+            "[Chandelure] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6542,13 +6751,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHESNAUGHTITE] =
     {
-        .name = ITEM_NAME("布里卡隆进化石"),
+        .name = ITEM_NAME("[Chesnaughtite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让布里卡隆携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Chesnaught] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6560,13 +6769,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DELPHOXITE] =
     {
-        .name = ITEM_NAME("妖火红狐进化石"),
+        .name = ITEM_NAME("[Delphoxite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让妖火红狐携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Delphox] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6578,13 +6787,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRENINJITE] =
     {
-        .name = ITEM_NAME("甲贺忍蛙进化石"),
+        .name = ITEM_NAME("[Greninjite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让甲贺忍蛙携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Greninja] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6596,13 +6805,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PYROARITE] =
     {
-        .name = ITEM_NAME("火炎狮进化石"),
+        .name = ITEM_NAME("[Pyroarite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让火炎狮携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Pyroar] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6614,13 +6823,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLOETTITE] =
     {
-        .name = ITEM_NAME("花叶蒂进化石"),
+        .name = ITEM_NAME("[Floettite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让花叶蒂携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Floette] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6632,13 +6841,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MALAMARITE] =
     {
-        .name = ITEM_NAME("乌贼王进化石"),
+        .name = ITEM_NAME("[Malamarite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让乌贼王携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Malamar] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6650,13 +6859,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BARBARACITE] =
     {
-        .name = ITEM_NAME("龟足巨铠进化石"),
+        .name = ITEM_NAME("[Barbaracite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让龟足巨铠携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Barbaracle] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6668,13 +6877,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGALGITE] =
     {
-        .name = ITEM_NAME("毒藻龙进化石"),
+        .name = ITEM_NAME("[Dragalgite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让毒藻龙携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Dragalge] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6686,13 +6895,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HAWLUCHANITE] =
     {
-        .name = ITEM_NAME("摔角鹰人进化石"),
+        .name = ITEM_NAME("[Hawluchanite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让摔角鹰人携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Hawlucha] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6704,13 +6913,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ZYGARDITE] =
     {
-        .name = ITEM_NAME("基格尔德进化石"),
+        .name = ITEM_NAME("[Zygardite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让基格尔德携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Zygarde] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6722,13 +6931,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAMPANITE] =
     {
-        .name = ITEM_NAME("老翁龙进化石"),
+        .name = ITEM_NAME("[Drampanite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让老翁龙携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Drampa] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6740,13 +6949,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FALINKSITE] =
     {
-        .name = ITEM_NAME("列阵兵进化石"),
+        .name = ITEM_NAME("[Falinksite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让列阵兵携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Falinks] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6758,13 +6967,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEATRANITE] =
     {
-        .name = ITEM_NAME("席多蓝恩进化石"),
+        .name = ITEM_NAME("[Heatranite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让席多蓝恩携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Heatran] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6776,13 +6985,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARKRANITE] =
     {
-        .name = ITEM_NAME("达克莱伊进化石"),
+        .name = ITEM_NAME("[Darkranite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让达克莱伊携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Darkrai] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6794,13 +7003,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ZERAORITE] =
     {
-        .name = ITEM_NAME("捷拉奥拉进化石"),
+        .name = ITEM_NAME("[Zeraorite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让捷拉奥拉携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Zeraora] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6812,13 +7021,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAICHUNITE_X] =
     {
-        .name = ITEM_NAME("雷丘进化石X"),
+        .name = ITEM_NAME("[Raichunite X]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让雷丘携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Raichu] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6830,13 +7039,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAICHUNITE_Y] =
     {
-        .name = ITEM_NAME("雷丘进化石Y"),
+        .name = ITEM_NAME("[Raichunite Y]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让雷丘携带后，在\n"
-			"战斗时能超级进化\n"
-			"的超级石。"),
+            "This stone enables\n"
+            "[Raichu] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6848,13 +7057,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHIMECHITE] =
     {
-        .name = ITEM_NAME("风铃铃进化石"),
+        .name = ITEM_NAME("[Chimechite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让风铃铃携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Chimecho] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6866,13 +7075,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ABSOLITE_Z] =
     {
-        .name = ITEM_NAME("阿勃梭鲁进化石Z"),
+        .name = ITEM_NAME("[Absolite Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让阿勃梭鲁携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Absol] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6884,13 +7093,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STARAPTITE] =
     {
-        .name = ITEM_NAME("姆克鹰进化石"),
+        .name = ITEM_NAME("[Staraptite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让姆克鹰携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Staraptor] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6902,13 +7111,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GARCHOMPITE_Z] =
     {
-        .name = ITEM_NAME("烈咬陆鲨进化石Z"),
+        .name = ITEM_NAME("[Garchompite Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让烈咬陆鲨携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Garchomp] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6920,13 +7129,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUCARIONITE_Z] =
     {
-        .name = ITEM_NAME("路卡利欧进化石Z"),
+        .name = ITEM_NAME("[Lucarionite Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让路卡利欧携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Lucario] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6938,13 +7147,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GOLURKITE] =
     {
-        .name = ITEM_NAME("泥偶巨人进化石"),
+        .name = ITEM_NAME("[Golurkite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让泥偶巨人携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Golurk] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6956,13 +7165,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEOWSTICITE] =
     {
-        .name = ITEM_NAME("超能妙喵进化石"),
+        .name = ITEM_NAME("[Meowsticite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让超能妙喵携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Meowstic] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6974,13 +7183,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CRABOMINITE] =
     {
-        .name = ITEM_NAME("好胜毛蟹进化石"),
+        .name = ITEM_NAME("[Crabominite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让好胜毛蟹携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Crabominable] to\n"
+            "[Mega] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -6992,13 +7201,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GOLISOPITE] =
     {
-        .name = ITEM_NAME("具甲武者进化石"),
+        .name = ITEM_NAME("[Golisopite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让具甲武者携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Golisopod] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7010,13 +7219,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAGEARNITE] =
     {
-        .name = ITEM_NAME("玛机雅娜进化石"),
+        .name = ITEM_NAME("[Magearnite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让玛机雅娜携带后\n"
-			"，在战斗时能超级\n"
-			"进化的超级石。"),
+            "This stone enables\n"
+            "[Magearna] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7028,13 +7237,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCOVILLAINITE] =
     {
-        .name = ITEM_NAME("狠辣椒进化石"),
+        .name = ITEM_NAME("[Scovillainite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让狠辣椒携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Scovillain] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7046,13 +7255,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BAXCALIBRITE] =
     {
-        .name = ITEM_NAME("戟脊龙进化石"),
+        .name = ITEM_NAME("[Baxcalibrite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让戟脊龙携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Baxcalibur] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7064,13 +7273,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TATSUGIRINITE] =
     {
-        .name = ITEM_NAME("米立龙进化石"),
+        .name = ITEM_NAME("[Tatsugirinite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让米立龙携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Tatsugiri] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7082,13 +7291,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GLIMMORANITE] =
     {
-        .name = ITEM_NAME("晶光花进化石"),
+        .name = ITEM_NAME("[Glimmoranite]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_MEGA_STONE,
         .description = COMPOUND_STRING(
-			"让晶光花携带后，\n"
-			"在战斗时能超级进\n"
-			"化的超级石。"),
+            "This stone enables\n"
+            "[Glimmora] to [Mega]\n"
+            "[Evolve] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
@@ -7109,14 +7318,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NORMAL_GEM] =
     {
-        .name = ITEM_NAME("一般宝石"),
+        .name = ITEM_NAME("[Normal Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"一般属性的宝石。\n"
-			"携带后，一般招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Normal]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7128,14 +7337,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_GEM] =
     {
-        .name = ITEM_NAME("火之宝石"),
+        .name = ITEM_NAME("[Fire Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"火属性的宝石。携\n"
-			"带后，火招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Fire]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7147,14 +7356,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_GEM] =
     {
-        .name = ITEM_NAME("水之宝石"),
+        .name = ITEM_NAME("[Water Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"水属性的宝石。携\n"
-			"带后，水招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Water]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7166,14 +7375,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_GEM] =
     {
-        .name = ITEM_NAME("电之宝石"),
+        .name = ITEM_NAME("[Electric Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"电属性的宝石。携\n"
-			"带后，电招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of an [Electric]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7185,14 +7394,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASS_GEM] =
     {
-        .name = ITEM_NAME("草之宝石"),
+        .name = ITEM_NAME("[Grass Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"草属性的宝石。携\n"
-			"带后，草招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Grass]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7204,14 +7413,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_GEM] =
     {
-        .name = ITEM_NAME("冰之宝石"),
+        .name = ITEM_NAME("[Ice Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"冰属性的宝石。携\n"
-			"带后，冰招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of an [Ice]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7223,14 +7432,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIGHTING_GEM] =
     {
-        .name = ITEM_NAME("格斗宝石"),
+        .name = ITEM_NAME("[Fighting Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"格斗属性的宝石。\n"
-			"携带后，格斗招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Fighting]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7242,14 +7451,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISON_GEM] =
     {
-        .name = ITEM_NAME("毒之宝石"),
+        .name = ITEM_NAME("[Poison Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"毒属性的宝石。携\n"
-			"带后，毒招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Poison]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7261,14 +7470,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROUND_GEM] =
     {
-        .name = ITEM_NAME("地面宝石"),
+        .name = ITEM_NAME("[Ground Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"地面属性的宝石。\n"
-			"携带后，地面招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Ground]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7280,14 +7489,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLYING_GEM] =
     {
-        .name = ITEM_NAME("飞行宝石"),
+        .name = ITEM_NAME("[Flying Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"飞行属性的宝石。\n"
-			"携带后，飞行招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Flying]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7299,14 +7508,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_GEM] =
     {
-        .name = ITEM_NAME("超能力宝石"),
+        .name = ITEM_NAME("[Psychic Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"超能属性的宝石。\n"
-			"携带后，超能招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Psychic]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7318,14 +7527,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BUG_GEM] =
     {
-        .name = ITEM_NAME("虫之宝石"),
+        .name = ITEM_NAME("[Bug Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"虫属性的宝石。携\n"
-			"带后，虫招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Bug]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7337,14 +7546,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROCK_GEM] =
     {
-        .name = ITEM_NAME("岩石宝石"),
+        .name = ITEM_NAME("[Rock Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"岩石属性的宝石。\n"
-			"携带后，岩石招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Rock]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7356,14 +7565,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GHOST_GEM] =
     {
-        .name = ITEM_NAME("幽灵宝石"),
+        .name = ITEM_NAME("[Ghost Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"幽灵属性的宝石。\n"
-			"携带后，幽灵招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Ghost]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7375,14 +7584,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_GEM] =
     {
-        .name = ITEM_NAME("龙之宝石"),
+        .name = ITEM_NAME("[Dragon Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"龙属性的宝石。携\n"
-			"带后，龙招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Dragon]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7394,14 +7603,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARK_GEM] =
     {
-        .name = ITEM_NAME("恶之宝石"),
+        .name = ITEM_NAME("[Dark Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"恶属性的宝石。携\n"
-			"带后，恶招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Dark]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7413,14 +7622,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEEL_GEM] =
     {
-        .name = ITEM_NAME("钢之宝石"),
+        .name = ITEM_NAME("[Steel Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"钢属性的宝石。携\n"
-			"带后，钢招式威力\n"
-			"会增强1次。"),
+            "Boosts the power\n"
+            "of a [Steel]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7432,14 +7641,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_GEM] =
     {
-        .name = ITEM_NAME("妖精宝石"),
+        .name = ITEM_NAME("[Fairy Gem]"),
         .price = GEM_PRICE,
         .holdEffect = HOLD_EFFECT_GEMS,
         .holdEffectParam = GEM_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"妖精属性的宝石。\n"
-			"携带后，妖精招式\n"
-			"威力会增强1次。"),
+            "Boosts the power\n"
+            "of a [Fairy]-\n"
+            "type move once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_GEM,
         .type = ITEM_USE_BAG_MENU,
@@ -7453,13 +7662,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NORMALIUM_Z] =
     {
-        .name = ITEM_NAME("一般Z"),
+        .name = ITEM_NAME("[Normalium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将一般属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Normal]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7471,13 +7680,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRIUM_Z] =
     {
-        .name = ITEM_NAME("火Z"),
+        .name = ITEM_NAME("[Firium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将火属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Fire]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7489,13 +7698,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATERIUM_Z] =
     {
-        .name = ITEM_NAME("水Z"),
+        .name = ITEM_NAME("[Waterium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将水属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Water]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7507,13 +7716,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIUM_Z] =
     {
-        .name = ITEM_NAME("电Z"),
+        .name = ITEM_NAME("[Electrium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将电属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Electric]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7525,13 +7734,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASSIUM_Z] =
     {
-        .name = ITEM_NAME("草Z"),
+        .name = ITEM_NAME("[Grassium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将草属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Grass]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7543,13 +7752,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICIUM_Z] =
     {
-        .name = ITEM_NAME("冰Z"),
+        .name = ITEM_NAME("[Icium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将冰属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Ice]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7561,13 +7770,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIGHTINIUM_Z] =
     {
-        .name = ITEM_NAME("格斗Z"),
+        .name = ITEM_NAME("[Fightinium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将格斗属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Fighting]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7579,13 +7788,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISONIUM_Z] =
     {
-        .name = ITEM_NAME("毒Z"),
+        .name = ITEM_NAME("[Poisonium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将毒属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Poison]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7597,13 +7806,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROUNDIUM_Z] =
     {
-        .name = ITEM_NAME("地面Z"),
+        .name = ITEM_NAME("[Groundium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将地面属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Ground]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7615,13 +7824,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLYINIUM_Z] =
     {
-        .name = ITEM_NAME("飞行Z"),
+        .name = ITEM_NAME("[Flyinium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将飞行属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Flying]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7633,13 +7842,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIUM_Z] =
     {
-        .name = ITEM_NAME("超能力Z"),
+        .name = ITEM_NAME("[Psychium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将超能属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Psychic]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7651,13 +7860,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BUGINIUM_Z] =
     {
-        .name = ITEM_NAME("虫Z"),
+        .name = ITEM_NAME("[Buginium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将虫属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Bug]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7669,13 +7878,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROCKIUM_Z] =
     {
-        .name = ITEM_NAME("岩石Z"),
+        .name = ITEM_NAME("[Rockium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将岩石属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Rock]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7687,13 +7896,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GHOSTIUM_Z] =
     {
-        .name = ITEM_NAME("幽灵Z"),
+        .name = ITEM_NAME("[Ghostium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将幽灵属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Ghost]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7705,13 +7914,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGONIUM_Z] =
     {
-        .name = ITEM_NAME("龙Z"),
+        .name = ITEM_NAME("[Dragonium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将龙属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Dragon]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7723,13 +7932,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARKINIUM_Z] =
     {
-        .name = ITEM_NAME("恶Z"),
+        .name = ITEM_NAME("[Darkinium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将恶属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Dark]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7741,13 +7950,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEELIUM_Z] =
     {
-        .name = ITEM_NAME("钢Z"),
+        .name = ITEM_NAME("[Steelium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将钢属性的招式\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Steel]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7759,13 +7968,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRIUM_Z] =
     {
-        .name = ITEM_NAME("妖精Z"),
+        .name = ITEM_NAME("[Fairium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将妖精属性的招\n"
-			"式升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Fairy]-\n"
+            "type moves to\n"
+            "[Z-Moves]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7777,13 +7986,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PIKANIUM_Z] =
     {
-        .name = ITEM_NAME("皮卡丘Z"),
+        .name = ITEM_NAME("[Pikanium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将皮卡丘的伏特\n"
-			"攻击升级成Z招式\n"
-			"的Z结晶。"),
+            "Upgrades [Pikachu]'s\n"
+            "[Volt Tackle]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7795,13 +8004,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EEVIUM_Z] =
     {
-        .name = ITEM_NAME("伊布Z"),
+        .name = ITEM_NAME("[Eevium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将伊布的珍藏升\n"
-			"级成Z招式的Z结\n"
-			"晶。"),
+            "Upgrades [Eevee]'s\n"
+            "[Last Resort]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7813,13 +8022,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SNORLIUM_Z] =
     {
-        .name = ITEM_NAME("卡比兽Z"),
+        .name = ITEM_NAME("[Snorlium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将卡比兽的终极\n"
-			"冲击升级成Z招式\n"
-			"的Z结晶。"),
+            "Upgrades [Snorlax]'s\n"
+            "[Giga Impact]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7831,13 +8040,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEWNIUM_Z] =
     {
-        .name = ITEM_NAME("梦幻Z"),
+        .name = ITEM_NAME("[Mewnium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将梦幻的精神强\n"
-			"念升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Mew]'s\n"
+            "[Psychic]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7849,13 +8058,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DECIDIUM_Z] =
     {
-        .name = ITEM_NAME("狙射树枭Z"),
+        .name = ITEM_NAME("[Decidium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将狙射树枭的缝\n"
-			"影升级成Z招式的\n"
-			"Z结晶。"),
+            "Upgrades [Decidueye]\n"
+            "[Spirit Shackle]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7867,13 +8076,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_INCINIUM_Z] =
     {
-        .name = ITEM_NAME("炽焰咆哮虎Z"),
+        .name = ITEM_NAME("[Incinium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将炽焰咆哮虎的\n"
-			"DD金勾臂升级成\n"
-			"Z招式的Z结晶。"),
+            "Upgrade [Incineroar]\n"
+            "[Darkest Lariat]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7885,13 +8094,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PRIMARIUM_Z] =
     {
-        .name = ITEM_NAME("西狮海壬Z"),
+        .name = ITEM_NAME("[Primarium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将西狮海壬的泡\n"
-			"影的咏叹调升级成\n"
-			"Z招式的Z结晶。"),
+            "Upgrade [Primarina]'s\n"
+            "[Sparkling Aria]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7903,13 +8112,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LYCANIUM_Z] =
     {
-        .name = ITEM_NAME("鬃岩狼人Z"),
+        .name = ITEM_NAME("[Lycanium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将鬃岩狼人的尖\n"
-			"石攻击升级成Z招\n"
-			"式的Z结晶。"),
+            "Upgrade [Lycanroc]'s\n"
+            "[Stone Edge]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7921,13 +8130,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MIMIKIUM_Z] =
     {
-        .name = ITEM_NAME("谜拟丘Z"),
+        .name = ITEM_NAME("[Mimikium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将谜拟Q的嬉闹\n"
-			"升级成Z招式的Z\n"
-			"结晶。"),
+            "Upgrades [Mimikyu]'s\n"
+            "[Play Rough]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7939,13 +8148,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KOMMONIUM_Z] =
     {
-        .name = ITEM_NAME("杖尾鳞甲龙Z"),
+        .name = ITEM_NAME("[Kommonium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将杖尾鳞甲龙的\n"
-			"鳞片噪音升级成Z\n"
-			"招式的Z结晶。"),
+            "Upgrades [Kommo-o]'s\n"
+            "[Clanging Scales]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7957,13 +8166,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TAPUNIUM_Z] =
     {
-        .name = ITEM_NAME("卡璞Z"),
+        .name = ITEM_NAME("[Tapunium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将卡璞们的自然\n"
-			"之怒升级成Z招式\n"
-			"的Z结晶。"),
+            "Upgrade the tapu's\n"
+            "[Nature's Madness]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7975,13 +8184,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SOLGANIUM_Z] =
     {
-        .name = ITEM_NAME("索尔迦雷欧Z"),
+        .name = ITEM_NAME("[Solganium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将索尔迦雷欧的\n"
-			"流星闪冲升级成Z\n"
-			"招式的Z结晶。"),
+            "Upgrade [Solgaleo]'s\n"
+            "[Sunsteel Strike]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -7993,13 +8202,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUNALIUM_Z] =
     {
-        .name = ITEM_NAME("露奈雅拉Z"),
+        .name = ITEM_NAME("[Lunalium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将露奈雅拉的暗\n"
-			"影之光升级成Z招\n"
-			"式的Z结晶。"),
+            "Upgrades [Lunala]'s\n"
+            "[Moongeist Beam]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -8011,13 +8220,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MARSHADIUM_Z] =
     {
-        .name = ITEM_NAME("玛夏多Z"),
+        .name = ITEM_NAME("[Marshadium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将玛夏多的暗影\n"
-			"偷盗升级成Z招式\n"
-			"的Z结晶。"),
+            "Upgrade [Marshadow]\n"
+            "[Spectral Thief]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -8029,13 +8238,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ALORAICHIUM_Z] =
     {
-        .name = ITEM_NAME("阿罗雷Z"),
+        .name = ITEM_NAME("[Aloraichium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将阿罗拉雷丘的\n"
-			"十万伏特升级成Z\n"
-			"招式的Z结晶。"),
+            "Upgrades [Alolan]\n"
+            "[Raichu Thunderbolt]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -8047,13 +8256,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PIKASHUNIUM_Z] =
     {
-        .name = ITEM_NAME("智皮卡Z"),
+        .name = ITEM_NAME("[Pikashunium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"会将戴帽子皮卡丘\n"
-			"的十万伏特升级成\n"
-			"Z招式的Z结晶。"),
+            "Upgrade [Pikachu] in\n"
+            "a cap's [Thunderbolt]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -8065,13 +8274,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ULTRANECROZIUM_Z] =
     {
-        .name = ITEM_NAME("究极奈克洛Z"),
+        .name = ITEM_NAME("[Ultranecrozium Z]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
         .description = COMPOUND_STRING(
-			"能让和合体的奈克\n"
-			"洛兹玛变成崭新样\n"
-			"子的结晶。"),
+            "Upgrade [Necrozma]'s\n"
+            "[Photon Geyser]\n"
+            "to a [Z-Move]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
@@ -8085,13 +8294,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LIGHT_BALL] =
     {
-        .name = ITEM_NAME("电气球"),
+        .name = ITEM_NAME("[Light Ball]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 100,
         .holdEffect = HOLD_EFFECT_LIGHT_BALL,
         .description = COMPOUND_STRING(
-			"让皮卡丘携带后，\n"
-			"攻击和特攻提高的\n"
-			"神奇之球。"),
+            "A held item that\n"
+        #if B_LIGHT_BALL_ATTACK_BOOST
+            "boosts the [Atk] and\n"
+            "[Sp. Atk] of [Pikachu]."),
+        #else
+            "boosts the [Sp. Atk]\n"
+            "of [Pikachu]."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8103,13 +8317,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LEEK] =
     {
-        .name = ITEM_NAME("大葱"),
+        .name = ITEM_NAME("[Leek]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 200,
         .holdEffect = HOLD_EFFECT_LEEK,
         .description = COMPOUND_STRING(
-			"让大葱鸭携带后，\n"
-			"招式会变得容易击\n"
-			"中要害的大葱。"),
+        #if P_GALARIAN_FORMS
+            "Raises [Farfetch'd]\n"
+            "or [Sirfetch'd]'s\n"
+            "critical-hit ratio."),
+        #else
+            "A held item that\n"
+            "raises [Farfetch'd]'s\n"
+            "critical-hit ratio."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8121,13 +8341,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_THICK_CLUB] =
     {
-        .name = ITEM_NAME("粗骨头"),
+        .name = ITEM_NAME("[Thick Club]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 500,
         .holdEffect = HOLD_EFFECT_THICK_CLUB,
         .description = COMPOUND_STRING(
-			"让卡拉卡拉或嘎啦\n"
-			"嘎啦携带后，攻击\n"
-			"就会提高的骨头。"),
+            "A held item that \n"
+            "boosts [Cubone] or\n"
+            "[Marowak]'s [Attack]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8139,13 +8359,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUCKY_PUNCH] =
     {
-        .name = ITEM_NAME("吉利拳"),
+        .name = ITEM_NAME("[Lucky Punch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Lucky Punches]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 10,
         .holdEffect = HOLD_EFFECT_LUCKY_PUNCH,
         .description = COMPOUND_STRING(
-			"让吉利蛋携带后，\n"
-			"招式会变得容易击\n"
-			"中要害的拳套。"),
+            "A held item that\n"
+            "raises [Chansey]'s\n"
+            "critical-hit rate."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8157,13 +8378,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_METAL_POWDER] =
     {
-        .name = ITEM_NAME("金属粉"),
+        .name = ITEM_NAME("[Metal Powder]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 10,
         .holdEffect = HOLD_EFFECT_METAL_POWDER,
         .description = COMPOUND_STRING(
-			"让百变怪携带后，\n"
-			"防御就会提高的神\n"
-			"奇粉末。"),
+            "A held item that\n"
+            "boosts [Ditto]'s\n"
+            "[Defense]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8175,13 +8396,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_QUICK_POWDER] =
     {
-        .name = ITEM_NAME("速度粉"),
+        .name = ITEM_NAME("[Quick Powder]"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 10,
         .holdEffect = HOLD_EFFECT_QUICK_POWDER,
         .description = COMPOUND_STRING(
-			"让百变怪携带后，\n"
-			"速度就会提高的神\n"
-			"奇粉末。"),
+            "A held item that\n"
+            "boosts [Ditto]'s\n"
+            "[Speed]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8193,13 +8414,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DEEP_SEA_SCALE] =
     {
-        .name = ITEM_NAME("深海鳞片"),
+        .name = ITEM_NAME("[Deep Sea Scale]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 200,
         .holdEffect = HOLD_EFFECT_DEEP_SEA_SCALE,
         .description = COMPOUND_STRING(
-			"让珍珠贝携带后，\n"
-			"特防就会提高的鳞\n"
-			"片。"),
+            "A held item that\n"
+            "boosts the [Sp. Def]\n"
+            "of [Clamperl]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -8212,13 +8433,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DEEP_SEA_TOOTH] =
     {
-        .name = ITEM_NAME("深海之牙"),
+        .name = ITEM_NAME("[Deep Sea Tooth]"),
+        .pluralName = ITEM_PLURAL_NAME("[Deep Sea Teeth]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 200,
         .holdEffect = HOLD_EFFECT_DEEP_SEA_TOOTH,
         .description = COMPOUND_STRING(
-			"让珍珠贝携带后，\n"
-			"特攻就会提高的牙\n"
-			"齿。"),
+            "A held item that\n"
+            "boosts the [Sp. Atk]\n"
+            "of [Clamperl]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -8231,14 +8453,20 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SOUL_DEW] =
     {
-        .name = ITEM_NAME("心之水滴"),
+        .name = ITEM_NAME("[Soul Dew]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 200,
         .holdEffect = HOLD_EFFECT_SOUL_DEW,
         .holdEffectParam = B_SOUL_DEW_BOOST >= GEN_7 ? 20 : 50,
         .description = COMPOUND_STRING(
-			"让水都携带后，超\n"
-			"能和龙招式威力提\n"
-			"高的神奇珠子。"),
+        #if B_SOUL_DEW_BOOST >= GEN_7
+            "Boosts [Latios] or\n"
+            "[Latias]' [Psychic]- &\n"
+            "[Dragon]-type moves."),
+        #else
+            "Held item: boosts\n"
+            "[Sp. Atk] & [Sp. Def] of\n"
+            "[Latios] & [Latias]."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8250,14 +8478,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ADAMANT_ORB] =
     {
-        .name = ITEM_NAME("金刚宝珠"),
+        .name = ITEM_NAME("[Adamant Orb]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 10000,
         .holdEffect = HOLD_EFFECT_ADAMANT_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"让帝牙卢卡携带的\n"
-			"话，龙和钢招式威\n"
-			"力就会提高。"),
+            "Boosts [Dialga]'s\n"
+            "[Dragon]- and [Steel]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8269,14 +8497,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUSTROUS_ORB] =
     {
-        .name = ITEM_NAME("白玉宝珠"),
+        .name = ITEM_NAME("[Lustrous Orb]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 10000,
         .holdEffect = HOLD_EFFECT_LUSTROUS_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"让帕路奇亚携带的\n"
-			"话，龙和水招式威\n"
-			"力就会提高。"),
+            "Boosts [Palkia]'s\n"
+            "[Dragon]- and [Water]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8288,14 +8516,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRISEOUS_ORB] =
     {
-        .name = ITEM_NAME("白金宝珠"),
+        .name = ITEM_NAME("[Griseous Orb]"),
         .price = (I_PRICE >= GEN_7) ? 0 : 10000,
         .holdEffect = HOLD_EFFECT_GRISEOUS_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"让骑拉帝纳携带的\n"
-			"话，龙和幽灵招式\n"
-			"威力就会提高。"),
+            "Boosts [Giratina]'s\n"
+            "[Dragon]- and [Ghost]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8309,14 +8537,21 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SEA_INCENSE] =
     {
-        .name = ITEM_NAME("海潮薰香"),
+        .name = ITEM_NAME("[Sea Incense]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 9600,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = I_TYPE_BOOST_POWER >= GEN_4 ? 20 : 5,
+    #if I_TYPE_BOOST_POWER >= GEN_4
         .description = COMPOUND_STRING(
-			"香气神奇的薰香。\n"
-			"携带后，水属性的\n"
-			"招式会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Water]-type moves."),
+    #else
+        .description = COMPOUND_STRING(
+            "A held item that\n"
+            "slightly boosts\n"
+            "[Water]-type moves."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8329,14 +8564,22 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LAX_INCENSE] =
     {
-        .name = ITEM_NAME("悠闲薰香"),
+        .name = ITEM_NAME("[Lax Incense]"),
         .price = (I_PRICE >= GEN_7) ? 5000 : 9600,
         .holdEffect = HOLD_EFFECT_EVASION_UP,
+    #if I_LAX_INCENSE_BOOST >= GEN_4
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，对手招式\n"
-			"会变得不容易命中\n"
-			"。"),
+            "A held item that\n"
+            "cuts the\n"
+            "foe's accuracy."),
+    #else
+        .holdEffectParam = 5,
+        .description = COMPOUND_STRING(
+            "A hold item that\n"
+            "slightly cuts the\n"
+            "foe's accuracy."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8348,14 +8591,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ODD_INCENSE] =
     {
-        .name = ITEM_NAME("奇异薰香"),
+        .name = ITEM_NAME("[Odd Incense]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 9600,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"香气神奇的薰香。\n"
-			"携带后，超能力属\n"
-			"性的招式会增强。"),
+            "A held item that\n"
+            "boosts [Psychic]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8368,14 +8611,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROCK_INCENSE] =
     {
-        .name = ITEM_NAME("岩石薰香"),
+        .name = ITEM_NAME("[Rock Incense]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 9600,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"香气神奇的薰香。\n"
-			"携带后，岩石属性\n"
-			"的招式会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Rock]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8388,14 +8631,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FULL_INCENSE] =
     {
-        .name = ITEM_NAME("饱腹薰香"),
+        .name = ITEM_NAME("[Full Incense]"),
         .price = (I_PRICE >= GEN_7) ? 5000 : 9600,
         .holdEffect = HOLD_EFFECT_LAGGING_TAIL,
         .holdEffectParam = 5,
         .description = COMPOUND_STRING(
-			"香气神奇的薰香。\n"
-			"携带后，行动会比\n"
-			"平时更加迟缓。"),
+            "An item that makes\n"
+            "the holder move\n"
+            "slower than usual."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8407,14 +8650,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WAVE_INCENSE] =
     {
-        .name = ITEM_NAME("涟漪薰香"),
+        .name = ITEM_NAME("[Wave Incense]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 9600,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"香气神奇的薰香。\n"
-			"携带后，水属性的\n"
-			"招式会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Water]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8427,14 +8670,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROSE_INCENSE] =
     {
-        .name = ITEM_NAME("花朵薰香"),
+        .name = ITEM_NAME("[Rose Incense]"),
         .price = (I_PRICE >= GEN_7) ? 2000 : 9600,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"香气神奇的薰香。\n"
-			"携带后，草属性的\n"
-			"招式会增强。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Grass]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8447,13 +8690,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUCK_INCENSE] =
     {
-        .name = ITEM_NAME("幸运薰香"),
+        .name = ITEM_NAME("[Luck Incense]"),
         .price = (I_PRICE >= GEN_7) ? 11000 : 9600,
         .holdEffect = HOLD_EFFECT_DOUBLE_PRIZE,
         .description = COMPOUND_STRING(
-			"携带它的宝可梦\n"
-			"战斗时出场，就\n"
-			"能获得2倍金钱。"),
+            "Doubles money in\n"
+            "battle if the\n"
+            "holder takes part."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8465,13 +8708,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PURE_INCENSE] =
     {
-        .name = ITEM_NAME("洁净薰香"),
+        .name = ITEM_NAME("[Pure Incense]"),
         .price = (I_PRICE >= GEN_7) ? 6000 : 9600,
         .holdEffect = HOLD_EFFECT_REPEL,
         .description = COMPOUND_STRING(
-			"让最前排的宝可\n"
-			"梦携带，野生宝可\n"
-			"梦就会不易出现。"),
+            "A held item that\n"
+            "helps repel wild\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_INCENSE,
         .type = ITEM_USE_BAG_MENU,
@@ -8485,12 +8728,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RED_SCARF] =
     {
-        .name = ITEM_NAME("红色头巾"),
+        .name = ITEM_NAME("[Red Scarf]"),
+        .pluralName = ITEM_PLURAL_NAME("[Red Scarves]"),
         .price = 100,
         .description = COMPOUND_STRING(
-			"携带它去参加华丽\n"
-			"大赛的话会比平时\n"
-			"更加帅气。"),
+            "A held item that\n"
+            "raises [Cool] in\n"
+            "[Contests]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8502,12 +8746,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLUE_SCARF] =
     {
-        .name = ITEM_NAME("蓝色头巾"),
+        .name = ITEM_NAME("[Blue Scarf]"),
+        .pluralName = ITEM_PLURAL_NAME("[Blue Scarves]"),
         .price = 100,
         .description = COMPOUND_STRING(
-			"携带它去参加华丽\n"
-			"大赛的话会比平时\n"
-			"更加美丽。"),
+            "A held item that\n"
+            "raises [Beauty] in\n"
+            "[Contests]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8519,12 +8764,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PINK_SCARF] =
     {
-        .name = ITEM_NAME("粉红头巾"),
+        .name = ITEM_NAME("[Pink Scarf]"),
+        .pluralName = ITEM_PLURAL_NAME("[Pink Scarves]"),
         .price = 100,
         .description = COMPOUND_STRING(
-			"携带它去参加华丽\n"
-			"大赛的话会比平时\n"
-			"更加可爱。"),
+            "A held item that\n"
+            "raises [Cute] in\n"
+            "[Contests]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8536,12 +8782,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GREEN_SCARF] =
     {
-        .name = ITEM_NAME("绿色头巾"),
+        .name = ITEM_NAME("[Green Scarf]"),
+        .pluralName = ITEM_PLURAL_NAME("[Green Scarves]"),
         .price = 100,
         .description = COMPOUND_STRING(
-			"携带它去参加华丽\n"
-			"大赛的话会比平时\n"
-			"更加聪明。"),
+            "A held item that\n"
+            "raises [Smart] in\n"
+            "[Contests]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8553,12 +8800,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_YELLOW_SCARF] =
     {
-        .name = ITEM_NAME("黄色头巾"),
+        .name = ITEM_NAME("[Yellow Scarf]"),
+        .pluralName = ITEM_PLURAL_NAME("[Yellow Scarves]"),
         .price = 100,
         .description = COMPOUND_STRING(
-			"携带它去参加华丽\n"
-			"大赛的话会比平时\n"
-			"更加强壮。"),
+            "A held item that\n"
+            "raises [Tough] in\n"
+            "[Contests]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_CONTEST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8572,13 +8820,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MACHO_BRACE] =
     {
-        .name = ITEM_NAME("强制锻炼器"),
+        .name = ITEM_NAME("[Macho Brace]"),
         .price = 3000,
         .holdEffect = HOLD_EFFECT_MACHO_BRACE,
         .description = COMPOUND_STRING(
-			"虽然携带后速度会\n"
-			"降低，但会比平时\n"
-			"更容易成长。"),
+            "Promotes growth,\n"
+            "but reduces\n"
+            "[Speed] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8590,14 +8838,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWER_WEIGHT] =
     {
-        .name = ITEM_NAME("力量负重"),
+        .name = ITEM_NAME("[Power Weight]"),
         .price = (I_PRICE >= GEN_9) ? 10000 : 3000,
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-			"虽然携带后速度会\n"
-			"降低，但HP会比\n"
-			"平时成长得更高。"),
+            "Promotes HP\n"
+            "gain, but cuts\n"
+            "[Speed] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8610,14 +8858,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWER_BRACER] =
     {
-        .name = ITEM_NAME("力量护腕"),
+        .name = ITEM_NAME("[Power Bracer]"),
         .price = (I_PRICE >= GEN_9) ? 10000 : 3000,
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-			"虽然携带后速度会\n"
-			"降低，但攻击会比\n"
-			"平时成长得更高。"),
+            "Promotes [Attack]\n"
+            "gain, but cuts\n"
+            "[Speed] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8630,14 +8878,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWER_BELT] =
     {
-        .name = ITEM_NAME("力量腰带"),
+        .name = ITEM_NAME("[Power Belt]"),
         .price = (I_PRICE >= GEN_9) ? 10000 : 3000,
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-			"虽然携带后速度会\n"
-			"降低，但防御会比\n"
-			"平时成长得更高。"),
+            "Promotes [Defense]\n"
+            "gain, but cuts\n"
+            "[Speed] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8650,14 +8898,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWER_LENS] =
     {
-        .name = ITEM_NAME("力量镜"),
+        .name = ITEM_NAME("[Power Lens]"),
+        .pluralName = ITEM_PLURAL_NAME("[Power Lenses]"),
         .price = (I_PRICE >= GEN_9) ? 10000 : 3000,
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-			"虽然携带后速度会\n"
-			"降低，但特攻会比\n"
-			"平时成长得更高。"),
+            "Promotes [Sp. Atk]\n"
+            "gain, but cuts\n"
+            "[Speed] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8670,14 +8919,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWER_BAND] =
     {
-        .name = ITEM_NAME("力量束带"),
+        .name = ITEM_NAME("[Power Band]"),
         .price = (I_PRICE >= GEN_9) ? 10000 : 3000,
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-			"虽然携带后速度会\n"
-			"降低，但特防会比\n"
-			"平时成长得更高。"),
+            "Promotes [Sp. Def]\n"
+            "gain, but cuts\n"
+            "[Speed] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8690,14 +8939,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWER_ANKLET] =
     {
-        .name = ITEM_NAME("力量护踝"),
+        .name = ITEM_NAME("[Power Anklet]"),
         .price = (I_PRICE >= GEN_9) ? 10000 : 3000,
         .holdEffect = HOLD_EFFECT_POWER_ITEM,
         .holdEffectParam = POWER_ITEM_BOOST,
         .description = COMPOUND_STRING(
-			"虽然携带后速度会\n"
-			"降低，但速度会比\n"
-			"平时成长得更高。"),
+            "Promotes [Speed]\n"
+            "gain, but cuts\n"
+            "[Speed] in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EV_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8719,14 +8968,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SILK_SCARF] =
     {
-        .name = ITEM_NAME("丝绸围巾"),
+        .name = ITEM_NAME("[Silk Scarf]"),
+        .pluralName = ITEM_PLURAL_NAME("[Silk Scarves]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"手感不错的围巾。\n"
-			"携带后，一般招式\n"
-			"威力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Normal]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8739,7 +8989,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHARCOAL] =
     {
-        .name = ITEM_NAME("木炭"),
+        .name = ITEM_NAME("[Charcoal]"),
     #if I_PRICE >= GEN_9
         .price = 3000,
     #elif I_PRICE >= GEN_7
@@ -8750,9 +9000,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"焚烧用的燃料。携\n"
-			"带后，火招式威力\n"
-			"会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Fire]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8765,14 +9015,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MYSTIC_WATER] =
     {
-        .name = ITEM_NAME("神秘水滴"),
+        .name = ITEM_NAME("[Mystic Water]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"水滴形状的宝石。\n"
-			"携带后，水招式威\n"
-			"力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Water]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8785,14 +9035,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAGNET] =
     {
-        .name = ITEM_NAME("磁铁"),
+        .name = ITEM_NAME("[Magnet]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"强力的磁铁。携带\n"
-			"后，电招式威力会\n"
-			"提高。"),
+            "A held item that\n"
+            "boosts [Electric]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8805,14 +9055,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MIRACLE_SEED] =
     {
-        .name = ITEM_NAME("奇迹种子"),
+        .name = ITEM_NAME("[Miracle Seed]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"孕育生命的种子。\n"
-			"携带后，草招式威\n"
-			"力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Grass]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8825,14 +9075,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NEVER_MELT_ICE] =
     {
-        .name = ITEM_NAME("不融冰"),
+        .name = ITEM_NAME("[Never-Melt Ice]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"能隔绝热量的冰。\n"
-			"携带后，冰招式威\n"
-			"力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Ice]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8845,14 +9095,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLACK_BELT] =
     {
-        .name = ITEM_NAME("黑带"),
+        .name = ITEM_NAME("[Black Belt]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"能振作精神的带子\n"
-			"。携带后，格斗招\n"
-			"式威力会提高。"),
+            "A held item that\n"
+            "boosts [Fighting]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8865,14 +9115,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISON_BARB] =
     {
-        .name = ITEM_NAME("毒针"),
+        .name = ITEM_NAME("[Poison Barb]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"有毒的小针。携带\n"
-			"后，毒招式威力会\n"
-			"提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Poison]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8885,14 +9135,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SOFT_SAND] =
     {
-        .name = ITEM_NAME("柔软沙子"),
+        .name = ITEM_NAME("[Soft Sand]"),
+        .pluralName = ITEM_PLURAL_NAME("[Soft Sand]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"手感细腻的沙子。\n"
-			"携带后，地面招式\n"
-			"威力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Ground]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8905,14 +9156,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHARP_BEAK] =
     {
-        .name = ITEM_NAME("锐利鸟嘴"),
+        .name = ITEM_NAME("[Sharp Beak]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"又长又尖的鸟嘴。\n"
-			"携带后，飞行招式\n"
-			"威力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Flying]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8925,14 +9176,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TWISTED_SPOON] =
     {
-        .name = ITEM_NAME("弯曲的汤匙"),
+        .name = ITEM_NAME("[Twisted Spoon]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"注入了念力的汤匙\n"
-			"。携带后，超能力\n"
-			"招式会增强。"),
+            "A held item that\n"
+            "boosts [Psychic]-\n"
+            "type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8945,14 +9196,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SILVER_POWDER] =
     {
-        .name = ITEM_NAME("银粉"),
+        .name = ITEM_NAME("[Silver Powder]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"散发着银色光辉的\n"
-			"粉末。携带后，虫\n"
-			"招式威力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Bug]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8965,14 +9216,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HARD_STONE] =
     {
-        .name = ITEM_NAME("硬石头"),
+        .name = ITEM_NAME("[Hard Stone]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"绝对不会裂开的石\n"
-			"头。岩石招式威力\n"
-			"会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Rock]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -8985,14 +9236,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SPELL_TAG] =
     {
-        .name = ITEM_NAME("咒术之符"),
+        .name = ITEM_NAME("[Spell Tag]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"古怪可怕的咒符。\n"
-			"携带后，幽灵招式\n"
-			"威力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Ghost]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9005,14 +9256,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_FANG] =
     {
-        .name = ITEM_NAME("龙之牙"),
+        .name = ITEM_NAME("[Dragon Fang]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"坚硬锐利的牙齿。\n"
-			"携带后，龙招式威\n"
-			"力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Dragon]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9025,14 +9276,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLACK_GLASSES] =
     {
-        .name = ITEM_NAME("黑色眼镜"),
+        .name = ITEM_NAME("[Black Glasses]"),
+        .pluralName = ITEM_PLURAL_NAME("[Black Glasses]"),
         .price = TYPE_BOOSTING_PRICE,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"看上去很奇怪的眼\n"
-			"镜。携带后，恶招\n"
-			"式威力会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Dark]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9045,7 +9297,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_METAL_COAT] =
     {
-        .name = ITEM_NAME("金属膜"),
+        .name = ITEM_NAME("[Metal Coat]"),
     #if I_PRICE >= GEN_9
         .price = 3000,
     #elif I_PRICE >= GEN_7
@@ -9056,9 +9308,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"特殊的金属膜。携\n"
-			"带后，钢招式威力\n"
-			"会提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Steel]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -9074,7 +9326,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHOICE_BAND] =
     {
-        .name = ITEM_NAME("讲究头带"),
+        .name = ITEM_NAME("[Choice Band]"),
     #if I_PRICE >= GEN_9
         .price = 100000,
     #elif I_PRICE >= GEN_7
@@ -9084,9 +9336,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CHOICE_BAND,
         .description = COMPOUND_STRING(
-			"有点讲究的头带。\n"
-			"携带后攻击提升但\n"
-			"只能用相同招式。"),
+            "Boosts [Attack],\n"
+            "but permits\n"
+            "only one move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9098,7 +9350,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHOICE_SPECS] =
     {
-        .name = ITEM_NAME("讲究眼镜"),
+        .name = ITEM_NAME("[Choice Specs]"),
+        .pluralName = ITEM_PLURAL_NAME("[Choice Specs]"),
     #if I_PRICE >= GEN_9
         .price = 100000,
     #elif I_PRICE >= GEN_7
@@ -9108,9 +9361,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CHOICE_SPECS,
         .description = COMPOUND_STRING(
-			"有点讲究的眼镜。\n"
-			"携带后特攻提升但\n"
-			"只能用相同招式。"),
+            "Boosts [Sp. Atk],\n"
+            "but permits\n"
+            "only one move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9122,7 +9375,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHOICE_SCARF] =
     {
-        .name = ITEM_NAME("讲究围巾"),
+        .name = ITEM_NAME("[Choice Scarf]"),
+        .pluralName = ITEM_PLURAL_NAME("[Choice Scarves]"),
     #if I_PRICE >= GEN_9
         .price = 100000,
     #elif I_PRICE >= GEN_7
@@ -9132,9 +9386,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CHOICE_SCARF,
         .description = COMPOUND_STRING(
-			"有点讲究的围巾。\n"
-			"携带后速度提升但\n"
-			"只能用相同招式。"),
+            "Boosts [Speed],\n"
+            "but permits\n"
+            "only one move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9148,7 +9402,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLAME_ORB] =
     {
-        .name = ITEM_NAME("火焰宝珠"),
+        .name = ITEM_NAME("[Flame Orb]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -9158,9 +9412,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FLAME_ORB,
         .description = COMPOUND_STRING(
-			"会放出热量的神奇\n"
-			"宝珠。携带后在战\n"
-			"斗时会灼伤。"),
+            "A bizarre orb that\n"
+            "burns the\n"
+            "holder in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9172,7 +9426,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TOXIC_ORB] =
     {
-        .name = ITEM_NAME("剧毒宝珠"),
+        .name = ITEM_NAME("[Toxic Orb]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -9182,9 +9436,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_TOXIC_ORB,
         .description = COMPOUND_STRING(
-			"会放出毒的神奇宝\n"
-			"珠。携带后在战斗\n"
-			"时会中剧毒。"),
+            "A bizarre orb that\n"
+            "badly poisons the\n"
+            "holder in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9198,7 +9452,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DAMP_ROCK] =
     {
-        .name = ITEM_NAME("潮湿岩石"),
+        .name = ITEM_NAME("[Damp Rock]"),
     #if I_PRICE >= GEN_9
         .price = 8000,
     #elif I_PRICE >= GEN_7
@@ -9208,9 +9462,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_DAMP_ROCK,
         .description = COMPOUND_STRING(
-			"携带宝可梦使出求\n"
-			"雨后持续时间就会\n"
-			"更长。"),
+            "Extends rain\n"
+            "when the\n"
+            "holder summons it."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9222,7 +9476,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEAT_ROCK] =
     {
-        .name = ITEM_NAME("炽热岩石"),
+        .name = ITEM_NAME("[Heat Rock]"),
     #if I_PRICE >= GEN_9
         .price = 8000,
     #elif I_PRICE >= GEN_7
@@ -9232,9 +9486,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_HEAT_ROCK,
         .description = COMPOUND_STRING(
-			"携带宝可梦使出大\n"
-			"晴天后持续时间就\n"
-			"会更长。"),
+            "Extends harsh\n"
+            "sunlight when the\n"
+            "holder summons it."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9246,7 +9500,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SMOOTH_ROCK] =
     {
-        .name = ITEM_NAME("沙沙岩石"),
+        .name = ITEM_NAME("[Smooth Rock]"),
     #if I_PRICE >= GEN_9
         .price = 8000,
     #elif I_PRICE >= GEN_7
@@ -9256,9 +9510,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SMOOTH_ROCK,
         .description = COMPOUND_STRING(
-			"携带宝可梦使出沙\n"
-			"暴后持续时间就会\n"
-			"更长。"),
+            "Extends a\n"
+            "sandstorm when the\n"
+            "holder summons it."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9270,7 +9524,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICY_ROCK] =
     {
-        .name = ITEM_NAME("冰冷岩石"),
+        .name = ITEM_NAME("[Icy Rock]"),
     #if I_PRICE >= GEN_9
         .price = 8000,
     #elif I_PRICE >= GEN_7
@@ -9279,10 +9533,22 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #endif
         .holdEffect = HOLD_EFFECT_ICY_ROCK,
+    #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_HAIL
         .description = COMPOUND_STRING(
-			"携带宝可梦使出冰\n"
-			"雹后持续时间就会\n"
-			"更长。"),
+            "Extends a\n"
+            "hailstorm when the\n"
+            "holder summons it."),
+    #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
+        .description = COMPOUND_STRING(
+            "Extends a\n"
+            "snowstorm when the\n"
+            "holder summons it."),
+    #else
+        .description = COMPOUND_STRING(
+            "Extends hail or\n"
+            "snow when the\n"
+            "holder summons it."),
+    #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9296,14 +9562,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_SEED] =
     {
-        .name = ITEM_NAME("电气种子"),
+        .name = ITEM_NAME("[Electric Seed]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_ELECTRIC_TERRAIN,
         .description = COMPOUND_STRING(
-			"携带后，在电气场\n"
-			"地上使用，防御就\n"
-			"会提高。"),
+            "Raises [Defense] on\n"
+            "[Electric Terrain],\n"
+            "but only once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9315,14 +9581,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_SEED] =
     {
-        .name = ITEM_NAME("精神种子"),
+        .name = ITEM_NAME("[Psychic Seed]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_PSYCHIC_TERRAIN,
         .description = COMPOUND_STRING(
-			"携带后，在精神场\n"
-			"地上使用，特防就\n"
-			"会提高。"),
+            "Raises [Sp. Def] on\n"
+            "[Psychic Terrain],\n"
+            "but only once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9334,14 +9600,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MISTY_SEED] =
     {
-        .name = ITEM_NAME("薄雾种子"),
+        .name = ITEM_NAME("[Misty Seed]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_MISTY_TERRAIN,
         .description = COMPOUND_STRING(
-			"携带后，在薄雾场\n"
-			"地上使用，特防就\n"
-			"会提高。"),
+            "Raises [Sp. Def] on\n"
+            "[Misty Terrain],\n"
+            "but only once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9353,14 +9619,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASSY_SEED] =
     {
-        .name = ITEM_NAME("青草种子"),
+        .name = ITEM_NAME("[Grassy Seed]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_SEED,
         .holdEffectParam = HOLD_EFFECT_PARAM_GRASSY_TERRAIN,
         .description = COMPOUND_STRING(
-			"携带后，在青草场\n"
-			"地上使用，防御就\n"
-			"会提高。"),
+            "Raises [Defense] on\n"
+            "[Grassy Terrain],\n"
+            "but only once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9374,7 +9640,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ABSORB_BULB] =
     {
-        .name = ITEM_NAME("球根"),
+        .name = ITEM_NAME("[Absorb Bulb]"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE >= GEN_7
@@ -9385,9 +9651,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ABSORB_BULB,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"一次性球根。携带\n"
-			"宝可梦受到水招式\n"
-			"，特攻就会提高。"),
+            "Ups [Sp. Atk] if the\n"
+            "holder is hurt by\n"
+            "a [Water]-type move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9399,7 +9665,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CELL_BATTERY] =
     {
-        .name = ITEM_NAME("充电电池"),
+        .name = ITEM_NAME("[Cell Battery]"),
+        .pluralName = ITEM_PLURAL_NAME("[Cell Batteries]"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE >= GEN_7
@@ -9410,9 +9677,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_CELL_BATTERY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"一次性电池。携带\n"
-			"宝可梦受到电招式\n"
-			"，攻击就会提高。"),
+            "Ups [Attack] if the\n"
+            "holder is hurt by\n"
+            "an [Electric] move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9424,7 +9691,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUMINOUS_MOSS] =
     {
-        .name = ITEM_NAME("光苔"),
+        .name = ITEM_NAME("[Luminous Moss]"),
+        .pluralName = ITEM_PLURAL_NAME("[Luminous Moss]"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE >= GEN_7
@@ -9435,9 +9703,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LUMINOUS_MOSS,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"一次性光苔。携带\n"
-			"宝可梦受到水招式\n"
-			"，特防就会提高。"),
+            "Ups [Sp. Def] if the\n"
+            "holder is hurt by\n"
+            "a [Water]-type move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9449,7 +9717,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SNOWBALL] =
     {
-        .name = ITEM_NAME("雪丸"),
+        .name = ITEM_NAME("[Snowball]"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE >= GEN_7
@@ -9460,9 +9728,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_SNOWBALL,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"一次性雪球。携带\n"
-			"宝可梦受到冰属性\n"
-			"，攻击就会提高。"),
+            "Ups [Attack] if the\n"
+            "holder is hurt by\n"
+            "an [Ice]-type move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9476,7 +9744,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BRIGHT_POWDER] =
     {
-        .name = ITEM_NAME("光粉"),
+        .name = ITEM_NAME("[Bright Powder]"),
     #if I_PRICE >= GEN_9
         .price = 30000,
     #elif I_PRICE >= GEN_7
@@ -9487,9 +9755,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EVASION_UP,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，使对手招\n"
-			"式变得不易命中的\n"
-			"闪闪发光的粉末。"),
+            "A held item that\n"
+            "casts a glare to\n"
+            "reduce accuracy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9501,7 +9769,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WHITE_HERB] =
     {
-        .name = ITEM_NAME("白色香草"),
+        .name = ITEM_NAME("[White Herb]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -9511,9 +9779,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_WHITE_HERB,
         .description = COMPOUND_STRING(
-			"当携带宝可梦能力\n"
-			"降低时，仅能回到\n"
-			"之前的状态1次。"),
+            "A held item that\n"
+            "restores any\n"
+            "lowered stat once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9525,21 +9793,21 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXP_SHARE] =
     {
-        .name = ITEM_NAME("学习装置"),
+        .name = ITEM_NAME("[Exp. Share]"),
         .holdEffect = HOLD_EFFECT_EXP_SHARE,
     #if I_EXP_SHARE_ITEM >= GEN_6
         .description = COMPOUND_STRING(
-			"打开后，能让同行\n"
-			"的所有宝可梦获得\n"
-			"经验值的装置。"),
+            "This device allows\n"
+            "all party members\n"
+            "to share in [Exp.]"),
         .price = 0,
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
     #else
         .description = COMPOUND_STRING(
-			"携带后，能让同行\n"
-			"的所有宝可梦获得\n"
-			"经验值的装置。"),
+            "A held item that\n"
+            "gets [Exp. Points]\n"
+            "from battles."),
         .price = (I_PRICE == GEN_1) ? 1 : 3000,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
@@ -9553,7 +9821,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_QUICK_CLAW] =
     {
-        .name = ITEM_NAME("先制之爪"),
+        .name = ITEM_NAME("[Quick Claw]"),
     #if I_PRICE >= GEN_9
         .price = 8000,
     #elif I_PRICE >= GEN_7
@@ -9564,9 +9832,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_QUICK_CLAW,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"又轻又尖锐的爪子\n"
-			"。携带后，有时能\n"
-			"先一步行动。"),
+            "A held item that\n"
+            "occasionally allows\n"
+            "the first strike."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9578,7 +9846,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SOOTHE_BELL] =
     {
-        .name = ITEM_NAME("安抚之铃"),
+        .name = ITEM_NAME("[Soothe Bell]"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE >= GEN_7
@@ -9588,9 +9856,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FRIENDSHIP_UP,
         .description = COMPOUND_STRING(
-			"音色悦耳的铃铛。\n"
-			"携带宝可梦会变得\n"
-			"容易亲密。"),
+            "A held item that\n"
+            "calms spirits and\n"
+            "fosters friendship."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9602,7 +9870,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MENTAL_HERB] =
     {
-        .name = ITEM_NAME("心灵香草"),
+        .name = ITEM_NAME("[Mental Herb]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -9612,9 +9880,15 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_MENTAL_HERB,
         .description = COMPOUND_STRING(
-			"当携带宝可梦无法\n"
-			"自由使出招式时，\n"
-			"仅会回复1次。"),
+        #if B_MENTAL_HERB >= GEN_5
+            "Snaps [Pokémon] out\n"
+            "of move-binding\n"
+            "effects once."),
+        #else
+            "A held item that\n"
+            "snaps [Pokémon] out\n"
+            "of attraction once."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9626,7 +9900,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KINGS_ROCK] =
     {
-        .name = ITEM_NAME("王者之证"),
+        .name = ITEM_NAME("[King's Rock]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -9637,9 +9911,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_FLINCH,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后进行攻击，\n"
-			"在造成伤害时，有\n"
-			"时会让对手畏缩。"),
+            "A held item that\n"
+            "may cause flinching\n"
+            "when the foe is hit."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -9652,7 +9926,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AMULET_COIN] =
     {
-        .name = ITEM_NAME("护符金币"),
+        .name = ITEM_NAME("[Amulet Coin]"),
     #if I_PRICE >= GEN_9
         .price = 30000,
     #elif I_PRICE >= GEN_7
@@ -9662,9 +9936,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_DOUBLE_PRIZE,
         .description = COMPOUND_STRING(
-			"携带它的宝可梦\n"
-			"战斗时出场，就\n"
-			"能获得2倍金钱。"),
+            "Doubles money in\n"
+            "battle if the\n"
+            "holder takes part."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9676,13 +9950,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CLEANSE_TAG] =
     {
-        .name = ITEM_NAME("洁净之符"),
+        .name = ITEM_NAME("[Cleanse Tag]"),
         .price = (I_PRICE >= GEN_7) ? 5000 : 200,
         .holdEffect = HOLD_EFFECT_REPEL,
         .description = COMPOUND_STRING(
-			"让最前排的宝可\n"
-			"梦携带，野生宝可\n"
-			"梦就会不易出现。"),
+            "A held item that\n"
+            "helps repel wild\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9694,7 +9968,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SMOKE_BALL] =
     {
-        .name = ITEM_NAME("烟雾球"),
+        .name = ITEM_NAME("[Smoke Ball]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -9704,9 +9978,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_CAN_ALWAYS_RUN,
         .description = COMPOUND_STRING(
-			"携带宝可梦在和野\n"
-			"生宝可梦的战斗中\n"
-			"绝对可以逃走。"),
+            "A held item that\n"
+            "assures fleeing\n"
+            "from wild [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9718,7 +9992,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FOCUS_BAND] =
     {
-        .name = ITEM_NAME("气势头带"),
+        .name = ITEM_NAME("[Focus Band]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -9729,9 +10003,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_FOCUS_BAND,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，即便受到\n"
-			"致命招式有时也能\n"
-			"以1HP撑过去。"),
+            "A held item that\n"
+            "occasionally\n"
+            "prevents fainting."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9743,13 +10017,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUCKY_EGG] =
     {
-        .name = ITEM_NAME("幸运蛋"),
+        .name = ITEM_NAME("[Lucky Egg]"),
         .price = (I_PRICE >= GEN_7) ? 10000 : 200,
         .holdEffect = HOLD_EFFECT_LUCKY_EGG,
         .description = COMPOUND_STRING(
-			"满载着幸福的蛋。\n"
-			"携带后获得的经验\n"
-			"值会少量增加。"),
+            "A held item that\n"
+            "boosts [Exp. Points]\n"
+            "earned in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9761,7 +10035,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCOPE_LENS] =
     {
-        .name = ITEM_NAME("焦点镜"),
+        .name = ITEM_NAME("[Scope Lens]"),
+        .pluralName = ITEM_PLURAL_NAME("[Scope Lenses]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -9771,9 +10046,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SCOPE_LENS,
         .description = COMPOUND_STRING(
-			"能看见弱点的镜片\n"
-			"。携带后会变得容\n"
-			"易击中要害。"),
+            "A held item that\n"
+            "improves the\n"
+            "critical-hit rate."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9785,7 +10060,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LEFTOVERS] =
     {
-        .name = ITEM_NAME("吃剩的东西"),
+        .name = ITEM_NAME("[Leftovers]"),
+        .pluralName = ITEM_PLURAL_NAME("[Leftovers]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -9796,9 +10072,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LEFTOVERS,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，宝可梦的\n"
-			"HP会在战斗期间\n"
-			"缓缓回复。"),
+            "A held item that\n"
+            "gradually restores\n"
+            "HP in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9810,7 +10086,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHELL_BELL] =
     {
-        .name = ITEM_NAME("贝壳之铃"),
+        .name = ITEM_NAME("[Shell Bell]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -9821,9 +10097,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_SHELL_BELL,
         .holdEffectParam = 8,
         .description = COMPOUND_STRING(
-			"当携带后攻击造成\n"
-			"伤害时，能回复少\n"
-			"量HP。"),
+            "A held item that\n"
+            "restores HP upon\n"
+            "striking the foe."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9835,7 +10111,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WIDE_LENS] =
     {
-        .name = ITEM_NAME("广角镜"),
+        .name = ITEM_NAME("[Wide Lens]"),
+        .pluralName = ITEM_PLURAL_NAME("[Wide Lenses]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -9846,9 +10123,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_WIDE_LENS,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，招式的命\n"
-			"中率就会少量提高\n"
-			"的镜片。"),
+            "A magnifying lens\n"
+            "that boosts the\n"
+            "accuracy of moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9860,7 +10137,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MUSCLE_BAND] =
     {
-        .name = ITEM_NAME("力量头带"),
+        .name = ITEM_NAME("[Muscle Band]"),
     #if I_PRICE >= GEN_9
         .price = 8000,
     #elif I_PRICE >= GEN_7
@@ -9871,9 +10148,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_MUSCLE_BAND,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，物理招式\n"
-			"的威力就会少量提\n"
-			"高的头带。"),
+            "A headband that\n"
+            "slightly boosts\n"
+            "physical moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9885,7 +10162,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WISE_GLASSES] =
     {
-        .name = ITEM_NAME("博识眼镜"),
+        .name = ITEM_NAME("[Wise Glasses]"),
+        .pluralName = ITEM_PLURAL_NAME("[Wise Glasses]"),
     #if I_PRICE >= GEN_9
         .price = 8000,
     #elif I_PRICE >= GEN_7
@@ -9896,9 +10174,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_WISE_GLASSES,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，特殊招式\n"
-			"的威力就会少量提\n"
-			"高的眼镜。"),
+            "Thick glasses that\n"
+            "slightly boost\n"
+            "special moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9910,7 +10188,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXPERT_BELT] =
     {
-        .name = ITEM_NAME("达人带"),
+        .name = ITEM_NAME("[Expert Belt]"),
     #if I_PRICE >= GEN_9
         .price = 30000,
     #elif I_PRICE >= GEN_7
@@ -9921,10 +10199,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EXPERT_BELT,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"用惯了的黑色带子\n"
-			"。携带后，效果绝\n"
-			"佳时的招式威力就\n"
-			"会少量提高。"),
+            "A well-worn belt\n"
+            "that boosts super\n"
+            "effective moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9936,7 +10213,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LIGHT_CLAY] =
     {
-        .name = ITEM_NAME("光之黏土"),
+        .name = ITEM_NAME("[Light Clay]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -9946,9 +10223,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_LIGHT_CLAY,
         .description = COMPOUND_STRING(
-			"当携带后使出光墙\n"
-			"或反射壁时，效果\n"
-			"会持续得更长。"),
+            "Barrier moves\n"
+            "like [Light Screen]\n"
+            "last longer."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9960,7 +10237,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LIFE_ORB] =
     {
-        .name = ITEM_NAME("生命宝珠"),
+        .name = ITEM_NAME("[Life Orb]"),
     #if I_PRICE >= GEN_9
         .price = 50000,
     #elif I_PRICE >= GEN_7
@@ -9970,9 +10247,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_LIFE_ORB,
         .description = COMPOUND_STRING(
-			"携带后，虽然每次\n"
-			"攻击时HP减少，\n"
-			"但威力会提高。"),
+            "Boosts moves, but\n"
+            "cuts HP when the\n"
+            "holder lands hits."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -9984,7 +10261,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWER_HERB] =
     {
-        .name = ITEM_NAME("强力香草"),
+        .name = ITEM_NAME("[Power Herb]"),
     #if I_PRICE >= GEN_9
         .price = 30000,
     #elif I_PRICE >= GEN_7
@@ -9994,9 +10271,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_POWER_HERB,
         .description = COMPOUND_STRING(
-			"携带宝可梦可有1\n"
-			"次机会直接使出需\n"
-			"要蓄力的招式。"),
+            "Allows immediate\n"
+            "use of a move that\n"
+            "requires charging."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10008,7 +10285,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FOCUS_SASH] =
     {
-        .name = ITEM_NAME("气势披带"),
+        .name = ITEM_NAME("[Focus Sash]"),
+        .pluralName = ITEM_PLURAL_NAME("[Focus Sashes]"),
     #if I_PRICE >= GEN_9
         .price = 50000,
     #elif I_PRICE >= GEN_7
@@ -10018,9 +10296,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FOCUS_SASH,
         .description = COMPOUND_STRING(
-			"满HP时即使受致\n"
-			"命伤，也能以1H\n"
-			"P撑过去1次。"),
+            "If the holder has\n"
+            "full HP, it endures\n"
+            "one KO with 1 HP."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10032,7 +10310,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ZOOM_LENS] =
     {
-        .name = ITEM_NAME("对焦镜"),
+        .name = ITEM_NAME("[Zoom Lens]"),
+        .pluralName = ITEM_PLURAL_NAME("[Zoom Lenses]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -10043,9 +10322,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ZOOM_LENS,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"当携带宝可梦比对\n"
-			"手行动迟缓时，招\n"
-			"式会容易命中。"),
+            "Boosts accuracy if\n"
+            "the holder moves\n"
+            "after the foe."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10057,7 +10336,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_METRONOME] =
     {
-        .name = ITEM_NAME("节拍器"),
+        .name = ITEM_NAME("[Metronome]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -10068,9 +10347,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_METRONOME,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"携带后，连续使出\n"
-			"相同招式时，威力\n"
-			"就会提高。"),
+            "Boosts the power\n"
+            "of a move that is\n"
+            "used repeatedly."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10082,7 +10361,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_IRON_BALL] =
     {
-        .name = ITEM_NAME("黑色铁球"),
+        .name = ITEM_NAME("[Iron Ball]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -10092,10 +10371,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_IRON_BALL,
         .description = COMPOUND_STRING(
-			"携带后速度降低。\n"
-			"飞行或飘浮宝可梦\n"
-			"会被地面招式击中\n"
-			"。"),
+            "Cuts [Speed] and\n"
+            "makes [Ground] moves\n"
+            "hit the holder."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10107,7 +10385,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LAGGING_TAIL] =
     {
-        .name = ITEM_NAME("后攻之尾"),
+        .name = ITEM_NAME("[Lagging Tail]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -10117,9 +10395,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_LAGGING_TAIL,
         .description = COMPOUND_STRING(
-			"非常沉重的某种尾\n"
-			"巴。携带后，行动\n"
-			"会比平时更加迟缓。"),
+            "An item that makes\n"
+            "the holder move\n"
+            "slower than usual."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10131,7 +10409,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DESTINY_KNOT] =
     {
-        .name = ITEM_NAME("红线"),
+        .name = ITEM_NAME("[Destiny Knot]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -10141,9 +10419,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_DESTINY_KNOT,
         .description = COMPOUND_STRING(
-			"携带后，在自己着\n"
-			"迷时能让对手也着\n"
-			"迷的红色细线。"),
+            "If the holder falls\n"
+            "in love, the foe\n"
+            "does too."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10155,7 +10433,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLACK_SLUDGE] =
     {
-        .name = ITEM_NAME("黑色污泥"),
+        .name = ITEM_NAME("[Black Sludge]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -10165,9 +10443,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_BLACK_SLUDGE,
         .description = COMPOUND_STRING(
-			"携带后毒宝可梦会\n"
-			"缓回HP。其他属\n"
-			"性HP则会减少。"),
+            "Gradually restores\n"
+            "[Poison]-types' HP.\n"
+            "Damages all others."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10179,7 +10457,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRIP_CLAW] =
     {
-        .name = ITEM_NAME("紧缠钩爪"),
+        .name = ITEM_NAME("[Grip Claw]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -10189,9 +10467,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_GRIP_CLAW,
         .description = COMPOUND_STRING(
-			"携带后，绑紧紧束\n"
-			"等招式的回合数会\n"
-			"增加。"),
+            "Multi-turn moves\n"
+            "like [Bind] and [Wrap]\n"
+            "last longer."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10203,7 +10481,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STICKY_BARB] =
     {
-        .name = ITEM_NAME("附着针"),
+        .name = ITEM_NAME("[Sticky Barb]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -10213,9 +10491,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_STICKY_BARB,
         .description = COMPOUND_STRING(
-			"携带后，每回合都\n"
-			"会受伤。有时也会\n"
-			"附到触碰对手上。"),
+            "Damages the holder\n"
+            "each turn. Latches\n"
+            "on from contact."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10227,7 +10505,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHED_SHELL] =
     {
-        .name = ITEM_NAME("美丽空壳"),
+        .name = ITEM_NAME("[Shed Shell]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -10237,9 +10515,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SHED_SHELL,
         .description = COMPOUND_STRING(
-			"结实坚硬的空壳。\n"
-			"携带宝可梦必定可\n"
-			"以换下。"),
+            "Enables the holder\n"
+            "to switch out\n"
+            "without fail."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10251,7 +10529,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BIG_ROOT] =
     {
-        .name = ITEM_NAME("大根茎"),
+        .name = ITEM_NAME("[Big Root]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -10262,9 +10540,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_BIG_ROOT,
         .holdEffectParam = 30,
         .description = COMPOUND_STRING(
-			"携带后，吸取类招\n"
-			"式能更多地回复自\n"
-			"己的HP。"),
+            "Boosts the amount\n"
+            "of HP restored from\n"
+            "HP-stealing moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10276,7 +10554,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAZOR_CLAW] =
     {
-        .name = ITEM_NAME("锐利之爪"),
+        .name = ITEM_NAME("[Razor Claw]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -10286,9 +10564,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SCOPE_LENS,
         .description = COMPOUND_STRING(
-			"尖锐的爪子。携带\n"
-			"后，招式会变得容\n"
-			"易击中要害。"),
+            "A held item that\n"
+            "improves the\n"
+            "critical-hit rate."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -10301,7 +10579,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAZOR_FANG] =
     {
-        .name = ITEM_NAME("锐利之牙"),
+        .name = ITEM_NAME("[Razor Fang]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -10312,9 +10590,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_FLINCH,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后进行攻击，\n"
-			"在造成伤害时，有\n"
-			"时会让对手畏缩。"),
+            "A held item that\n"
+            "may cause flinching\n"
+            "when the foe is hit."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = EVO_HELD_ITEM_TYPE,
@@ -10327,7 +10605,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EVIOLITE] =
     {
-        .name = ITEM_NAME("进化奇石"),
+        .name = ITEM_NAME("[Eviolite]"),
     #if I_PRICE >= GEN_9
         .price = 50000,
     #elif I_PRICE >= GEN_7
@@ -10338,9 +10616,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EVIOLITE,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-			"携带后，还能进化\n"
-			"的宝可梦的防御和\n"
-			"特防就会提高。"),
+            "Ups the defensive\n"
+            "stats of [Pokémon]\n"
+            "that can evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10352,7 +10630,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLOAT_STONE] =
     {
-        .name = ITEM_NAME("轻石"),
+        .name = ITEM_NAME("[Float Stone]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -10362,9 +10640,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_FLOAT_STONE,
         .description = COMPOUND_STRING(
-			"非常轻的石头。携\n"
-			"带后，宝可梦的体\n"
-			"重会变轻。"),
+            "A light stone that\n"
+            "reduces the weight\n"
+            "of the holder."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10376,7 +10654,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROCKY_HELMET] =
     {
-        .name = ITEM_NAME("凸凸头盔"),
+        .name = ITEM_NAME("[Rocky Helmet]"),
     #if I_PRICE >= GEN_9
         .price = 50000,
     #elif I_PRICE >= GEN_7
@@ -10387,9 +10665,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_ROCKY_HELMET,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"携带后，在受到打\n"
-			"击招式攻击时，能\n"
-			"给予对手伤害。"),
+            "Damages foes that\n"
+            "make contact with\n"
+            "the holder."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10401,7 +10679,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AIR_BALLOON] =
     {
-        .name = ITEM_NAME("气球"),
+        .name = ITEM_NAME("[Air Balloon]"),
     #if I_PRICE >= GEN_9
         .price = 15000,
     #elif I_PRICE >= GEN_7
@@ -10412,9 +10690,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_AIR_BALLOON,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"携带后，宝可梦会\n"
-			"浮在空中。受到攻\n"
-			"击就会破裂。"),
+            "Makes the holder\n"
+            "float, but bursts\n"
+            "if hit by an attack."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10426,7 +10704,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RED_CARD] =
     {
-        .name = ITEM_NAME("红牌"),
+        .name = ITEM_NAME("[Red Card]"),
     #if I_PRICE >= GEN_9
         .price = 3000,
     #elif I_PRICE >= GEN_7
@@ -10437,9 +10715,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RED_CARD,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"携带后，能让用了\n"
-			"招式的对手退场的\n"
-			"卡片。"),
+            "Foes that hit the\n"
+            "holder are removed\n"
+            "from the battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10451,7 +10729,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RING_TARGET] =
     {
-        .name = ITEM_NAME("标靶"),
+        .name = ITEM_NAME("[Ring Target]"),
     #if I_PRICE >= GEN_9
         .price = 10000,
     #elif I_PRICE >= GEN_7
@@ -10462,9 +10740,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_RING_TARGET,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"原本因属性而免疫\n"
-			"的招式现在能够击\n"
-			"中自己。"),
+            "Moves that have no\n"
+            "effect due to type\n"
+            "will hit the holder."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10476,7 +10754,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BINDING_BAND] =
     {
-        .name = ITEM_NAME("紧绑束带"),
+        .name = ITEM_NAME("[Binding Band]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -10486,9 +10764,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_BINDING_BAND,
         .description = COMPOUND_STRING(
-			"携带后，绑紧招式\n"
-			"的威力会变强的束\n"
-			"带。"),
+            "Boosts the power\n"
+            "of the holder's\n"
+            "binding moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10500,7 +10778,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EJECT_BUTTON] =
     {
-        .name = ITEM_NAME("逃脱按键"),
+        .name = ITEM_NAME("[Eject Button]"),
     #if I_PRICE >= GEN_9
         .price = 30000,
     #elif I_PRICE >= GEN_7
@@ -10511,9 +10789,9 @@ const struct ItemInfo gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_EJECT_BUTTON,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"携带宝可梦如果受\n"
-			"到招式攻击，就能\n"
-			"换下脱战。"),
+            "If the holder is\n"
+            "hit, it will be\n"
+            "switched out."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10525,14 +10803,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WEAKNESS_POLICY] =
     {
-        .name = ITEM_NAME("弱点保险"),
+        .name = ITEM_NAME("[Weakness Policy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Weakness Policies]"),
         .price = (I_PRICE >= GEN_9) ? 50000 : 1000,
         .holdEffect = HOLD_EFFECT_WEAKNESS_POLICY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
-			"被针对弱点时，攻\n"
-			"击和特攻就会大幅\n"
-			"提高。"),
+            "If hit super\n"
+            "effectively, ups\n"
+            "offenses sharply."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10544,14 +10823,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ASSAULT_VEST] =
     {
-        .name = ITEM_NAME("突击背心"),
+        .name = ITEM_NAME("[Assault Vest]"),
         .price = (I_PRICE >= GEN_9) ? 50000 : 1000,
         .holdEffect = HOLD_EFFECT_ASSAULT_VEST,
         .holdEffectParam = 50,
         .description = COMPOUND_STRING(
-			"虽然携带后特防会\n"
-			"提高，但会无法使\n"
-			"出变化招式。"),
+            "Boosts [Sp. Def], but\n"
+            "prevents the use\n"
+            "of status moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10563,7 +10842,8 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SAFETY_GOGGLES] =
     {
-        .name = ITEM_NAME("防尘护目镜"),
+        .name = ITEM_NAME("[Safety Goggles]"),
+        .pluralName = ITEM_PLURAL_NAME("[Safety Goggles]"),
     #if I_PRICE >= GEN_9
         .price = 20000,
     #elif I_PRICE >= GEN_7
@@ -10573,9 +10853,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_SAFETY_GOGGLES,
         .description = COMPOUND_STRING(
-			"能防御天气伤害和\n"
-			"粉末招式效果的护\n"
-			"目镜。"),
+            "Protects from\n"
+            "weather damage,\n"
+            "powder and spores."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10587,7 +10867,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ADRENALINE_ORB] =
     {
-        .name = ITEM_NAME("胆怯球"),
+        .name = ITEM_NAME("[Adrenaline Orb]"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE == GEN_8
@@ -10597,8 +10877,9 @@ const struct ItemInfo gItemsInfo[] =
     #endif
         .holdEffect = HOLD_EFFECT_ADRENALINE_ORB,
         .description = COMPOUND_STRING(
-			"携带后，在受到威\n"
-			"吓时速度会提高。"),
+            "This orb raises\n"
+            "[Speed] if the holder\n"
+            "is intimidated."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10610,13 +10891,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TERRAIN_EXTENDER] =
     {
-        .name = ITEM_NAME("大地膜"),
+        .name = ITEM_NAME("[Terrain Extender]"),
         .price = (I_PRICE >= GEN_9) ? 15000 : 4000,
         .holdEffect = HOLD_EFFECT_TERRAIN_EXTENDER,
         .description = COMPOUND_STRING(
-			"当携带后展开场地\n"
-			"时，持续时间会比\n"
-			"平时更长。"),
+            "Extends terrain\n"
+            "duration when the\n"
+            "holder summons it."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10628,13 +10909,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PROTECTIVE_PADS] =
     {
-        .name = ITEM_NAME("部位护具"),
+        .name = ITEM_NAME("[Protective Pads]"),
+        .pluralName = ITEM_PLURAL_NAME("[Protective Pads]"),
         .price = (I_PRICE >= GEN_9) ? 15000 : 4000,
         .holdEffect = HOLD_EFFECT_PROTECTIVE_PADS,
         .description = COMPOUND_STRING(
-			"不会受到触碰攻击\n"
-			"对手时本应受到的\n"
-			"效果。"),
+            "Protects from\n"
+            "effects triggered\n"
+            "by making contact."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10646,13 +10928,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_THROAT_SPRAY] =
     {
-        .name = ITEM_NAME("爽喉喷雾"),
+        .name = ITEM_NAME("[Throat Spray]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_THROAT_SPRAY,
         .description = COMPOUND_STRING(
-			"使用声音相关的招\n"
-			"式时，特攻会提高\n"
-			"。"),
+            "Raises [Sp. Atk] if\n"
+            "the holder uses a\n"
+            "sound-based move."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10664,13 +10946,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EJECT_PACK] =
     {
-        .name = ITEM_NAME("避难背包"),
+        .name = ITEM_NAME("[Eject Pack]"),
         .price = (I_PRICE >= GEN_9) ? 30000 : 4000,
         .holdEffect = HOLD_EFFECT_EJECT_PACK,
         .description = COMPOUND_STRING(
-			"当携带后能力下降\n"
-			"时，同行宝可梦就\n"
-			"会自动替换上场。"),
+            "If the holder's\n"
+            "stats are lowered,\n"
+            "it'll be switched."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10682,12 +10964,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEAVY_DUTY_BOOTS] =
     {
-        .name = ITEM_NAME("厚底靴"),
+        .name = ITEM_NAME("[Heavy-Duty Boots]"),
+        .pluralName = ITEM_PLURAL_NAME("[Heavy-Duty Boots]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_HEAVY_DUTY_BOOTS,
         .description = COMPOUND_STRING(
-			"不受脚下陷阱等的\n"
-			"影响。"),
+            "Protects from the\n"
+            "effects of traps\n"
+            "set on the field."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10699,13 +10983,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLUNDER_POLICY] =
     {
-        .name = ITEM_NAME("打空保险"),
+        .name = ITEM_NAME("[Blunder Policy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Blunder Policies]"),
         .price = (I_PRICE >= GEN_9) ? 30000 : 4000,
         .holdEffect = HOLD_EFFECT_BLUNDER_POLICY,
         .description = COMPOUND_STRING(
-			"招式因命中率影响\n"
-			"而落空时，速度会\n"
-			"大幅提高。"),
+            "Sharply ups [Speed]\n"
+            "if a move misses\n"
+            "due to accuracy."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10717,13 +11002,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROOM_SERVICE] =
     {
-        .name = ITEM_NAME("客房服务"),
+        .name = ITEM_NAME("[Room Service]"),
         .price = (I_PRICE >= GEN_9) ? 20000 : 4000,
         .holdEffect = HOLD_EFFECT_ROOM_SERVICE,
         .description = COMPOUND_STRING(
-			"携带后，在戏法空\n"
-			"间使用时，速度会\n"
-			"下降。"),
+            "Lowers the holder's\n"
+            "[Speed] when [Trick]\n"
+            "[Room] takes effect."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10735,13 +11020,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_UTILITY_UMBRELLA] =
     {
-        .name = ITEM_NAME("万能伞"),
+        .name = ITEM_NAME("[Utility Umbrella]"),
         .price = (I_PRICE >= GEN_9) ? 15000 : 4000,
         .holdEffect = HOLD_EFFECT_UTILITY_UMBRELLA,
         .description = COMPOUND_STRING(
-			"携带它的宝可梦将\n"
-			"不受各种天气的影\n"
-			"响。"),
+            "Protects from the\n"
+            "effects of rain\n"
+            "and harsh sunlight."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -10755,12 +11040,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHERI_BERRY] =
     {
-        .name = ITEM_NAME("樱子果"),
+        .name = ITEM_NAME("[Cheri Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Cheri Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_PAR,
         .description = COMPOUND_STRING(
-			"携带后，可以治愈\n"
-			"麻痹。"),
+            "A held item that\n"
+            "heals paralysis\n"
+            "in battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10773,12 +11060,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHESTO_BERRY] =
     {
-        .name = ITEM_NAME("零余果"),
+        .name = ITEM_NAME("[Chesto Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Chesto Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_SLP,
         .description = COMPOUND_STRING(
-			"携带后，可以治愈\n"
-			"睡眠。"),
+            "A held item that\n"
+            "awakens [Pokémon]\n"
+            "in battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10791,12 +11080,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PECHA_BERRY] =
     {
-        .name = ITEM_NAME("桃桃果"),
+        .name = ITEM_NAME("[Pecha Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Pecha Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_PSN,
         .description = COMPOUND_STRING(
-			"携带后，可以治愈\n"
-			"中毒。"),
+            "A held item that\n"
+            "heals poisoning\n"
+            "in battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10809,12 +11100,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAWST_BERRY] =
     {
-        .name = ITEM_NAME("莓莓果"),
+        .name = ITEM_NAME("[Rawst Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rawst Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_BRN,
         .description = COMPOUND_STRING(
-			"携带后，可以治愈\n"
-			"灼伤。"),
+            "A held item that\n"
+            "heals a burn in\n"
+            "battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10827,12 +11120,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ASPEAR_BERRY] =
     {
-        .name = ITEM_NAME("利木果"),
+        .name = ITEM_NAME("[Aspear Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Aspear Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_FRZ,
         .description = COMPOUND_STRING(
-			"携带后，可以治愈\n"
-			"冰冻。"),
+            "A held item that\n"
+        #if B_USE_FROSTBITE
+            "heals frostbite\n"
+        #else
+            "defrosts [Pokémon]\n"
+        #endif
+            "in battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10845,13 +11144,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LEPPA_BERRY] =
     {
-        .name = ITEM_NAME("苹野果"),
+        .name = ITEM_NAME("[Leppa Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Leppa Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESTORE_PP,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，可以回复\n"
-			"10PP。"),
+            "A held item that\n"
+            "restores 10 PP in\n"
+            "battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU_MOVES,
         .fieldUseFunc = ItemUseOutOfBattle_PPRecovery,
@@ -10864,13 +11165,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ORAN_BERRY] =
     {
-        .name = ITEM_NAME("橙橙果"),
+        .name = ITEM_NAME("[Oran Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Oran Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESTORE_HP,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-			"携带后，可以回复\n"
-			"10HP。"),
+            "A held item that\n"
+            "restores 10 HP in\n"
+            "battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10883,12 +11186,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PERSIM_BERRY] =
     {
-        .name = ITEM_NAME("柿仔果"),
+        .name = ITEM_NAME("[Persim Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Persim Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_CONFUSION,
         .description = COMPOUND_STRING(
-			"携带后，可以治愈\n"
-			"混乱。"),
+            "A held item that\n"
+            "heals confusion\n"
+            "in battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -10901,12 +11206,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUM_BERRY] =
     {
-        .name = ITEM_NAME("木子果"),
+        .name = ITEM_NAME("[Lum Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Lum Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CURE_STATUS,
         .description = COMPOUND_STRING(
-			"携带后，可以治愈\n"
-			"所有异常状态。"),
+            "A held item that\n"
+            "heals any status\n"
+            "problem in battle."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10919,13 +11226,24 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SITRUS_BERRY] =
     {
-        .name = ITEM_NAME("文柚果"),
+        .name = ITEM_NAME("[Sitrus Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Sitrus Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
+    #if I_SITRUS_BERRY_HEAL >= GEN_4
         .holdEffect = HOLD_EFFECT_RESTORE_PCT_HP,
         .holdEffectParam = 25,
         .description = COMPOUND_STRING(
-			"携带后，可以回复\n"
-			"少量HP。"),
+            "A held item that\n"
+            "restores a little\n"
+            "HP in battle."),
+    #else
+        .holdEffect = HOLD_EFFECT_RESTORE_HP,
+        .holdEffectParam = 30,
+        .description = COMPOUND_STRING(
+            "A held item that\n"
+            "restores 30 HP in\n"
+            "battle."),
+    #endif
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
@@ -10938,15 +11256,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIGY_BERRY] =
     {
-        .name = ITEM_NAME("勿花果"),
+        .name = ITEM_NAME("[Figy Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Figy Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CONFUSE_FLAVOR,
         .secondaryId = FLAVOR_SPICY,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-			"携带后危机时可以\n"
-			"回复HP。如果\n"
-			"讨厌味道会混乱。"),
+            "Restores HP, but\n"
+            "confuses if the\n"
+            "flavor is hated."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -10957,15 +11276,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WIKI_BERRY] =
     {
-        .name = ITEM_NAME("异奇果"),
+        .name = ITEM_NAME("[Wiki Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Wiki Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CONFUSE_FLAVOR,
         .secondaryId = FLAVOR_DRY,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-			"携带后危机时可以\n"
-			"回复HP。如果\n"
-			"讨厌味道会混乱。"),
+            "Restores HP, but\n"
+            "confuses if the\n"
+            "flavor is hated."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -10976,15 +11296,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAGO_BERRY] =
     {
-        .name = ITEM_NAME("芒芒果"),
+        .name = ITEM_NAME("[Mago Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Mago Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CONFUSE_FLAVOR,
         .secondaryId = FLAVOR_SWEET,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-			"携带后危机时可以\n"
-			"回复HP。如果\n"
-			"讨厌味道会混乱。"),
+            "Restores HP, but\n"
+            "confuses if the\n"
+            "flavor is hated."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -10995,15 +11316,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AGUAV_BERRY] =
     {
-        .name = ITEM_NAME("乐芭果"),
+        .name = ITEM_NAME("[Aguav Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Aguav Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CONFUSE_FLAVOR,
         .secondaryId = FLAVOR_BITTER,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-			"携带后危机时可以\n"
-			"回复HP。如果\n"
-			"讨厌味道会混乱。"),
+            "Restores HP, but\n"
+            "confuses if the\n"
+            "flavor is hated."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11014,15 +11336,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_IAPAPA_BERRY] =
     {
-        .name = ITEM_NAME("芭亚果"),
+        .name = ITEM_NAME("[Iapapa Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Iapapa Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CONFUSE_FLAVOR,
         .secondaryId = FLAVOR_SOUR,
         .holdEffectParam = CONFUSE_BERRY_HEAL_FRACTION,
         .description = COMPOUND_STRING(
-			"携带后危机时可以\n"
-			"回复HP。如果\n"
-			"讨厌味道会混乱。"),
+            "Restores HP, but\n"
+            "confuses if the\n"
+            "flavor is hated."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11033,12 +11356,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAZZ_BERRY] =
     {
-        .name = ITEM_NAME("蔓莓果"),
+        .name = ITEM_NAME("[Razz Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Razz Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨强壮。黄色\n"
-			"的果实有点酸的。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Razz]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11049,12 +11373,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLUK_BERRY] =
     {
-        .name = ITEM_NAME("墨莓果"),
+        .name = ITEM_NAME("[Bluk Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Bluk Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨美丽。蓝色\n"
-			"的果实有点涩的。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Bluk]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11065,12 +11390,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NANAB_BERRY] =
     {
-        .name = ITEM_NAME("蕉香果"),
+        .name = ITEM_NAME("[Nanab Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Nanab Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"捕捉宝可梦时，给\n"
-			"它就能稍微平复一\n"
-			"下情绪。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Nanab]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11081,12 +11407,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WEPEAR_BERRY] =
     {
-        .name = ITEM_NAME("西梨果"),
+        .name = ITEM_NAME("[Wepear Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Wepear Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨聪明。绿色\n"
-			"的果实有点苦的。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Wepear]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11097,12 +11424,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PINAP_BERRY] =
     {
-        .name = ITEM_NAME("凰梨果"),
+        .name = ITEM_NAME("[Pinap Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Pinap Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨强壮。黄色\n"
-			"的果实有点酸的。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Pinap]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11113,12 +11441,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POMEG_BERRY] =
     {
-        .name = ITEM_NAME("榴石果"),
+        .name = ITEM_NAME("[Pomeg Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Pomeg Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"给宝可梦后会变得\n"
-			"容易亲密，但HP\n"
-			"基础点数会降低。"),
+            "Makes a [Pokémon]\n"
+            "friendly but lowers\n"
+            "base HP."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11130,12 +11459,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KELPSY_BERRY] =
     {
-        .name = ITEM_NAME("藻根果"),
+        .name = ITEM_NAME("[Kelpsy Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Kelpsy Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"给宝可梦后会变得\n"
-			"容易亲密，但攻击\n"
-			"基础点数会降低。"),
+            "Makes a [Pokémon]\n"
+            "friendly but lowers\n"
+            "base [Attack]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11147,12 +11477,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_QUALOT_BERRY] =
     {
-        .name = ITEM_NAME("比巴果"),
+        .name = ITEM_NAME("[Qualot Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Qualot Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"给宝可梦后会变得\n"
-			"容易亲密，但防御\n"
-			"基础点数会降低。"),
+            "Makes a [Pokémon]\n"
+            "friendly but lowers\n"
+            "base [Defense]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11164,12 +11495,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HONDEW_BERRY] =
     {
-        .name = ITEM_NAME("哈密果"),
+        .name = ITEM_NAME("[Hondew Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Hondew Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"给宝可梦后会变得\n"
-			"容易亲密，但特攻\n"
-			"基础点数会降低。"),
+            "Makes a [Pokémon]\n"
+            "friendly but lowers\n"
+            "base [Sp. Atk]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11181,12 +11513,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GREPA_BERRY] =
     {
-        .name = ITEM_NAME("萄葡果"),
+        .name = ITEM_NAME("[Grepa Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Grepa Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"给宝可梦后会变得\n"
-			"容易亲密，但特防\n"
-			"基础点数会降低。"),
+            "Makes a [Pokémon]\n"
+            "friendly but lowers\n"
+            "base [Sp. Def]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11198,12 +11531,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TAMATO_BERRY] =
     {
-        .name = ITEM_NAME("茄番果"),
+        .name = ITEM_NAME("[Tamato Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Tamato Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"给宝可梦后会变得\n"
-			"容易亲密，但速度\n"
-			"基础点数会降低。"),
+            "Makes a [Pokémon]\n"
+            "friendly but lowers\n"
+            "base [Speed]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ReduceEV,
@@ -11215,12 +11549,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CORNN_BERRY] =
     {
-        .name = ITEM_NAME("玉黍果"),
+        .name = ITEM_NAME("[Cornn Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Cornn Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨美丽。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Cornn]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11231,12 +11566,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAGOST_BERRY] =
     {
-        .name = ITEM_NAME("岳竹果"),
+        .name = ITEM_NAME("[Magost Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Magost Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨可爱。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Magost]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11247,12 +11583,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RABUTA_BERRY] =
     {
-        .name = ITEM_NAME("茸丹果"),
+        .name = ITEM_NAME("[Rabuta Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rabuta Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨聪明。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Rabuta]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11263,12 +11600,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NOMEL_BERRY] =
     {
-        .name = ITEM_NAME("檬柠果"),
+        .name = ITEM_NAME("[Nomel Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Nomel Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨强壮。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Nomel]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11279,12 +11617,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SPELON_BERRY] =
     {
-        .name = ITEM_NAME("刺角果"),
+        .name = ITEM_NAME("[Spelon Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Spelon Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨可爱。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Spelon]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11295,12 +11634,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PAMTRE_BERRY] =
     {
-        .name = ITEM_NAME("椰木果"),
+        .name = ITEM_NAME("[Pamtre Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Pamtre Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨美丽。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Pamtre]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11311,12 +11651,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATMEL_BERRY] =
     {
-        .name = ITEM_NAME("瓜西果"),
+        .name = ITEM_NAME("[Watmel Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Watmel Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨聪明。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Watmel]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11327,12 +11668,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DURIN_BERRY] =
     {
-        .name = ITEM_NAME("金枕果"),
+        .name = ITEM_NAME("[Durin Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Durin Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨聪明。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Durin]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11343,12 +11685,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BELUE_BERRY] =
     {
-        .name = ITEM_NAME("靛莓果"),
+        .name = ITEM_NAME("[Belue Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Belue Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"可用于制作宝可方\n"
-			"块打磨美丽。在其\n"
-			"他地区很少见。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow [Belue]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11359,14 +11702,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHILAN_BERRY] =
     {
-        .name = ITEM_NAME("灯浆果"),
+        .name = ITEM_NAME("[Chilan Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Chilan Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_NORMAL,
         .description = COMPOUND_STRING(
-			"受到一般属性招式\n"
-			"攻击时，能令其威\n"
-			"力减弱。"),
+            "A held item that\n"
+            "weakens one\n"
+            "[Normal]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11377,14 +11721,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_OCCA_BERRY] =
     {
-        .name = ITEM_NAME("巧可果"),
+        .name = ITEM_NAME("[Occa Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Occa Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FIRE,
         .description = COMPOUND_STRING(
-			"受效果绝佳的火属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Fire]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11395,14 +11740,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PASSHO_BERRY] =
     {
-        .name = ITEM_NAME("千香果"),
+        .name = ITEM_NAME("[Passho Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Passho Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_WATER,
         .description = COMPOUND_STRING(
-			"受效果绝佳的水属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Water]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11413,14 +11759,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WACAN_BERRY] =
     {
-        .name = ITEM_NAME("烛木果"),
+        .name = ITEM_NAME("[Wacan Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Wacan Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_ELECTRIC,
         .description = COMPOUND_STRING(
-			"受效果绝佳的电属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Electric] move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11431,14 +11778,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RINDO_BERRY] =
     {
-        .name = ITEM_NAME("罗子果"),
+        .name = ITEM_NAME("[Rindo Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rindo Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_GRASS,
         .description = COMPOUND_STRING(
-			"受效果绝佳的草属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Grass]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11449,14 +11797,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_YACHE_BERRY] =
     {
-        .name = ITEM_NAME("番荔果"),
+        .name = ITEM_NAME("[Yache Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Yache Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_ICE,
         .description = COMPOUND_STRING(
-			"受效果绝佳的冰属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Ice]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11467,14 +11816,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHOPLE_BERRY] =
     {
-        .name = ITEM_NAME("莲蒲果"),
+        .name = ITEM_NAME("[Chople Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Chople Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FIGHTING,
         .description = COMPOUND_STRING(
-			"受效果绝佳的格斗\n"
-			"属性招式攻击时，\n"
-			"能令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Fighting] move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11485,14 +11835,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KEBIA_BERRY] =
     {
-        .name = ITEM_NAME("通通果"),
+        .name = ITEM_NAME("[Kebia Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Kebia Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_POISON,
         .description = COMPOUND_STRING(
-			"受效果绝佳的毒属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Poison]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11503,14 +11854,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHUCA_BERRY] =
     {
-        .name = ITEM_NAME("腰木果"),
+        .name = ITEM_NAME("[Shuca Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Shuca Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_GROUND,
         .description = COMPOUND_STRING(
-			"受效果绝佳的地面\n"
-			"属性招式攻击时，\n"
-			"能令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Ground]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11521,14 +11873,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_COBA_BERRY] =
     {
-        .name = ITEM_NAME("棱瓜果"),
+        .name = ITEM_NAME("[Coba Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Coba Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FLYING,
         .description = COMPOUND_STRING(
-			"受效果绝佳的飞行\n"
-			"属性招式攻击时，\n"
-			"能令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Flying]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11539,14 +11892,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PAYAPA_BERRY] =
     {
-        .name = ITEM_NAME("福禄果"),
+        .name = ITEM_NAME("[Payapa Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Payapa Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_PSYCHIC,
         .description = COMPOUND_STRING(
-			"受效果绝佳的超能\n"
-			"属性招式攻击时，\n"
-			"能令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Psychic]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11557,14 +11911,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TANGA_BERRY] =
     {
-        .name = ITEM_NAME("扁樱果"),
+        .name = ITEM_NAME("[Tanga Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Tanga Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_BUG,
         .description = COMPOUND_STRING(
-			"受效果绝佳的虫属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Bug]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11575,14 +11930,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHARTI_BERRY] =
     {
-        .name = ITEM_NAME("草蚕果"),
+        .name = ITEM_NAME("[Charti Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Charti Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_ROCK,
         .description = COMPOUND_STRING(
-			"受效果绝佳的岩石\n"
-			"属性招式攻击时，\n"
-			"能令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Rock]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11593,14 +11949,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KASIB_BERRY] =
     {
-        .name = ITEM_NAME("佛柑果"),
+        .name = ITEM_NAME("[Kasib Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Kasib Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_GHOST,
         .description = COMPOUND_STRING(
-			"受效果绝佳的幽灵\n"
-			"属性招式攻击时，\n"
-			"能令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Ghost]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11611,14 +11968,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HABAN_BERRY] =
     {
-        .name = ITEM_NAME("莓榴果"),
+        .name = ITEM_NAME("[Haban Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Haban Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_DRAGON,
         .description = COMPOUND_STRING(
-			"受效果绝佳的龙属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Dragon]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11629,14 +11987,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_COLBUR_BERRY] =
     {
-        .name = ITEM_NAME("刺耳果"),
+        .name = ITEM_NAME("[Colbur Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Colbur Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_DARK,
         .description = COMPOUND_STRING(
-			"受效果绝佳的恶属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Dark]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11647,14 +12006,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BABIRI_BERRY] =
     {
-        .name = ITEM_NAME("霹霹果"),
+        .name = ITEM_NAME("[Babiri Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Babiri Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_STEEL,
         .description = COMPOUND_STRING(
-			"受效果绝佳的钢属\n"
-			"性招式攻击时，能\n"
-			"令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Steel]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11665,14 +12025,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROSELI_BERRY] =
     {
-        .name = ITEM_NAME("洛玫果"),
+        .name = ITEM_NAME("[Roseli Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Roseli Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RESIST_BERRY,
         .holdEffectParam = TYPE_FAIRY,
         .description = COMPOUND_STRING(
-			"受效果绝佳的妖精\n"
-			"属性招式攻击时，\n"
-			"能令其威力减弱。"),
+            "Weakens one\n"
+            "supereffective\n"
+            "[Fairy]-type move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11683,14 +12044,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LIECHI_BERRY] =
     {
-        .name = ITEM_NAME("枝荔果"),
+        .name = ITEM_NAME("[Liechi Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Liechi Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_ATTACK_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"自己的攻击就会提\n"
-			"高。"),
+            "A held item that\n"
+            "raises [Attack] in\n"
+            "a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11701,14 +12063,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GANLON_BERRY] =
     {
-        .name = ITEM_NAME("龙睛果"),
+        .name = ITEM_NAME("[Ganlon Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Ganlon Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_DEFENSE_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"自己的防御就会提\n"
-			"高。"),
+            "A held item that\n"
+            "raises [Defense] in\n"
+            "a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11719,14 +12082,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SALAC_BERRY] =
     {
-        .name = ITEM_NAME("沙鳞果"),
+        .name = ITEM_NAME("[Salac Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Salac Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_SPEED_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"自己的速度就会提\n"
-			"高。"),
+            "A held item that\n"
+            "raises [Speed] in\n"
+            "a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11737,14 +12101,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PETAYA_BERRY] =
     {
-        .name = ITEM_NAME("龙火果"),
+        .name = ITEM_NAME("[Petaya Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Petaya Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_SP_ATTACK_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"自己的特攻就会提\n"
-			"高。"),
+            "A held item that\n"
+            "raises [Sp. Atk] in\n"
+            "a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11755,14 +12120,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_APICOT_BERRY] =
     {
-        .name = ITEM_NAME("杏仔果"),
+        .name = ITEM_NAME("[Apicot Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Apicot Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_SP_DEFENSE_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"自己的特防就会提\n"
-			"高。"),
+            "A held item that\n"
+            "raises [Sp. Def] in\n"
+            "a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11773,14 +12139,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LANSAT_BERRY] =
     {
-        .name = ITEM_NAME("兰萨果"),
+        .name = ITEM_NAME("[Lansat Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Lansat Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CRITICAL_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"攻击会变得容易击\n"
-			"中要害。"),
+            "A held item that\n"
+            "ups the critical-\n"
+            "hit rate in a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11791,14 +12158,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STARF_BERRY] =
     {
-        .name = ITEM_NAME("星桃果"),
+        .name = ITEM_NAME("[Starf Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Starf Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_RANDOM_STAT_UP,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"某一项能力就会大\n"
-			"幅提高。"),
+            "A held item that\n"
+            "sharply raises a\n"
+            "stat in a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11809,13 +12177,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ENIGMA_BERRY] =
     {
-        .name = ITEM_NAME("谜芝果"),
+        .name = ITEM_NAME("[Enigma Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Enigma Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_ENIGMA_BERRY,
         .description = COMPOUND_STRING(
-			"受效果绝佳的招式\n"
-			"攻击时，可以回复\n"
-			"HP。"),
+            "Restores HP when\n"
+            "hit by a super\n"
+            "effective move."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11826,14 +12195,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MICLE_BERRY] =
     {
-        .name = ITEM_NAME("奇秘果"),
+        .name = ITEM_NAME("[Micle Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Micle Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_MICLE_BERRY,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"招式的命中率仅会\n"
-			"提高1次。"),
+            "A held item that\n"
+            "boosts accuracy in\n"
+            "a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11844,14 +12214,15 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CUSTAP_BERRY] =
     {
-        .name = ITEM_NAME("释陀果"),
+        .name = ITEM_NAME("[Custap Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Custap Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_CUSTAP_BERRY,
         .holdEffectParam = 4,
         .description = COMPOUND_STRING(
-			"携带后，危机时，\n"
-			"行动仅会变快1次\n"
-			"。"),
+            "The holder gets\n"
+            "to move first just\n"
+            "once in a pinch."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11862,13 +12233,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_JABOCA_BERRY] =
     {
-        .name = ITEM_NAME("嘉珍果"),
+        .name = ITEM_NAME("[Jaboca Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Jaboca Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_JABOCA_BERRY,
         .description = COMPOUND_STRING(
-			"携带后，在受到物\n"
-			"理招式攻击时，能\n"
-			"给予对手伤害。"),
+            "If hit by a physical\n"
+            "move, the foe will\n"
+            "also take damage."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11879,13 +12251,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROWAP_BERRY] =
     {
-        .name = ITEM_NAME("雾莲果"),
+        .name = ITEM_NAME("[Rowap Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rowap Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_ROWAP_BERRY,
         .description = COMPOUND_STRING(
-			"携带后，在受到特\n"
-			"殊招式攻击时，能\n"
-			"给予对手伤害。"),
+            "If hit by a special\n"
+            "move, the foe will\n"
+            "also take damage."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11896,13 +12269,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KEE_BERRY] =
     {
-        .name = ITEM_NAME("亚开果"),
+        .name = ITEM_NAME("[Kee Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Kee Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_KEE_BERRY,
         .description = COMPOUND_STRING(
-			"携带后，在受到物\n"
-			"理招式攻击时，防\n"
-			"御就会提高。"),
+            "If hit by a physical\n"
+            "move, it raises the\n"
+            "holder's [Defense]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11913,13 +12287,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MARANGA_BERRY] =
     {
-        .name = ITEM_NAME("香罗果"),
+        .name = ITEM_NAME("[Maranga Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Maranga Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .holdEffect = HOLD_EFFECT_MARANGA_BERRY,
         .description = COMPOUND_STRING(
-			"携带后，在受到特\n"
-			"殊招式攻击时，特\n"
-			"防就会提高。"),
+            "If hit by a special\n"
+            "move, it raises the\n"
+            "holder's [Sp. Def]."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -11930,12 +12305,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ENIGMA_BERRY_E_READER] =
     {
-        .name = ITEM_NAME("谜芝果"),
+        .name = ITEM_NAME("[Enigma Berry]"),
+        .pluralName = ITEM_PLURAL_NAME("[Enigma Berries]"),
         .price = (I_BERRY_PRICE >= GEN_8) ? 80 : 20,
         .description = COMPOUND_STRING(
-			"受效果绝佳的招式\n"
-			"攻击时，可以回复\n"
-			"HP。"),
+            "{POKEBLOCK} ingredient.\n"
+            "Plant in loamy soil\n"
+            "to grow a mystery."),
         .pocket = POCKET_BERRIES,
         .type = ITEM_USE_BAG_MENU, // Type handled by ItemUseOutOfBattle_EnigmaBerry
         .fieldUseFunc = ItemUseOutOfBattle_EnigmaBerry,
@@ -11949,12 +12325,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FOCUS_PUNCH] =
     {
-        .name = ITEM_NAME("招式学习器01"),
+        .name = ITEM_NAME("TM01"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"集中精神出拳。\n"
-			"在招式使出前若受\n"
-			"到攻击则会失败。"),
+            "Powerful, but fails\n"
+            "if the user is\n"
+            "hit by the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11963,11 +12339,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DRAGON_CLAW] =
     {
-        .name = ITEM_NAME("招式学习器02"),
+        .name = ITEM_NAME("TM02"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"用尖锐的巨爪劈开\n"
-			"对手进行攻击。"),
+            "Hooks and slashes\n"
+            "the foe with long,\n"
+            "sharp claws."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11976,12 +12353,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_WATER_PULSE] =
     {
-        .name = ITEM_NAME("招式学习器03"),
+        .name = ITEM_NAME("TM03"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"用水的震动攻击\n"
-			"对手，有时会使\n"
-			"对手混乱。"),
+            "Generates an\n"
+            "ultrasonic wave\n"
+            "that may confuse."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -11990,12 +12367,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_CALM_MIND] =
     {
-        .name = ITEM_NAME("招式学习器04"),
+        .name = ITEM_NAME("TM04"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"精心凝神，从而\n"
-			"提高自己的\n"
-			"特攻和特防。"),
+            "Raises [Sp. Atk] and\n"
+            "[Sp. Def] by focusing\n"
+            "the mind."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12004,12 +12381,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ROAR] =
     {
-        .name = ITEM_NAME("招式学习器05"),
+        .name = ITEM_NAME("TM05"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"强制后备宝可梦\n"
-			"上场。若为野生\n"
-			"宝可梦结束战斗。"),
+            "A roar that makes\n"
+            "the foe switch or\n"
+            "ends the battle."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12018,12 +12395,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_TOXIC] =
     {
-        .name = ITEM_NAME("招式学习器06"),
+        .name = ITEM_NAME("TM06"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"让对手陷入剧毒\n"
-			"状态。中毒伤害\n"
-			"会逐渐增加。"),
+            "Poisons the foe\n"
+            "with a toxin that\n"
+            "gradually worsens."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12032,12 +12409,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_HAIL] =
     {
-        .name = ITEM_NAME("招式学习器07"),
+        .name = ITEM_NAME("TM07"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"在5回合内降下冰\n"
-			"雹，非冰属性的宝\n"
-			"可梦会受到伤害。"),
+        #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
+            "Boosts the\n"
+            "[Defense] of [Ice]-\n"
+            "types for 5 turns."),
+        #else
+            "Damages all\n"
+            "types except [Ice]\n"
+            "for 5 turns."),
+        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12046,12 +12429,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BULK_UP] =
     {
-        .name = ITEM_NAME("招式学习器08"),
+        .name = ITEM_NAME("TM08"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"使出全身力气绷紧\n"
-			"肌肉，提高自己\n"
-			"的攻击和防御。"),
+            "Bulks up the body\n"
+            "to raise both\n"
+            "[Attack] & [Defense]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12060,12 +12443,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BULLET_SEED] =
     {
-        .name = ITEM_NAME("招式学习器09"),
+        .name = ITEM_NAME("TM09"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"向对手猛烈地发射\n"
-			"种子攻击。连续\n"
-			"攻击2～5次。"),
+            "Shoots 2 to 5 seeds\n"
+            "in a row to strike\n"
+            "the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12074,12 +12457,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_HIDDEN_POWER] =
     {
-        .name = ITEM_NAME("招式学习器10"),
+        .name = ITEM_NAME("TM10"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"招式的属性会随着\n"
-			"使用此招式的\n"
-			"宝可梦而改变。"),
+            "The type\n"
+            "varies among\n"
+            "different [Pokémon]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12088,12 +12471,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SUNNY_DAY] =
     {
-        .name = ITEM_NAME("招式学习器11"),
+        .name = ITEM_NAME("TM11"),
         .price = 2000,
         .description = COMPOUND_STRING(
-			"在5回合内日照强\n"
-			"烈，提高火属性\n"
-			"招式威力。"),
+            "Boosts the power\n"
+            "of [Fire]-type moves\n"
+            "for 5 turns."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12102,12 +12485,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_TAUNT] =
     {
-        .name = ITEM_NAME("招式学习器12"),
+        .name = ITEM_NAME("TM12"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"使对手愤怒。在3\n"
-			"回合内让对手只能\n"
-			"用攻击类招式。"),
+            "The foe can only\n"
+            "use attack moves\n"
+        #if B_TAUNT_TURNS >= GEN_5
+            "for 3 turns."),
+        #elif B_TAUNT_TURNS == GEN_4
+            "for 2 to 4 turns."),
+        #else
+            "for 2 turns."),
+        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12116,12 +12505,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ICE_BEAM] =
     {
-        .name = ITEM_NAME("招式学习器13"),
+        .name = ITEM_NAME("TM13"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"向对手发射冰冻光\n"
-			"束攻击。有时会让\n"
-			"对手陷入冰冻。"),
+            "Fires an icy cold\n"
+            "beam that may\n"
+        #if B_USE_FROSTBITE
+            "cause frostbite."),
+        #else
+            "freeze the foe."),
+        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12130,12 +12523,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BLIZZARD] =
     {
-        .name = ITEM_NAME("招式学习器14"),
+        .name = ITEM_NAME("TM14"),
         .price = 5500,
         .description = COMPOUND_STRING(
-			"将猛烈的暴风雪刮\n"
-			"向对手攻击。有时\n"
-			"会让对手冰冻。"),
+        #if B_USE_FROSTBITE
+            "A snow-and-wind\n"
+            "attack that may\n"
+            "cause frostbite."),
+        #else
+            "A brutal snow-and-\n"
+            "wind attack that\n"
+            "may freeze the foe."),
+        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12144,12 +12543,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_HYPER_BEAM] =
     {
-        .name = ITEM_NAME("招式学习器15"),
+        .name = ITEM_NAME("TM15"),
         .price = 7500,
         .description = COMPOUND_STRING(
-			"使出强力的攻击，\n"
-			"但是下一回合\n"
-			"自己将无法动弹。"),
+        #if B_SKIP_RECHARGE != GEN_1
+            "Powerful, but needs\n"
+            "recharging the\n"
+            "next turn."),
+        #else
+            "Needs recharging if\n"
+            "it doesn't knock\n"
+            "out the target."),
+        #endif
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12158,12 +12563,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_LIGHT_SCREEN] =
     {
-        .name = ITEM_NAME("招式学习器16"),
+        .name = ITEM_NAME("TM16"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"利用神奇的墙壁，\n"
-			"在5回合内减弱\n"
-			"特殊攻击的伤害。"),
+            "Creates a wall of\n"
+            "light that reduces\n"
+            "special damage."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12172,12 +12577,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PROTECT] =
     {
-        .name = ITEM_NAME("招式学习器17"),
+        .name = ITEM_NAME("TM17"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"完全抵挡对手的\n"
-			"攻击。连续使出\n"
-			"则容易失败。"),
+            "Negates all damage,\n"
+            "but may fail if used\n"
+            "in succession."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12186,12 +12591,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_RAIN_DANCE] =
     {
-        .name = ITEM_NAME("招式学习器18"),
+        .name = ITEM_NAME("TM18"),
         .price = 2000,
         .description = COMPOUND_STRING(
-			"在5回合内一直降\n"
-			"雨，提高水属性\n"
-			"招式威力。"),
+            "Boosts the power\n"
+            "of [Water]-type\n"
+            "moves for 5 turns."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12200,12 +12605,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_GIGA_DRAIN] =
     {
-        .name = ITEM_NAME("招式学习器19"),
+        .name = ITEM_NAME("TM19"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"吸取对手的养分\n"
-			"攻击。可以回复\n"
-			"伤害的一半HP。"),
+            "Recovers half the\n"
+            "HP of the damage \n"
+            "this move inflicts."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12214,12 +12619,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SAFEGUARD] =
     {
-        .name = ITEM_NAME("招式学习器20"),
+        .name = ITEM_NAME("TM20"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"在5回合内被神奇\n"
-			"力量守护，从而不\n"
-			"会陷入异常状态。"),
+            "Guards allies from\n"
+            "status problems\n"
+            "for 5 turns."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12228,12 +12633,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FRUSTRATION] =
     {
-        .name = ITEM_NAME("招式学习器21"),
+        .name = ITEM_NAME("TM21"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"为了发泄不满而\n"
-			"全力攻击。亲密度\n"
-			"越低，威力越大。"),
+            "The less the user\n"
+            "likes you, the more\n"
+            "powerful this move."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12242,12 +12647,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SOLAR_BEAM] =
     {
-        .name = ITEM_NAME("招式学习器22"),
+        .name = ITEM_NAME("TM22"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"第1回合收集满满\n"
-			"的日光，第2回合\n"
-			"发射光束攻击。"),
+            "Absorbs sunlight in\n"
+            "the 1st turn, then\n"
+            "attacks next turn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12256,12 +12661,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_IRON_TAIL] =
     {
-        .name = ITEM_NAME("招式学习器23"),
+        .name = ITEM_NAME("TM23"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"使用坚硬的尾巴摔\n"
-			"打对手攻击。有时\n"
-			"会降低对手防御。"),
+            "Slams the foe with\n"
+            "a hard tail. It may\n"
+            "lower [Defense]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12270,12 +12675,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_THUNDERBOLT] =
     {
-        .name = ITEM_NAME("招式学习器24"),
+        .name = ITEM_NAME("TM24"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"向对手发出强力电\n"
-			"击攻击。有时会\n"
-			"让对手陷入麻痹。"),
+            "A powerful electric\n"
+            "attack that may\n"
+            "cause paralysis."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12284,12 +12689,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_THUNDER] =
     {
-        .name = ITEM_NAME("招式学习器25"),
+        .name = ITEM_NAME("TM25"),
         .price = 5500,
         .description = COMPOUND_STRING(
-			"向对手劈下暴雷攻\n"
-			"击。有时会让对\n"
-			"手陷入麻痹状态。"),
+            "Strikes the foe\n"
+            "with a thunderbolt.\n"
+            "It may paralyze."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12298,12 +12703,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_EARTHQUAKE] =
     {
-        .name = ITEM_NAME("招式学习器26"),
+        .name = ITEM_NAME("TM26"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"利用地震的冲击，\n"
-			"攻击自己周围\n"
-			"所有的宝可梦。"),
+            "Causes a quake\n"
+            "that hits all\n"
+            "other [Pokémon]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12312,12 +12717,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_RETURN] =
     {
-        .name = ITEM_NAME("招式学习器27"),
+        .name = ITEM_NAME("TM27"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"为了训练家而全力\n"
-			"攻击对手。亲密度\n"
-			"越高威力越大。"),
+            "The more the user\n"
+            "likes you, the more\n"
+            "powerful this move."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12326,12 +12731,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DIG] =
     {
-        .name = ITEM_NAME("招式学习器28"),
+        .name = ITEM_NAME("TM28"),
         .price = 2000,
         .description = COMPOUND_STRING(
-			"第1回合钻入地底\n"
-			"，第2回合攻击\n"
-			"对手。"),
+            "Digs underground\n"
+            "the 1st turn, then\n"
+            "strikes next turn."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12340,12 +12745,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_PSYCHIC] =
     {
-        .name = ITEM_NAME("招式学习器29"),
+        .name = ITEM_NAME("TM29"),
         .price = 2000,
         .description = COMPOUND_STRING(
-			"向对手发送强大的\n"
-			"念力攻击。有时会\n"
-			"降低对手的特防。"),
+            "A powerful psychic\n"
+            "attack that may\n"
+            "lower [Sp. Def]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12354,12 +12759,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SHADOW_BALL] =
     {
-        .name = ITEM_NAME("招式学习器30"),
+        .name = ITEM_NAME("TM30"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"投掷一团黑影攻\n"
-			"击。有时会降低\n"
-			"对手的特防。"),
+            "Hurls a dark lump\n"
+            "at the foe. It may\n"
+            "lower [Sp. Def]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12368,12 +12773,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_BRICK_BREAK] =
     {
-        .name = ITEM_NAME("招式学习器31"),
+        .name = ITEM_NAME("TM31"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"将手刀猛烈地挥下\n"
-			"攻击对手。还可以\n"
-			"破坏场上墙壁。"),
+            "Destroys barriers\n"
+            "like [Light Screen]\n"
+            "and causes damage."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12382,12 +12787,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_DOUBLE_TEAM] =
     {
-        .name = ITEM_NAME("招式学习器32"),
+        .name = ITEM_NAME("TM32"),
         .price = 2000,
         .description = COMPOUND_STRING(
-			"通过快速移动来制\n"
-			"造分身，扰乱对手\n"
-			"从而提高闪避率。"),
+            "Creates illusory\n"
+            "copies to raise\n"
+            "evasiveness."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12396,12 +12801,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_REFLECT] =
     {
-        .name = ITEM_NAME("招式学习器33"),
+        .name = ITEM_NAME("TM33"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"利用神奇的墙壁，\n"
-			"在5回合内减弱\n"
-			"物理攻击的伤害。"),
+            "Creates a wall of\n"
+            "light that weakens\n"
+            "physical attacks."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12410,12 +12815,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SHOCK_WAVE] =
     {
-        .name = ITEM_NAME("招式学习器34"),
+        .name = ITEM_NAME("TM34"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"向对手快速发出\n"
-			"电击。攻击必定会\n"
-			"命中。"),
+            "Zaps the foe with a\n"
+            "jolt of electricity\n"
+            "that never misses."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12424,12 +12829,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FLAMETHROWER] =
     {
-        .name = ITEM_NAME("招式学习器35"),
+        .name = ITEM_NAME("TM35"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"向对手发射烈焰\n"
-			"攻击。有时会让\n"
-			"对手陷入灼伤。"),
+            "Looses a stream of\n"
+            "fire that may burn\n"
+            "the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12438,12 +12843,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SLUDGE_BOMB] =
     {
-        .name = ITEM_NAME("招式学习器36"),
+        .name = ITEM_NAME("TM36"),
         .price = 1000,
         .description = COMPOUND_STRING(
-			"用污泥投掷对手\n"
-			"攻击。有时会让\n"
-			"对手陷入中毒。"),
+            "Hurls sludge at the\n"
+            "foe. It may poison\n"
+            "the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12452,12 +12857,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SANDSTORM] =
     {
-        .name = ITEM_NAME("招式学习器37"),
+        .name = ITEM_NAME("TM37"),
         .price = 2000,
         .description = COMPOUND_STRING(
-			"在5回合内扬起沙\n"
-			"暴，岩石地面钢外\n"
-			"宝可梦都会受伤。"),
+            "Causes a sandstorm\n"
+            "that hits\n"
+            "over 5 turns."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12466,12 +12871,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FIRE_BLAST] =
     {
-        .name = ITEM_NAME("招式学习器38"),
+        .name = ITEM_NAME("TM38"),
         .price = 5500,
         .description = COMPOUND_STRING(
-			"用大字形状的火焰\n"
-			"烧尽对手。有时会\n"
-			"让对手陷入灼伤。"),
+            "A powerful fire\n"
+            "attack that may\n"
+            "burn the foe."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12480,12 +12885,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ROCK_TOMB] =
     {
-        .name = ITEM_NAME("招式学习器39"),
+        .name = ITEM_NAME("TM39"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"投掷岩石攻击。\n"
-			"封住对手的行动，\n"
-			"从而降低速度。"),
+            "Stops the foe from\n"
+            "moving with rocks.\n"
+            "May lower [Speed]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12494,12 +12899,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_AERIAL_ACE] =
     {
-        .name = ITEM_NAME("招式学习器40"),
+        .name = ITEM_NAME("TM40"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"以敏捷动作戏弄\n"
-			"对手后切斩。\n"
-			"攻击必定会命中。"),
+            "An extremely fast\n"
+            "attack that can't\n"
+            "be avoided."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12508,12 +12913,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_TORMENT] =
     {
-        .name = ITEM_NAME("招式学习器41"),
+        .name = ITEM_NAME("TM41"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"向对手无理取闹，\n"
-			"令其不能连续2次\n"
-			"使出相同招式。"),
+            "Prevents the foe\n"
+            "from using the same\n"
+            "move in a row."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12522,12 +12927,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_FACADE] =
     {
-        .name = ITEM_NAME("招式学习器42"),
+        .name = ITEM_NAME("TM42"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"当处于中毒、麻痹\n"
-			"或灼伤时，招式威\n"
-			"力会变成2倍。"),
+            "Boosts power when\n"
+            "poisoned, burned,\n"
+            "or paralyzed."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12536,12 +12941,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SECRET_POWER] =
     {
-        .name = ITEM_NAME("招式学习器43"),
+        .name = ITEM_NAME("TM43"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"使用时场所不同，\n"
-			"招式的追加效果\n"
-			"也会改变。"),
+            "Adds an effect to\n"
+            "attack depending\n"
+            "on the location."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12550,12 +12955,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_REST] =
     {
-        .name = ITEM_NAME("招式学习器44"),
+        .name = ITEM_NAME("TM44"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"连续睡上2回合。\n"
-			"回复全部HP以及\n"
-			"治愈所有异常。"),
+            "The user sleeps for\n"
+            "2 turns to restore\n"
+            "health and status."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12564,12 +12969,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_ATTRACT] =
     {
-        .name = ITEM_NAME("招式学习器45"),
+        .name = ITEM_NAME("TM45"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"诱惑异性，让对\n"
-			"手着迷。对手将\n"
-			"很难使出招式。"),
+            "Makes it tough for\n"
+            "the opposite\n"
+            "gender to attack."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12578,12 +12983,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_THIEF] =
     {
-        .name = ITEM_NAME("招式学习器46"),
+        .name = ITEM_NAME("TM46"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"攻击时盗取道具。\n"
-			"当自己携带道具\n"
-			"时，不会去盗取。"),
+            "While attacking,\n"
+            "it steals the\n"
+            "foe's held item."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12592,12 +12997,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_STEEL_WING] =
     {
-        .name = ITEM_NAME("招式学习器47"),
+        .name = ITEM_NAME("TM47"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"用坚硬的翅膀敲打\n"
-			"对手攻击。有时会\n"
-			"提高自己的防御。"),
+            "Slams into the\n"
+            "foe. This may\n"
+            "raise [Defense]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12606,12 +13011,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SKILL_SWAP] =
     {
-        .name = ITEM_NAME("招式学习器48"),
+        .name = ITEM_NAME("TM48"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"利用超能力互换\n"
-			"自己和对手的\n"
-			"特性。"),
+            "Switches [Abilities]\n"
+            "with the foe on the\n"
+            "turn this is used."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12620,12 +13025,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_SNATCH] =
     {
-        .name = ITEM_NAME("招式学习器49"),
+        .name = ITEM_NAME("TM49"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"将对手要使用的回\n"
-			"复招式或能力变化\n"
-			"招式夺为己用。"),
+            "Steals the next\n"
+            "healing or stat-\n"
+            "changing move."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12634,12 +13039,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_OVERHEAT] =
     {
-        .name = ITEM_NAME("招式学习器50"),
+        .name = ITEM_NAME("TM50"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"使出全部力量攻击\n"
-			"对手。之后自己的\n"
-			"特攻大幅降低。"),
+            "Enables full-power\n"
+            "attack, but harshly\n"
+            "lowers [Sp. Atk]."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12648,10 +13053,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM51] =
     {
-        .name = ITEM_NAME("招式学习器51"),
+        .name = ITEM_NAME("TM51"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12660,10 +13064,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM52] =
     {
-        .name = ITEM_NAME("招式学习器52"),
+        .name = ITEM_NAME("TM52"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12672,10 +13075,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM53] =
     {
-        .name = ITEM_NAME("招式学习器53"),
+        .name = ITEM_NAME("TM53"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12684,10 +13086,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM54] =
     {
-        .name = ITEM_NAME("招式学习器54"),
+        .name = ITEM_NAME("TM54"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12696,10 +13097,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM55] =
     {
-        .name = ITEM_NAME("招式学习器55"),
+        .name = ITEM_NAME("TM55"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12708,10 +13108,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM56] =
     {
-        .name = ITEM_NAME("招式学习器56"),
+        .name = ITEM_NAME("TM56"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12720,10 +13119,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM57] =
     {
-        .name = ITEM_NAME("招式学习器57"),
+        .name = ITEM_NAME("TM57"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12732,10 +13130,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM58] =
     {
-        .name = ITEM_NAME("招式学习器58"),
+        .name = ITEM_NAME("TM58"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12744,10 +13141,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM59] =
     {
-        .name = ITEM_NAME("招式学习器59"),
+        .name = ITEM_NAME("TM59"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12756,10 +13152,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM60] =
     {
-        .name = ITEM_NAME("招式学习器60"),
+        .name = ITEM_NAME("TM60"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12768,10 +13163,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM61] =
     {
-        .name = ITEM_NAME("招式学习器61"),
+        .name = ITEM_NAME("TM61"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12780,10 +13174,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM62] =
     {
-        .name = ITEM_NAME("招式学习器62"),
+        .name = ITEM_NAME("TM62"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12792,10 +13185,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM63] =
     {
-        .name = ITEM_NAME("招式学习器63"),
+        .name = ITEM_NAME("TM63"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12804,10 +13196,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM64] =
     {
-        .name = ITEM_NAME("招式学习器64"),
+        .name = ITEM_NAME("TM64"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12816,10 +13207,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM65] =
     {
-        .name = ITEM_NAME("招式学习器65"),
+        .name = ITEM_NAME("TM65"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12828,10 +13218,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM66] =
     {
-        .name = ITEM_NAME("招式学习器66"),
+        .name = ITEM_NAME("TM66"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12840,10 +13229,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM67] =
     {
-        .name = ITEM_NAME("招式学习器67"),
+        .name = ITEM_NAME("TM67"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12852,10 +13240,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM68] =
     {
-        .name = ITEM_NAME("招式学习器68"),
+        .name = ITEM_NAME("TM68"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12864,10 +13251,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM69] =
     {
-        .name = ITEM_NAME("招式学习器69"),
+        .name = ITEM_NAME("TM69"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12876,10 +13262,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM70] =
     {
-        .name = ITEM_NAME("招式学习器70"),
+        .name = ITEM_NAME("TM70"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12888,10 +13273,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM71] =
     {
-        .name = ITEM_NAME("招式学习器71"),
+        .name = ITEM_NAME("TM71"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12900,10 +13284,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM72] =
     {
-        .name = ITEM_NAME("招式学习器72"),
+        .name = ITEM_NAME("TM72"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12912,10 +13295,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM73] =
     {
-        .name = ITEM_NAME("招式学习器73"),
+        .name = ITEM_NAME("TM73"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12924,10 +13306,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM74] =
     {
-        .name = ITEM_NAME("招式学习器74"),
+        .name = ITEM_NAME("TM74"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12936,10 +13317,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM75] =
     {
-        .name = ITEM_NAME("招式学习器75"),
+        .name = ITEM_NAME("TM75"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12948,10 +13328,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM76] =
     {
-        .name = ITEM_NAME("招式学习器76"),
+        .name = ITEM_NAME("TM76"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12960,10 +13339,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM77] =
     {
-        .name = ITEM_NAME("招式学习器77"),
+        .name = ITEM_NAME("TM77"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12972,10 +13350,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM78] =
     {
-        .name = ITEM_NAME("招式学习器78"),
+        .name = ITEM_NAME("TM78"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12984,10 +13361,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM79] =
     {
-        .name = ITEM_NAME("招式学习器79"),
+        .name = ITEM_NAME("TM79"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12996,10 +13372,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM80] =
     {
-        .name = ITEM_NAME("招式学习器80"),
+        .name = ITEM_NAME("TM80"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13008,10 +13383,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM81] =
     {
-        .name = ITEM_NAME("招式学习器81"),
+        .name = ITEM_NAME("TM81"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13020,10 +13394,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM82] =
     {
-        .name = ITEM_NAME("招式学习器82"),
+        .name = ITEM_NAME("TM82"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13032,10 +13405,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM83] =
     {
-        .name = ITEM_NAME("招式学习器83"),
+        .name = ITEM_NAME("TM83"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13044,10 +13416,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM84] =
     {
-        .name = ITEM_NAME("招式学习器84"),
+        .name = ITEM_NAME("TM84"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13056,10 +13427,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM85] =
     {
-        .name = ITEM_NAME("招式学习器85"),
+        .name = ITEM_NAME("TM85"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13068,10 +13438,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM86] =
     {
-        .name = ITEM_NAME("招式学习器86"),
+        .name = ITEM_NAME("TM86"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13080,10 +13449,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM87] =
     {
-        .name = ITEM_NAME("招式学习器87"),
+        .name = ITEM_NAME("TM87"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13092,10 +13460,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM88] =
     {
-        .name = ITEM_NAME("招式学习器88"),
+        .name = ITEM_NAME("TM88"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13104,10 +13471,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM89] =
     {
-        .name = ITEM_NAME("招式学习器89"),
+        .name = ITEM_NAME("TM89"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13116,10 +13482,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM90] =
     {
-        .name = ITEM_NAME("招式学习器90"),
+        .name = ITEM_NAME("TM90"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13128,10 +13493,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM91] =
     {
-        .name = ITEM_NAME("招式学习器91"),
+        .name = ITEM_NAME("TM91"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13140,10 +13504,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM92] =
     {
-        .name = ITEM_NAME("招式学习器92"),
+        .name = ITEM_NAME("TM92"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13152,10 +13515,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM93] =
     {
-        .name = ITEM_NAME("招式学习器93"),
+        .name = ITEM_NAME("TM93"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13164,10 +13526,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM94] =
     {
-        .name = ITEM_NAME("招式学习器94"),
+        .name = ITEM_NAME("TM94"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13176,10 +13537,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM95] =
     {
-        .name = ITEM_NAME("招式学习器95"),
+        .name = ITEM_NAME("TM95"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13188,10 +13548,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM96] =
     {
-        .name = ITEM_NAME("招式学习器96"),
+        .name = ITEM_NAME("TM96"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13200,10 +13559,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM97] =
     {
-        .name = ITEM_NAME("招式学习器97"),
+        .name = ITEM_NAME("TM97"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13212,10 +13570,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM98] =
     {
-        .name = ITEM_NAME("招式学习器98"),
+        .name = ITEM_NAME("TM98"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13224,10 +13581,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM99] =
     {
-        .name = ITEM_NAME("招式学习器99"),
+        .name = ITEM_NAME("TM99"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13236,10 +13592,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM100] =
     {
-        .name = ITEM_NAME("招式学习器100"),
+        .name = ITEM_NAME("TM100"),
         .price = 3000,
-        .description = COMPOUND_STRING(
-			"?????"), // Todo
+        .description = COMPOUND_STRING("?????"), // Todo
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13248,11 +13603,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_CUT] =
     {
-        .name = ITEM_NAME("秘传学习器01"),
+        .name = ITEM_NAME("HM01"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"用镰刀或爪子等\n"
-			"切斩对手攻击。"),
+            "Attacks the foe\n"
+            "with sharp blades\n"
+            "or claws."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13261,12 +13617,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_FLY] =
     {
-        .name = ITEM_NAME("秘传学习器02"),
+        .name = ITEM_NAME("HM02"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"第1回合飞上天空\n"
-			"，第2回合攻击\n"
-			"对手。"),
+            "Flies up on the\n"
+            "first turn, then\n"
+            "attacks next turn."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13275,12 +13631,16 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_SURF] =
     {
-        .name = ITEM_NAME("秘传学习器03"),
+        .name = ITEM_NAME("HM03"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"利用大浪攻击自己\n"
-			"周围所有的\n"
-			"宝可梦。"),
+            "Creates a huge\n"
+            "wave, then crashes\n"
+        #if B_UPDATED_MOVE_DATA >= GEN_4
+            "it on all others."),
+        #else
+            "it down on foes."),
+        #endif
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13289,11 +13649,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_STRENGTH] =
     {
-        .name = ITEM_NAME("秘传学习器04"),
+        .name = ITEM_NAME("HM04"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"使出浑身力气殴打\n"
-			"对手攻击。"),
+            "Builds enormous\n"
+            "power, then slams\n"
+            "the foe."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13302,12 +13663,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_FLASH] =
     {
-        .name = ITEM_NAME("秘传学习器05"),
+        .name = ITEM_NAME("HM05"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"使出光芒降低对手\n"
-			"的命中率。也可在\n"
-			"暗窟里照亮四周。"),
+            "Looses a powerful\n"
+            "blast of light that\n"
+            "lowers accuracy."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13316,12 +13677,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_ROCK_SMASH] =
     {
-        .name = ITEM_NAME("秘传学习器06"),
+        .name = ITEM_NAME("HM06"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"用拳头攻击。\n"
-			"有时会降低\n"
-			"对手的防御。"),
+            "A rock-crushingly\n"
+            "tough attack that\n"
+            "may lower [Defense]."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13330,12 +13691,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_WATERFALL] =
     {
-        .name = ITEM_NAME("秘传学习器07"),
+        .name = ITEM_NAME("HM07"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"以惊人的气势\n"
-			"扑向对手。有时会\n"
-			"使对手畏缩。"),
+        #if B_UPDATED_MOVE_DATA >= GEN_4
+            "Attacks with power\n"
+            "to climb waterfalls.\n"
+            "May flinch."),
+        #else
+            "Attacks the foe\n"
+            "with enough power\n"
+            "to climb waterfalls."),
+        #endif
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13344,12 +13711,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HM_DIVE] =
     {
-        .name = ITEM_NAME("秘传学习器08"),
+        .name = ITEM_NAME("HM08"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"第1回合潜入水中\n"
-			"，第2回合浮上来\n"
-			"攻击。"),
+            "Dives underwater\n"
+            "the 1st turn, then\n"
+            "attacks next turn."),
         .importance = 1,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13360,13 +13727,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_OVAL_CHARM] =
     {
-        .name = ITEM_NAME("圆形护符"),
+        .name = ITEM_NAME("[Oval Charm]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"在野餐时会更容易\n"
-			"找到蛋的神奇浑圆\n"
-			"护符。"),
+            "Increases the\n"
+            "chance of finding\n"
+            "[Pokémon Eggs]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13376,13 +13743,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SHINY_CHARM] =
     {
-        .name = ITEM_NAME("闪耀护符"),
+        .name = ITEM_NAME("[Shiny Charm]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"据说会更容易遇见\n"
-			"发光宝可梦的神奇\n"
-			"闪光护符。"),
+            "Increases the\n"
+            "chance of finding\n"
+            "[Shiny Pokémon]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13392,12 +13759,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CATCHING_CHARM] =
     {
-        .name = ITEM_NAME("防晃护符"),
+        .name = ITEM_NAME("[Catching Charm]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"带上它就能更容易\n"
-			"触发会心捕捉。"),
+            "Increases the\n"
+            "chance of getting\n"
+            "a critical catch."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13407,13 +13775,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EXP_CHARM] =
     {
-        .name = ITEM_NAME("经验护符"),
+        .name = ITEM_NAME("[Exp. Charm]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"拥有后，宝可梦获\n"
-			"得的经验值就会增\n"
-			"加。"),
+            "Increases the\n"
+            "[Exp. Points] that\n"
+            "[Pokémon] can get."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13425,13 +13793,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROTOM_CATALOG] =
     {
-        .name = ITEM_NAME("洛托姆型录"),
+        .name = ITEM_NAME("[Rotom Catalog]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"通过使用这本指南\n"
-			"，可以让洛托姆潜\n"
-			"入或脱离家电。"),
+            "Use to have [Rotom]\n"
+            "hop in and out of\n"
+            "the devices listed."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_RotomCatalog,
@@ -13441,13 +13809,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRACIDEA] =
     {
-        .name = ITEM_NAME("葛拉西蒂亚花"),
+        .name = ITEM_NAME("[Gracidea]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"为了表达感激之情\n"
-			"，有时会将其扎成\n"
-			"花束送出。"),
+            "A flower given as\n"
+            "an expression of\n"
+            "gratitude."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_FormChange,
@@ -13457,13 +13825,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REVEAL_GLASS] =
     {
-        .name = ITEM_NAME("现形镜"),
+        .name = ITEM_NAME("[Reveal Glass]"),
+        .pluralName = ITEM_PLURAL_NAME("[Reveal Glasses]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"能够通过照出真实\n"
-			"，让宝可梦变回原\n"
-			"样的神奇镜子。"),
+            "Returns a\n"
+            "[Pokémon] back to\n"
+            "its original shape."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_FormChange,
@@ -13473,13 +13842,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DNA_SPLICERS] =
     {
-        .name = ITEM_NAME("基因之楔"),
+        .name = ITEM_NAME("[DNA Splicers]"),
+        .pluralName = ITEM_PLURAL_NAME("[DNA Splicers]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"据说能让原本为一\n"
-			"体的酋雷姆和某宝\n"
-			"可梦合体的楔子。"),
+            "A splicer that\n"
+            "fuses [Kyurem] and\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Fusion,
@@ -13489,13 +13859,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ZYGARDE_CUBE] =
     {
-        .name = ITEM_NAME("基格尔德多面体"),
+        .name = ITEM_NAME("[Zygarde Cube]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"用于收集宝可梦基\n"
-			"格尔德的核心和细\n"
-			"胞的道具。"),
+            "An item to change\n"
+            "[Zygarde]'s forms."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_ZygardeCube,
@@ -13505,13 +13874,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PRISON_BOTTLE] =
     {
-        .name = ITEM_NAME("惩戒之壶"),
+        .name = ITEM_NAME("[Prison Bottle]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"据说在很久以前封\n"
-			"印着某只宝可梦力\n"
-			"量的壶。"),
+            "A bottle used to\n"
+            "seal a certain\n"
+            "[Pokémon] long ago."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_FormChange,
@@ -13521,13 +13890,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_N_SOLARIZER] =
     {
-        .name = ITEM_NAME("奈克洛索尔合体器"),
+        .name = ITEM_NAME("[N-Solarizer]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"用来让需求光的奈\n"
-			"克洛兹玛和索尔迦\n"
-			"雷欧合体的机器。"),
+            "Fuses or separates\n"
+            "[Necrozma] and\n"
+            "[Solgaleo]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Fusion,
@@ -13537,13 +13906,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_N_LUNARIZER] =
     {
-        .name = ITEM_NAME("奈克洛露奈合体器"),
+        .name = ITEM_NAME("[N-Lunarizer]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"用来让需求光的奈\n"
-			"克洛兹玛和露奈雅\n"
-			"拉合体的机器。"),
+            "Fuses or separates\n"
+            "[Necrozma] and\n"
+            "[Lunala]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Fusion,
@@ -13553,12 +13922,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REINS_OF_UNITY] =
     {
-        .name = ITEM_NAME("牵绊缰绳"),
+        .name = ITEM_NAME("[Reins of Unity]"),
+        .pluralName = ITEM_PLURAL_NAME("[Reins of Unity]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"拿到光下即可生辉\n"
-			"的布。"),
+            "Unites or\n"
+            "separates [Calyrex]\n"
+            "and its steed."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Fusion,
@@ -13570,13 +13941,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MEGA_RING] =
     {
-        .name = ITEM_NAME("超级环"),
+        .name = ITEM_NAME("[Mega Ring]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"能让携带着超级石\n"
-			"战斗的宝可梦超级\n"
-			"进化的圆环。"),
+            "Enables [Pokémon]\n"
+            "with [Mega Stones]\n"
+            "to [Mega Evolve]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13586,13 +13957,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_Z_POWER_RING] =
     {
-        .name = ITEM_NAME("Z强力手环"),
+        .name = ITEM_NAME("[Z-Power Ring]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"通过使用训练家来\n"
-			"让宝可梦释放出Z\n"
-			"力量的神奇手环。"),
+            "A ring that\n"
+            "enables [Pokémon]\n"
+            "to use [Z-Power]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13602,13 +13973,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DYNAMAX_BAND] =
     {
-        .name = ITEM_NAME("极巨腕带"),
+        .name = ITEM_NAME("[Dynamax Band]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"内嵌了许愿星，在\n"
-			"能量点会发出光芒\n"
-			"使宝可梦极巨化。"),
+            "Allows [Pokémon] to\n"
+            "[Dynamax] when at\n"
+            "a [Power Spot]."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -13620,12 +13991,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BICYCLE] =
     {
-        .name = ITEM_NAME("自行车"),
+        .name = ITEM_NAME("[Bike]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能比跑步鞋跑得还\n"
-			"快的折叠式自行车\n"
-			"。"),
+            "A folding bicycle\n"
+            "that is faster than\n"
+            "the [Running Shoes]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13637,12 +14008,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MACH_BIKE] =
     {
-        .name = ITEM_NAME("音速自行车"),
+        .name = ITEM_NAME("[Mach Bike]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能以2倍以上的速\n"
-			"度移动的折叠式自\n"
-			"行车。"),
+            "A folding bicycle\n"
+            "that doubles your\n"
+            "speed or better."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13654,12 +14025,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ACRO_BIKE] =
     {
-        .name = ITEM_NAME("越野自行车"),
+        .name = ITEM_NAME("[Acro Bike]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能做出跳跃或抬前\n"
-			"轮动作的折叠式自\n"
-			"行车。"),
+            "A folding bicycle\n"
+            "capable of jumps\n"
+            "and wheelies."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13671,12 +14042,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_OLD_ROD] =
     {
-        .name = ITEM_NAME("破旧钓竿"),
+        .name = ITEM_NAME("[Old Rod]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"又破又旧的钓竿。\n"
-			"在有水的地方可以\n"
-			"钓到宝可梦。"),
+            "Use by any body of\n"
+            "water to fish for\n"
+            "wild [Pokémon]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13688,12 +14059,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GOOD_ROD] =
     {
-        .name = ITEM_NAME("好钓竿"),
+        .name = ITEM_NAME("[Good Rod]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"不错的新钓竿。在\n"
-			"有水的地方可以钓\n"
-			"到宝可梦。"),
+            "A decent fishing\n"
+            "rod for catching\n"
+            "wild [Pokémon]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13705,12 +14076,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SUPER_ROD] =
     {
-        .name = ITEM_NAME("厉害钓竿"),
+        .name = ITEM_NAME("[Super Rod]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"最新的厉害钓竿。\n"
-			"在有水的地方可以\n"
-			"钓到宝可梦。"),
+            "The best fishing\n"
+            "rod for catching\n"
+            "wild [Pokémon]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13722,12 +14093,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DOWSING_MACHINE] =
     {
-        .name = ITEM_NAME("探宝器"),
+        .name = ITEM_NAME("[Dowsing Machine]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"会对看不见的道具\n"
-			"起反应的最尖端机\n"
-			"器。"),
+            "A device that\n"
+            "signals an invisible\n"
+            "item by sound."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13738,12 +14109,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TOWN_MAP] =
     {
-        .name = ITEM_NAME("城镇地图"),
+        .name = ITEM_NAME("[Town Map]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"可以随时轻松查看\n"
-			"的便利地图。也能\n"
-			"清楚自己的位置。"),
+            "Can be viewed\n"
+            "anytime. Shows your\n"
+            "present location."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13754,12 +14125,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_VS_SEEKER] =
     {
-        .name = ITEM_NAME("对战搜寻器"),
+        .name = ITEM_NAME("[Vs. Seeker]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"会告诉你想对战的\n"
-			"训练家在哪的机器\n"
-			"。走路就能充电。"),
+            "A rechargeable unit\n"
+            "that flags battle-\n"
+            "ready [Trainers]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13774,12 +14145,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_CASE] =
     {
-        .name = ITEM_NAME("招式学习器盒"),
+        .name = ITEM_NAME("[TM Case]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"用来存放招式学习\n"
-			"器的盒子，放在重\n"
-			"要物品口袋里。"),
+            "A convenient case\n"
+            "that holds TMs and\n"
+            "HMs."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13790,12 +14161,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BERRY_POUCH] =
     {
-        .name = ITEM_NAME("树果袋"),
+        .name = ITEM_NAME("[Berry Pouch]"),
+        .pluralName = ITEM_PLURAL_NAME("[Berry Pouches]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"将树果收集起来的\n"
-			"袋子，放在包包的\n"
-			"重要物品口袋里。"),
+            "A convenient\n"
+            "container that\n"
+            "holds [Berries]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13806,12 +14178,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKEMON_BOX_LINK] =
     {
-        .name = ITEM_NAME("宝可梦盒"),
+        .name = ITEM_NAME("{PKMN} [Box Link]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"可以随时访问宝可\n"
-			"梦中心电脑里的盒\n"
-			"子。"),
+            "Allows access to\n"
+            "the [Pokémon]\n"
+            "[Storage System]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13822,12 +14194,11 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_COIN_CASE] =
     {
-        .name = ITEM_NAME("代币盒"),
+        .name = ITEM_NAME("[Coin Case]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"可以存放代币的盒\n"
-			"子。最多能放入\n"
-			"50000枚。"),
+            "A case that holds\n"
+            "up to 9,999 [Coins]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13838,12 +14209,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POWDER_JAR] =
     {
-        .name = ITEM_NAME("粉末收集瓶"),
+        .name = ITEM_NAME("[Powder Jar]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能收纳树果碾碎器\n"
-			"制作出的树果粉末\n"
-			"的保存用瓶子。"),
+            "Stores [Berry]\n"
+            "[Powder] made using\n"
+            "a [Berry Crusher]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13854,12 +14225,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WAILMER_PAIL] =
     {
-        .name = ITEM_NAME("吼吼鲸喷壶"),
+        .name = ITEM_NAME("[Wailmer Pail]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"浇水的道具。能让\n"
-			"埋在土壤里的树果\n"
-			"快快长大。"),
+            "A tool used for\n"
+            "watering [Berries]\n"
+            "and plants."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13870,12 +14241,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKE_RADAR] =
     {
-        .name = ITEM_NAME("宝可追踪"),
+        .name = ITEM_NAME("[Poké Radar]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能够将藏在草丛里\n"
-			"的宝可梦找出来的\n"
-			"道具。走路充电。"),
+            "A tool that can\n"
+            "search out [Pokémon]\n"
+            "hiding in grass."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13886,12 +14257,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKEBLOCK_CASE] =
     {
-        .name = ITEM_NAME("宝可方块盒"),
+        .name = ITEM_NAME("{POKEBLOCK} [Case]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"可以用来放置用树\n"
-			"果混合器制造的宝\n"
-			"可方块的盒子。"),
+            "A case for holding\n"
+            "{POKEBLOCK}s made with\n"
+            "a [Berry Blender]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PBLOCK_CASE,
@@ -13902,12 +14273,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SOOT_SACK] =
     {
-        .name = ITEM_NAME("集灰袋"),
+        .name = ITEM_NAME("[Soot Sack]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"将堆积起来的火山\n"
-			"灰收集起来的袋子\n"
-			"。"),
+            "A sack used to\n"
+            "gather and hold\n"
+            "volcanic ash."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13918,12 +14289,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKE_FLUTE] =
     {
-        .name = ITEM_NAME("宝可梦之笛"),
+        .name = ITEM_NAME("[Poké Flute]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能吹出让睡着的宝\n"
-			"可梦都会醒来的美\n"
-			"妙音色的笛子。"),
+            "A sweet-sounding\n"
+            "flute that awakens\n"
+            "[Pokémon]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13935,12 +14306,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAME_CHECKER] =
     {
-        .name = ITEM_NAME("声音记录器"),
+        .name = ITEM_NAME("[Fame Checker]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"可以重复查看打听\n"
-			"到的有名人物的东\n"
-			"西。"),
+            "Stores information\n"
+            "on famous people\n"
+            "for instant recall."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13951,12 +14322,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TEACHY_TV] =
     {
-        .name = ITEM_NAME("教学电视"),
+        .name = ITEM_NAME("[Teachy TV]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"可以收看对新手训\n"
-			"练家有帮助的节目\n"
-			"的电视。"),
+            "A TV set tuned to\n"
+            "an advice program\n"
+            "for [Trainers]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13969,12 +14340,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SS_TICKET] =
     {
-        .name = ITEM_NAME("船票"),
+        .name = ITEM_NAME("[S.S. Ticket]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"乘坐渡轮时需要用\n"
-			"到的船票。上面绘\n"
-			"有船只的图案。"),
+            "The ticket required\n"
+            "for sailing on a\n"
+            "ferry."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -13985,11 +14356,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_EON_TICKET] =
     {
-        .name = ITEM_NAME("无限船票"),
+        .name = ITEM_NAME("[Eon Ticket]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"前往南方孤岛的船\n"
-			"票。"),
+            "The ticket for a\n"
+            "ferry to a distant\n"
+            "southern island."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14001,12 +14373,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MYSTIC_TICKET] =
     {
-        .name = ITEM_NAME("神秘船票"),
+        .name = ITEM_NAME("[Mystic Ticket]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"前往肚脐岩时必要\n"
-			"的船票。神秘地发\n"
-			"着光。"),
+            "A ticket required\n"
+            "to board the ship\n"
+            "to [Navel Rock]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14017,12 +14389,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AURORA_TICKET] =
     {
-        .name = ITEM_NAME("极光船票"),
+        .name = ITEM_NAME("[Aurora Ticket]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"前往诞生之岛时必\n"
-			"要的船票。美丽地\n"
-			"散发着光芒。"),
+            "A ticket required\n"
+            "to board the ship\n"
+            "to [Birth Island]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14033,12 +14405,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_OLD_SEA_MAP] =
     {
-        .name = ITEM_NAME("古航海图"),
+        .name = ITEM_NAME("[Old Sea Map]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"记录着前往某座岛\n"
-			"屿的路线的一张古\n"
-			"老的航海图。"),
+            "A faded sea chart\n"
+            "that shows the way\n"
+            "to a certain island."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14049,11 +14421,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LETTER] =
     {
-        .name = ITEM_NAME("给大吾的信"),
+        .name = ITEM_NAME("[Letter]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"从得文社长那里得\n"
-			"到的信。"),
+            "A letter to [Steven]\n"
+            "from the [President]\n"
+            "of the [Devon Corp.]"),
         .importance = 2,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14064,12 +14437,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DEVON_PARTS] =
     {
-        .name = ITEM_NAME("得文的物品"),
+        .name = ITEM_NAME("[Devon Parts]"),
+        .pluralName = ITEM_PLURAL_NAME("[Devon Parts]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"此物品里面放着的\n"
-			"是得文制造的某种\n"
-			"零件。"),
+            "A package that\n"
+            "contains [Devon]'s\n"
+            "machine parts."),
         .importance = 2,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14080,12 +14454,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GO_GOGGLES] =
     {
-        .name = ITEM_NAME("GOGO护目镜"),
+        .name = ITEM_NAME("[Go-Goggles]"),
+        .pluralName = ITEM_PLURAL_NAME("[Go-Goggles]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能在沙漠的沙暴中\n"
-			"保护眼睛的出色护\n"
-			"目镜。"),
+            "Nifty goggles that\n"
+            "protect eyes from\n"
+            "desert sandstorms."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14096,12 +14471,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DEVON_SCOPE] =
     {
-        .name = ITEM_NAME("得文侦测镜"),
+        .name = ITEM_NAME("[Devon Scope]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"会对看不见的宝可\n"
-			"梦起反应的得文特\n"
-			"制产品。"),
+            "A device by [Devon]\n"
+            "that signals any\n"
+            "unseeable [Pokémon]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14112,11 +14487,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BASEMENT_KEY] =
     {
-        .name = ITEM_NAME("地下钥匙"),
+        .name = ITEM_NAME("[Basement Key]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"用来打开满金地道\n"
-			"大门的钥匙。"),
+            "The key for [New]\n"
+            "[Mauville] beneath\n"
+            "[Mauville City]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14127,11 +14503,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCANNER] =
     {
-        .name = ITEM_NAME("探测器"),
+        .name = ITEM_NAME("[Scanner]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"在弃船中找到的\n"
-			"道具。"),
+            "A device found\n"
+            "inside the\n"
+            "[Abandoned Ship]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14142,11 +14519,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STORAGE_KEY] =
     {
-        .name = ITEM_NAME("仓库钥匙"),
+        .name = ITEM_NAME("[Storage Key]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"进入弃船的仓库时\n"
-			"所需的钥匙。"),
+            "The key to the\n"
+            "storage inside the\n"
+            "[Abandoned Ship]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14157,11 +14535,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KEY_TO_ROOM_1] =
     {
-        .name = ITEM_NAME("1号客房的钥匙"),
+        .name = ITEM_NAME("[Key to Room 1]"),
+        .pluralName = ITEM_PLURAL_NAME("[Keys to Room 1]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"进入弃船的房间时\n"
-			"所需的钥匙。"),
+            "A key that opens a\n"
+            "door inside the\n"
+            "[Abandoned Ship]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14172,11 +14552,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KEY_TO_ROOM_2] =
     {
-        .name = ITEM_NAME("2号客房的钥匙"),
+        .name = ITEM_NAME("[Key to Room 2]"),
+        .pluralName = ITEM_PLURAL_NAME("[Keys to Room 2]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"进入弃船的房间时\n"
-			"所需的钥匙。"),
+            "A key that opens a\n"
+            "door inside the\n"
+            "[Abandoned Ship]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14187,11 +14569,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KEY_TO_ROOM_4] =
     {
-        .name = ITEM_NAME("4号客房的钥匙"),
+        .name = ITEM_NAME("[Key to Room 4]"),
+        .pluralName = ITEM_PLURAL_NAME("[Keys to Room 4]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"进入弃船的房间时\n"
-			"所需的钥匙。"),
+            "A key that opens a\n"
+            "door inside the\n"
+            "[Abandoned Ship]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14202,11 +14586,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_KEY_TO_ROOM_6] =
     {
-        .name = ITEM_NAME("6号客房的钥匙"),
+        .name = ITEM_NAME("[Key to Room 6]"),
+        .pluralName = ITEM_PLURAL_NAME("[Keys to Room 6]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"进入弃船的房间时\n"
-			"所需的钥匙。"),
+            "A key that opens a\n"
+            "door inside the\n"
+            "[Abandoned Ship]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14217,12 +14603,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_METEORITE] =
     {
-        .name = ITEM_NAME("陨石"),
+        .name = ITEM_NAME("[Meteorite]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"原本是落入流星瀑\n"
-			"布里的陨石。是在\n"
-			"烟囱山获得的。"),
+            "A rock that allows\n"
+            "a certain [Pokémon]\n"
+            "to change forms."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_PARTY_MENU,
@@ -14233,12 +14619,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MAGMA_EMBLEM] =
     {
-        .name = ITEM_NAME("熔岩标志"),
+        .name = ITEM_NAME("[Magma Emblem]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"与熔岩队的标志形\n"
-			"状相同的徽章模样\n"
-			"的东西。"),
+            "A medal-like item in\n"
+            "the same shape as\n"
+            "[Team Magma]'s mark."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14249,12 +14635,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CONTEST_PASS] =
     {
-        .name = ITEM_NAME("华丽大赛参加证"),
+        .name = ITEM_NAME("[Contest Pass]"),
+        .pluralName = ITEM_PLURAL_NAME("[Contest Passes]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"拿着它就可以参加\n"
-			"华丽大赛。上面印\n"
-			"有纪念奖章。"),
+            "The pass required\n"
+            "for entering\n"
+            "[Pokémon Contests]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14265,12 +14652,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PARCEL] =
     {
-        .name = ITEM_NAME("包裹"),
+        .name = ITEM_NAME("[Parcel]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"常青市的友好商店\n"
-			"托付的包裹。需要\n"
-			"交给大木博士。"),
+            "A parcel for [Prof.]\n"
+            "[Oak] from a [Pokémon]\n"
+            "[Mart]'s clerk."),
         .importance = 2,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14281,12 +14668,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SECRET_KEY] =
     {
-        .name = ITEM_NAME("秘密钥匙"),
+        .name = ITEM_NAME("[Secret Key]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能打开红莲岛上那\n"
-			"座宝可梦道馆的钥\n"
-			"匙。"),
+            "The key to the\n"
+            "[Cinnabar Island]\n"
+            "[Gym]'s entrance."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14297,12 +14684,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BIKE_VOUCHER] =
     {
-        .name = ITEM_NAME("兑换券"),
+        .name = ITEM_NAME("[Bike Voucher]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"给华蓝市的奇迹自\n"
-			"行车店就能交换得\n"
-			"到自行车。"),
+            "A voucher for\n"
+            "obtaining a bicycle\n"
+            "from the [Bike Shop]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14313,11 +14700,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GOLD_TEETH] =
     {
-        .name = ITEM_NAME("金假牙"),
+        .name = ITEM_NAME("[Gold Teeth]"),
+        .pluralName = ITEM_PLURAL_NAME("[Gold Teeth]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"狩猎地带的园长遗\n"
-			"失的金假牙。"),
+            "Gold dentures lost\n"
+            "by the [Safari]\n"
+            "[Zone]'s [Warden]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14328,12 +14717,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CARD_KEY] =
     {
-        .name = ITEM_NAME("钥匙卡"),
+        .name = ITEM_NAME("[Card Key]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"用来打开的西尔佛\n"
-			"公司总部大厦门锁\n"
-			"的卡片式钥匙。"),
+            "A card-type door\n"
+            "key used in [Silph]\n"
+            "[Co.]'s office."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14344,11 +14733,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LIFT_KEY] =
     {
-        .name = ITEM_NAME("电梯钥匙"),
+        .name = ITEM_NAME("[Lift Key]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能启动位于火箭队\n"
-			"基地的电梯。"),
+            "An elevator key\n"
+            "used in [Team]\n"
+            "[Rocket]'s [Hideout]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14359,11 +14749,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SILPH_SCOPE] =
     {
-        .name = ITEM_NAME("西尔佛检视镜"),
+        .name = ITEM_NAME("[Silph Scope]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"可以看见人眼无法\n"
-			"看见的东西。"),
+            "[Silph Co.]'s scope\n"
+            "makes unseeable\n"
+            "[Pokémon] visible."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14374,12 +14765,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TRI_PASS] =
     {
-        .name = ITEM_NAME("三岛通行船券"),
+        .name = ITEM_NAME("[Tri-Pass]"),
+        .pluralName = ITEM_PLURAL_NAME("[Tri-Passes]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能够在第1、2、\n"
-			"3岛之间用渡轮移\n"
-			"动的通行证。"),
+            "A pass for ferries\n"
+            "between [One], [Two],\n"
+            "and [Three Island]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14390,12 +14782,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RAINBOW_PASS] =
     {
-        .name = ITEM_NAME("七彩通行船券"),
+        .name = ITEM_NAME("[Rainbow Pass]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rainbow Passes]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能够在枯叶市和七\n"
-			"之岛之间用渡轮移\n"
-			"动的通行证。"),
+            "For ferries serving\n"
+            "[Vermilion] and the\n"
+            "[Sevii Islands]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14406,11 +14799,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TEA] =
     {
-        .name = ITEM_NAME("茶"),
+        .name = ITEM_NAME("[Tea]"),
+        .pluralName = ITEM_PLURAL_NAME("[Tea]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"有一点点苦，却又\n"
-			"芬芳宜人的香茶。"),
+            "A thirst-quenching\n"
+            "tea prepared by an\n"
+            "old lady."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14421,12 +14816,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RUBY] =
     {
-        .name = ITEM_NAME("红宝石"),
+        .name = ITEM_NAME("[Ruby]"),
+        .pluralName = ITEM_PLURAL_NAME("[Rubies]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"散发着红色光辉的\n"
-			"非常漂亮的宝石。\n"
-			"热情的象征。"),
+            "An exquisite, red-\n"
+            "glowing gem that\n"
+            "symbolizes passion."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14437,12 +14833,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SAPPHIRE] =
     {
-        .name = ITEM_NAME("蓝宝石"),
+        .name = ITEM_NAME("[Sapphire]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"散发着蓝色光辉的\n"
-			"非常漂亮的宝石。\n"
-			"真诚的象征。"),
+            "A brilliant blue gem\n"
+            "that symbolizes\n"
+            "honesty."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14455,13 +14851,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ABILITY_SHIELD] =
     {
-        .name = ITEM_NAME("特性护具"),
+        .name = ITEM_NAME("[Ability Shield]"),
         .price = 20000,
         .holdEffect = HOLD_EFFECT_ABILITY_SHIELD,
         .description = COMPOUND_STRING(
-			"可爱而有个性的盾\n"
-			"。携带后，特性不\n"
-			"会被对手改变。"),
+            "Guards the holder\n"
+            "from having its\n"
+            "[Ability] changed."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14473,13 +14869,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CLEAR_AMULET] =
     {
-        .name = ITEM_NAME("清净坠饰"),
+        .name = ITEM_NAME("[Clear Amulet]"),
         .price = 30000,
         .holdEffect = HOLD_EFFECT_CLEAR_AMULET,
         .description = COMPOUND_STRING(
-			"光芒晶莹剔透的坠\n"
-			"饰。携带后不会因\n"
-			"为对手降低能力。"),
+            "Protects the\n"
+            "holder from\n"
+            "stat-lowering."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14491,13 +14887,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PUNCHING_GLOVE] =
     {
-        .name = ITEM_NAME("拳击手套"),
+        .name = ITEM_NAME("[Punching Glove]"),
         .price = 15000,
         .holdEffect = HOLD_EFFECT_PUNCHING_GLOVE,
         .description = COMPOUND_STRING(
-			"携带后，拳击招式\n"
-			"威力提高，且不会\n"
-			"接触到对手。"),
+            "Boosts punching\n"
+            "moves and prevents\n"
+            "contact with foes."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14509,13 +14905,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_COVERT_CLOAK] =
     {
-        .name = ITEM_NAME("密探斗篷"),
+        .name = ITEM_NAME("[Covert Cloak]"),
         .price = 20000,
         .holdEffect = HOLD_EFFECT_COVERT_CLOAK,
         .description = COMPOUND_STRING(
-			"携带后，变得不会\n"
-			"受到招式的追加效\n"
-			"果影响。"),
+            "Conceals the\n"
+            "holder from\n"
+            "additional effects."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14527,13 +14923,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LOADED_DICE] =
     {
-        .name = ITEM_NAME("机变骰子"),
+        .name = ITEM_NAME("[Loaded Dice]"),
+        .pluralName = ITEM_PLURAL_NAME("[Loaded Dice]"),
         .price = 20000,
         .holdEffect = HOLD_EFFECT_LOADED_DICE,
         .description = COMPOUND_STRING(
-			"携带后，在使用连\n"
-			"续招式时，能使出\n"
-			"较多次招式。"),
+            "The holder's\n"
+            "multistrike moves\n"
+            "hit more times."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14545,12 +14942,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AUSPICIOUS_ARMOR] =
     {
-        .name = ITEM_NAME("庆祝之铠"),
+        .name = ITEM_NAME("[Auspicious Armor]"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"能让某些宝可梦进\n"
-			"化的神奇铠甲。蕴\n"
-			"含着祝贺的感情。"),
+            "A set of armor\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -14563,13 +14960,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BOOSTER_ENERGY] =
     {
-        .name = ITEM_NAME("驱劲能量"),
+        .name = ITEM_NAME("[Booster Energy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Booster Energies]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_BOOSTER_ENERGY,
         .description = COMPOUND_STRING(
-			"让有某种特性的宝\n"
-			"可梦携带后能力会\n"
-			"提升的胶囊。"),
+            "Ups the strength\n"
+            "of [Pokémon] with\n"
+            "certain [Abilities]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14581,12 +14979,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BIG_BAMBOO_SHOOT] =
     {
-        .name = ITEM_NAME("大竹笋"),
+        .name = ITEM_NAME("[Big Bamboo Shoot]"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"大大的珍贵竹笋。\n"
-			"在部分美食家中拥\n"
-			"有非常高人气。"),
+            "A large bamboo\n"
+            "shoot. It's popular\n"
+            "with gourmands."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -14598,12 +14996,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GIMMIGHOUL_COIN] =
     {
-        .name = ITEM_NAME("索财灵的硬币"),
+        .name = ITEM_NAME("[Gimmighoul Coin]"),
         .price = 400,
         .description = COMPOUND_STRING(
-			"宝可梦掉落的东西\n"
-			"。索财灵珍爱有加\n"
-			"地收集着它。"),
+            "A dropped material\n"
+            "[Gimmighoul] hoard\n"
+            "and treasure."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14614,12 +15012,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LEADERS_CREST] =
     {
-        .name = ITEM_NAME("头领凭证"),
+        .name = ITEM_NAME("[Leader's Crest]"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"只有率领着驹刀小\n"
-			"兵群体的劈斩司令\n"
-			"能携带着的碎片。"),
+            "A shard of a blade.\n"
+            "[Bisharp] that head\n"
+            "a group hold it."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14630,12 +15028,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MALICIOUS_ARMOR] =
     {
-        .name = ITEM_NAME("咒术之铠"),
+        .name = ITEM_NAME("[Malicious Armor]"),
         .price = 3000,
         .description = COMPOUND_STRING(
-			"能让某些宝可梦进\n"
-			"化的神奇铠甲。蕴\n"
-			"含着诅咒的感情。"),
+            "A set of armor\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -14648,13 +15046,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MIRROR_HERB] =
     {
-        .name = ITEM_NAME("模仿香草"),
+        .name = ITEM_NAME("[Mirror Herb]"),
         .price = 30000,
         .holdEffect = HOLD_EFFECT_MIRROR_HERB,
         .description = COMPOUND_STRING(
-			"仅有1次可在对手\n"
-			"提高能力时，模仿\n"
-			"提高同样的能力。"),
+            "Mirrors a foe's\n"
+            "stat increases,\n"
+            "but only once."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -14666,12 +15064,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCROLL_OF_DARKNESS] =
     {
-        .name = ITEM_NAME("恶之挂轴"),
+        .name = ITEM_NAME("[Scroll of Darkness]"),
+        .pluralName = ITEM_PLURAL_NAME("[Scrolls of Darkness]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能让某些宝可梦进\n"
-			"化的神奇挂轴。上\n"
-			"面写着恶之奥秘。"),
+            "A peculiar scroll\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
@@ -14684,12 +15083,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SCROLL_OF_WATERS] =
     {
-        .name = ITEM_NAME("水之挂轴"),
+        .name = ITEM_NAME("[Scroll of Waters]"),
+        .pluralName = ITEM_PLURAL_NAME("[Scrolls of Waters]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"能让某些宝可梦进\n"
-			"化的神奇挂轴。上\n"
-			"面写着水之奥秘。"),
+            "A peculiar scroll\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
@@ -14702,12 +15102,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TERA_ORB] =
     {
-        .name = ITEM_NAME("太晶珠"),
+        .name = ITEM_NAME("[Tera Orb]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"蕴藏着结晶之力的\n"
-			"宝珠。蓄能后能够\n"
-			"让宝可梦太晶化。"),
+            "When charged, it\n"
+            "can cause [Pokémon]\n"
+            "to [Terastallize]."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
@@ -14718,12 +15118,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TINY_BAMBOO_SHOOT] =
     {
-        .name = ITEM_NAME("小竹笋"),
+        .name = ITEM_NAME("[Tiny Bamboo Shoot]"),
         .price = 750,
         .description = COMPOUND_STRING(
-			"小小的珍贵竹笋。\n"
-			"在部分美食家中拥\n"
-			"有很高人气。"),
+            "A small bamboo\n"
+            "shoot. It's popular\n"
+            "with gourmands."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -14735,12 +15135,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BUG_TERA_SHARD] =
     {
-        .name = ITEM_NAME("虫太晶碎块"),
+        .name = ITEM_NAME("[Bug Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14751,12 +15151,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DARK_TERA_SHARD] =
     {
-        .name = ITEM_NAME("恶太晶碎块"),
+        .name = ITEM_NAME("[Dark Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14767,12 +15167,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_DRAGON_TERA_SHARD] =
     {
-        .name = ITEM_NAME("龙太晶碎块"),
+        .name = ITEM_NAME("[Dragon Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14783,12 +15183,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ELECTRIC_TERA_SHARD] =
     {
-        .name = ITEM_NAME("电太晶碎块"),
+        .name = ITEM_NAME("[Electric Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14799,12 +15199,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_TERA_SHARD] =
     {
-        .name = ITEM_NAME("妖精太晶碎块"),
+        .name = ITEM_NAME("[Fairy Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14815,12 +15215,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIGHTING_TERA_SHARD] =
     {
-        .name = ITEM_NAME("格斗太晶碎块"),
+        .name = ITEM_NAME("[Fighting Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14831,12 +15231,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FIRE_TERA_SHARD] =
     {
-        .name = ITEM_NAME("火太晶碎块"),
+        .name = ITEM_NAME("[Fire Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14847,12 +15247,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FLYING_TERA_SHARD] =
     {
-        .name = ITEM_NAME("飞行太晶碎块"),
+        .name = ITEM_NAME("[Flying Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14863,12 +15263,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GHOST_TERA_SHARD] =
     {
-        .name = ITEM_NAME("幽灵太晶碎块"),
+        .name = ITEM_NAME("[Ghost Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14879,12 +15279,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRASS_TERA_SHARD] =
     {
-        .name = ITEM_NAME("草太晶碎块"),
+        .name = ITEM_NAME("[Grass Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14895,12 +15295,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GROUND_TERA_SHARD] =
     {
-        .name = ITEM_NAME("地面太晶碎块"),
+        .name = ITEM_NAME("[Ground Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14911,12 +15311,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ICE_TERA_SHARD] =
     {
-        .name = ITEM_NAME("冰太晶碎块"),
+        .name = ITEM_NAME("[Ice Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14927,12 +15327,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_NORMAL_TERA_SHARD] =
     {
-        .name = ITEM_NAME("一般太晶碎块"),
+        .name = ITEM_NAME("[Normal Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14943,12 +15343,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POISON_TERA_SHARD] =
     {
-        .name = ITEM_NAME("毒太晶碎块"),
+        .name = ITEM_NAME("[Poison Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14959,12 +15359,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PSYCHIC_TERA_SHARD] =
     {
-        .name = ITEM_NAME("超能力太晶碎块"),
+        .name = ITEM_NAME("[Psychic Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14975,12 +15375,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ROCK_TERA_SHARD] =
     {
-        .name = ITEM_NAME("岩石太晶碎块"),
+        .name = ITEM_NAME("[Rock Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -14991,12 +15391,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STEEL_TERA_SHARD] =
     {
-        .name = ITEM_NAME("钢太晶碎块"),
+        .name = ITEM_NAME("[Steel Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -15007,12 +15407,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WATER_TERA_SHARD] =
     {
-        .name = ITEM_NAME("水太晶碎块"),
+        .name = ITEM_NAME("[Water Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -15023,14 +15423,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ADAMANT_CRYSTAL] =
     {
-        .name = ITEM_NAME("大金刚宝玉"),
+        .name = ITEM_NAME("[Adamant Crystal]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_ADAMANT_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"对帝牙卢卡使用后\n"
-			"，能使之力量高涨\n"
-			"并改变形态。"),
+            "A glowing gem that\n"
+            "allows [Dialga]\n"
+            "to change form."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15042,14 +15442,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GRISEOUS_CORE] =
     {
-        .name = ITEM_NAME("大白金宝玉"),
+        .name = ITEM_NAME("[Griseous Core]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_GRISEOUS_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"对骑拉帝纳使用后\n"
-			"，能使之力量高涨\n"
-			"并改变形态。"),
+            "A glowing gem that\n"
+            "allows [Giratina]\n"
+            "to change form."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15061,14 +15461,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LUSTROUS_GLOBE] =
     {
-        .name = ITEM_NAME("大白宝玉"),
+        .name = ITEM_NAME("[Lustrous Globe]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_LUSTROUS_ORB,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"对帕路奇亚使用后\n"
-			"，能使之力量高涨\n"
-			"并改变形态。"),
+            "A glowing gem that\n"
+            "allows [Palkia]\n"
+            "to change form."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15080,12 +15480,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BLACK_AUGURITE] =
     {
-        .name = ITEM_NAME("黑奇石"),
+        .name = ITEM_NAME("[Black Augurite]"),
         .price = 8000,
         .description = COMPOUND_STRING(
-			"碎后会变得锋利似\n"
-			"玻璃的黑石。某种\n"
-			"宝可梦很喜欢它。"),
+            "A black stone.\n"
+            "It is loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15098,12 +15498,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_LINKING_CORD] =
     {
-        .name = ITEM_NAME("联系绳"),
+        .name = ITEM_NAME("[Linking Cord]"),
         .price = 8000,
         .description = COMPOUND_STRING(
-			"蕴藏着不可思议能\n"
-			"量的绳子。某种宝\n"
-			"可梦们很喜欢它。"),
+            "A string exuding\n"
+            "energy loved by\n"
+            "certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15116,12 +15516,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_PEAT_BLOCK] =
     {
-        .name = ITEM_NAME("泥炭块"),
+        .name = ITEM_NAME("[Peat Block]"),
         .price = 10000,
         .description = COMPOUND_STRING(
-			"质地像是泥土的煤\n"
-			"炭块。某种宝可梦\n"
-			"很喜欢它。"),
+            "A block of material.\n"
+            "It is loved by\n"
+            "a certain [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15134,13 +15534,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BERSERK_GENE] =
     {
-        .name = ITEM_NAME("破坏基因"),
+        .name = ITEM_NAME("[Berserk Gene]"),
         .price = 20,
         .holdEffect = HOLD_EFFECT_BERSERK_GENE,
         .description = COMPOUND_STRING(
-			"攻击的威力就会提\n"
-			"高，但会造成混乱\n"
-			"。"),
+            "Sharply raises\n"
+            "[Attack], but causes\n"
+            "lasting confusion."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15152,14 +15552,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FAIRY_FEATHER] =
     {
-        .name = ITEM_NAME("妖精之羽"),
+        .name = ITEM_NAME("[Fairy Feather]"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
         .description = COMPOUND_STRING(
-			"遇光后微微发光的\n"
-			"羽毛。携带后妖精\n"
-			"招式威力提高。"),
+            "A held item that\n"
+            "raises the power of\n"
+            "[Fairy]-type moves."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TYPE_BOOST_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15172,12 +15572,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SYRUPY_APPLE] =
     {
-        .name = ITEM_NAME("蜜汁苹果"),
+        .name = ITEM_NAME("[Syrupy Apple]"),
         .price = 2200,
         .description = COMPOUND_STRING(
-			"这种神奇的苹果可\n"
-			"以使特定的宝可梦\n"
-			"进化。富含蜜汁。"),
+            "A peculiar apple\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15190,12 +15590,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_UNREMARKABLE_TEACUP] =
     {
-        .name = ITEM_NAME("凡作茶碗"),
+        .name = ITEM_NAME("[Unremarkable Teacup]"),
         .price = 1600,
         .description = COMPOUND_STRING(
-			"这个神奇的茶碗虽\n"
-			"然破裂，可以使特\n"
-			"定的宝可梦进化。"),
+            "A peculiar teacup\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15208,12 +15608,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MASTERPIECE_TEACUP] =
     {
-        .name = ITEM_NAME("杰作茶碗"),
+        .name = ITEM_NAME("[Masterpiece Teacup]"),
         .price = 38000,
         .description = COMPOUND_STRING(
-			"这个神奇的茶碗虽\n"
-			"然破缺，可以使特\n"
-			"定的宝可梦进化。"),
+            "A peculiar teacup\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15226,14 +15626,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CORNERSTONE_MASK] =
     {
-        .name = ITEM_NAME("础石面具"),
+        .name = ITEM_NAME("[Cornerstone Mask]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_OGERPON_MASK,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"厄诡椪携带后，就\n"
-			"会用岩石属性覆盖\n"
-			"全身进行战斗。"),
+            "Allows [Ogerpon] to\n"
+            "wield the [Rock]\n"
+            "type in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15244,14 +15644,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_WELLSPRING_MASK] =
     {
-        .name = ITEM_NAME("水井面具"),
+        .name = ITEM_NAME("[Wellspring Mask]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_OGERPON_MASK,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"厄诡椪携带后，就\n"
-			"会用水属性覆盖全\n"
-			"身进行战斗。"),
+            "Allows [Ogerpon] to\n"
+            "wield the [Water]\n"
+            "type in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15262,14 +15662,14 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEARTHFLAME_MASK] =
     {
-        .name = ITEM_NAME("火灶面具"),
+        .name = ITEM_NAME("[Hearthflame Mask]"),
         .price = 0,
         .holdEffect = HOLD_EFFECT_OGERPON_MASK,
         .holdEffectParam = 20,
         .description = COMPOUND_STRING(
-			"厄诡椪携带后，就\n"
-			"会用火属性覆盖全\n"
-			"身进行战斗。"),
+            "Allows [Ogerpon] to\n"
+            "wield the [Fire]\n"
+            "type in battle."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SPECIAL_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15280,12 +15680,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HEALTH_MOCHI] =
     {
-        .name = ITEM_NAME("体力粘糕"),
+        .name = ITEM_NAME("[Health Mochi]"),
+        .pluralName = ITEM_PLURAL_NAME("[Health Mochi]"),
         .price = 500,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的HP的\n"
-			"基础点数。"),
+            "Raises the base HP\n"
+            "of one [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
         .type = ITEM_USE_PARTY_MENU,
@@ -15298,12 +15698,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MUSCLE_MOCHI] =
     {
-        .name = ITEM_NAME("肌力粘糕"),
+        .name = ITEM_NAME("[Muscle Mochi]"),
+        .pluralName = ITEM_PLURAL_NAME("[Muscle Mochi]"),
         .price = 500,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的攻击\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Attack] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
         .type = ITEM_USE_PARTY_MENU,
@@ -15316,12 +15717,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_RESIST_MOCHI] =
     {
-        .name = ITEM_NAME("抵抗粘糕"),
+        .name = ITEM_NAME("[Resist Mochi]"),
+        .pluralName = ITEM_PLURAL_NAME("[Resist Mochi]"),
         .price = 500,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的防御\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Defense] stat of\n"
+            "one [Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
         .type = ITEM_USE_PARTY_MENU,
@@ -15334,12 +15736,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GENIUS_MOCHI] =
     {
-        .name = ITEM_NAME("智力粘糕"),
+        .name = ITEM_NAME("[Genius Mochi]"),
+        .pluralName = ITEM_PLURAL_NAME("[Genius Mochi]"),
         .price = 500,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的特攻\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Sp. Atk] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
         .type = ITEM_USE_PARTY_MENU,
@@ -15352,12 +15755,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CLEVER_MOCHI] =
     {
-        .name = ITEM_NAME("精神粘糕"),
+        .name = ITEM_NAME("[Clever Mochi]"),
+        .pluralName = ITEM_PLURAL_NAME("[Clever Mochi]"),
         .price = 500,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的特防\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Sp. Def] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
         .type = ITEM_USE_PARTY_MENU,
@@ -15370,12 +15774,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SWIFT_MOCHI] =
     {
-        .name = ITEM_NAME("瞬发粘糕"),
+        .name = ITEM_NAME("[Swift Mochi]"),
+        .pluralName = ITEM_PLURAL_NAME("[Swift Mochi]"),
         .price = 500,
         .description = COMPOUND_STRING(
-			"能稍微提高1只\n"
-			"宝可梦的速度\n"
-			"的基础点数。"),
+            "Raises the base\n"
+            "[Speed] stat of one\n"
+            "[Pokémon]."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
         .type = ITEM_USE_PARTY_MENU,
@@ -15388,12 +15793,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FRESH_START_MOCHI] =
     {
-        .name = ITEM_NAME("净空粘糕"),
+        .name = ITEM_NAME("[Fresh-Start Mochi]"),
+        .pluralName = ITEM_PLURAL_NAME("[Fresh-Start Mochi]"),
         .price = 300,
         .description = COMPOUND_STRING(
-			"糅合树果的粘糕。\n"
-			"能让宝可梦的基础\n"
-			"点数全部消失。"),
+            "A cake that causes\n"
+            "a [Pokémon] to lose\n"
+            "all its base stats."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STAT_BOOST_MOCHI,
         .type = ITEM_USE_PARTY_MENU,
@@ -15406,13 +15812,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_GLIMMERING_CHARM] =
     {
-        .name = ITEM_NAME("晶耀护符"),
+        .name = ITEM_NAME("[Glimmering Charm]"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-			"在太晶团体战中会\n"
-			"获得更多太晶碎块\n"
-			"的护符。"),
+            "Increases the\n"
+            "number of [Tera]\n"
+            "[Shards] from raids."),
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -15422,12 +15828,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_METAL_ALLOY] =
     {
-        .name = ITEM_NAME("复合金属"),
+        .name = ITEM_NAME("[Metal Alloy]"),
         .price = 6000,
         .description = COMPOUND_STRING(
-			"能让某些宝可梦进\n"
-			"化的神奇金属。由\n"
-			"多层次叠加而成。"),
+            "A peculiar metal\n"
+            "that makes certain\n"
+            "[Pokémon] evolve."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_EVOLUTION_ITEM,
         .type = ITEM_USE_PARTY_MENU,
@@ -15439,12 +15845,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_STELLAR_TERA_SHARD] =
     {
-        .name = ITEM_NAME("星晶太晶碎块"),
+        .name = ITEM_NAME("[Stellar Tera Shard]"),
         .price = 0,
         .description = COMPOUND_STRING(
-			"破碎掉的太晶宝石\n"
-			"有极低概率会\n"
-			"结晶成此物。"),
+            "Shards that may\n"
+            "form when a [Tera]\n"
+            "[Pokémon] falls."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_TERA_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -15455,12 +15861,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_JUBILIFE_MUFFIN] =
     {
-        .name = ITEM_NAME("祝庆玛芬"),
+        .name = ITEM_NAME("[Jubilife Muffin]"),
         .price = 250,
         .description = COMPOUND_STRING(
-			"能回复宝可梦的\n"
-			"所有HP并治愈\n"
-			"所有异常状态。"),
+            "A local specialty\n"
+            "that heals all\n"
+            "status problems."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_STATUS_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -15474,12 +15880,13 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_REMEDY] =
     {
-        .name = ITEM_NAME("中药"),
+        .name = ITEM_NAME("[Remedy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Remedies]"),
         .price = 150,
         .description = COMPOUND_STRING(
-			"能让宝可梦回复6\n"
-			"0HP，但很苦，\n"
-			"友好度会降低。"),
+            "A bitter powder\n"
+            "that restores HP\n"
+            "by 20 points."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -15493,12 +15900,17 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_FINE_REMEDY] =
     {
-        .name = ITEM_NAME("好中药"),
+        .name = ITEM_NAME("[Fine Remedy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Fine Remedies]"),
         .price = 150,
         .description = COMPOUND_STRING(
-			"能让宝可梦回复1\n"
-			"00HP，但很苦\n"
-			"，友好度会降低。"),
+            "A bitter powder\n"
+            "that restores HP\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "by 60 points."),
+        #else
+            "by 50 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -15512,12 +15924,17 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SUPERB_REMEDY] =
     {
-        .name = ITEM_NAME("厉害中药"),
+        .name = ITEM_NAME("[Superb Remedy]"),
+        .pluralName = ITEM_PLURAL_NAME("[Superb Remedies]"),
         .price = 750,
         .description = COMPOUND_STRING(
-			"能让宝可梦回复1\n"
-			"50HP，但很苦\n"
-			"，友好度会降低。"),
+            "A bitter powder\n"
+            "that restores HP\n"
+        #if I_HEALTH_RECOVERY >= GEN_7
+            "by 120 points."),
+        #else
+            "by 200 points."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HEALTH_RECOVERY,
         .type = ITEM_USE_PARTY_MENU,
@@ -15531,13 +15948,18 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AUX_EVASION] =
     {
-        .name = ITEM_NAME("闪避强化"),
+        .name = ITEM_NAME("[Aux Evasion]"),
         .price = 800,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"让宝可梦在战斗中\n"
-			"变得较不易被对手\n"
-			"招式命中的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises\n"
+            "evasiveness\n"
+            "during one battle."),
+        #else
+            "Raises evasiveness\n"
+            "during one battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15549,13 +15971,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AUX_GUARD] =
     {
-        .name = ITEM_NAME("防守药丸"),
+        .name = ITEM_NAME("[Aux Guard]"),
         .price = 400,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大大提高战斗中宝\n"
-			"可梦防守力的道具\n"
-			"。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises\n"
+            "defensive stats\n"
+            "during one battle."),
+        #else
+            "Raises [Defense]\n"
+            "and [Sp. Def]\n"
+            "during one battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15567,13 +15995,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AUX_POWER] =
     {
-        .name = ITEM_NAME("进攻药丸"),
+        .name = ITEM_NAME("[Aux Power]"),
         .price = 400,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大大提高战斗中宝\n"
-			"可梦进攻力的道具\n"
-			"。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises\n"
+            "offensive stats\n"
+            "during one battle."),
+        #else
+            "Raises [Attack]\n"
+            "and [Sp. Atk]\n"
+            "during one battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15585,13 +16019,19 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_AUX_POWERGUARD] =
     {
-        .name = ITEM_NAME("多重强化"),
+        .name = ITEM_NAME("[Aux Powerguard]"),
         .price = 1200,
         .holdEffectParam = X_ITEM_STAGES,
         .description = COMPOUND_STRING(
-			"大大提高战斗中宝\n"
-			"可梦进攻力和防守\n"
-			"力的道具。"),
+        #if B_X_ITEMS_BUFF >= GEN_7
+            "Sharply raises\n"
+            "offense & defense\n"
+            "during one battle."),
+        #else
+            "Raises offenses\n"
+            "and defenses\n"
+            "during one battle."),
+        #endif
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15603,11 +16043,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_CHOICE_DUMPLING] =
     {
-        .name = ITEM_NAME("讲究粽"),
+        .name = ITEM_NAME("[Choice Dumpling]"),
         .price = 1200,
-        .description = COMPOUND_STRING(
-			"使用后会让宝可梦\n"
-			"陷入热衷的粽子。"),
+        .description = COMPOUND_STRING("?????"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15619,10 +16057,9 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SWAP_SNACK] =
     {
-        .name = ITEM_NAME("颠倒烧"),
+        .name = ITEM_NAME("[Swap Snack]"),
         .price = 1200,
-        .description = COMPOUND_STRING(
-			"?????"),
+        .description = COMPOUND_STRING("?????"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15634,10 +16071,10 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TWICE_SPICED_RADISH] =
     {
-        .name = ITEM_NAME("双倍腌菜"),
+        .name = ITEM_NAME("[Twice-Spiced Radish]"),
+        .pluralName = ITEM_PLURAL_NAME("[Twice-Spiced Radishes]"),
         .price = 1600,
-        .description = COMPOUND_STRING(
-			"?????"),
+        .description = COMPOUND_STRING("?????"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_AUX_ITEM,
         .type = ITEM_USE_BAG_MENU,
@@ -15649,12 +16086,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKESHI_DOLL] =
     {
-        .name = ITEM_NAME("宝可梦木娃娃"),
+        .name = ITEM_NAME("[Pokéshi Doll]"),
         .price = 2000,
         .description = COMPOUND_STRING(
-			"宝可梦造型的木制\n"
-			"玩具。可以在杂货\n"
-			"店出售。"),
+            "A wooden toy in the\n"
+            "image of a [Pokémon].\n"
+            "It can be sold."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,

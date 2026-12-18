@@ -16,8 +16,8 @@ RustboroCity_Flat2_1F_EventScript_Skitty::
 	end
 
 RustboroCity_Flat2_1F_Text_DevonWorkersLiveHere:
-    .string "这里是得文公司员工的\n宿舍楼。$"
+	.string "[Devon Corporation]'s workers live in\n"
+	.string "this building.$"
 
 RustboroCity_Flat2_1F_Text_Skitty:
-    .string "向尾喵：喵呀呀！$"
-
+	.string "[Skitty]: Gyaaaah!$"

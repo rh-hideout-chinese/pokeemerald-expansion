@@ -32,35 +32,45 @@ AbandonedShip_Rooms_1F_EventScript_ThaliaRematch::
 	end
 
 AbandonedShip_Rooms_1F_Text_TakingALookAround:
-    .string "这种船很罕见，\n我得趁机参观一下。\p嗯……\n似乎还有其它船舱……$"
+	.string "Ships of this sort are rare, so I'm\n"
+	.string "taking a look around.\p"
+	.string "Hmhm…\n"
+	.string "There appear to be other cabins…$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaIntro:
-    .string "你究竟是为什么来\n这里？肯定是好奇吧！$"
+	.string "What on earth would compel you to\n"
+	.string "come here? You must be curious!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaDefeat:
-    .string "不仅好奇，还很强……$"
+	.string "Not just curious, but also strong…$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostBattle:
-    .string "隔壁的那个人……\p他说他只是来观光，\n可我觉得不对劲。$"
+	.string "The man next door…\p"
+	.string "He says he's just sightseeing,\n"
+	.string "but I don't know about that.$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRegister:
-    .string "你真是太强了！\n我登记下你的信息作纪念吧！$"
+	.string "You're such a tough [Trainer]!\n"
+	.string "Let me register you as a memento!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro:
-    .string "你究竟为什么回到\n这里？肯定是好奇吧！$"
+	.string "What on earth would compel you to\n"
+	.string "come back? You must really be curious!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat:
-    .string "你也太强了吧？$"
+	.string "Aren't you too strong?$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostRematch:
-    .string "我敢肯定那个人有什么企图！\n他的行为太可疑了！$"
+	.string "I'm sure that man's up to something!\n"
+	.string "He just acts so suspiciously!$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusIntro:
-    .string "哇啊！\n被发现了！……啊？$"
+	.string "Waaah!\n"
+	.string "I've been found! …Huh?$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusDefeat:
-    .string "呼，你不是我妈。$"
+	.string "Oh, you're not my mom.$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusPostBattle:
-    .string "我惹我妈生气了，所以就跑了出来。\n可不要告诉别人我在这儿！$"
-
+	.string "I'm in trouble with my mom, so I ran.\n"
+	.string "Keep it a secret where I am!$"

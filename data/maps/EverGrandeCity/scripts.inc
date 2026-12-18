@@ -24,11 +24,13 @@ EverGrandeCity_EventScript_SetVisitedEverGrande::
 	end
 
 EverGrandeCity_Text_EnteringVictoryRoad:
-    .string "由此进入冠军之路$"
+	.string "[Entering Victory Road]$"
 
 EverGrandeCity_Text_EnteringPokemonLeague:
-    .string "由此进入宝可梦联盟\n中心大门$"
+	.string "[Entering Pokémon League]\n"
+	.string "[Center Gate]$"
 
 EverGrandeCity_Text_CitySign:
-    .string "这里是彩悠市。\n“鲜花、海洋与宝可梦的乐园。”$"
-
+	.string "[Ever Grande City]\p"
+	.string "“The paradise of flowers, the sea,\n"
+	.string "and [Pokémon].”$"

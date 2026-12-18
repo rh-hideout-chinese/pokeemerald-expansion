@@ -72,67 +72,73 @@ CeruleanCity_House1_EventScript_StopDescribingBadges::
 	end
 
 CeruleanCity_House1_Text_BadgesHaveAmazingSecrets::
-    .string "只有有能力的训练家能够\n"
-    .string "收集到宝可梦徽章。\p"
-    .string "我看你应该是他们中的一个。\p"
-    .string "那些徽章都有着惊人的秘密，\n"
-    .string "你知道吗？$"
+	.string "Only skilled [Trainers] can collect\n"
+	.string "[Pokémon Badges].\p"
+	.string "I see you have at least one.\p"
+	.string "Those [Badges] have amazing secrets,\n"
+	.string "did you know?$"
 
 CeruleanCity_House1_Text_DescribeWhichBadge::
-    .string "那现在……\p"
-    .string "我应该描述八个徽章中的\n"
-    .string "哪一个呢？$"
+	.string "Now then…\p"
+	.string "Which of the eight [Badges] should\n"
+	.string "I describe?$"
 
 CeruleanCity_House1_Text_ComeVisitAnytime::
-    .string "你随时都可以来找我。$"
+	.string "Come visit me anytime you wish.$"
 
 CeruleanCity_House1_Text_AttackStatFlash::
-    .string "稍微提高你的宝可梦的攻击。\p"
-    .string "也可以让你在不战斗\n"
-    .string "的时候使用闪光。$"
+	.string "The [Attack] stat of all your\n"
+	.string "[Pokémon] increases a little bit.\p"
+	.string "It also lets you use the move\n"
+	.string "[Flash] outside of battle.$"
 
 CeruleanCity_House1_Text_ObeyLv30Cut::
-    .string "30级以内的宝可梦\n"
-    .string "都会听你的话。\p"
-    .string "包括你交换得来的宝可梦。\p"
-    .string "但是较高级别的宝可梦\n"
-    .string "仍然很难控制。\p"
-    .string "也可以让你在\n"
-    .string "不战斗的时候使用居合斩。$"
+	.string "[Pokémon] up to Lv. 30 will obey\n"
+	.string "you.\p"
+	.string "That includes even outsiders you\n"
+	.string "obtain in trades.\p"
+	.string "[Pokémon] of higher levels will\n"
+	.string "be unruly in battle, however.\p"
+	.string "It also lets you use the move\n"
+	.string "[Cut] outside of battle.$"
 
 CeruleanCity_House1_Text_SpeedStatFly::
-    .string "稍微提高你的宝可梦的速度。\p"
-    .string "也可以让你在\n"
-    .string "不战斗的时候使用飞翔。$"
+	.string "The [Speed] stat of all your\n"
+	.string "[Pokémon] increases a little bit.\p"
+	.string "It also lets you use the move\n"
+	.string "[Fly] outside of battle.$"
 
 CeruleanCity_House1_Text_ObeyLv50Strength::
-    .string "50级以内的宝可梦\n"
-    .string "都会听你的话。\p"
-    .string "包括你交换得来的宝可梦。\p"
-    .string "但是较高级别的宝可梦\n"
-    .string "仍然很难控制。\p"
-    .string "也可以让你在\n"
-    .string "不战斗的时候使用怪力。$"
+	.string "[Pokémon] up to Lv. 50 will obey\n"
+	.string "you.\p"
+	.string "That includes even outsiders you\n"
+	.string "obtain in trades.\p"
+	.string "[Pokémon] of higher levels will\n"
+	.string "be unruly in battle, however.\p"
+	.string "It also lets you use the move\n"
+	.string "[Strength] outside of battle.$"
 
 CeruleanCity_House1_Text_DefenseStatSurf::
-    .string "稍微提高你的宝可梦的防御。\p"
-    .string "也可以让你在\n"
-    .string "不战斗的时候使用冲浪。$"
+	.string "The [Defense] stat of all your\n"
+	.string "[Pokémon] increases a little bit.\p"
+	.string "It also lets you use the move\n"
+	.string "[Surf] outside of battle.$"
 
 CeruleanCity_House1_Text_ObeyLv70RockSmash::
-    .string "70级以内的宝可梦\n"
-    .string "都会听你的话。\p"
-    .string "包括你交换得来的宝可梦。\p"
-    .string "但是较高级别的宝可梦\n"
-    .string "仍然很难控制。\p"
-    .string "也可以让你在\n"
-    .string "不战斗的时候使用碎岩。$"
+	.string "[Pokémon] up to Lv. 70 will obey\n"
+	.string "you.\p"
+	.string "That includes even outsiders you\n"
+	.string "obtain in trades.\p"
+	.string "[Pokémon] of higher levels will\n"
+	.string "be unruly in battle, however.\p"
+	.string "It also lets you use the move\n"
+	.string "[Rock Smash] outside of battle.$"
 
 CeruleanCity_House1_Text_SpStatsWaterfall::
-    .string "稍微提高你的宝可梦的特攻和特防。\p"
-    .string "也可以让你在\n"
-    .string "不战斗的时候使用攀瀑。$"
+	.string "The [Sp. Atk] and [Sp. Def] stats of\n"
+	.string "all your [Pokémon] rise a little bit.\p"
+	.string "It also lets you use the move\n"
+	.string "[Waterfall] outside of battle.$"
 
 CeruleanCity_House1_Text_AllMonsWillObeyYou::
-    .string "所有的宝可梦都会听你的话了！$"
-
+	.string "All [Pokémon] will obey you!$"

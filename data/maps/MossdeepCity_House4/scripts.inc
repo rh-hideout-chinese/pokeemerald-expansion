@@ -40,17 +40,21 @@ MossdeepCity_House4_EventScript_Skitty::
 	end
 
 MossdeepCity_House4_Text_BrotherLikesToFindBases:
-    .string "我弟弟喜欢寻找\n别人的秘密基地。$"
+	.string "My little brother says he likes to go\n"
+	.string "find people's [Secret Bases].$"
 
 MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle:
-    .string "我弟弟喜欢寻找\n别人的秘密基地，\l和他们战斗。$"
+	.string "My little brother says he likes to\n"
+	.string "visit people's [Secret Bases] and have\l"
+	.string "[Pokémon] battles.$"
 
 MossdeepCity_House4_Text_YouMadeSecretBaseNearX:
-    .string "是你在{STR_VAR_1}附近\n建的秘密基地吗？$"
+	.string "Was it you who made a [Secret Base]\n"
+	.string "near {STR_VAR_1}?$"
 
 MossdeepCity_House4_Text_MakeSecretBase:
-    .string "你造一个秘密基地吧，\n然后我就去找出来！$"
+	.string "You should make a [Secret Base]\n"
+	.string "somewhere. I'll go find it!$"
 
 MossdeepCity_House4_Text_Skitty:
-    .string "向尾喵：喵呀？$"
-
+	.string "[Skitty]: Miyaan?$"

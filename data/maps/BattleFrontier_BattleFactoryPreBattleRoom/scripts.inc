@@ -453,148 +453,202 @@ BattleFrontier_BattleFactoryPreBattleRoom_Movement_AttendantReturnToPlayer:
 	step_end
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_HoldMonsChooseFromSelection:
-    .string "我们将先暂时保管\n您的宝可梦。\p您可以稍后从我们提供的\n宝可梦中进行选择。$"
+	.string "First, we will hold your [Pokémon] for\n"
+	.string "safekeeping.\p"
+	.string "You may then choose from our\n"
+	.string "selection of [Pokémon].$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LetUsRestoreMons:
-    .string "辛苦了！\n我来帮您的宝可梦回复体力！$"
+	.string "Thank you for competing!\n"
+	.string "Let us restore your [Pokémon]!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor2ndOpponent:
-    .string "接下来是第2场比赛！\n准备好了吗？$"
+	.string "The 2nd match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor3rdOpponent:
-    .string "接下来是第3场比赛！\n准备好了吗？$"
+	.string "The 3rd match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor4thOpponent:
-    .string "接下来是第4场比赛！\n准备好了吗？$"
+	.string "The 4th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor5thOpponent:
-    .string "接下来是第5场比赛！\n准备好了吗？$"
+	.string "The 5th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor6thOpponent:
-    .string "接下来是第6场比赛！\n准备好了吗？$"
+	.string "The 6th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_ReadyFor7thOpponent:
-    .string "接下来是第7场比赛！\n准备好了吗？$"
+	.string "Finally, the 7th match is next!\n"
+	.string "Are you ready?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_SaveAndQuitGame:
-    .string "要写入记录\n并且暂停吗？$"
+	.string "Would you like to save and quit\n"
+	.string "the game?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RetireFromChallenge:
-    .string "要结束交换式对战的挑战吗？$"
+	.string "Would you like to retire from your\n"
+	.string "Battle Swap challenge?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_InvestigatedUpcomingOpponent:
-    .string "我对您的下一位对手\n进行了一些调查。$"
+	.string "I've conducted a little investigation\n"
+	.string "about your upcoming opponent.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInNormalType:
-    .string "这个训练家显然很善于\n操纵一般属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Normal] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFireType:
-    .string "这个训练家显然很善于\n操纵火属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Fire] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInWaterType:
-    .string "这个训练家显然很善于\n操纵水属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Water] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInElectricType:
-    .string "这个训练家显然很善于\n操纵电属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Electric] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGrassType:
-    .string "这个训练家显然很善于\n操纵草属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Grass] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInIceType:
-    .string "这个训练家显然很善于\n操纵冰属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Ice] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFightingType:
-    .string "这个训练家显然很善于\n操纵格斗属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Fighting] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPoisonType:
-    .string "这个训练家显然很善于\n操纵毒属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Poison] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGroundType:
-    .string "这个训练家显然很善于\n操纵地面属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Ground] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFlyingType:
-    .string "这个训练家显然很善于\n操纵飞行属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Flying] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInPsychicType:
-    .string "这个训练家显然很善于\n操纵超能力属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Psychic] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInBugType:
-    .string "这个训练家显然很善于\n操纵虫属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Bug] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInRockType:
-    .string "这个训练家显然很善于\n操纵岩石属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Rock] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInGhostType:
-    .string "这个训练家显然很善于\n操纵幽灵属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Ghost] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDragonType:
-    .string "这个训练家显然很善于\n操纵龙属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Dragon] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInDarkType:
-    .string "这个训练家显然很善于\n操纵恶属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Dark] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInFairyType:
-	.string "这个训练家显然很善于\n操纵妖精属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Fairy] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerSkilledInSteelType:
-    .string "这个训练家显然很善于\n操纵钢属性。$"
+	.string "The [Trainer] is apparently skilled\n"
+	.string "in the handling of the [Steel] type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_TrainerHasNoClearFavorite:
-    .string "这个训练家显然没有特别\n擅长的属性。$"
+	.string "The [Trainer] appears to have no clear\n"
+	.string "favorites when it comes to type.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleSlowAndSteady:
-    .string "最喜欢的战斗风格好像是\n稳扎稳打的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "be slow and steady.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleEndurance:
-    .string "最喜欢的战斗风格好像是\n着重耐力的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "be one of endurance.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleHighRisk:
-    .string "最喜欢的战斗风格好像是\n孤注一掷的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "be high risk, high return.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleDependsOnFlow:
-    .string "最喜欢的战斗风格好像是\n善观战斗走向的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "depend on the battle's flow.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleTotalPreparation:
-    .string "最喜欢的战斗风格好像是\n万事俱备的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "be one based on total preparation.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleWeakenFoe:
-    .string "最喜欢的战斗风格好像是\n弱敌为先的那种。$"
+	.string "The favorite battle style appears\n"
+	.string "to be weakening the foe to start.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleFlexible:
-    .string "最喜欢的战斗风格好像是\n因地制宜的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "be flexibly adaptable to the situation.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleImpossibleToPredict:
-    .string "最喜欢的战斗风格好像是\n高深莫测的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "be impossible to predict.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_StyleUnrestrained:
-    .string "最喜欢的战斗风格好像是\n自由奔放、无拘无束的那种。$"
+	.string "The favorite battle style appears to\n"
+	.string "be free-spirited and unrestrained.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_LikeToSwapMon:
-    .string "在对战开始前，\n需要交换1只宝可梦吗？$"
+	.string "Before starting the battle, would you\n"
+	.string "like to swap a [Pokémon]?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_YourSwapIsComplete:
-    .string "谢谢！\n宝可梦交换已完成。$"
+	.string "Thank you!\n"
+	.string "Your [Pokémon] swap is complete.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RightThisWay:
-    .string "这边请！$"
+	.string "Right this way, please!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_SavingDataPleaseWait:
-    .string "正在写入记录……\n请稍等。$"
+	.string "I am saving your data.\n"
+	.string "Please wait.$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_RecordLatestBattle:
-    .string "您要把您上次的战斗记录\n到您的开拓通行证吗？$"
+	.string "Would you like to record your latest\n"
+	.string "battle on your [Frontier Pass]?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_WaitFewMoments:
-    .string "抱歉！请见谅！\n能稍等一下吗？$"
+	.string "Excuse me! Excuse me, please!\n"
+	.string "May I get you to wait a few moments?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_UnderstoodSirWillDo:
-    .string "……啊？什么？！……哇哦！\n明白了先生！马上就做！$"
+	.string "…Uh-huh? What?! …Whoa!\n"
+	.string "Understood, sir! Will do!$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_MessageFromHeadComeRightNow:
-    .string "哦，天哪……\n很抱歉让您久等了！\p我收到了老板——工厂头目\n那边发来的消息。\p他说，“我们即将开始！\n现在马上过来！”$"
+	.string "Oh, my…\n"
+	.string "Sorry to keep you waiting!\p"
+	.string "I have a message from this facility's\n"
+	.string "boss, the [Factory Head].\p"
+	.string "He says, “We're going to do it!\n"
+	.string "Come here right now!”$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_PreparedToFaceHead:
-    .string "工厂头目要求见您。\n您准备好迎战他了吗？$"
+	.string "The [Factory Head] is demanding you.\n"
+	.string "Are you prepared to face him?$"
 
 BattleFrontier_BattleFactoryPreBattleRoom_Text_CantTellAnythingAboutHead:
-    .string "十分抱歉，我不能告诉您\n任何有关于工厂头目的事。$"
+	.string "I'm terribly sorry, but I can't tell you\n"
+	.string "anything about the [Factory Head].$"

@@ -34,35 +34,34 @@ SilphCo_10F_EventScript_Grunt::
 	end
 
 SilphCo_10F_Text_GruntIntro::
-    .string "欢迎来到10F！\n"
-    .string "很高兴你能找到我！$"
+	.string "Welcome to 10F!\n"
+	.string "So good of you to join me!$"
 
 SilphCo_10F_Text_GruntDefeat::
-    .string "我震惊了！$"
+	.string "I'm stunned!$"
 
 SilphCo_10F_Text_GruntPostBattle::
-    .string "做的不错，但会议室\n"
-    .string "在这层楼上。$"
+	.string "Nice try, but the boardroom is up\n"
+	.string "one more floor.$"
 
 SilphCo_10F_Text_TravisIntro::
-    .string "够了，你和你愚蠢的游戏！$"
+	.string "Enough of your silly games!$"
 
 SilphCo_10F_Text_TravisDefeat::
-    .string "不能让你继续下去了！$"
+	.string "No continues left!$"
 
 SilphCo_10F_Text_TravisPostBattle::
-    .string "你打败了我，满意了吗？\n"
-    .string "那么回家吧！$"
+	.string "Are you satisfied with beating me?\n"
+	.string "Then go on home!$"
 
 SilphCo_10F_Text_WaaaImScared::
-    .string "哇啊啊啊啊！\n"
-    .string "我很害怕！$"
+	.string "Waaaaa!\n"
+	.string "I'm scared!$"
 
 SilphCo_10F_Text_KeepMeCryingASecret::
-    .string "至于我哭的原因……\n"
-    .string "请为我保密。$"
+	.string "About me crying…\n"
+	.string "Please keep it a secret.$"
 
 SilphCo_10F_Text_FloorSign::
-    .string "西尔佛公司总部\n"
-    .string "10层$"
-
+	.string "[Silph Co. Head Office]\n"
+	.string "10F$"

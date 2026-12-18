@@ -242,26 +242,60 @@ Route128_EventScript_Carlee::
 	end
 
 Route128_Text_ArchieWhatHappened:
-    .string "水梧桐：怎么会这样……\n这惨状……\p难道我……犯下大错了？$"
+	.string "[Archie]: What happened…\n"
+	.string "What is this wretched scene…\p"
+	.string "Did I…make a horrible mistake?$"
 
 Route128_Text_ArchieIOnlyWanted:
-    .string "我……\n我只想……$"
+	.string "I…\n"
+	.string "I only wanted…$"
 
 Route128_Text_MaxieDoYouUnderstandNow:
-    .string "赤焰松：现在明白了吗，\n水梧桐？\p你总算明白你所谓的梦想\n酿成多大的灾难了吗？\p我们得抓紧时间！\n我们得在局势彻底\l失控前做些什么！$"
+	.string "[Maxie]: Do you understand now,\n"
+	.string "[Archie]?\p"
+	.string "Do you finally see how disastrous\n"
+	.string "your dream turned out to be?\p"
+	.string "We have to hurry! We have to do\n"
+	.string "something before the situation goes\l"
+	.string "completely out of control!$"
 
 Route128_Text_MaxieResposibilityFallsToArchieAndMe:
-    .string "赤焰松：{PLAYER}，不用说了……\p我知道自己没资格\n批评水梧桐……\p但事已至此，以我们人类的力量而言，\n恐怕已经无力回天了。\p但我们也不能只是\n束手无策地旁观。\p我和水梧桐必须承担起责任\n来终结我们造成的这一切……$"
+	.string "[Maxie]: {PLAYER}, don't say anything.\p"
+	.string "I know that I have no right to be\n"
+	.string "critical of [Archie]…\p"
+	.string "But the way things are now, I doubt\n"
+	.string "that we humans will be capable of\l"
+	.string "doing anything about it.\p"
+	.string "But neither can we stand by and\n"
+	.string "just watch helplessly.\p"
+	.string "The responsibility for putting an end\n"
+	.string "to this falls to [Archie] and me…$"
 
 Route128_Text_MaxieThisDefiesBelief:
-    .string "赤焰松：难以置信……\p那些超古代宝可梦……\p它们的力量简直超乎想象。\n它们打破了自然的平衡……$"
+	.string "[Maxie]: This defies belief…\p"
+	.string "Those super-ancient [Pokémon]…\p"
+	.string "Their power is unbelievable.\n"
+	.string "They've upset the balance of nature…$"
 
 Route128_Text_StevenWhatIsHappening:
-    .string "大吾：{PLAYER}{KUN}！\n这究竟……？$"
+	.string "[Steven]: {PLAYER}{KUN}!\n"
+	.string "What is happening?$"
 
 Route128_Text_StevenWholeWorldWillDrown:
-    .string "太糟糕了……\p足以烤干大地的热浪之后，\n又是淹没一切的洪水。\p这样下去的话，整个丰缘地区……\n不，是整个世界都会毁灭的。\p巨大的雨云不断\n从琉璃市上空飘来……\p那里究竟发生了什么？\p没时间思考了……\n答案应该就在琉璃市那里……$"
+	.string "This is terrible…\p"
+	.string "After the scorching heat wave ended,\n"
+	.string "this deluge began.\p"
+	.string "If this doesn't stop, all of [Hoenn]…\n"
+	.string "No, the whole world will drown.\p"
+	.string "This huge rain cloud is spreading\n"
+	.string "from above [Sootopolis]…\p"
+	.string "What in the world is taking place there?\p"
+	.string "There's no point arguing here…\n"
+	.string "[Sootopolis] might provide answers…$"
 
 Route128_Text_StevenImGoingToSootopolis:
-    .string "{PLAYER}{KUN}……\n我不知道你怎么打算，\l但千万不要勉强。\p好了，\n我先去琉璃市了。$"
-
+	.string "{PLAYER}{KUN}…\n"
+	.string "I don't know what you intend to do,\l"
+	.string "but don't do anything reckless.\p"
+	.string "Okay.\n"
+	.string "I'm going to [Sootopolis].$"

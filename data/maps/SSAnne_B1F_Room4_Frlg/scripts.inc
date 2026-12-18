@@ -12,25 +12,24 @@ SSAnne_B1F_Room4_EventScript_Duncan::
 	end
 
 SSAnne_B1F_Room4_Text_LeonardIntro::
-    .string "你知道他们是怎样\n"
-    .string "评价水手的战斗的！$"
+	.string "You know what they say about\n"
+	.string "sailors and battling!$"
 
 SSAnne_B1F_Room4_Text_LeonardDefeat::
-    .string "很好！\n"
-    .string "精彩的战斗，伙计！$"
+	.string "Right!\n"
+	.string "Good battle, mate!$"
 
 SSAnne_B1F_Room4_Text_LeonardPostBattle::
-    .string "哈哈哈！\n"
-    .string "你想成为一名水手吗，伙计？$"
+	.string "Hahaha!\n"
+	.string "Want to be a sailor, mate?$"
 
 SSAnne_B1F_Room4_Text_DuncanIntro::
-    .string "那就来吧！\n"
-    .string "赌上我身为水手的尊严！$"
+	.string "Come on, then!\n"
+	.string "My sailor's pride is at stake!$"
 
 SSAnne_B1F_Room4_Text_DuncanDefeat::
-    .string "你的精神让我沉没了！$"
+	.string "Your spirit sank me!$"
 
 SSAnne_B1F_Room4_Text_DuncanPostBattle::
-    .string "你见过枯叶市的\n"
-    .string "钓鱼大师了吗？$"
-
+	.string "Did you see the [Fishing Guru] in\n"
+	.string "[Vermilion City]?$"

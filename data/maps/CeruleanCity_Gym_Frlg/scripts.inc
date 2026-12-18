@@ -70,91 +70,93 @@ CeruleanCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 CeruleanCity_Gym_Text_MistyIntro::
-    .string "嗨，你是个新人啊！\p"
-    .string "只有那些懂战术的训练家\n"
-    .string "能在这儿出现。\p"
-    .string "你收服和训练宝可梦时\n"
-    .string "会讲究战术吗？\p"
-    .string "我的战术就是用\n"
-    .string "我的水属性宝可梦全力地猛攻！{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Hi, you're a new face!\p"
+	.string "Only those [Trainers] who have a\n"
+	.string "policy about [Pokémon] can turn pro.\p"
+	.string "What is your approach when you\n"
+	.string "catch and train [Pokémon]?\p"
+	.string "My policy is an all-out offensive\n"
+	.string "with [Water]-type [Pokémon]!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 CeruleanCity_Gym_Text_ExplainTM03::
-    .string "TM03是水波动。\p"
-    .string "把它用在一只水属性宝可梦身上吧！$"
+	.string "TM03 teaches [Water Pulse].\p"
+	.string "Use it on an aquatic [Pokémon]!$"
 
 CeruleanCity_Gym_Text_ExplainCascadeBadge::
-    .string "蓝色徽章能让所有的\n"
-    .string "30级以下的宝可梦听你的话。\p"
-    .string "包括那些从别人那儿交换得到的。\p"
-    .string "而且你可以随时使用居合斩。\n"
-    .string "甚至是没在战斗的时候。\p"
-    .string "你可以居合斩一些小树\n"
-    .string "去开辟新的道路。\p"
-    .string "你也能得到我最喜欢的技能。$"
+	.string "The [Cascade Badge] makes all\n"
+	.string "[Pokémon] up to Lv. 30 obey.\p"
+	.string "That includes even outsiders you\n"
+	.string "got in trades.\p"
+	.string "There's more. You can now use [Cut]\n"
+	.string "anytime, even out of battle.\p"
+	.string "You can [Cut] down small trees to\n"
+	.string "open new pathways.\p"
+	.string "You can also have my favorite [Tm].$"
 
 CeruleanCity_Gym_Text_ReceivedTM03FromMisty::
-    .string "{PLAYER}从小霞那儿得到了TM03。$"
+	.string "{PLAYER} received TM03\n"
+	.string "from [Misty].$"
 
 CeruleanCity_Gym_Text_BetterMakeRoomForThis::
-    .string "你最好为这个准备一些空间！$"
+	.string "You better make room for this!$"
 
 CeruleanCity_Gym_Text_MistyDefeat::
-    .string "哇！\n"
-    .string "你很厉害！\p"
-    .string "很好！\p"
-    .string "这个蓝色徽章你拿着，\n"
-    .string "来证明你打败过我的证明。$"
+	.string "Wow!\n"
+	.string "You're too much!\p"
+	.string "All right!\p"
+	.string "You can have the [Cascade Badge] to\n"
+	.string "show you beat me.$"
 
 CeruleanCity_Gym_Text_DianaIntro::
-    .string "什么？你？\n"
-    .string "我比你强多了！\p"
-    .string "不能随便去打扰小霞。$"
+	.string "What? You?\n"
+	.string "I'm more than good enough for you!\p"
+	.string "[Misty] won't have to be bothered.$"
 
 CeruleanCity_Gym_Text_DianaDefeat::
-    .string "你打败了我！$"
+	.string "You overwhelmed me!$"
 
 CeruleanCity_Gym_Text_DianaPostBattle::
-    .string "你必须面对其他的训练家，\n"
-    .string "看看你到底有多强大。$"
+	.string "You have to face other [Trainers]\n"
+	.string "to see how good you really are.$"
 
 CeruleanCity_Gym_Text_LuisIntro::
-    .string "哈！\p"
-    .string "我是第一个！\n"
-    .string "我们开始吧！$"
+	.string "Splash!\p"
+	.string "I'm first up!\n"
+	.string "Let's do it!$"
 
 CeruleanCity_Gym_Text_LuisDefeat::
-    .string "不可能！$"
+	.string "That can't be!$"
 
 CeruleanCity_Gym_Text_LuisPostBattle::
-    .string "小霞总是不断地提升着自己。\p"
-    .string "她是不会输给像你这样的人的。$"
+	.string "[Misty] is a [Trainer] who's going to\n"
+	.string "keep improving.\p"
+	.string "She won't lose to someone like you!$"
 
 CeruleanCity_Gym_Text_GymGuyAdvice::
-    .string "哟！\n"
-    .string "未来的冠军！\p"
-    .string "给你一些建议吧！\p"
-    .string "这个馆主小霞，\n"
-    .string "使用的是水属性宝可梦。\p"
-    .string "你可以用草属性宝可梦\n"
-    .string "吸收它们的水份。\p"
-    .string "或者你也可以用电属性\n"
-    .string "宝可梦电击它们！$"
+	.string "Yo!\n"
+	.string "Champ in the making!\p"
+	.string "Let me give you some advice!\p"
+	.string "The [Leader], [Misty], is a pro who\n"
+	.string "uses [Water]-type [Pokémon].\p"
+	.string "You can drain all their water with\n"
+	.string "[Grass]-type [Pokémon].\p"
+	.string "Or, you might use [Electric]-type\n"
+	.string "[Pokémon] and zap them!$"
 
 CeruleanCity_Gym_Text_WeMakePrettyGoodTeam::
-    .string "你战胜了小霞！\n"
-    .string "看吧，我说什么来着？\p"
-    .string "你和我，小子，\n"
-    .string "我们组成了一个强大之极的队伍！$"
+	.string "You beat [Misty]!\n"
+	.string "See, what'd I tell ya?\p"
+	.string "You and me, kid, we make a pretty\n"
+	.string "darn-good team!$"
 
 CeruleanCity_Gym_Text_GymStatue::
-    .string "华蓝宝可梦道馆\n"
-    .string "馆主：小霞\p"
-    .string "优胜训练家：\n"
-    .string "{RIVAL}$"
+	.string "[Cerulean Pokémon Gym]\n"
+	.string "[Leader]: [Misty]\p"
+	.string "[Winning Trainers]:\n"
+	.string "{RIVAL}$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
-    .string "华蓝宝可梦道馆\n"
-    .string "馆主：小霞\p"
-    .string "优胜训练家：\n"
-    .string "{RIVAL} {PLAYER}$"
-
+	.string "[Cerulean Pokémon Gym]\n"
+	.string "[Leader]: [Misty]\p"
+	.string "[Winning Trainers]:\n"
+	.string "{RIVAL}, {PLAYER}$"

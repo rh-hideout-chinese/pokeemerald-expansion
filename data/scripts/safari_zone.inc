@@ -69,218 +69,222 @@ SafariZone_EventScript_PokeblockPresent::
 	end
 
 SafariZone_Text_WouldYouLikeToExit:
-	.string "要现在就退出\n"
-	.string "狩猎地带吗？$"
+	.string "Would you like to exit the [Safari]\n"
+	.string "[Zone] right now?$"
 
 SafariZone_Text_TimesUp:
-	.string "叮——咚！时间到！\n"
-	.string "狩猎游戏结束了。$"
+	.string "Ding-dong! Time's up!\n"
+	.string "Your [Safari] Game is over.$"
 
 SafariZone_Text_OutOfBalls:
-	.string "狩猎球用完了，\n"
-	.string "狩猎游戏结束了。$"
+	.string "You've run out of [Safari Balls].\n"
+	.string "Your [Safari] Game is over.$"
 
 SafariZone_Text_PlacePokeblockOnFeeder:
-	.string "要在宝可方块喂食器里\n"
-	.string "放置宝可方块吗？$"
+	.string "Would you like to place a {POKEBLOCK}\n"
+	.string "on the {POKEBLOCK} [Feeder]?$"
 
 SafariZone_Text_PokeblockStillHere:
-	.string "之前放进去的{STR_VAR_1}\n"
-	.string "还在里面。$"
+	.string "The {STR_VAR_1} you left\n"
+	.string "before is still here.$"
 
 SafariZone_Text_PokeblockWasPlaced:
-	.string "把{STR_VAR_1}放进了\n"
-	.string "宝可方块喂食器里。$"
+	.string "The {STR_VAR_1} was placed\n"
+	.string "on the {POKEBLOCK} [Feeder].$"
 
 Route121_SafariZoneEntrance_Text_WelcomeToSafariZone:
-	.string "欢迎来到狩猎地带！\p"
-	.string "在这里有许多丰缘地区\n"
-	.string "难得一见的宝可梦，\p"
-	.string "您可以观察这些野生宝可梦\n"
-	.string "在自然栖息地的原始状态。\p"
-	.string "更重要的是，我们已经向\n"
-	.string "宝可梦训练家敞开了大门。\p"
-	.string "您可以在这里捕捉想要的\n"
-	.string "宝可梦并永久保留！\p"
-	.string "尽情享受狩猎地带的乐趣吧！$"
+	.string "Welcome to the [Safari Zone]!\p"
+	.string "Here, you may witness many kinds of\n"
+	.string "[Pokémon] rarely seen in [Hoenn].\p"
+	.string "And, you'll see them in their wild,\n"
+	.string "untamed state in natural habitats.\p"
+	.string "What's more, we've thrown open the\n"
+	.string "gates to [Pokémon Trainers].\p"
+	.string "You're encouraged to catch [Pokémon]\n"
+	.string "for keeps!\p"
+	.string "Come in and enjoy the [Safari Zone]!$"
 
 Route121_SafariZoneEntrance_Text_WelcomeFirstTime:
-	.string "欢迎来到狩猎地带！\n"
-	.string "请问是第一次来这里吗？$"
+	.string "Welcome to the [Safari Zone]!\n"
+	.string "Is it your first time here?$"
 
 Route121_SafariZoneEntrance_Text_ComeInAndEnjoy:
-	.string "尽情享受狩猎地带的乐趣吧！$"
+	.string "Come in and enjoy the [Safari Zone]!$"
 
 Route121_SafariZoneEntrance_Text_FirstTimeInfo:
-	.string "进入狩猎地带以后，\n"
-	.string "会给您30只狩猎球用来捕捉宝可梦，\p"
-	.string "狩猎球用完或者您走满500步以后，\n"
-	.string "狩猎游戏就会结束。\p"
-	.string "尽情享受狩猎地带的乐趣吧！$"
+	.string "When you enter the [Safari Zone], you\n"
+	.string "start with 30 [Safari Balls] for\l"
+	.string "catching [Pokémon].\p"
+	.string "The [Safari] Game is over when you run\n"
+	.string "out of [Safari Balls], or when you've\l"
+	.string "walked 500 steps.\p"
+	.string "Come in and enjoy the [Safari Zone]!$"
 
 Route121_SafariZoneEntrance_Text_WouldYouLikeToPlay:
-	.string "欢迎来到狩猎地带！\p"
-	.string "花¥500就可以尽情地捕捉宝可梦！\n"
-	.string "要不要参加狩猎游戏呢？$"
+	.string "Welcome to the [Safari Zone]!\p"
+	.string "All you can catch for just ¥500!\n"
+	.string "Would you like to play a [Safari] Game?$"
 
 Route121_SafariZoneEntrance_Text_PlayAnotherTime:
-	.string "好的，\n"
-	.string "欢迎下次再来！$"
+	.string "Okay.\n"
+	.string "Please play another time!$"
 
 Route121_SafariZoneEntrance_Text_NotEnoughMoney:
-	.string "抱歉，\n"
-	.string "您带的钱不够。$"
+	.string "You don't have enough money.\n"
+	.string "Sorry.$"
 
 Route121_SafariZoneEntrance_Text_ThatWillBe500Please:
-	.string "那么，收您¥500。$"
+	.string "That will be ¥500, please.$"
 
 Route121_SafariZoneEntrance_Text_HereAreYourSafariBalls:
-	.string "请收下狩猎球！$"
+	.string "Here are your [Safari Balls].$"
 
 Route121_SafariZoneEntrance_Text_Received30SafariBalls:
-	.string "{PLAYER}得到了\n30个狩猎球。$"
+	.string "{PLAYER} received 30 [Safari Balls].$"
 
 Route121_SafariZoneEntrance_Text_PleaseEnjoyYourself:
-	.string "要是时间到了，我们会通知您的。\n"
-	.string "所以在那之前，请您尽情享受吧！\l"
-	.string "祝您野外探险玩得开心！$"
+	.string "We'll let you know when your game\n"
+	.string "is over.\p"
+	.string "So, until then, enjoy yourself, please!\n"
+	.string "Off you go on your wild excursion!$"
 
 Route121_SafariZoneEntrance_Text_PCIsFull:
-	.string "很抱歉，\n"
-	.string "您的电脑盒子满了。$"
+	.string "Excuse me!\n"
+	.string "Your PC [Box] is full.$"
 
 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
-	.string "很抱歉，\n"
-	.string "似乎您还没有宝可方块盒。\p"
-	.string "使用宝可方块的话会让\n"
-	.string "您的狩猎游戏更有收获的。\p"
-	.string "请带上宝可方块盒再来吧。\p"
-	.string "您可以在水静市华丽大赛\n"
-	.string "会场获取宝可方块盒。$"
+	.string "Excuse me!\n"
+	.string "You seem to be without a {POKEBLOCK} [Case].\p"
+	.string "Your [Safari] Game will be much more\n"
+	.string "fruitful if you use {POKEBLOCK}S.\p"
+	.string "Please come back with a {POKEBLOCK} [Case].\p"
+	.string "You may obtain a {POKEBLOCK} [Case] from\n"
+	.string "the [Lilycove Contest Hall].$"
 
 SafariZone_South_Text_StillHaveTimeExit:
-	.string "时间还有剩余，\n"
-	.string "确定要结束狩猎游戏吗？$"
+	.string "You still have time left. Would you like\n"
+	.string "to exit the [Safari Zone] now?$"
 
 SafariZone_South_Text_EnjoyTheRestOfYourAdventure:
-	.string "是吗，那就请您尽情\n"
-	.string "享受狩猎游戏吧！$"
+	.string "Please enjoy the rest of your wild\n"
+	.string "adventure!$"
 
 SafariZone_South_Text_ExitEarlyThankYouForPlaying:
-	.string "好的，那么请将剩下的\n"
-	.string "狩猎球交给我们吧。\p"
-	.string "辛苦了！\n"
-	.string "期待您再次参加。$"
+	.string "Okay.\p"
+	.string "I'll take back your remaining [Safari]\n"
+	.string "[Balls].\p"
+	.string "Thank you for playing.\n"
+	.string "We hope to see you again.$"
 
 SafariZone_South_Text_GoodLuck:
-	.string "祝您好运！\p"
-	.string "如果您需要什么，\n"
-	.string "请随时告诉我！$"
+	.string "Good luck!\p"
+	.string "If you need anything, don't hesitate\n"
+	.string "to tell me, please!$"
 
 SafariZone_South_Text_Boy:
-	.string "知道吗？如果在那个\p"
-	.string "方方的箱子里放进宝可方块，\n"
-	.string "宝可梦就会聚集到那附近。$"
+	.string "Did you know?\p"
+	.string "If you put a {POKEBLOCK} in that square box,\n"
+	.string "[Pokémon] gather around.$"
 
 SafariZone_South_Text_Man:
-	.string "我本来想走得更深入一些，\n"
-	.string "但我忘记带自行车了。\p"
-	.string "直觉告诉我有稀有宝可梦\n"
-	.string "生活在比较偏僻的地方。$"
+	.string "I want to keep going deeper, but I\n"
+	.string "forgot to bring a [Bike].\p"
+	.string "Something tells me that rare [Pokémon]\n"
+	.string "live in the outlying areas.$"
 
 SafariZone_Southwest_Text_Woman:
-	.string "有的时候，宝可梦会无视\n"
-	.string "我扔出去的宝可方块。\p"
-	.string "是不是宝可梦们对于食物\n"
-	.string "也有不同的喜好呢？$"
+	.string "Sometimes, when I toss a {POKEBLOCK} at \n"
+	.string "[Pokémon], it gets ignored.\p"
+	.string "Do [Pokémon] have likes and dislikes\n"
+	.string "about what they eat?$"
 
 SafariZone_Northwest_Text_Man:
-	.string "呼……呼……\n"
-	.string "我……终于到这儿了……不过……\p"
-	.string "我已经累了……\n"
-	.string "没力气去捕捉宝可梦了……$"
+	.string "Gasp… Gasp…\n"
+	.string "I…made it out here…but…\p"
+	.string "I'm exhausted… I don't have the\n"
+	.string "energy to catch [Pokémon]…$"
 
 SafariZone_North_Text_Fisherman:
-	.string "我需要找到一些丰缘地区\n"
-	.string "所没有的水属性宝可梦，\p"
-	.string "你知道湖泊在哪儿吗？$"
+	.string "I'm on a mission to find [Water Pokémon]\n"
+	.string "you don't see in [Hoenn].\p"
+	.string "Do you have any idea where the lake is?$"
 
 SafariZone_North_Text_Man:
-	.string "我要在这里捕捉好多稀有宝可梦，\n"
-	.string "然后跟我的朋友们交换！$"
+	.string "I'm going to catch a lot of rare [Pokémon]\n"
+	.string "here and trade them with my friends!$"
 
 SafariZone_South_Text_Youngster:
-	.string "我把宝可方块放到了宝可方块\n"
-	.string "喂食器里，但它很快就消失了。\p"
-	.string "可能是在我没注意的时候\n"
-	.string "被宝可梦吃掉了。$"
+	.string "I put a {POKEBLOCK} on the {POKEBLOCK} [Feeder].\n"
+	.string "But it seems to have disappeared.\p"
+	.string "I guess [Pokémon] must have eaten it\n"
+	.string "without me noticing.$"
 
 Route121_SafariZoneEntrance_Text_TrainerTip:
-	.string "狩猎地带公告牌！\p"
-	.string "向野生宝可梦投掷宝可方块，\n"
-	.string "可以降低它们逃跑的可能性。$"
+	.string "[Safari Zone Trainer Tip]!\p"
+	.string "Throw {POKEBLOCK}S at wild [Pokémon] to make\n"
+	.string "them less likely to flee.$"
 
 SafariZone_Southwest_Text_RestHouseSign:
-	.string "“放松一下你疲惫的双脚吧”\n"
-	.string "休息小屋$"
+	.string "“Relieve your tired feet.”\n"
+	.string "[Rest House]$"
 
 SafariZone_RestHouse_Text_Youngster:
-	.string "我没有宝可方块，\n"
-	.string "但我还是捕捉了很多宝可梦。\p"
-	.string "先小心地接近，\n"
-	.string "然后再扔出狩猎球，\l"
-	.string "就更有可能捕捉到它们。$"
+	.string "I don't have any {POKEBLOCK}S, but I caught\n"
+	.string "a good number of [Pokémon].\p"
+	.string "You can improve your chances of making\n"
+	.string "a catch by getting closer to them\l"
+	.string "before throwing a [Safari Ball].$"
 
 SafariZone_RestHouse_Text_PsychicM:
-	.string "如果使用宝可方块，野生宝可梦\n"
-	.string "就不会那么容易逃跑。\p"
-	.string "而对那些本就不太容易逃跑的宝可梦，\n"
-	.string "使用宝可方块效果不大。$"
+	.string "If you use {POKEBLOCK}S, wild [Pokémon] won't\n"
+	.string "be so quick to run away.\p"
+	.string "It's not much use to give {POKEBLOCK}S to\n"
+	.string "[Pokémon] that don't flee easily.$"
 
 SafariZone_RestHouse_Text_FatMan:
-	.string "放在喂食器里的宝可方块\n"
-	.string "能够把宝可梦吸引来。\p"
-	.string "我想有相似性格的宝可梦\n"
-	.string "会被同一种宝可方块吸引。$"
+	.string "If you put a {POKEBLOCK} on the [Feeder],\n"
+	.string "[Pokémon] are attracted to it.\p"
+	.string "I think [Pokémon] with the same sort of\n"
+	.string "nature are drawn by a certain {POKEBLOCK}.$"
 
 SafariZone_South_Text_AreaOffLimits1:
-	.string "此处正在建设中，\n"
-	.string "禁止入内。$"
+	.string "This area is still under construction.\n"
+	.string "It's off-limits, sorry!$"
 
 SafariZone_Southeast_Text_ExpansionIsFinished:
-	.string "狩猎地带的扩建\n"
-	.string "已经完工。\p"
-	.string "希望您能喜欢新的区域。$"
+	.string "The [Safari Zone]'s expansion project\n"
+	.string "is finished now.\p"
+	.string "We hope you will enjoy the new area.$"
 
 SafariZone_South_Text_AreaOffLimits2:
-	.string "此处正在建设中，\n"
-	.string "禁止入内。$"
+	.string "This area is still under construction.\n"
+	.string "It's off-limits, sorry!$"
 
 SafariZone_Southeast_Text_LittleGirl:
-	.string "呀～嗬！这些宝可梦\n"
-	.string "都是我从来没见过的！$"
+	.string "Wow! Whee! I haven't seen any of\n"
+	.string "these [Pokémon] before!$"
 
 SafariZone_Southeast_Text_FatMan:
-	.string "这些宝可梦\n"
-	.string "我还是第一次见到，\p"
-	.string "而且我还能捕捉这些\n"
-	.string "稀有宝可梦！太棒了！$"
+	.string "The [Pokémon] in this area are all\n"
+	.string "new to me.\p"
+	.string "And I'm allowed to catch these rare\n"
+	.string "[Pokémon]! Too cool!$"
 
 SafariZone_Southeast_Text_RichBoy:
-	.string "这里的宝可梦好像是从\n"
-	.string "丰缘以外的地区来的。$"
+	.string "The [Pokémon] around here seem to be\n"
+	.string "from somewhere other than [Hoenn].$"
 
 SafariZone_Northeast_Text_Boy:
-	.string "我的狩猎球不剩几个了，\p"
-	.string "我得好好考虑一下\n"
-	.string "要捕捉什么样的宝可梦。$"
+	.string "I only have a couple [Safari Balls] left.\p"
+	.string "I'm having a hard time trying to\n"
+	.string "decide what I should catch.$"
 
 SafariZone_Northeast_Text_Woman:
-	.string "据说有人在这附近发现过皮卡丘，\n"
-	.string "究竟在哪儿呢？$"
+	.string "I heard that you can see [Pikachu] here.\n"
+	.string "Where might one be?$"
 
 SafariZone_Northeast_Text_Girl:
-	.string "啊，真烦！\n"
-	.string "怎么都抓不到宝可梦！\p"
-	.string "要是再不捕捉些什么的话\n"
-	.string "我就不在这儿浪费钱了！$"
+	.string "Oh, boo!\n"
+	.string "I can't seem to catch anything!\p"
+	.string "I'll end up wasting the admission\n"
+	.string "price if I don't catch something!$"

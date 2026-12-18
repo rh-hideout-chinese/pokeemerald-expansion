@@ -159,74 +159,132 @@ LilycoveCity_LilycoveMuseum_1F_EventScript_FatMan::
 	end
 
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:
-    .string "欢迎来到水静市美术馆。\p请随意观赏\n我们这里优秀的\l宝可梦艺术品。$"
+	.string "Welcome to [Lilycove Museum].\p"
+	.string "Please take the time to enjoy our\n"
+	.string "collection of fantastic artwork\l"
+	.string "featuring [Pokémon].$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
-    .string "我是这个美术馆的\n馆长，\p很高兴能在这里\n看到你这样的年轻人。\p你看过我们的\n展品了吗？$"
+	.string "I'm the [Curator] of this [Museum] of\n"
+	.string "fine arts.\p"
+	.string "It's heartening to see someone so\n"
+	.string "young as you in our [Museum].\p"
+	.string "Have you viewed our collection of\n"
+	.string "paintings already?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime:
-    .string "啊，我不打扰你了，\n尽情地观赏吧。$"
+	.string "Ah, then let me not disturb you.\n"
+	.string "Please, do take your time.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings:
-    .string "嗯？我想你是\n宝可梦训练家吧。\p你也喜欢\n绘画吗？$"
+	.string "Oh? I do believe that you seem to\n"
+	.string "be a [Pokémon Trainer].\p"
+	.string "Have you an interest in paintings,\n"
+	.string "too?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HonoredYoudVisitInSpiteOfThat:
-    .string "哦……\p尽管如此，还是很感谢\n你能来参观。$"
+	.string "I see…\p"
+	.string "I'm honored that you would visit\n"
+	.string "us in spite of that.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ExcellentCanYouComeWithMe:
-    .string "啊，很好！\n你喜欢绘画！\p那么，可以请你跟我来吗？$"
+	.string "Ah, excellent!\n"
+	.string "You do like paintings!\p"
+	.string "Then, may I ask you to come with me?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_VeryOldPainting:
-    .string "这幅画已经有些年代了，\n到处都开始剥落。$"
+	.string "It's a very old painting.\n"
+	.string "The paint is peeling here and there.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_OddLandscapeFantasticScenery:
-    .string "一幅画着奇妙景色的\n风景画。$"
+	.string "It's an odd landscape with bizarre\n"
+	.string "and fantastic scenery.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman:
-    .string "画着一个美丽的妇女\n微笑着看着膝上的宝可梦。$"
+	.string "It's a painting of a beautiful, smiling\n"
+	.string "woman with a [Pokémon] on her lap.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon:
-    .string "传说生活在很久以前的\n宝可梦的画，\p是画家凭借想象\n画出来的。$"
+	.string "It's a painting of a legendary [Pokémon]\n"
+	.string "from long ago.\p"
+	.string "The artist painted this from\n"
+	.string "imagination.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon:
-    .string "画着草属性宝可梦\n在微风中轻轻摇摆。\p看上去它们非常喜欢\n轻风的抚摸。$"
+	.string "It's a painting of [Grass Pokémon]\n"
+	.string "swaying in a breeze.\p"
+	.string "They appear to be enjoying the wind's\n"
+	.string "gentle caress.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBerries:
-    .string "画着诱人的树果。\p看着这幅画，口水都流下来了！$"
+	.string "It's a delicious-looking painting\n"
+	.string "of [Berries].\p"
+	.string "This painting could make you hungry!$"
 
 LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica:
-    .string "是一件著名雕塑\n的仿制品，\p描绘了一只古代鸟类宝可梦。$"
+	.string "It's a replica of a famous sculpture.\p"
+	.string "It depicts an ancient [Bird Pokémon].$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_BigPokeBallCarvedFromStone:
-    .string "用一块黑色石头雕刻成的\n巨大精灵球，\p显然是过去\n节庆时使用的。$"
+	.string "It's a big [Pok]é [Ball] carved from\n"
+	.string "a black stone.\p"
+	.string "It was apparently used in festivals\n"
+	.string "in the olden days.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
-    .string "是一块刻着宝可梦，\n密密麻麻写着\l不认识的古文字的\l巨大石匾。$"
+	.string "It's a huge stone tablet inscribed\n"
+	.string "with [Pokémon] and dense text in the\l"
+	.string "small characters of an ancient,\l"
+	.string "unreadable language.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence:
-    .string "嗯……\n多么华丽啊……$"
+	.string "Hmmm…\n"
+	.string "What works of great magnificence…$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts:
-    .string "和宝可梦一同战斗很有趣，\n我承认，\p但人们不能忘记\n对艺术的热爱。$"
+	.string "Battling with [Pokémon] is fun,\n"
+	.string "I'll grant you that.\p"
+	.string "But one mustn't forget our love for\n"
+	.string "the fine arts.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration:
-    .string "这家美术馆……\n这里有很多优秀的画作。\p馆长也是个杰出的人。\p对我们这样的艺术家来说，\n这间美术馆总能给我们带来灵感。$"
+	.string "This [Art Museum]… Well, you could\n"
+	.string "see many fantastic paintings.\p"
+	.string "And the [Curator] is a wonderful person.\p"
+	.string "Among artists like myself, this [Museum]\n"
+	.string "is an inspiration.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
-    .string "这位女士真漂亮！\n就像我妈妈一样！$"
+	.string "This lady is pretty!\n"
+	.string "She's like Mommy!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
-    .string "这只宝可梦真可爱！\n就像我家小宝宝一样！$"
+	.string "This [Pokémon] is adorable!\n"
+	.string "Just like our little boy!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings:
-    .string "听说这间美术馆新引进了\n几幅画作，\p所以当然要赶紧来看看。\p那些新画作\n是放在二楼吗？$"
+	.string "I'd heard that this [Art Museum] got\n"
+	.string "in some new paintings.\p"
+	.string "So, naturally I hurried over.\p"
+	.string "Are the new paintings up on\n"
+	.string "the second floor?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_CuratorHasBeenCheerful:
-    .string "最近馆长总是\n兴高采烈，\p我敢说他身上\n肯定发生了什么好事。$"
+	.string "Lately, the [Curator] has been\n"
+	.string "unusually cheerful.\p"
+	.string "I bet something good happened for him.\n"
+	.string "Definitely.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:
-    .string "我立志要来这里\n观赏大量作品学习绘画，\p我一直梦想某一天\n我的画作也能挂在这里。$"
+	.string "I aim to see many great paintings\n"
+	.string "here and learn from them.\p"
+	.string "I have this dream of one day having\n"
+	.string "my artwork exhibited here.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
-    .string "美术馆已经成为\n一个旅游景点，\p这对水静市来说也是好消息……\n不，是对整个丰缘地区都是好消息！\p我听说——楼上的画全部\n属于同一个训练家。$"
-
+	.string "The [Art Museum] has become a favorite\n"
+	.string "tourist destination.\p"
+	.string "It's great for [Lilycove]…\n"
+	.string "No, great for the [Hoenn] region!\p"
+	.string "This is what I've heard--a lone [Trainer]\n"
+	.string "procured all the paintings upstairs.$"

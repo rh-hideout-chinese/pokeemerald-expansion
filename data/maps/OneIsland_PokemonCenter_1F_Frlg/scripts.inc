@@ -563,358 +563,358 @@ OneIsland_PokemonCenter_1F_Movement_BillExit::
 	step_end
 
 OneIsland_PokemonCenter_1F_Text_BillHeyThereCelio::
-    .string "正辉：哟，这边这边！\n"
-    .string "锦辉！$"
+	.string "[Bill]: Hey, there!\n"
+	.string "[Celio]!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioCantBelieveYouCameOut::
-    .string "锦辉：正辉！\n"
-    .string "你还真的来这儿了。$"
+	.string "[Celio]: [Bill]!\n"
+	.string "I can't believe you came out here.$"
 
 OneIsland_PokemonCenter_1F_Text_BillHowsYourResearchComing::
-    .string "正辉：嗯，当然了！\n"
-    .string "你的研究进行的怎么样了？\p"
-    .string "……噢，等一下。$"
+	.string "[Bill]: Well, absolutely!\n"
+	.string "How's your research coming along?\p"
+	.string "…Oh, wait a sec.$"
 
 OneIsland_PokemonCenter_1F_Text_ThisIsMyBuddyCelio::
-    .string "{PLAYER}，这是我的好友锦辉。\n"
-    .string "他是个专业的电脑狂！$"
+	.string "{PLAYER}, this is my buddy [Celio].\n"
+	.string "He's one dedicated PC [Maniac]!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsRisingPokemonChamp::
-    .string "锦辉，这是{PLAYER}，一个向着\n"
-    .string "宝可梦联盟发起冲击的新星！$"
+	.string "[Celio], this is {PLAYER}, a rising\n"
+	.string "contender as the [Pokémon Champ]!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsReigningPokemonChamp::
-    .string "锦辉，这是{PLAYER}，\n"
-    .string "本届的宝可梦冠军！$"
+	.string "[Celio], this is {PLAYER}, the\n"
+	.string "reigning [Pokémon Champ]!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioThatsReallyImpressive::
-    .string "锦辉：这真让人印象深刻。\p"
-    .string "我不喜欢这样说，不过\n"
-    .string "我对战斗没有兴趣。\p"
-    .string "怎样都好，幸会幸会。$"
+	.string "[Celio]: That's really impressive.\p"
+	.string "I hate to say it, but I have zero\n"
+	.string "aptitude for battling.\p"
+	.string "Anyways, I'm glad to meet you.$"
 
 OneIsland_PokemonCenter_1F_Text_BillBringMeUpToSpeed::
-    .string "正辉：所以，回到正题吧。\n"
-    .string "你的机器运行得怎样了？$"
+	.string "[Bill]: So, bring me up to speed.\n"
+	.string "How's your machine running?$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPCsCantLinkWithYours::
-    .string "锦辉：它们工作正常，不过\n"
-    .string "我们这边比较偏僻。\p"
-    .string "岛上的电脑跟你的电脑 \n"
-    .string "连接不上。$"
+	.string "[Celio]: It's running fine, but we're\n"
+	.string "too remote out here.\p"
+	.string "The PCs on this island just can't\n"
+	.string "link with your PC, [Bill].$"
 
 OneIsland_PokemonCenter_1F_Text_BillLetMeHelpYou::
-    .string "正辉：喔，这样？\n"
-    .string "好吧，让我看看吧。\p"
-    .string "……等下……\n"
-    .string "我想我们能把它弄好。\l"
-    .string "让我来帮忙，好吗？$"
+	.string "[Bill]: Oh, yeah?\n"
+	.string "Okay, let me take a look-see.\p"
+	.string "…Hang on here…\n"
+	.string "I think we can make it work.\l"
+	.string "Let me help you, okay?$"
 
 OneIsland_PokemonCenter_1F_Text_CanYouDeliverThisMeteoritePlayer::
-    .string "{PLAYER}，你可以在这里\n"
-    .string "等我一会吗？\p"
-    .string "……事实上我想请你\n"
-    .string "帮我一个忙。\p"
-    .string "这个岛旁边的另一个岛\n"
-    .string "叫做二之岛。\p"
-    .string "那里有个经营\n"
-    .string "游戏厅的男人。\p"
-    .string "他有很多珍贵的石头\n"
-    .string "和宝石。\p"
-    .string "作为共同的研究狂，\n"
-    .string "我们一直保持着联系，哈哈。\p"
-    .string "所以，能请你帮我\n"
-    .string "把这陨石交给他吗？$"
+	.string "{PLAYER}, can I get you to wait for\n"
+	.string "me just a bit?\p"
+	.string "…Actually, can I get you to do\n"
+	.string "me a favor?\p"
+	.string "The island next to this one's\n"
+	.string "called [Two Island].\p"
+	.string "There's a guy there that runs\n"
+	.string "a [Game Corner].\p"
+	.string "He has this thing for rare rocks\n"
+	.string "and gems.\p"
+	.string "We keep in touch, being fellow\n"
+	.string "maniacs.\p"
+	.string "So, can I get you to deliver this\n"
+	.string "[Meteorite] to him?$"
 
 OneIsland_PokemonCenter_1F_Text_AcceptedMeteoriteFromBill::
-    .string "{PLAYER}从正辉手上\n"
-    .string "接过陨石。$"
+	.string "{PLAYER} accepted the [Meteorite]\n"
+	.string "from [Bill].$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPleaseTakeThis::
-    .string "锦辉：{PLAYER}，如果你要去\n"
-    .string "二之岛，带上这个吧。$"
+	.string "[Celio]: {PLAYER}, if you are going\n"
+	.string "to [Two Island], please take this.$"
 
 OneIsland_PokemonCenter_1F_Text_PassLetsYouTravelBetweenIslands::
-    .string "这是这边的群岛的\n"
-    .string "渡轮准乘证。\p"
-    .string "拿着它你就可以去\n"
-    .string "一之岛、二之岛和三之岛了。\p"
-    .string "噢，把这也拿着吧。$"
+	.string "It's a [Pass] for the ferry service\n"
+	.string "serving the local islands.\p"
+	.string "It will let you travel between the\n"
+	.string "[Islands One], [Two], and [Three].\p"
+	.string "Oh, you should have this, too.$"
 
 OneIsland_PokemonCenter_1F_Text_ReceivedExtraPageForTownMap::
-    .string "{PLAYER}城镇地图得到了\n"
-    .string "新的一页。$"
+	.string "{PLAYER} received an extra page\n"
+	.string "for the [Town Map]!$"
 
 OneIsland_PokemonCenter_1F_Text_ReceivedTownMap::
-    .string "{PLAYER}得到了\n"
-    .string "一张城镇地图！$"
+	.string "{PLAYER} received\n"
+	.string "a [Town Map]!$"
 
 OneIsland_PokemonCenter_1F_Text_BillCatchYouLater::
-    .string "正辉：我等会会追上你的！\n"
-    .string "代我向他问好！$"
+	.string "[Bill]: I'll catch you later!\n"
+	.string "Say hi to the guy for me!$"
 
 OneIsland_PokemonCenter_1F_Text_HmmHowAboutLikeThis::
-    .string "嗯……\p"
-    .string "我们不如试试这样做吧……$"
+	.string "Hmm…\p"
+	.string "How about we try this like this…$"
 
 OneIsland_PokemonCenter_1F_Text_GotPCWorkingStrollAWhileMore::
-    .string "噢，这边，{PLAYER}！\p"
-    .string "看到了吗？\n"
-    .string "我们把电脑弄好了！\p"
-    .string "我有点东西 \n"
-    .string "想给锦辉看看。\p"
-    .string "你可以先到外面\n"
-    .string "等等我吗？$"
+	.string "Oh, hey, {PLAYER}!\p"
+	.string "Did you see?\n"
+	.string "We got the PC working!\p"
+	.string "I've got a few things to show\n"
+	.string "[Celio] here.\p"
+	.string "Can you go out on a stroll or\n"
+	.string "something for a while more?$"
 
 OneIsland_PokemonCenter_1F_Text_SorryForBeingPoorHost::
-    .string "很抱歉占用了\n"
-    .string "正辉这么多时间。\p"
-    .string "同时我也为没能尽\n"
-    .string "地主之谊而道歉。$"
+	.string "I'm sorry for taking up so much of\n"
+	.string "[Bill]'s time.\p"
+	.string "I'm also sorry for being such a \n"
+	.string "poor host on your visit here.$"
 
 OneIsland_PokemonCenter_1F_Text_UsualPCServicesUnavailable::
-    .string "电脑服务\n"
-    .string "现在不能使用……$"
+	.string "The usual PC services aren't\n"
+	.string "available…$"
 
 OneIsland_PokemonCenter_1F_Text_BillOhHeyPlayer::
-    .string "正辉：噢，这边！\n"
-    .string "{PLAYER}！$"
+	.string "[Bill]: Oh, hey!\n"
+	.string "{PLAYER}!$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeGotItDone::
-    .string "正辉：这儿有什么使你陶醉的东西吗？\n"
-    .string "还是已经感觉腻了吗？\p"
-    .string "这边的事都处理好了。\n"
-    .string "这些电脑都能正常运作了！$"
+	.string "[Bill]: What kept you so long?\n"
+	.string "Been out having a good time?\p"
+	.string "We got it done.\n"
+	.string "The PCs are up and running!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioJobWentQuick::
-    .string "锦辉：这事处理得真快。\p"
-    .string "正辉真是个了不起的家伙……$"
+	.string "[Celio]: The job went incredibly\n"
+	.string "quick.\p"
+	.string "[Bill] is one amazing guy…$"
 
 OneIsland_PokemonCenter_1F_Text_BillYouveLearnedALot::
-    .string "正辉：不，不！这没剩下\n"
-    .string "什么我可以做的事了。\p"
-    .string "锦辉，这边交给你了。\n"
-    .string "相信你也学到了不少吧。$"
+	.string "[Bill]: No, no! There was almost\n"
+	.string "nothing left for me to do.\p"
+	.string "[Celio], I have to hand it to you.\n"
+	.string "You've learned a lot.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioOhReallyEhehe::
-    .string "锦辉：噢，真的？\n"
-    .string "嘿嘿……$"
+	.string "[Celio]: Oh, really?\n"
+	.string "Ehehe…$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
-    .string "正辉：好了，就这么简单。\n"
-    .string "我已经完成了我的工作了。\l"
-    .string "我们回关都去吧。\p"
-    .string "锦辉，下次再见了。$"
+	.string "[Bill]: Well, there you have it.\n"
+	.string "I'm finished with the job.\l"
+	.string "We should head back to [Kanto].\p"
+	.string "[Celio], I'll be seeing you again.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioPromiseIllShowYouAroundSometime::
-    .string "锦辉：{PLAYER}，今天没能\n"
-    .string "让你享受一下，真的很抱歉。\p"
-    .string "我保证，下次你来的时候\n"
-    .string "我会带你在这些岛上逛逛。$"
+	.string "[Celio]: {PLAYER}, I'm really sorry\n"
+	.string "that we sent you off alone today.\p"
+	.string "I promise, I will show you around\n"
+	.string "these islands sometime.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioImModifyingMyNetworkMachine::
-    .string "锦辉：你好！\n"
-    .string "你看来跟平时一样的忙。\p"
-    .string "我？\p"
-    .string "嗯，我最近在调整\n"
-    .string "我的网络服务器。\p"
-    .string "我弄好了之后，\n"
-    .string "我希望你是第一个试用的，\l"
-    .string "{PLAYER}。$"
+	.string "[Celio]: Hello!\n"
+	.string "You look awfully busy as always.\p"
+	.string "How am I doing?\p"
+	.string "Well, I'm modifying my Network\n"
+	.string "Machine.\p"
+	.string "When I get done with the machine,\n"
+	.string "I hope you'll be first to use it,\l"
+	.string "{PLAYER}.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioCaughtMoreMonMaybeICanBeUseful::
-    .string "锦辉：{PLAYER}，\n"
-    .string "你最近过的怎样？\p"
-    .string "噢，这样？\n"
-    .string "你最近抓到很多宝可梦。\p"
-    .string "知道不？\n"
-    .string "也许我能帮上你的忙。$"
+	.string "[Celio]: {PLAYER}, how have things\n"
+	.string "been for you?\p"
+	.string "Oh, is that right?\n"
+	.string "You've caught more [Pokémon].\p"
+	.string "Do you know what?\n"
+	.string "Maybe I can be useful to you.$"
 
 OneIsland_PokemonCenter_1F_Text_YoullBeTradingFromTrainersFarAway::
-    .string "我正在调整 \n"
-    .string "我的网络服务器。\p"
-    .string "我正在把它设定成\n"
-    .string "可以远距离的传送。\p"
-    .string "我完成后，你可以\n"
-    .string "跟远方的训练家 \l"
-    .string "交换宝可梦。$"
+	.string "I'm modifying the Network Machine\n"
+	.string "right now.\p"
+	.string "I'm changing it so it can handle\n"
+	.string "trades over long distances.\p"
+	.string "When I get finished, you'll be\n"
+	.string "trading for exotic [Pokémon] from\l"
+	.string "[Trainers] far away.$"
 
 OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
-    .string "不过，现在有点小问题。\p"
-    .string "要让这运行，它要\n"
-    .string "装上一个特别的宝石。\p"
-    .string "听说有一个在一之岛上，\n"
-    .string "不过我一直找不到。\p"
-    .string "天晓得它在哪儿。$"
+	.string "But, there is a slight catch.\p"
+	.string "For the link to work, the Machine\n"
+	.string "needs a special gemstone.\p"
+	.string "It's supposed to be on [One Island],\n"
+	.string "but I haven't found one yet.\p"
+	.string "Who knows where it could be.$"
 
 OneIsland_PokemonCenter_1F_Text_TryingToFindGem::
-    .string "我甚至在读书的时候 \n"
-    .string "也一直试着找到它。\p"
-    .string "结果，我不能兼顾好\n"
-    .string "研究和读书的事……\p"
-    .string "如果我找正辉的话，我相信\n"
-    .string "研究一定会很顺利。\p"
-    .string "不过，这次我想靠\n"
-    .string "自己来完成。$"
+	.string "I was trying to find the gem\n"
+	.string "even while I was studying.\p"
+	.string "As a result, I've made no headway\n"
+	.string "in both my search and studies…\p"
+	.string "If I relied on [Bill], I'm sure my\n"
+	.string "research would progress.\p"
+	.string "But this time, I want to try to do\n"
+	.string "things by myself.$"
 
 OneIsland_PokemonCenter_1F_Text_OhThats::
-    .string "噢！\n"
-    .string "这……这是……$"
+	.string "Oh!\n"
+	.string "Th-that's…$"
 
 OneIsland_PokemonCenter_1F_Text_HandedRubyToCelio::
-    .string "{PLAYER}把红宝石\n"
-    .string "交给了锦辉。$"
+	.string "{PLAYER} handed the [Ruby]\n"
+	.string "to [Celio].$"
 
 OneIsland_PokemonCenter_1F_Text_MayIAskOneMoreFavor::
-    .string "谢谢你！\n"
-    .string "{PLAYER}，你真的是太棒了。\p"
-    .string "…… …… ……\p"
-    .string "嗯……我可以请你\n"
-    .string "帮我另一个忙吗？$"
+	.string "Thank you!\n"
+	.string "{PLAYER}, you're simply amazing.\p"
+	.string "… … …  … … …\p"
+	.string "Um… May I ask one more giant favor\n"
+	.string "of you?$"
 
 OneIsland_PokemonCenter_1F_Text_PleaseINeedYourHelp::
-    .string "这……这不是什么奇怪的事，\n"
-    .string "请你一定要帮我，拜托了。$"
+	.string "It… It's not anything weird.\n"
+	.string "Please, I need your help.$"
 
 OneIsland_PokemonCenter_1F_Text_AnotherGemstoneInSeviiIslands::
-    .string "当我研究宝石时，\n"
-    .string "我发现了很重要的事。\p"
-    .string "世上还存在着\n"
-    .string "跟红宝石凑成一对的宝石。\p"
-    .string "我认为宝石\n"
-    .string "会在七岛上。\p"
-    .string "{PLAYER}，拜托了，请你\n"
-    .string "帮我去找出它们吧。\p"
-    .string "{PLAYER}，我可以看看你的\n"
-    .string "渡轮票跟城镇地图吗$"
+	.string "While I was studying gemstones,\n"
+	.string "I discovered something important.\p"
+	.string "There is another gem that forms\n"
+	.string "a pair with this [Ruby].\p"
+	.string "That other gemstone is supposed to\n"
+	.string "be in the [Sevii Islands].\p"
+	.string "{PLAYER}, please, I need you to go\n"
+	.string "find the other gem.\p"
+	.string "{PLAYER}, may I have your ferry\n"
+	.string "[Pass] and the [Town Map]?$"
 
 OneIsland_PokemonCenter_1F_Text_ReturnedTriPassForRainbowPass::
-    .string "{PLAYER}归还了三岛通行证，\n"
-    .string "并得到了彩虹通行证。$"
+	.string "{PLAYER} returned the [Tri-Pass] and\n"
+	.string "received the [Rainbow Pass].$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedExtraMapPage::
-    .string "得到了城镇地图\n"
-    .string "的补充页！$"
+	.string "Obtained an extra page for the\n"
+	.string "[Town Map]!$"
 
 OneIsland_PokemonCenter_1F_Text_PassLetYouGetToAllIslands::
-    .string "这是我的渡轮票。\p"
-    .string "这能让你在\n"
-    .string "七岛间穿梭。\p"
-    .string "{PLAYER}，拜托了，我没了你\n"
-    .string "我什么都做不到。$"
+	.string "This is my own ferry [Pass].\p"
+	.string "It will let you get to all the\n"
+	.string "[Sevii Islands].\p"
+	.string "{PLAYER}, please, I can't do\n"
+	.string "it without your help.$"
 
 OneIsland_PokemonCenter_1F_Text_HandedSapphireToCelio::
-    .string "{PLAYER}把蓝宝石\n"
-    .string "交给锦辉。$"
+	.string "{PLAYER} handed the [Sapphire]\n"
+	.string "to [Celio].$"
 
 OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime::
-    .string "锦辉：那么这就是能跟\n"
-    .string "红宝石凑成一对的宝石……\p"
-    .string "{PLAYER}，你为此付出了\n"
-    .string "很多努力，对吧？\p"
-    .string "你不用告诉我。我知道\n"
-    .string "这一定不简单。\p"
-    .string "非常的感谢你！\p"
-    .string "现在是我回报你的时候了！\n"
-    .string "请给我一点时间。$"
+	.string "[Celio]: So this is the gem that\n"
+	.string "forms a pair with the [Ruby]…\p"
+	.string "{PLAYER}, you've gone through a lot\n"
+	.string "to get this, didn't you?\p"
+	.string "You don't have to tell me. I know\n"
+	.string "it wasn't easy.\p"
+	.string "Thank you so much!\p"
+	.string "Now it's my turn to work for you!\n"
+	.string "Please give me a little time.$"
 
 OneIsland_PokemonCenter_1F_Text_OkayThisIsGood::
-    .string "行了，这就好了……$"
+	.string "Okay, this is good…$"
 
 OneIsland_PokemonCenter_1F_Text_LinkedUpWithLanette::
-    .string "我做到了！\n"
-    .string "我跟真由美连接上了！$"
+	.string "I did it!\n"
+	.string "I linked up with [Lanette]!$"
 
 OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou::
-    .string "{PLAYER}……\n"
-    .string "{PLAYER}，我做到了！\p"
-    .string "我成功跟丰缘\n"
-    .string "的训练家联系上了！\p"
-    .string "终于，这个服务器\n"
-    .string "可以正常运作了！\p"
-    .string "{PLAYER}，这都是因为有你！\p"
-    .string "感谢你，我的梦想\n"
-    .string "终于成真了……$"
+	.string "{PLAYER}…\n"
+	.string "{PLAYER}, I did it!\p"
+	.string "I've managed to link up with\n"
+	.string "[Trainers] in the [Hoenn] region!\p"
+	.string "Finally, the Network Machine is\n"
+	.string "fully operational!\p"
+	.string "{PLAYER}, I owe it all to you!\p"
+	.string "Thanks to you, my dream came\n"
+	.string "true…$"
 
 OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck::
-    .string "我……\n"
-    .string "我才没有哭。\p"
-    .string "我已经很满足了！\p"
-    .string "{PLAYER}，你会继续\n"
-    .string "寻找珍稀的宝可梦的，对吧？\p"
-    .string "我祝你好运！$"
+	.string "I…\n"
+	.string "I'm not crying.\p"
+	.string "That's enough about me!\p"
+	.string "{PLAYER}, you're going to keep\n"
+	.string "looking for exotic [Pokémon], right?\p"
+	.string "I wish you the best of luck!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
-    .string "锦辉：你好！\p"
-    .string "{PLAYER}，最近我常常听到\n"
-    .string "有关你的传闻。$"
+	.string "[Celio]: Hello!\p"
+	.string "{PLAYER}, I've been hearing rumors\n"
+	.string "about you.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
-    .string "{PLAYER}，你最喜欢\n"
-    .string "哪一种宝可梦？\p"
-    .string "正辉是个怪兽狂，\n"
-    .string "所以他每一种都喜欢。\p"
-    .string "不过，听说他的第一只\n"
-    .string "宝可梦是凯西。$"
+	.string "{PLAYER}, what's your favorite kind\n"
+	.string "of [Pokémon]?\p"
+	.string "[Bill] is a [Pokémaniac], so he loves\n"
+	.string "every kind.\p"
+	.string "Apparently, the first one he caught\n"
+	.string "was an [Abra].$"
 
 OneIsland_PokemonCenter_1F_Text_BillsHometownInGoldenrod::
-    .string "说起来，{PLAYER}，你是从\n"
-    .string "真新镇来的，对吧？\p"
-    .string "我听说那里是一个\n"
-    .string "很宁静跟和平的地方。\p"
-    .string "正辉是从满金市过来的，\n"
-    .string "他的家人还在那边住着。\p"
-    .string "听说那边是个\n"
-    .string "很热闹，很有活力的城市。\p"
-    .string "我很想去见识一下。$"
+	.string "By the way, {PLAYER}, you're from\n"
+	.string "[Pallet Town], aren't you?\p"
+	.string "I've heard that it's a quiet and\n"
+	.string "pleasant place.\p"
+	.string "[Bill]'s hometown is [Goldenrod City],\n"
+	.string "where his folks still live.\p"
+	.string "I've heard that it's quite the\n"
+	.string "festive, bustling city.\p"
+	.string "I'd like to go there one day.$"
 
 OneIsland_PokemonCenter_1F_Text_BillCantStomachMilk::
-    .string "{PLAYER}，你有没有什么\n"
-    .string "忍受不了的事？\p"
-    .string "听说，正辉的胃\n"
-    .string "对牛奶过敏。$"
+	.string "{PLAYER}, is there anything that\n"
+	.string "you can't stand?\p"
+	.string "Apparently, [Bill] simply can't\n"
+	.string "stomach milk at all.$"
 
 OneIsland_PokemonCenter_1F_Text_CameFromPalletDontKnowIt::
-    .string "哦哦，陌生人啊！\n"
-    .string "你好！你从哪儿来的？\p"
-    .string "……真新镇？\n"
-    .string "我听都没听过！$"
+	.string "Oh, you're a stranger here!\n"
+	.string "Hi! Where did you come from?\p"
+	.string "…[Pallet Town]?\n"
+	.string "I don't know it!$"
 
 OneIsland_PokemonCenter_1F_Text_EnormousVolcanoOnIsland::
-    .string "在这岛上，有个\n"
-    .string "巨大的火山。\p"
-    .string "最近都没爆发，\n"
-    .string "去试试爬山怎么样？$"
+	.string "On this island, there's an enormous\n"
+	.string "volcano.\p"
+	.string "It hasn't erupted lately, so why\n"
+	.string "not enjoy a hike?$"
 
 OneIsland_PokemonCenter_1F_Text_WishICouldTradeWithBoyfriend::
-    .string "我希望可以跟我那\n"
-    .string "住很远的男朋友交换宝可梦……$"
+	.string "I wish I could trade [Pokémon] with\n"
+	.string "my boyfriend who lives far away…$"
 
 OneIsland_PokemonCenter_1F_Text_TradedWithFarAwayBoyfriend::
-    .string "我跟我住很远的男朋友\n"
-    .string "交换到宝可梦了！\p"
-    .string "每个人都说我们\n"
-    .string "要感谢你跟锦辉。\p"
-    .string "所以，谢谢你！$"
+	.string "I traded [Pokémon] with my boyfriend\n"
+	.string "far away!\p"
+	.string "Everyone's saying that we can\n"
+	.string "thank you and [Celio].\p"
+	.string "So, thank you!$"
 
 OneIsland_PokemonCenter_1F_Text_MachineUnderAdjustment::
-    .string "网络服务器\n"
-    .string "信号强度：0\p"
-    .string "……宝可梦储存系统\n"
-    .string "正在维护中……$"
+	.string "Network Machine\n"
+	.string "Link Level 0\p"
+	.string "…[Pokémon] Storage System under\n"
+	.string "adjustment…$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKanto::
-    .string "网络服务器\n"
-    .string "信号强度：1\p"
-    .string "跟关都地区\n"
-    .string "连接上。$"
+	.string "Network Machine\n"
+	.string "Link Level 1\p"
+	.string "Link established with the [Kanto]\n"
+	.string "region.$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKantoAndHoenn::
-    .string "网络服务器\n"
-    .string "信号强度：2\p"
-    .string "跟关都和丰缘地区\n"
-    .string "连接上。$"
+	.string "Network Machine\n"
+	.string "Link Level 2\p"
+	.string "Link established with the [Kanto]\n"
+	.string "and [Hoenn] regions.$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::
-    .string "得到了三岛通行证！$"
-
+	.string "Obtained the [Tri-Pass]!$"

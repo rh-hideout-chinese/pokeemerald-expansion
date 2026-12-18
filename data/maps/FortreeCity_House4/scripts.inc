@@ -63,20 +63,32 @@ FortreeCity_House4_EventScript_Wingull::
 	end
 
 FortreeCity_House4_Text_BringsWorldCloserTogether:
-    .string "和宝可梦在一起，\n人们可以交上更多朋友，\p这让我们的世界\n变得更小。这多美妙！$"
+	.string "By being together with [Pokémon],\n"
+	.string "people make more and more friends.\p"
+	.string "And that brings the world closer\n"
+	.string "together. I think it's wonderful!$"
 
 FortreeCity_House4_Text_GoBirdPokemon:
-    .string "好了！\n去吧，我的鸟宝可梦！$"
+	.string "There!\n"
+	.string "Go, [Bird Pokémon]!$"
 
 FortreeCity_House4_Text_AskedWingullToRunErrand:
-    .string "我让我的长翅鸥\n帮我送信。$"
+	.string "Heheh, I asked my [Wingull] to run\n"
+	.string "an errand for me.$"
 
 FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
-    .string "太好了！\n欢迎回来，长翅鸥！\p嗯？这是什么？\n它抓着的是什么？\p心灵香草？\n一定是在哪儿偶然抓到的。\p但我不是训练家，\n这个还是给你吧。$"
+	.string "Good!\n"
+	.string "Welcome back, [Wingull]!\p"
+	.string "Huh? What is this?\n"
+	.string "What is it holding?\p"
+	.string "A [Mental Herb]?\n"
+	.string "It must have picked it up somewhere.\p"
+	.string "But I'm not a [Trainer], so you can\n"
+	.string "have it.$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:
-    .string "多亏了我的长翅鸥，我才能够\n跟住在很远的地方的人交朋友。$"
+	.string "Thanks to my [Wingull], I have friends\n"
+	.string "who live far away.$"
 
 FortreeCity_House4_Text_Wingull:
-    .string "长翅鸥：欧雷欧！$"
-
+	.string "[Wingull]: Pihyoh!$"

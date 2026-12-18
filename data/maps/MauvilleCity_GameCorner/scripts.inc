@@ -627,103 +627,151 @@ MauvilleCity_GameCorner_EventScript_NoCoinCase::
 	end
 
 MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
-    .string "这里是紫堇游戏城。$"
+	.string "This is [Mauville Game Corner].$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
-    .string "您想要些代币\n玩游戏吗？\p但您还没有装代币的\n代币盒。$"
+	.string "Okay, you wanted some [Coins] for\n"
+	.string "the games?\p"
+	.string "But you don't have a [Coin Case] for\n"
+	.string "stowing the [Coins].$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
-    .string "您要买代币吗？\p¥1000可以买50枚。\n您要买一些吗？$"
+	.string "Were you looking for [Coins]?\p"
+	.string "It's ¥1000 for 50 [Coins].\n"
+	.string "Would you like some?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
-    .string "谢谢惠顾！\n这是您的代币！$"
+	.string "Thank you very much!\n"
+	.string "Here are your [Coins]!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
-    .string "呃……您的现金\n似乎不够……$"
+	.string "Um… You don't appear to have\n"
+	.string "enough money…$"
 
 MauvilleCity_GameCorner_Text_CoinCaseIsFull:
-    .string "嗯？\n您的代币盒满了。$"
+	.string "Oh?\n"
+	.string "Your [Coin Case] is full.$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
-    .string "哦……您现在不需要代币吗？\n那么，祝您旅途愉快！$"
+	.string "Oh… You don't need [Coins], then?\n"
+	.string "Good luck on your adventure!$"
 
 MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes:
-    .string "欢迎！\p您可以在这里\n把代币换成奖品。$"
+	.string "Welcome.\p"
+	.string "You can exchange your [Coins] for\n"
+	.string "prizes here.$"
 
 MauvilleCity_GameCorner_Text_WhichPrize:
-    .string "您想换什么奖品？$"
+	.string "Which prize would you like?$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
-    .string "您要换\n{STR_VAR_1}{STR_VAR_2}吗？$"
+	.string "So your choice is\n"
+	.string "the {STR_VAR_1} {STR_VAR_2}?$"
 
 MauvilleCity_GameCorner_Text_SendToYourHomePC:
-    .string "谢谢惠顾！您的物品\n已经送到您家的电脑中了。$"
+	.string "Thank you!\n"
+	.string "We'll send it to your PC at home.$"
 
 MauvilleCity_GameCorner_Text_NotEnoughCoins:
-    .string "您的代币不够。$"
+	.string "You don't have enough [Coins].$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
-    .string "没有足够的地方\n放下{STR_VAR_1}。$"
+	.string "There isn't any room available for\n"
+	.string "placing {STR_VAR_1}.$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
-    .string "噢，是吗？\n多积攒一些代币\l再来吧。$"
+	.string "Oh, is that so? \n"
+	.string "You need to save some [Coins] before\l"
+	.string "coming back here.$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsX:
-    .string "您想换{STR_VAR_1}吗？$"
+	.string "So your choice is {STR_VAR_1}?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo:
-    .string "请拿好！$"
+	.string "Here you go!$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
-    .string "噢，您不能再拿更多了。$"
+	.string "Oh, you can't carry any more than that.$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
-    .string "我不小心弄错了，\n拿了两只一样的玩偶。\p你想要一个吗？$"
+	.string "I made a mistake and got two of\n"
+	.string "the same [Dolls].\p"
+	.string "Would you like one of them?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo2:
-    .string "请拿好！$"
+	.string "Here you go!$"
 
 MauvilleCity_GameCorner_Text_YouWantItButNotNow:
-    .string "嗯？\n你现在还不想要？$"
+	.string "Huh?\n"
+	.string "You want it, but not right now?$"
 
 MauvilleCity_GameCorner_Text_DontBeNegative:
-    .string "哎，别急着拒绝！\n你可以拿啊！$"
+	.string "Oh, don't be so negative!\n"
+	.string "You can have this!$"
 
 MauvilleCity_GameCorner_Text_CantWinJackpot:
-    .string "有个奖品我很想要，\n但我总不能连胜。$"
+	.string "There's a prize I want, but I can't win\n"
+	.string "the jackpot.$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor:
-    .string "喂，孩子，你要想在这儿玩\n就得有个代币盒。\p我想隔壁的年轻女孩\n有一个，去找她吧！$"
+	.string "Hey, kid, if you want to play here,\n"
+	.string "you need a [Coin Case].\p"
+	.string "I think the young lady next door\n"
+	.string "had one. Go see her!$"
 
 MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins:
-    .string "我的运气大概到此为止了，\n已经得到太多东西了。\l给你一些代币吧！$"
+	.string "My luck can only last so long.\n"
+	.string "This is too much for me.\l"
+	.string "Here, take some [Coins]!$"
 
 MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone:
-    .string "每个人都能在紫堇市\n找到快乐，\p对我来说，快乐就是游戏城。$"
+	.string "[Mauville] has something for\n"
+	.string "everyone.\p"
+	.string "For me, it's the [Game Corner].$"
 
 MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates:
-    .string "轮盘机那边有不同的\n赔率，\p决定选择哪张桌之前先\n看看你剩下多少代币吧。$"
+	.string "The [Roulette] tables have different\n"
+	.string "rates.\p"
+	.string "Check your [Coins] if you're going to\n"
+	.string "pick a table.$"
 
 MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime:
-    .string "在这儿很快就消磨了大把的时间，\n我该回去工作了。$"
+	.string "It's easy to lose track of time in here. \n"
+	.string "I should get back to work.$"
 
 MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay:
-    .string "在游戏城这儿玩\n要使用代币。$"
+	.string "[Coins] are needed to play here\n"
+	.string "in the [Game Corner].$"
 
 MauvilleCity_GameCorner_Text_RouletteOnlyLuck:
-    .string "这种轮盘机……\n要求太高了，\p胜负全凭运气。$"
+	.string "This [Roulette] thing…\n"
+	.string "It's rather demanding.\p"
+	.string "Win or lose, it's only by luck.$"
 
 MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed:
-    .string "玩老虎机最多\n可以用3枚代币。$"
+	.string "Up to three [Coins] can be used to play\n"
+	.string "the [Slots].$"
 
 MauvilleCity_GameCorner_Text_DifficultToStopOn7:
-    .string "要让它正好停在“7”上\n实在太难了。\p如果转盘时正好停在“7”上，\n就能得到额外的代币奖励。$"
+	.string "It's very difficult to make it stop\n"
+	.string "right on “7.”\p"
+	.string "If it stops on “7” during the [Reel Time]\n"
+	.string "bonus game, you'll receive extra [Coins].$"
 
 MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
-    .string "给你些关于\n老虎机的建议吧。\p储存的闪电次数越多，\n转盘的机会就越多\p1回最多可以有5次\n转盘的机会……\p有可能得到4次小奖\n和1次大奖，\p这样总共660枚代币，\n但那太难了。$"
+	.string "Here's some information for you\n"
+	.string "about the [Slots].\p"
+	.string "The more lightning bolts you stock,\n"
+	.string "the more [Reel Time] chances you get.\p"
+	.string "In a game with the maximum five\n"
+	.string "[Reel Time] chances…\p"
+	.string "It is possible to receive four regular\n"
+	.string "bonuses, then a big bonus.\p"
+	.string "That would total 660 [Coins], but it's\n"
+	.string "very difficult to get.$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
-    .string "如果没有代币盒\n就没法在这儿玩。$"
-
+	.string "You can't play if you don't have\n"
+	.string "a [Coin Case].$"

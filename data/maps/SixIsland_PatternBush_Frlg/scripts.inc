@@ -78,149 +78,157 @@ SixIsland_PatternBush_EventScript_Layton::
 	end
 
 SixIsland_PatternBush_Text_BethanyIntro::
-    .string "我很好奇，\n"
-    .string "你是如何养育宝可梦的？$"
+	.string "I'm curious, how do you raise your\n"
+	.string "[Pokémon]?$"
 
 SixIsland_PatternBush_Text_BethanyDefeat::
-    .string "你用了全身心的爱来\n"
-    .string "养育你的宝可梦！$"
+	.string "You raise your [Pokémon] with a\n"
+	.string "whole lot of love!$"
 
 SixIsland_PatternBush_Text_BethanyPostBattle::
-    .string "要像你妈妈充满着爱养育你那样，\n"
-    .string "养育好你的宝可梦。$"
+	.string "In the same way your mother raised\n"
+	.string "you full of love, you should raise\l"
+	.string "your [Pokémon].$"
 
 SixIsland_PatternBush_Text_AllisonIntro::
-    .string "我为了维护宝可梦的自然\n"
-    .string "生态环境在这里努力工作。$"
+	.string "I'm working to preserve the natural\n"
+	.string "ecology of [Pokémon] here.$"
 
 SixIsland_PatternBush_Text_AllisonDefeat::
-    .string "作为一个如此年轻的人，\n"
-    .string "你真是太棒了！$"
+	.string "Oh, for someone so young, you are\n"
+	.string "tremendous!$"
 
 SixIsland_PatternBush_Text_AllisonPostBattle::
-    .string "我没有不准许人们收服宝可梦。\p"
-    .string "我只是希望人们能好好培育它们。$"
+	.string "I'm not saying that you shouldn't\n"
+	.string "catch [Pokémon].\p"
+	.string "I just want people to raise their\n"
+	.string "[Pokémon] responsibly.$"
 
 SixIsland_PatternBush_Text_GarretIntro::
-    .string "我收服了一只\n"
-    .string "只生活在这周围的虫属性宝可梦！$"
+	.string "I caught a [Bug Pokémon] that lives\n"
+	.string "only around here!$"
 
 SixIsland_PatternBush_Text_GarretDefeat::
-    .string "哈哈……\n"
-    .string "我的宝可梦是不是很棒？$"
+	.string "Heheh…\n"
+	.string "Isn't my [Pokémon] awesome?$"
 
 SixIsland_PatternBush_Text_GarretPostBattle::
-    .string "树林旁边的有个女孩\n"
-    .string "替训练家测量他们的的赫拉克罗斯。$"
+	.string "There's a girl near the [Bush] who\n"
+	.string "measures [Heracross] for [Trainers].$"
 
 SixIsland_PatternBush_Text_JonahIntro::
-    .string "你知道么，如果我不使用虫属性宝可梦，\n"
-    .string "我就感觉浑身不对劲。$"
+	.string "You know, it just doesn't feel right\n"
+	.string "if I don't use [Bug Pokémon].$"
 
 SixIsland_PatternBush_Text_JonahDefeat::
-    .string "无所谓啦，战败也是\n"
-    .string "宝可梦的吸引力之一。$"
+	.string "It's okay, losing is a fun part of\n"
+	.string "[Pokémon]'s appeal, too.$"
 
 SixIsland_PatternBush_Text_JonahPostBattle::
-    .string "顺便说一下，“吸引力”\n"
-    .string "像是一个奇怪的单词。\p"
-    .string "就像是，它像一个橘子皮？\n"
-    .string "或者像一个电铃？$"
+	.string "By the way, “appeal” is a weird\n"
+	.string "word, if you think about it.\p"
+	.string "Like, is it like an orange peel?\n"
+	.string "Or like a ringing bell?$"
 
 SixIsland_PatternBush_Text_VanceIntro::
-    .string "看看瞧瞧！\n"
-    .string "看看这些虫属性宝可梦！$"
+	.string "Yeah, yeah, yeah!\n"
+	.string "Look at all the [Bug Pokémon]!$"
 
 SixIsland_PatternBush_Text_VanceDefeat::
-    .string "当我忙于庆祝时，\n"
-    .string "我被袭击了！$"
+	.string "I got beat while I was still busy\n"
+	.string "celebrating!$"
 
 SixIsland_PatternBush_Text_VancePostBattle::
-    .string "我下次会把我弟弟带到这儿来。$"
+	.string "I'm going to bring my little brother\n"
+	.string "here next time.$"
 
 SixIsland_PatternBush_Text_NashIntro::
-    .string "快看！\n"
-    .string "地上有一些有趣的花纹。$"
+	.string "Look, look! There are funny\n"
+	.string "patterns on the ground.$"
 
 SixIsland_PatternBush_Text_NashDefeat::
-    .string "超级棒！$"
+	.string "Super awesome!$"
 
 SixIsland_PatternBush_Text_NashPostBattle::
-    .string "地上这些有趣的花纹……\p"
-    .string "和我奶奶衣服上的很像。$"
+	.string "The funny patterns on the ground…\p"
+	.string "They look like the patterns on my\n"
+	.string "grandpa's clothes.$"
 
 SixIsland_PatternBush_Text_CordellIntro::
-    .string "我打赌，你认为我只是一个路人，\n"
-    .string "对吗？嗯？$"
+	.string "I bet you think I'm just some guy,\n"
+	.string "don't you, eh?$"
 
 SixIsland_PatternBush_Text_CordellDefeat::
-    .string "我打赌，你认为我很弱，\n"
-    .string "对吗？嗯？$"
+	.string "I bet you think I'm weak,\n"
+	.string "don't you, eh?$"
 
 SixIsland_PatternBush_Text_CordellPostBattle::
-    .string "你们城里人都穿得\n"
-    .string "那么奢华还戴个花哨的帽子……\p"
-    .string "把那个给我如何？$"
+	.string "Ayup, you townies come around all\n"
+	.string "so dandy with a hat that flashy…\p"
+	.string "How about giving me that?$"
 
 SixIsland_PatternBush_Text_DaliaIntro::
-    .string "请深呼吸。\n"
-    .string "空气很是清新怡人吧？$"
+	.string "Take a deep breath.\n"
+	.string "Isn't the air delicious?$"
 
 SixIsland_PatternBush_Text_DaliaDefeat::
-    .string "如果你喜欢，\n"
-    .string "我能教你怎样正确地呼吸。$"
+	.string "If you'd like, I can teach you how\n"
+	.string "to breathe properly.$"
 
 SixIsland_PatternBush_Text_DaliaPostBattle::
-    .string "首先，呼气。\n"
-    .string "把所有的废气吐出。\p"
-    .string "当你呼气到极限的时候，\n"
-    .string "吸入新鲜空气！\p"
-    .string "是不是有一种焕然一新的感觉？$"
+	.string "First, exhale.\n"
+	.string "Blow everything out.\p"
+	.string "When you can't exhale anymore,\n"
+	.string "inhale the clean air!\p"
+	.string "Isn't it refreshing?$"
 
 SixIsland_PatternBush_Text_JoanaIntro::
-    .string "我喜欢虫属性宝可梦。\n"
-    .string "所以我一直都在这儿。\p"
-    .string "我就是这样一个独一无二的女孩吗？$"
+	.string "I love [Bug Pokémon].\n"
+	.string "That's why I'm here all the time.\p"
+	.string "Am I the only girl like that?$"
 
 SixIsland_PatternBush_Text_JoanaDefeat::
-    .string "我输了，但我依然很开心。\n"
-    .string "我是唯一会这样的女孩吗？$"
+	.string "I lost, but I'm still laughing.\n"
+	.string "Am I the only girl like that?$"
 
 SixIsland_PatternBush_Text_JoanaPostBattle::
-    .string "我将继续收集虫属性宝可梦。\p"
-    .string "我是唯一会这样的女孩吗？$"
+	.string "I'm going to keep on collecting\n"
+	.string "[Bug Pokémon].\p"
+	.string "Am I the only girl like that?$"
 
 SixIsland_PatternBush_Text_RileyIntro::
-    .string "这是一个不错的地方。\n"
-    .string "我要在这里扎营。$"
+	.string "This is a good spot.\n"
+	.string "I'll pitch my tent here.$"
 
 SixIsland_PatternBush_Text_RileyDefeat::
-    .string "我真是没用……$"
+	.string "Wimped out…$"
 
 SixIsland_PatternBush_Text_RileyPostBattle::
-    .string "我要在这里观察夜晚的星空。$"
+	.string "I'm going to observe the night sky\n"
+	.string "here.$"
 
 SixIsland_PatternBush_Text_MarcyIntro::
-    .string "啊，讨厌！\n"
-    .string "我感觉有个虫子蜇了我！$"
+	.string "Oh, yuck!\n"
+	.string "I think a bug stung me!$"
 
 SixIsland_PatternBush_Text_MarcyDefeat::
-    .string "那不是虫子。\n"
-    .string "是我的小腿被草割伤了。$"
+	.string "It wasn't a bug.\n"
+	.string "I cut my shin on some grass.$"
 
 SixIsland_PatternBush_Text_MarcyPostBattle::
-    .string "这样的小伤口……\n"
-    .string "我弄一点唾沫就能治好它！$"
+	.string "A little cut like that…\n"
+	.string "A little spit's enough to cure it!$"
 
 SixIsland_PatternBush_Text_LaytonIntro::
-    .string "这周围有些奇怪，\n"
-    .string "你注意到了吗？$"
+	.string "Have you noticed something odd\n"
+	.string "about these parts?$"
 
 SixIsland_PatternBush_Text_LaytonDefeat::
-    .string "你好好观察过你周围了吗？$"
+	.string "Have you taken a good look around\n"
+	.string "your feet?$"
 
 SixIsland_PatternBush_Text_LaytonPostBattle::
-    .string "在标志之林周围有个\n"
-    .string "寸草不生的地方\p"
-    .string "是东西什么造成了这种现象？$"
-
+	.string "There are places here in [Pattern]\n"
+	.string "[Bush] where grass won't grow.\p"
+	.string "What could be the cause of such\n"
+	.string "a phenomenon?$"

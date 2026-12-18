@@ -6,115 +6,114 @@ Route11_EventScript_DiglettsCaveSign::
 	end
 
 Route11_Text_HugoIntro::
-    .string "要么胜，要么败，否则就是平手！$"
+	.string "Win, lose, or draw!$"
 
 Route11_Text_HugoDefeat::
-    .string "喂！\n"
-    .string "别挡了我的路！$"
+	.string "Atcha!\n"
+	.string "Didn't go my way!$"
 
 Route11_Text_HugoPostBattle::
-    .string "宝可梦就是生命！\n"
-    .string "生命在于竞技！$"
+	.string "[Pokémon] is life!\n"
+	.string "And to live is to play games!$"
 
 Route11_Text_JasperIntro::
-    .string "竞技！\n"
-    .string "这一点还满足不了我！$"
+	.string "Competition!\n"
+	.string "I can't get enough!$"
 
 Route11_Text_JasperDefeat::
-    .string "我还有的是机会！$"
+	.string "I had a chance!$"
 
 Route11_Text_JasperPostBattle::
-    .string "在宝可梦的世界里\n"
-    .string "你不能做胆小鬼！$"
+	.string "You can't be a coward in the world\n"
+	.string "of [Pokémon]!$"
 
 Route11_Text_EddieIntro::
-    .string "来吧！但不许耍赖！$"
+	.string "Let's go, but don't cheat!$"
 
 Route11_Text_EddieDefeat::
-    .string "嗯？\n"
-    .string "这不科学！$"
+	.string "Huh?\n"
+	.string "That's not right!$"
 
 Route11_Text_EddiePostBattle::
-    .string "我尽力了。\n"
-    .string "我不遗憾。$"
+	.string "I did my best.\n"
+	.string "I have no regrets.$"
 
 Route11_Text_BraxtonIntro::
-    .string "当心点！\n"
-    .string "我正在接电线呢！$"
+	.string "Careful!\n"
+	.string "I'm laying down some cables!$"
 
 Route11_Text_BraxtonDefeat::
-    .string "电线可是导电的！$"
+	.string "That was electric!$"
 
 Route11_Text_BraxtonPostBattle::
-    .string "覆盖整个世界运输能源！$"
+	.string "Spread the word to save energy!$"
 
 Route11_Text_DillonIntro::
-    .string "虽然我成为训练家没多久。\n"
-    .string "但是，这一战我坚信我能赢。$"
+	.string "I just became a [Trainer].\n"
+	.string "But, I think I can win.$"
 
 Route11_Text_DillonDefeat::
-    .string "我的宝可梦还战胜不了你……\n"
-    .string "它们还没成长到那个水平吗？$"
+	.string "My [Pokémon] couldn't win…\n"
+	.string "Haven't they grown enough?$"
 
 Route11_Text_DillonPostBattle::
-    .string "刚才发生了什么？\n"
-    .string "让我一个人静一静！$"
+	.string "What now?\n"
+	.string "Leave me alone!$"
 
 Route11_Text_DirkIntro::
-    .string "哇哈哈哈！\n"
-    .string "我从来还没输过呢！$"
+	.string "Fwahaha!\n"
+	.string "I have never lost!$"
 
 Route11_Text_DirkDefeat::
-    .string "这是我第一次输！$"
+	.string "My first loss!$"
 
 Route11_Text_DirkPostBattle::
-    .string "你只是走了狗屎运罢了。$"
+	.string "You were just lucky, that's all.$"
 
 Route11_Text_DarianIntro::
-    .string "我还从来没赢过……$"
+	.string "I have never won before…$"
 
 Route11_Text_DarianDefeat::
-    .string "我早就想到会是这样的结局了……$"
+	.string "I saw this coming…$"
 
 Route11_Text_DarianPostBattle::
-    .string "我的运气还是像往常那样不好。$"
+	.string "I was unlucky, as always.$"
 
 Route11_Text_YasuIntro::
-    .string "在班里我是最强的。\n"
-    .string "每天早上我都要特训。$"
+	.string "I'm the best in my class.\n"
+	.string "I train every morning.$"
 
 Route11_Text_YasuDefeat::
-    .string "讨厌！\n"
-    .string "我的宝可梦要变得更强！$"
+	.string "Darn!\n"
+	.string "My [Pokémon] need to be stronger!$"
 
 Route11_Text_YasuPostBattle::
-    .string "那里有一只胖乎乎的宝可梦\n"
-    .string "是从山上下来的。\p"
-    .string "如果你能收服它\n"
-    .string "肯定会得到一个强力伙伴的。$"
+	.string "There's a fat [Pokémon] that comes\n"
+	.string "down from the mountains.\p"
+	.string "I bet it'd be strong if you can\n"
+	.string "catch it.$"
 
 Route11_Text_BernieIntro::
-    .string "当心电线$"
+	.string "Watch out for live wires!$"
 
 Route11_Text_BernieDefeat::
-    .string "哇哦！\n"
-    .string "电火花溅起来了！$"
+	.string "Whoa!\n"
+	.string "You spark plug!$"
 
 Route11_Text_BerniePostBattle::
-    .string "唉，还是回去工作吧。$"
+	.string "Well, better get back to work.$"
 
 Route11_Text_DaveIntro::
-    .string "我已经精心锻炼了我的宝可梦。\n"
-    .string "它们早已为这一刻已做好了准备！$"
+	.string "I raised my [Pokémon] carefully.\n"
+	.string "They should be ready by now!$"
 
 Route11_Text_DaveDefeat::
-    .string "拜拜！\n"
-    .string "谢谢你，有缘再会！$"
+	.string "Bye-bye!\n"
+	.string "Thank you, and good-bye!$"
 
 Route11_Text_DavePostBattle::
-    .string "切……\n"
-    .string "我最好还是去找只更强的来！$"
+	.string "Tch…\n"
+	.string "I better go find stronger ones!$"
 
 Route11_Text_DiglettsCave::
-    .string "地鼠洞穴$"
-
+	.string "[Diglett's Cave]$"
