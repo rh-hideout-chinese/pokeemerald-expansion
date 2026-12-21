@@ -391,6 +391,7 @@ static const struct ListMenuItem sVolatileStatusListItems[] =
     {COMPOUND_STRING("回复封锁"),         VOLATILE_HEAL_BLOCK_TIMER},
     {COMPOUND_STRING("水流环"),          VOLATILE_AQUA_RING},
     {COMPOUND_STRING("力量戏法"),        VOLATILE_POWER_TRICK},
+    {COMPOUND_STRING("引火强化"),         VOLATILE_FLASH_FIRE_BOOSTED},
 };
 
 static const struct ListMenuItem sHazardsListItems[] =
