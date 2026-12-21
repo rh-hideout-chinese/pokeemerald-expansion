@@ -89,8 +89,8 @@ LittlerootTown_EventScript_SetMomStandingInFrontOfDoorPos::
 	clearflag FLAG_HIDE_LITTLEROOT_TOWN_MOM_OUTSIDE
 	setobjectmovementtype LOCALID_LITTLEROOT_MOM, MOVEMENT_TYPE_FACE_DOWN
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_SetMomInFrontOfDoorMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_SetMomInFrontOfDoorFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_SetMomInFrontOfDoorMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_SetMomInFrontOfDoorFemale
 	return
 
 LittlerootTown_EventScript_SetMomInFrontOfDoorMale::
@@ -227,7 +227,7 @@ LittlerootTown_EventScript_SetRivalBirchPosForDexUpgrade::
 	addobject LOCALID_LITTLEROOT_BIRCH
 	addobject LOCALID_LITTLEROOT_RIVAL
 	checkplayergender
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_SetRivalBirchPosForDexUpgradeMale
+	goto_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_SetRivalBirchPosForDexUpgradeMale
 	goto LittlerootTown_EventScript_SetRivalBirchPosForDexUpgradeFemale
 	end
 
@@ -398,8 +398,8 @@ LittlerootTown_EventScript_BirchsLabSign::
 LittlerootTown_EventScript_BrendansHouseSign::
 	lockall
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_PlayersHouseSignMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_BirchsHouseSignFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_PlayersHouseSignMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_BirchsHouseSignFemale
 	releaseall
 	end
 
@@ -414,8 +414,8 @@ LittlerootTown_EventScript_BirchsHouseSignFemale::
 LittlerootTown_EventScript_MaysHouseSign::
 	lockall
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_BirchsHouseSignMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_PlayersHouseSignFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_BirchsHouseSignMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_PlayersHouseSignFemale
 	releaseall
 	end
 
@@ -467,20 +467,20 @@ LittlerootTown_EventScript_GiveRunningShoesTrigger5::
 
 LittlerootTown_EventScript_GiveRunningShoesTrigger::
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_MomNoticePlayerMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_MomNoticePlayerFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_MomNoticePlayerMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_MomNoticePlayerFemale
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_SetHomeDoorCoordsMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_SetHomeDoorCoordsFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_SetHomeDoorCoordsMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_SetHomeDoorCoordsFemale
 	msgbox LittlerootTown_Text_WaitPlayer, MSGBOX_DEFAULT
 	closemessage
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_MomApproachPlayerMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_MomApproachPlayerFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_MomApproachPlayerMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_MomApproachPlayerFemale
 	call LittlerootTown_EventScript_GiveRunningShoes
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_MomReturnHomeMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_MomReturnHomeFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_MomReturnHomeMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_MomReturnHomeFemale
 	goto LittlerootTown_EventScript_SetReceivedRunningShoes
 	end
 
@@ -870,8 +870,8 @@ LittlerootTown_EventScript_Mom::
 	lock
 	faceplayer
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, LittlerootTown_EventScript_SetHomeDoorCoordsMale
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, LittlerootTown_EventScript_SetHomeDoorCoordsFemale
+	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_SetHomeDoorCoordsMale
+	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_SetHomeDoorCoordsFemale
 	call LittlerootTown_EventScript_GiveRunningShoes
 	applymovement LOCALID_LITTLEROOT_MOM, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
@@ -905,111 +905,56 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "[Mom]: {PLAYER}, we're here, honey!\p"
-	.string "It must be tiring riding with our things\n"
-	.string "in the moving truck.\p"
-	.string "Well, this is [Littleroot Town].\p"
-	.string "How do you like it?\n"
-	.string "This is our new home!\p"
-	.string "It has a quaint feel, but it seems to be\n"
-	.string "an easy place to live, don't you think?\p"
-	.string "And, you get your own room, {PLAYER}!\n"
-	.string "Let's go inside.$"
+    .string "妈妈：{PLAYER}，我们到了，宝贝！\p跟我们的行李一起待在\n搬家卡车里一定累了吧？\p这里就是未白镇了。\p喜欢吗？\n这是我们的新家！\p虽然看起来有些古旧，\n但你不觉得住起来应该很舒适吗？\p而且这次你也有自己的房间了，\n{PLAYER}！快进来看看吧。$"
 
 LittlerootTown_Text_WaitPlayer:
-	.string "[Mom]: Wait, {PLAYER}!$"
+    .string "妈妈：等等，{PLAYER}！$"
 
 LittlerootTown_Text_WearTheseRunningShoes:
-	.string "[Mom]: {PLAYER}! {PLAYER}! Did you\n"
-	.string "introduce yourself to [Prof. Birch]?\p"
-	.string "Oh! What an adorable [Pokémon]!\n"
-	.string "You got it from [Prof. Birch]. How nice!\p"
-	.string "You're your father's child, all right.\n"
-	.string "You look good together with [Pokémon]!\p"
-	.string "Here, honey! If you're going out on an\n"
-	.string "adventure, wear these [Running Shoes].\p"
-	.string "They'll put a zip in your step!$"
+    .string "妈妈：{PLAYER}！{PLAYER}！\n你跟小田卷博士打过招呼了吗？\p哇，好可爱的宝可梦！\n是小田卷博士给你的吧？真不错！\p果然是爸爸的孩子，\n和宝可梦很合得来嘛！\p来，宝贝！你要出去旅行的话，\n换上这双跑步鞋吧，\p可以让你跑得很快的！$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:
-	.string "{PLAYER} switched shoes with the\n"
-	.string "[Running Shoes].$"
+    .string "{PLAYER}换上了\n跑步鞋。$"
 
 LittlerootTown_Text_ExplainRunningShoes:
-	.string "[Mom]: {PLAYER}, those shoes came with\n"
-	.string "instructions.\p"
-	.string "“Press the B Button while wearing these\n"
-	.string "[Running Shoes] to run extra-fast!\p"
-	.string "“Slip on these [Running Shoes] and race\n"
-	.string "in the great outdoors!”$"
+    .string "妈妈：{PLAYER}，\n这是这双鞋的说明：\p“穿着跑步鞋时，\n按B键可以跑得更快！\p穿上跑步鞋，\n在野外尽情奔跑吧！”$"
 
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "To think that you have your very own\n"
-	.string "[Pokémon] now…\l"
-	.string "Your father will be overjoyed.\p"
-	.string "…But please be careful.\n"
-	.string "If anything happens, you can come home.\p"
-	.string "Go on, go get them, honey!$"
+    .string "…… …… …… ……\n…… …… …… ……\p要是知道你有了\n自己的宝可梦……\l爸爸也一定会很高兴的。\p……但是，路上小心，无论发生了什么，\n家门永远为你敞开着。\p去吧，向着自己的目标努力吧，\n宝贝！$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "If you use a PC, you can store items\n"
-	.string "and [Pokémon].\p"
-	.string "The power of science is staggering!$"
+    .string "打开电脑就可以存取\n道具和宝可梦了。\p科学的力量真伟大！$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
-	.string "[Prof. Birch] spends days in his [Lab]\n"
-	.string "studying, then he'll suddenly go out in\l"
-	.string "the wild to do more research…\p"
-	.string "When does [Prof. Birch] spend time\n"
-	.string "at home?$"
+    .string "小田卷博士整天都泡在研究所里\n做研究，然后又会突然跑到野外\l去实地调查……\p他到底什么时候能在\n家里待上几天呢？$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:
-	.string "Um, um, um!\p"
-	.string "If you go outside and go in the grass,\n"
-	.string "wild [Pokémon] will jump out!$"
+    .string "呃，呃，呃！\p如果走到野外的草丛里，\n野生的宝可梦可能会跳出来袭击的！$"
 
 LittlerootTown_Text_DangerousIfYouDontHavePokemon:
-	.string "It's dangerous if you don't have\n"
-	.string "your own [Pokémon].$"
+    .string "如果没有自己的宝可梦的话，\n可是很危险的！$"
 
 LittlerootTown_Text_CanYouGoSeeWhatsHappening:
-	.string "Um, hi!\p"
-	.string "There are scary [Pokémon] outside!\n"
-	.string "I can hear their cries!\p"
-	.string "I want to go see what's going on,\n"
-	.string "but I don't have any [Pokémon]…\p"
-	.string "Can you go see what's happening\n"
-	.string "for me?$"
+    .string "呃，你好！\p外面有可怕的宝可梦！\n我都听到它们的叫声了！\p我好想去看看到底怎么了，\n但是我没有宝可梦……\p能帮我去看看情况吗？$"
 
 LittlerootTown_Text_YouSavedBirch:
-	.string "You saved [Prof. Birch]!\n"
-	.string "I'm so glad!$"
+    .string "你救了小田卷博士！\n太好了！$"
 
 LittlerootTown_Text_GoodLuckCatchingPokemon:
-	.string "Are you going to catch [Pokémon]?\n"
-	.string "Good luck!$"
+    .string "你要去捕捉宝可梦？\n祝你好运！$"
 
 LittlerootTown_Text_TownSign:
-	.string "[Littleroot Town]\n"
-	.string "“A town that can't be shaded any hue.”$"
+    .string "这里是未白镇。\n“未能被任何颜色染上的城镇。”$"
 
 LittlerootTown_Text_ProfBirchsLab:
-	.string "[Prof. Birch's Pokémon Lab]$"
+    .string "小田卷博士的宝可梦研究所$"
 
 LittlerootTown_Text_PlayersHouse:
-	.string "{PLAYER}'s [House]$"
+    .string "{PLAYER}的家$"
 
 LittlerootTown_Text_ProfBirchsHouse:
-	.string "[Prof. Birch's House]$"
+    .string "小田卷博士的家$"
 
 LittlerootTown_Text_BirchSomethingToShowYouAtLab:
-	.string "[Prof. Birch]: Well, well, {PLAYER}{KUN}!\n"
-	.string "That was good work out there!\p"
-	.string "I knew there was something special\n"
-	.string "about you when I first saw you,\l"
-	.string "but I never expected this.\p"
-	.string "Oh, yes. Do you still have the [Pokédex]\n"
-	.string "I gave you?\p"
-	.string "I have something to show you.\n"
-	.string "Let's go to my [Lab].$"
+    .string "小田卷博士：{PLAYER}{KUN}！\n果然没有看错你！\p第一次见面我就\n知道你不简单，\l但我从未想到你能做得这么好。\p对了，你还带着我给\n你的宝可梦图鉴吗？\p我有些东西要给你看，\n跟我回研究所吧！$"
+

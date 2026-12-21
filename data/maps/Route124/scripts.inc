@@ -100,4 +100,5 @@ Route124_EventScript_Isabella::
 	end
 
 Route124_Text_HuntersHouse:
-	.string "[Hunter's House]$"
+    .string "寻宝者的小屋$"
+

@@ -322,8 +322,8 @@ MossdeepCity_SpaceCenter_2F_EventScript_StevenFacePlayerWest::
 MossdeepCity_SpaceCenter_2F_EventScript_RivalRayquazaCall::
 	lockall
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, MossdeepCity_SpaceCenter_2F_EventScript_MayRayquazaCall
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, MossdeepCity_SpaceCenter_2F_EventScript_BrendanRayquazaCall
+	call_if_eq VAR_RESULT, MALE, MossdeepCity_SpaceCenter_2F_EventScript_MayRayquazaCall
+	call_if_eq VAR_RESULT, FEMALE, MossdeepCity_SpaceCenter_2F_EventScript_BrendanRayquazaCall
 	closemessage
 	clearflag FLAG_DEFEATED_MAGMA_SPACE_CENTER
 	releaseall
@@ -340,151 +340,85 @@ MossdeepCity_SpaceCenter_2F_EventScript_BrendanRayquazaCall::
 	return
 
 MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets:
-	.string "[Mossdeep] has mainly sunny weather,\n"
-	.string "and its winds are stable.\p"
-	.string "It's an ideal location for launching\n"
-	.string "rockets.$"
+    .string "绿岭市的天气\n通常很晴朗，也没什么风，\p简直就是完美的\n火箭发射地。$"
 
 MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel:
-	.string "Why would [Team Magma] want to steal\n"
-	.string "our rocket fuel in the first place?$"
+    .string "究竟熔岩队为什么\n想要我们的火箭燃料？$"
 
 MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
-	.string "If only I was a little younger, I would\n"
-	.string "have liked being an astronaut…\p"
-	.string "No… It's not too late!\n"
-	.string "I can and will try!$"
+    .string "如果我再年轻一点，\n我希望能成为一个宇航员……\p不……现在还不算太晚！\n我依然可以试试！$"
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
-	.string "If [Team Magma] takes the rocket fuel,\n"
-	.string "I won't be able to go to space!\p"
-	.string "They can't be allowed to get away\n"
-	.string "with such an outrage!$"
+    .string "让熔岩队抢走火箭燃料的话\n我就去不了宇宙了！\p不能让他们\n就这样跑掉！$"
 
 MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace:
-	.string "I wish ordinary people could go into\n"
-	.string "space one day…$"
+    .string "希望某一天\n普通人也能去宇宙旅行……$"
 
 MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace:
-	.string "[Team Magma]…\n"
-	.string "Do they want to go to space, too?$"
+    .string "熔岩队……\n他们也想去宇宙吗？$"
 
 MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn:
-	.string "What's wrong with you?\p"
-	.string "You're outnumbered three to one,\n"
-	.string "but you still want to take us on?$"
+    .string "你怎么了？\p即使是3对1，\n你也想跟我们较量一番吗？$"
 
 MossdeepCity_SpaceCenter_2F_Text_GoodAnswer:
-	.string "Good answer!\n"
-	.string "That's what a smart person'll do!$"
+    .string "说得好！\n这才是聪明人！$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro:
-	.string "A reckless go-getter, are you?\n"
-	.string "Okay, I'll go first!$"
+    .string "真是个冲动草率的家伙。\n好吧，我先上了！$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat:
-	.string "I lost!\n"
-	.string "But!$"
+    .string "我输了，\n但是！$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro:
-	.string "It's too soon to be relieved!\n"
-	.string "I'm up next!$"
+    .string "要放松还太早！\n下面是我！$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat:
-	.string "I lost, too!\n"
-	.string "But!$"
+    .string "我也输了！\n但是！$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Intro:
-	.string "I bet you want to take a break.\n"
-	.string "But I'm not about to let you do that!$"
+    .string "我想你已经很累了，\n但我不会让你休息的！$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat:
-	.string "We should've taken a break…\n"
-	.string "That's what we should've done…$"
+    .string "该休息的是我们……\n我们本该好好歇歇的……$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6PostBattle:
-	.string "Three of us here, and look at the sorry\n"
-	.string "mess we got ourselves into.$"
+    .string "我们仨守在这儿，\n却把事情搞得一团糟。$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7PostBattle:
-	.string "We three losing like this…\n"
-	.string "We look worse than usual by triple!$"
+    .string "我们仨就这么输了……\n输得比平常更惨！$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
-	.string "Are we being useful to our leader\n"
-	.string "at all?$"
+    .string "对老大来说，\n我们真的有用吗？$"
 
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
-	.string "Hehehe!\p"
-	.string "We come all the way here to get some\n"
-	.string "fuel, and we're interfered with again!\p"
-	.string "If you're going to mess with us too,\n"
-	.string "we'll take care of you at the same time!$"
+    .string "哼哼哼！\p我们大老远跑过来抢点燃料，\n又有人来碍事！\p既然你也来搅局，\n那就一起收拾掉！$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "[Maxie]: Clear out of the way!\n"
-	.string "Don't you dare interfere!$"
+    .string "赤焰松：让开！\n别多管闲事！$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
-	.string "[Steven]: [Team Magma]…\p"
-	.string "What's the point of stealing rocket\n"
-	.string "fuel?$"
+    .string "大吾：熔岩队……\p你们抢火箭燃料\n究竟要做什么？$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
-	.string "[Maxie]: Fufufu… Since you're so\n"
-	.string "curious, you deserve an explanation.\p"
-	.string "We're going to jettison the entire\n"
-	.string "load into [Mt. Chimney]!\p"
-	.string "With [Groudon] gone, we have no need\n"
-	.string "for that slag heap of a mountain!\p"
-	.string "So we'll use the fuel's power to make\n"
-	.string "the volcano erupt!\p"
-	.string "It will be savage!$"
+    .string "赤焰松：哼哼哼……\n你这么好奇的话，告诉你也无妨，\p我们要把那些燃料\n全部投入到烟囱山里！\p既然固拉多已经离开了，\n那么那座破火山也没什么价值了！\p我们要用燃料的力量\n引发火山喷发！\p那样才壮观！$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
-	.string "[Steven]: {PLAYER}{KUN}!\n"
-	.string "You're going to help me?\p"
-	.string "Let's go into battle together!\n"
-	.string "Are you ready?$"
+    .string "大吾：{PLAYER}{KUN}！\n你来帮我吗？\p那就并肩战斗吧！\n准备好了吗？$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
-	.string "[Steven]: Then, hurry!\n"
-	.string "Get ready quickly!$"
+    .string "大吾：那么请快点！\n尽快准备好！$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
-	.string "All I want…\n"
-	.string "I just want to expand the land mass…$"
+    .string "我只是想……\n拓展大地而已……$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
-	.string "I'm with our leader…$"
+    .string "我和老大同在……$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "[Maxie]: We failed to make the volcano\n"
-	.string "erupt…\p"
-	.string "We failed to control [Groudon] after\n"
-	.string "we had awoken it…\p"
-	.string "Is our goal to expand the land\n"
-	.string "misguided?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "If…\n"
-	.string "If we, [Team Magma], are wrong…\l"
-	.string "… … … … … …\p"
-	.string "Then might [Team Aqua]'s goal to expand\n"
-	.string "the sea also be equally misguided?$"
+    .string "赤焰松：我们没能\n让火山爆发……\p也没能在固拉多觉醒后\n控制它……\p难道我们拓展大地的\n目标错了吗？\p…… …… ……\n…… …… ……\p如果……\n如果我们熔岩队错了……\l…… …… ……\p那么，海洋队扩张海洋的\n目标也同样……$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
-	.string "[Maxie]: All right…\n"
-	.string "We will give up on the fuel…\p"
-	.string "There appear to be more important\n"
-	.string "matters that I must examine…$"
+    .string "赤焰松：好吧……\n我们放弃燃料……\p我还有些更重要的事情\n得去确认……$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
-	.string "[Steven]: Whew, that was too tense.\n"
-	.string "{PLAYER}{KUN}, thank you.\p"
-	.string "I have something to give you as\n"
-	.string "thanks for your support.\p"
-	.string "Please come see me at home\n"
-	.string "after this.\p"
-	.string "Oh, yes, I don't live in [Rustboro City].\n"
-	.string "I live right here on this island.$"
+    .string "大吾：呼，千钧一发。\n{PLAYER}{KUN}，多谢帮忙。\p作为谢礼，\n我有东西想送给你。\p等会来我家一趟吧。\p啊对了，我的家不在卡那兹市，\n我就住在这岛上。$"

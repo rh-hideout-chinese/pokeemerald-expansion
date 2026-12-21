@@ -62,11 +62,11 @@ static void UpdateStairsMovement(s16, s16, s16*, s16*, s16*);
 static void Task_StairWarp(u8);
 static void ForceStairsMovement(u32, s16*, s16*);
 
-static const u8 sText_PlayerScurriedFromSafari[] = _("{PLAYER} scurried away,\nprotecting the exhausted and fainted\n[Pokémon] from further harm…\p");
-static const u8 sText_PlayerScurriedToCenter[] = _("{PLAYER} scurried to a [Pokémon Center],\nprotecting the exhausted and fainted\n[Pokémon] from further harm…\p");
-static const u8 sText_PlayerScurriedBackHome[] = _("{PLAYER} scurried back home, protecting\nthe exhausted and fainted [Pokémon] from\nfurther harm…\p");
-static const u8 sText_PlayerRegroupCenter[] = _("{PLAYER} scurried to a [Pokémon Center],\nto regroup and reconsider the battle\nstrategy…\p");
-static const u8 sText_PlayerRegroupHome[] = _("{PLAYER} scurried back home, to regroup\nand reconsider the battle strategy…\p");
+static const u8 sText_PlayerScurriedFromSafari[] = _("{PLAYER}一边保护着\n精疲力尽动弹不得的宝可梦，\n一边急匆匆地回到安全的地方……\p");
+static const u8 sText_PlayerScurriedToCenter[] = _("{PLAYER}一边保护着\n精疲力尽动弹不得的宝可梦，\n一边急匆匆地回到宝可梦中心。\p");
+static const u8 sText_PlayerScurriedBackHome[] = _("{PLAYER}一边保护着\n精疲力尽动弹不得的宝可梦，\n一边急匆匆地回到自己家。\p");
+static const u8 sText_PlayerRegroupCenter[] = _("{PLAYER}为了重新制定战略\n而逃进了宝可梦中心……\p");
+static const u8 sText_PlayerRegroupHome[] = _("{PLAYER}为了重新制定战略\n而回到了自己家……\p");
 
 // data[0] is used universally by tasks in this file as a state for switches
 #define tState       data[0]
@@ -1479,9 +1479,9 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             if (gTasks[taskId].tIsPlayerHouse)
             {
                 if (IS_FRLG)
-                    StringCopy(gStringVar1, COMPOUND_STRING("[Prof. Oak]"));
+                    StringCopy(gStringVar1, COMPOUND_STRING("大木博士"));
                 else
-                    StringCopy(gStringVar1, COMPOUND_STRING("[Prof. Birch]"));
+                    StringCopy(gStringVar1, COMPOUND_STRING("小田卷博士"));
                 ScriptContext_SetupScript(EventScript_AfterWhiteOutMomHeal);
             }
             else if (IS_FRLG)

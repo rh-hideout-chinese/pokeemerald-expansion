@@ -6,5 +6,6 @@ Route7_EventScript_UndergroundPathSign::
 	end
 
 Route7_Text_UndergroundPathSign::
-	.string "[Underground Path]\n"
-	.string "[Celadon City] - [Lavender Town]$"
+    .string "地下通道\n"
+    .string "玉虹市-紫苑镇$"
+

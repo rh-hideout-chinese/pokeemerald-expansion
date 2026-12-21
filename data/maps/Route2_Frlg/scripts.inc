@@ -10,8 +10,9 @@ Route2_EventScript_DiglettsCaveSign::
 	end
 
 Route2_Text_RouteSign::
-	.string "[Route 2]\n"
-	.string "[Viridian City] - [Pewter City]$"
+    .string "2号道路\n"
+    .string "常青市-深灰市$"
 
 Route2_Text_DiglettsCave::
-	.string "[Diglett's Cave]$"
+    .string "地鼠洞穴$"
+

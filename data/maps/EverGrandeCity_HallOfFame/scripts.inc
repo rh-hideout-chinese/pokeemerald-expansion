@@ -44,8 +44,8 @@ EverGrandeCity_HallOfFame_EventScript_EnterHallOfFame::
 	setvar VAR_TEMP_1, 1
 	call EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags
 	checkplayergender
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, EverGrandeCity_HallOfFame_EventScript_GameClearMale
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, EverGrandeCity_HallOfFame_EventScript_GameClearFemale
+	goto_if_eq VAR_RESULT, MALE, EverGrandeCity_HallOfFame_EventScript_GameClearMale
+	goto_if_eq VAR_RESULT, FEMALE, EverGrandeCity_HallOfFame_EventScript_GameClearFemale
 	end
 
 EverGrandeCity_HallOfFame_EventScript_GameClearMale::
@@ -80,15 +80,8 @@ EverGrandeCity_HallOfFame_Movement_WalkIntoHallOfFame2:
 	step_end
 
 EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
-	.string "[Wallace]: This room…\p"
-	.string "This is where we keep records of\n"
-	.string "[Pokémon] that prevailed through\l"
-	.string "harsh battles.\p"
-	.string "It is here that the [League Champions]\n"
-	.string "are honored.$"
+    .string "米可利：这个房间……\p这是我们记载那些在严峻的战斗中\n脱颖而出的宝可梦。\p这里也是赞誉联盟冠军的地方。$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
-	.string "[Wallace]: Come on, let's record your\n"
-	.string "name as a [Trainer] who triumphed over\l"
-	.string "the [Pokémon League], and the names of\l"
-	.string "the partners who battled with you.$"
+    .string "米可利：来吧，作为称霸宝可梦联盟的\n训练家，让我们记录下你和与你一同\l作战的伙伴们的名字吧。$"
+

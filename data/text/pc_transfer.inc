@@ -1,50 +1,39 @@
 gText_PkmnTransferredSomeonesPC::
-	.string "{STR_VAR_2} was transferred to\n"
-	.string "[Someone's PC].\p"
-	.string "It was placed in \n"
-	.string "[Box] “{STR_VAR_1}.”$"
+    .string "已将{STR_VAR_2}传送到\n某人的电脑上，\p位于盒子\n“{STR_VAR_1}”里。$"
 
 gText_PkmnTransferredLanettesPC::
-	.string "{STR_VAR_2} was transferred to\n"
+	.string "已将{STR_VAR_2}传送到\n"
 #if IS_FRLG
-	.string "[Bill's PC].\p"
+	.string "正辉的电脑上，\p"
 #else
-	.string "[Lanette's PC].\p"
+	.string "真由美的电脑上，\p"
 #endif
-	.string "It was placed in \n"
-	.string "[Box] “{STR_VAR_1}.”$"
+	.string "位于盒子\n“{STR_VAR_1}”里。”$"
 
 gText_PkmnTransferredSomeonesPCBoxFull::
-	.string "[Box] “{STR_VAR_3}” on\n"
-	.string "[Someone's PC] was full.\p"
-	.string "{STR_VAR_2} was transferred to\n"
-	.string "[Box] “{STR_VAR_1}.”$"
+	.string "某人的电脑上的盒子\n“{STR_VAR_3}”已满，\p{STR_VAR_2}传送到\n盒子“{STR_VAR_1}”里。$"
 
 gText_PkmnTransferredLanettesPCBoxFull::
-	.string "[Box] “{STR_VAR_3}” on\n"
 #if IS_FRLG
-	.string "[Bill's PC] was full.\p"
+	.string "正辉的电脑上的盒子\n"
 #else
-	.string "[Lanette's PC] was full.\p"
+	.string "真由美的电脑上的盒子\n"
 #endif
-	.string "{STR_VAR_2} was transferred to\n"
-	.string "[Box] “{STR_VAR_1}.”$"
+	.string "“{STR_VAR_3}”已满，\p"
+	.string "已将{STR_VAR_2}传送到\n"
+	.string "盒子“{STR_VAR_1}”里。$"
 
 gText_PkmnSentToPCAfterCatch::
-	.string "{STR_VAR_2} was sent to\n"
-	.string "{B_PC_CREATOR_NAME} PC.\p"
-	.string "It was placed in \n"
-	.string "[Box] “{STR_VAR_1}”.$"
+	.string "已将{STR_VAR_2}传送到\n"
+	.string "{B_PC_CREATOR_NAME}的电脑上。\p"
+	.string "位于盒子\n“{STR_VAR_1}”里。$"
 
 gText_PlayerObtainedTheMon::
-	.string "{PLAYER} obtained\n"
-	.string "the {STR_VAR_1}!$"
+	.string "{PLAYER}获得了\n"
+	.string "{STR_VAR_1}！$"
 
 gText_NoMoreRoomForPokemon::
-	.string "There's no more room for [Pokémon]!\p"
-	.string "The [Pokémon Boxes] are full and\n"
-	.string "can't accept any more!$"
+    .string "没有寄存宝可梦的空间了！\p所有宝可梦盒子都已放满，\n无法容纳新的宝可梦！$"
 
 gText_NicknameThisPokemon::
-	.string "Do you want to give a nickname to\n"
-	.string "this {STR_VAR_1}?$"
+    .string "要给{STR_VAR_1}\n起昵称吗？$"

@@ -32,11 +32,12 @@ SaffronCity_Mart_Items::
 	end
 
 SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::
-	.string "[Max Repel] keeps weaker [Pokémon]\n"
-	.string "from appearing.\p"
-	.string "[Max Repel] stays effective longer\n"
-	.string "than [Super Repel].$"
+    .string "黄金喷雾可以避免碰到\n"
+    .string "较弱的宝可梦。\p"
+    .string "黄金喷雾的有效时间比\n"
+    .string "白银喷雾更久。$"
 
 SaffronCity_Mart_Text_ReviveIsCostly::
-	.string "[Revive] is costly, but it revives\n"
-	.string "fainted [Pokémon]!$"
+    .string "活力碎片很贵，但它可以使\n"
+    .string "濒死的宝可梦复活！$"
+

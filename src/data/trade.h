@@ -33,27 +33,27 @@ static const u8 sText_UnusedTextFormat[] = _("{BACKGROUND TRANSPARENT}{TEXT_COLO
 const u8 gText_MaleSymbol4[] = _("♂");
 const u8 gText_FemaleSymbol4[] = _("♀");
 const u8 gText_GenderlessSymbol[] = _("");
-static const u8 sText_SpaceMove[] = _(" [Move]"); // unused
+static const u8 sText_SpaceMove[] = _("移动"); // unused
 static const u8 sText_NewLine[] = _("\n");
 static const u8 sText_Slash[] = _("/");
 static const u8 sText_Lv[] = _("Lv. ");
 static const u8 sText_ThreeDashes[] = _("---");
 static const u8 sText_FourQuestionMarks[] = _("????");
 static const u8 sText_UnusedEmpty[] = _("");
-static const u8 sText_IsThisTradeOkay[] = _("Is this trade okay?");
-static const u8 sText_Cancel[] = _("[Cancel]");
-static const u8 sText_ChooseAPkmn[] = _("Choose a [Pokémon].");
-static const u8 sText_Summary[] = _("[Summary]");
-static const u8 sText_Trade[] = _("[Trade]");
-static const u8 sText_CancelTrade[] = _("Cancel trade?");
+static const u8 sText_IsThisTradeOkay[] = _("确定进行交换吗？");
+static const u8 sText_Cancel[] = _("取消");
+static const u8 sText_ChooseAPkmn[] = _("请选择宝可梦。");
+static const u8 sText_Summary[] = _("查看能力");
+static const u8 sText_Trade[] = _("交换");
+static const u8 sText_CancelTrade[] = _("要结束宝可梦交换吗？");
 static const u8 sJPText_PressBButtonToQuit[] = _("Bボタン　で　もどります");
-static const u8 sText_Summary2[] = _("[Summary]");
-static const u8 sText_Trade2[] = _("[Trade]");
-static const u8 sText_CommunicationStandby[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}Communication standby…\nPlease wait.");
-static const u8 sText_TheTradeHasBeenCanceled[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}The trade has\nbeen canceled.");
-static const u8 sText_OnlyPkmnForBattle[] = _("That's your only\n[Pokémon] for battle.");
-static const u8 sText_WaitingForYourFriend[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}Waiting for your friend\nto finish…");
-static const u8 sText_YourFriendWantsToTrade[] = _("Your friend wants\nto trade [Pokémon].");
+static const u8 sText_Summary2[] = _("查看能力");
+static const u8 sText_Trade2[] = _("交换");
+static const u8 sText_CommunicationStandby[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}正在等待连接……\n请稍等片刻。");
+static const u8 sText_TheTradeHasBeenCanceled[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}宝可梦交换\n已中止。");
+static const u8 sText_OnlyPkmnForBattle[] = _("最后1只同行的宝可梦\n不能用来交换。");
+static const u8 sText_WaitingForYourFriend[] = _("{BACKGROUND WHITE}{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE}正在等待对方的回复……\n请稍等片刻。");
+static const u8 sText_YourFriendWantsToTrade[] = _("对方想要\n交换宝可梦。");
 
 static const struct OamData sOamData_MenuText =
 {
@@ -970,7 +970,7 @@ static const struct InGameTrade sIngameTrades[] =
 {
     [INGAME_TRADE_SEEDOT] =
     {
-        .nickname = _("Dots"),
+        .nickname = _("七号"),
         .species = SPECIES_SEEDOT,
         .ivs = {5, 4, 5, 4, 4, 4},
         .abilityNum = 1,
@@ -979,14 +979,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x84,
         .heldItem = ITEM_CHESTO_BERRY,
         .mailNum = -1,
-        .otName = _("Kobe"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("小马"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_RALTS
     },
     [INGAME_TRADE_PLUSLE] =
     {
-        .nickname = _("Pluses"),
+        .nickname = _("正正"),
         .species = SPECIES_PLUSLE,
         .ivs = {4, 4, 4, 5, 5, 4},
         .abilityNum = 0,
@@ -995,14 +995,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x6F,
         .heldItem = ITEM_WOOD_MAIL,
         .mailNum = 0,
-        .otName = _("Roman"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("阿秋"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_VOLBEAT
     },
     [INGAME_TRADE_HORSEA] =
     {
-        .nickname = _("Seasor"),
+        .nickname = _("五郎"),
         .species = SPECIES_HORSEA,
         .ivs = {5, 4, 4, 4, 5, 4},
         .abilityNum = 0,
@@ -1011,14 +1011,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x7F,
         .heldItem = ITEM_WAVE_MAIL,
         .mailNum = 1,
-        .otName = _("Skylar"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("苏加仔"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_BAGON
     },
     [INGAME_TRADE_MEOWTH] =
     {
-        .nickname = _("Meowow"),
+        .nickname = _("小奇"),
         .species = SPECIES_MEOWTH,
         .ivs = {4, 5, 4, 5, 4, 4},
         .abilityNum = 0,
@@ -1027,14 +1027,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x8B,
         .heldItem = ITEM_RETRO_MAIL,
         .mailNum = 2,
-        .otName = _("Isis"),
-        .otGender = TRAINER_GENDER_FEMALE,
+        .otName = _("玛莉贝"),
+        .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_SKITTY
     },
     [INGAME_TRADE_MR_MIME] = 
     {
-        .nickname = _("Mimien"),
+        .nickname = _("MIMIEN"),
         .species = SPECIES_MR_MIME,
         .ivs = {20, 15, 17, 24, 23, 22},
         .abilityNum = 0,
@@ -1043,14 +1043,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x00009cae,
         .heldItem = ITEM_NONE,
         .mailNum = MAIL_NONE,
-        .otName = _("Reyley"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("REYLEY"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_ABRA
     },
     [INGAME_TRADE_JYNX] = 
     {
-        .nickname = _("Zynx"),
+        .nickname = _("ZYNX"),
         .species = SPECIES_JYNX,
         .ivs = {18, 17, 18, 22, 25, 21},
         .abilityNum = 0,
@@ -1059,15 +1059,15 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x498a2e1d,
         .heldItem = ITEM_FAB_MAIL,
         .mailNum = 3,
-        .otName = _("Dontae"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("DONTAE"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_POLIWHIRL
     },
     [INGAME_TRADE_NIDORAN] = 
     {
 #if defined(FIRERED)
-        .nickname = _("Ms. Nido"),
+        .nickname = _("MS. NIDO"),
         .species = SPECIES_NIDORAN_F,
         .ivs = {22, 18, 25, 19, 15, 22},
         .abilityNum = 0,
@@ -1076,12 +1076,12 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x4c970b89,
         .heldItem = ITEM_TINY_MUSHROOM,
         .mailNum = MAIL_NONE,
-        .otName = _("Saige"),
-        .otGender = TRAINER_GENDER_FEMALE,
+        .otName = _("SAIGE"),
+        .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_NIDORAN_M
 #else
-        .nickname = _("Mr. Nido"),
+        .nickname = _("MR. NIDO"),
         .species = SPECIES_NIDORAN_M,
         .ivs = {19, 25, 18, 22, 22, 15},
         .abilityNum = 0,
@@ -1090,15 +1090,15 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x4c970b9e,
         .heldItem = ITEM_TINY_MUSHROOM,
         .mailNum = MAIL_NONE,
-        .otName = _("Saige"),
-        .otGender = TRAINER_GENDER_FEMALE,
+        .otName = _("SAIGE"),
+        .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_NIDORAN_F
 #endif
     },
     [INGAME_TRADE_FARFETCHD] = 
     {
-        .nickname = _("Ch'ding"),
+        .nickname = _("CH'DING"),
         .species = SPECIES_FARFETCHD,
         .ivs = {20, 25, 21, 24, 15, 20},
         .abilityNum = 0,
@@ -1107,15 +1107,15 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x151943d7,
         .heldItem = ITEM_STICK,
         .mailNum = MAIL_NONE,
-        .otName = _("Elyssa"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("ELYSSA"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_SPEAROW
     },
     [INGAME_TRADE_NIDORINOA] = 
     {
 #if defined(FIRERED)
-        .nickname = _("Nina"),
+        .nickname = _("NINA"),
         .species = SPECIES_NIDORINA,
         .ivs = {22, 25, 18, 19, 22, 15},
         .abilityNum = 0,
@@ -1124,12 +1124,12 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x00eeca15,
         .heldItem = ITEM_NONE,
         .mailNum = 255,
-        .otName = _("Turner"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("TURNER"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_NIDORINO
 #else
-        .nickname = _("Nino"),
+        .nickname = _("NINO"),
         .species = SPECIES_NIDORINO,
         .ivs = {19, 18, 25, 22, 15, 22},
         .abilityNum = 0,
@@ -1138,15 +1138,15 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x00eeca19,
         .heldItem = ITEM_NONE,
         .mailNum = MAIL_NONE,
-        .otName = _("Turner"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("TURNER"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_NIDORINA
 #endif
     },
     [INGAME_TRADE_LICKITUNG] = 
     {
-        .nickname = _("Marc"),
+        .nickname = _("MARC"),
         .species = SPECIES_LICKITUNG,
         .ivs = {24, 19, 21, 15, 23, 21},
         .abilityNum = 0,
@@ -1155,8 +1155,8 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x451308ab,
         .heldItem = ITEM_NONE,
         .mailNum = MAIL_NONE,
-        .otName = _("Haden"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("HADEN"),
+        .otGender = MALE,
         .sheen = 10,
 #if defined(FIRERED)
         .requestedSpecies = SPECIES_GOLDUCK
@@ -1166,7 +1166,7 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_ELECTRODE] = 
     {
-        .nickname = _("Esphere"),
+        .nickname = _("ESPHERE"),
         .species = SPECIES_ELECTRODE,
         .ivs = {19, 16, 18, 25, 25, 19},
         .abilityNum = 1,
@@ -1175,14 +1175,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x06341016,
         .heldItem = ITEM_NONE,
         .mailNum = 255,
-        .otName = _("Clifton"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("CLIFTON"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_RAICHU
     },
     [INGAME_TRADE_TANGELA] = 
     {
-        .nickname = _("Tangeny"),
+        .nickname = _("TANGENY"),
         .species = SPECIES_TANGELA,
         .ivs = {22, 17, 25, 16, 23, 20},
         .abilityNum = 0,
@@ -1191,14 +1191,14 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x5c77ecfa,
         .heldItem = ITEM_STARDUST,
         .mailNum = 255,
-        .otName = _("Norma"),
-        .otGender = TRAINER_GENDER_FEMALE,
+        .otName = _("NORMA"),
+        .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_VENONAT
     },
     [INGAME_TRADE_SEEL] = 
     {
-        .nickname = _("Seelor"),
+        .nickname = _("SEELOR"),
         .species = SPECIES_SEEL,
         .ivs = {24, 15, 22, 16, 23, 22},
         .abilityNum = 0,
@@ -1207,8 +1207,8 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0x482cac89,
         .heldItem = ITEM_NONE,
         .mailNum = 255,
-        .otName = _("Garett"),
-        .otGender = TRAINER_GENDER_MALE,
+        .otName = _("GARETT"),
+        .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_PONYTA
     }
@@ -1217,28 +1217,28 @@ static const struct InGameTrade sIngameTrades[] =
 static const u16 sIngameTradeMail[][MAIL_WORDS_COUNT + 1] =
 {
     {
-        EC_WORD_BE,
-        EC_WORD_NICE,
-        EC_WORD_TO,
+        EC_WORD_FOE,
         EC_POKEMON(PLUSLE),
+        EC_WORD_OH_KAY,
+        EC_WORD_OF,
         EC_WORD_EXCL,
         EC_POKEMON(VOLBEAT),
-        EC_WORD_WILL,
-        EC_WORD_BE,
-        EC_WORD_FANTASTIC
+        EC_WORD_WOULD,
+        EC_WORD_WELL,
+        EC_WORD_OF,        
     }, {
-        EC_WORD_I,
-        EC_WORD_WILL,
-        EC_WORD_MAKE,
+        EC_WORD_ME,
+        EC_WORD_WOULD,
+        EC_WORD_LEARN,
         EC_POKEMON(BAGON),
-        EC_WORD_TOUGH,
+        EC_WORD_ROUGH_SKIN,
         EC_WORD_PLEASE,
-        EC_WORD_TRAIN,
-        EC_POKEMON(HORSEA),
-        EC_WORD_WELL
+        EC_WORD_OH_KAY,
+        EC_WORD_TRAINS,
+        EC_POKEMON(HORSEA),        
     }, {
         EC_WORD_THANK_YOU,
-        EC_WORD_FOR,
+        EC_WORD_OF,
         EC_POKEMON(SKITTY),
         EC_POKEMON_NATIONAL(MEOWTH),
         EC_WORD_CRIES,
@@ -1246,17 +1246,16 @@ static const u16 sIngameTradeMail[][MAIL_WORDS_COUNT + 1] =
         EC_WORD_A,
         EC_WORD_CUTE,
         EC_WORD_WAY
-    },
-    {
-        EC_WORD_THAT_S,
-        EC_WORD_A,
+    },{
+        EC_WORD_IT,
+        EC_WORD_I,
         EC_WORD_HEALTHY,
+        EC_WORD_OF,
         EC_POKEMON(JYNX),
-        EC_WORD_EXCL,
-        EC_WORD_BE,
-        EC_WORD_KIND,
-        EC_WORD_TO,
-        EC_WORD_IT
+        EC_WORD_OH_KAY,
+        EC_WORD_FOE,
+        EC_WORD_IT,
+        EC_WORD_EXCL
     }
 };
 

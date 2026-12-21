@@ -371,8 +371,8 @@ Route110_EventScript_RivalTrigger3::
 Route110_EventScript_RivalScene::
 	lockall
 	checkplayergender
-	call_if_eq VAR_RESULT, TRAINER_GENDER_MALE, Route110_EventScript_PlayMayMusic
-	call_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, Route110_EventScript_PlayBrendanMusic
+	call_if_eq VAR_RESULT, MALE, Route110_EventScript_PlayMayMusic
+	call_if_eq VAR_RESULT, FEMALE, Route110_EventScript_PlayBrendanMusic
 	applymovement LOCALID_ROUTE110_RIVAL, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	applymovement LOCALID_ROUTE110_RIVAL, Common_Movement_ExclamationMark
@@ -384,8 +384,8 @@ Route110_EventScript_RivalScene::
 	call_if_eq VAR_0x8008, 2, Route110_EventScript_RivalApproachPlayer2
 	call_if_eq VAR_0x8008, 3, Route110_EventScript_RivalApproachPlayer3
 	checkplayergender
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, Route110_EventScript_MayBattle
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, Route110_EventScript_BrendanBattle
+	goto_if_eq VAR_RESULT, MALE, Route110_EventScript_MayBattle
+	goto_if_eq VAR_RESULT, FEMALE, Route110_EventScript_BrendanBattle
 	releaseall
 	end
 
@@ -739,250 +739,131 @@ Route110_Movement_BirchExit4:
 	step_end
 
 Route110_Text_WeCantTalkAboutAquaActivities:
-	.string "[Team Aqua]'s activities…\n"
-	.string "We can't talk about them yet.$"
+    .string "海洋队的行动……\n我们还不能多说。$"
 
 Route110_Text_KickUpARuckus:
-	.string "I want to get going to [Slateport] and\n"
-	.string "kick up a ruckus!$"
+    .string "我想去凯那市\n搞出大名堂来！$"
 
 Route110_Text_MyFirstJobInAqua:
-	.string "This is my first job after joining\n"
-	.string "[Team Aqua]. It's a little scary.$"
+    .string "这是我加入海洋队后的\n第一件工作。我有点害怕。$"
 
 Route110_Text_AquaActionsBringSmiles:
-	.string "[Team Aqua]'s actions should bring\n"
-	.string "smiles to people's faces!$"
+    .string "海洋队的行动应会为\n所有人带来笑容！$"
 
 Route110_Text_MayLetsBattle:
-	.string "[May]: Hi, {PLAYER}{KUN}, long time no see!\p"
-	.string "While I was searching for other\n"
-	.string "[Pokémon], my [Pokémon] grew stronger.\p"
-	.string "So…\n"
-	.string "How about a little battle?$"
+    .string "小遥：{PLAYER}{KUN}，好久不见了！\p我寻找新宝可梦的同时，\n自己的宝可梦也变强了！\p所以……\n要不要来场对战？$"
 
 Route110_Text_MayDefeated:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+    .string "哎呀！\n比想象得更强！$"
 
 Route110_Text_MayTakeThis:
-	.string "[May]: {PLAYER}{KUN}, you've been busy\n"
-	.string "training, too, haven't you?\p"
-	.string "I think you deserve a reward!\n"
-	.string "This is from me!$"
+    .string "小遥：{PLAYER}{KUN}，\n你也有在努力训练吧？\p这个奖励是你应得的，\n送给你！$"
 
 Route110_Text_MayExplainItemfinder:
-	.string "[May]: That's a [Dowsing Machine].\p"
-	.string "Try it out. If there is an item that's\n"
-	.string "not visible, it emits a sound.\p"
-	.string "Okay, {PLAYER}{KUN}, let's meet again!\p"
-	.string "I know it's a little silly coming from\n"
-	.string "me, but I think you should train a lot\l"
-	.string "harder for the next time.$"
+    .string "小遥：这是探宝器。\p使用时如果附近有隐藏的\n道具，它就会发出声音。\p{PLAYER}{KUN}，下次见！\p虽然由我来说有点怪，\n但我希望下次见面时你变得更强呢！$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "[Brendan]: Hey, {PLAYER}.\n"
-	.string "So this is where you were.\l"
-	.string "How's it going?\p"
-	.string "Have you been raising your [Pokémon]?\n"
-	.string "I'll check for you.$"
+    .string "小悠：嘿，{PLAYER}，\n原来你也在这里。\l还顺利吗？\p你的宝可梦训练得如何？\n让我来检查看看！$"
 
 Route110_Text_BrendanDefeated:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+    .string "唔……\n挺能干的嘛。$"
 
 Route110_Text_BrendanTakeThis:
-	.string "[Brendan]: {PLAYER}, you've trained\n"
-	.string "without me noticing…\p"
-	.string "Good enough!\n"
-	.string "Here, take this.$"
+    .string "小悠：{PLAYER}，不知不觉地\n你已经变得这么强了……\p干得不错！\n这个给你。$"
 
 Route110_Text_BrendanExplainItemfinder:
-	.string "[Brendan]: That's a [Dowsing Machine].\p"
-	.string "Use it to root around for items that\n"
-	.string "aren't visible.\p"
-	.string "If it senses something, it emits\n"
-	.string "a sound.\p"
-	.string "Anyway, I'm off to look for new\n"
-	.string "[Pokémon].$"
+    .string "小悠：这是探宝器。\p用它可以寻找附近\n隐藏的道具。\p如果它探测到东西，\n就会发出声音。\p我要继续去找新的\n宝可梦了，回见！$"
 
 Route110_Text_RideBikeAtFullSpeed:
-	.string "Wouldn't it be great to ride a [Bike]\n"
-	.string "at full speed on [Cycling Road]?$"
+    .string "在自行车道上\n风驰电掣的感觉很好吧？$"
 
 Route110_Text_HairStreamsBehindMe:
-	.string "How do you like the way my raven-\n"
-	.string "colored hair streams behind me?\p"
-	.string "I grew my hair out just for that.$"
+    .string "我乌亮的头发\n飘在脑后的样子怎么样？\p我就是为此才留长发的。$"
 
 Route110_Text_YouGotBikeFromRydel:
-	.string "Oh, hey, you got that [Bike] from [Rydel]!\p"
-	.string "Oh, it's glaringly obvious.\n"
-	.string "It says right on your bike…\p"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\n"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\p"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\n"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\p"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\n"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\p"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\n"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel],\p"
-	.string "[Rydel], [Rydel], [Rydel], [Rydel], [Rydel]…\n"
-	.string "That name's everywhere.\p"
-	.string "You should ride it around all over\n"
-	.string "the place--it's good advertising!$"
+    .string "嘿，那是风野那儿的自行车！\p啊，这很明显，\n就在你车子上写着呢……\p风野，风野，风野，风野，风野，\n风野，风野，风野，风野，风野，\p风野，风野，风野，风野，风野，\n风野，风野，风野，风野，风野，\p风野，风野，风野，风野，风野，\n风野，风野，风野，风野，风野，\p风野，风野，风野，风野，风野，\n风野，风野，风野，风野，风野，\p风野，风野，风野，风野，风野……\n这名字到处都是。\p你应该骑着它四处走走——\n广告效果会很可观！$"
 
 Route110_Text_TwoRoads:
-	.string "The two roads, one above, one below…\p"
-	.string "A road each for people and [Pokémon].\n"
-	.string "Perhaps that is right and fair.$"
+    .string "两条路，一条在上，一条在下……\p一条给人，一条给宝可梦。\n也许这样是最公平的。$"
 
 Route110_Text_WalkOnTheLowRoad:
-	.string "I don't have a [Bike], so I'll take\n"
-	.string "a leisurely walk on the low road.$"
+    .string "我没有自行车，\n所以我只能走下面的路。$"
 
 Route110_Text_BikeTechniques:
-	.string "Learning techniques will make [Bike]\n"
-	.string "riding even more fun.\p"
-	.string "There are some places that you can\n"
-	.string "reach only by using a [Bike] technique.$"
+    .string "学些车技不只是\n为了好玩，\p有些地方只有\n用车技才能到达。$"
 
 Route110_Text_WhichShouldIChoose:
-	.string "Which should I choose?\p"
-	.string "Make a beeline for [Mauville] on\n"
-	.string "[Cycling Road], or take the low road\l"
-	.string "and look for [Pokémon]?$"
+    .string "我该选哪条路？\p上自行车道走捷径去紫堇市，\n还是走下面的路找宝可梦？$"
 
 Route110_Text_CyclingChallengeResultSummary:
-	.string "Number of collisions:\n"
-	.string "… … {STR_VAR_1}!\p"
-	.string "Total time:\n"
-	.string "… … {STR_VAR_2}!$"
+    .string "碰撞次数：\n……{STR_VAR_1}次！\p总时间：\n……{STR_VAR_2}！$"
 
 Route110_Text_ChallengeReactionBest:
-	.string "Bravo! Splendid showing!\p"
-	.string "Your love of cycling comes from deep\n"
-	.string "within your heart.\l"
-	.string "You've shaken me to my very soul!$"
+    .string "华丽的表演！\p你从心底热爱骑车，\l这让我的灵魂也为此鼓舞！$"
 
 Route110_Text_ChallengeReactionGood:
-	.string "Your technique is remarkable.\p"
-	.string "I suggest you speed up a bit while\n"
-	.string "still avoiding collisions.$"
+    .string "你的技术不错。\p但我想你还可以更快一点，\n或者再减少几次碰撞。$"
 
 Route110_Text_ChallengeReactionOk:
-	.string "I would consider you a work in\n"
-	.string "progress.\p"
-	.string "Still, I hope you don't forget the\n"
-	.string "sheer pleasure of cycling.$"
+    .string "我想你确实\n努力了。\p但我希望你不要\n忘记骑车的快感。$"
 
 Route110_Text_ChallengeReactionBad:
-	.string "My word… Your cycling skills border\n"
-	.string "on terrifying.\p"
-	.string "Most certainly, you need much more\n"
-	.string "practice riding.$"
+    .string "要我说……你的骑车水平\n还不行。\p很明显，你\n还得练习。$"
 
 Route110_Text_ChallengeReactionWorst:
-	.string "…I am aghast…\p"
-	.string "You're perhaps not cut out for this\n"
-	.string "unfortunate cycling business.\p"
-	.string "You ought to give serious thought to\n"
-	.string "returning that [Bike] to [Rydel].$"
+    .string "……我很无奈……\p你也许并不\n适合骑车。\p你该考虑考虑\n把车还给风野。$"
 
 Route110_Text_RatedForNumberOfCollisions:
-	.string "This is [Cycling Road].\p"
-	.string "If you were to ride from [Mauville] to\n"
-	.string "[Slateport] on a [Mach Bike], you would\l"
-	.string "be rated for the number of collisions\l"
-	.string "and your total time.$"
+    .string "这里是自行车道。\p如果你骑着音速自行车\n从紫堇市到凯那市去，\l你的碰撞次数和\l总时间都会被记录下来。$"
 
 Route110_Text_AlwaysAimHigher:
-	.string "Regardless of the results, I count on\n"
-	.string "seeing more challenges from you.\l"
-	.string "Always aim higher!$"
+    .string "不管结果如何，\n我想看看你挑战纪录的样子。\l向更高目标冲刺吧！$"
 
 Route110_Text_AcroBikesDoNotQualify:
-	.string "On this [Cycling Road], those riding\n"
-	.string "[Mach Bikes] are rated for their number\l"
-	.string "of collisions and their total times.\p"
-	.string "[Acro Bikes] do not qualify for rating.\n"
-	.string "They are easy to turn, so it's not fair.$"
+    .string "这条自行车道上，骑音速自行车的人\n通过整条路所用的时间\l和碰撞次数都会被记录下来。\p越野自行车的成绩不会被记录，\n它们很好操控，直接比较有失公平。$"
 
 Route110_Text_SlateportCitySign:
-	.string "[Route 110]\n"
-	.string "{DOWN_ARROW} [Slateport City]$"
+    .string "110号道路\n{DOWN_ARROW}凯那市$"
 
 Route110_Text_CyclingRoadSign:
-	.string "[Seaside Cycling Road]$"
+    .string "海滨自行车道$"
 
 Route110_Text_AquaWasHere:
-	.string "“[Team Aqua] was here!”\p"
-	.string "Someone painted that onto this sign,\n"
-	.string "but then someone else painted over it.\p"
-	.string "“[Team Magma] rules!” is what it\n"
-	.string "says now.$"
+    .string "“海洋队到此一游！”\p牌子上有人涂了这样的文字，\n但后来有什么人涂掉了那些字。\p“熔岩队最高！”\n现在上面是这么写的。$"
 
 Route110_Text_Route103Sign:
-	.string "[Route 110]\n"
-	.string "{LEFT_ARROW} [Route 103]$"
+    .string "110号道路\n{LEFT_ARROW}103号道路$"
 
 Route110_Text_SeasideParkingSign:
-	.string "[Seaside Parking]$"
+    .string "海边停车场$"
 
 Route110_Text_MauvilleCitySign:
-	.string "[Route 110]\n"
-	.string "{UP_ARROW} [Mauville City]$"
+    .string "110号道路\n{UP_ARROW}紫堇市$"
 
 Route110_Text_TrainerTipsPrlzSleep:
-	.string "[Trainer Tips]\p"
-	.string "The foe can be made helpless by\n"
-	.string "paralyzing it or causing it to sleep.\p"
-	.string "It is an important technique for\n"
-	.string "[Pokémon] battles.$"
+    .string "有用的公告牌！\p敌人被麻痹或催眠后\n会变得束手无策。\p这类招式在对战中很重要。$"
 
 Route110_Text_TrainerTipsRegisterItems:
-	.string "[Trainer Tips]\p"
-	.string "The items in the [Bag] can be reorganized\n"
-	.string "by pressing [Select].$"
+    .string "有用的公告牌！\p包包里的道具可以\n按SELECT键来整理。$"
 
 Route110_Text_TrickHouseSign:
-	.string "“Three steps {RIGHT_ARROW} and two steps {UP_ARROW}\n"
-	.string "to reach the wondrous [Trick House].”$"
+    .string "“{RIGHT_ARROW}3步，{UP_ARROW}2步，\n进入奇妙的戏法屋。”$"
 
 Route110_Text_BestRecord:
-	.string "THE BEST RECORD TO DATE…\p"
-	.string "No. of collisions: {STR_VAR_1}\p"
-	.string "Elapsed time: {STR_VAR_2}$"
+    .string "至今为止最好的纪录……\p碰撞次数：{STR_VAR_1}\p用时：{STR_VAR_2}$"
 
 Route110_Text_ThereIsNoRecord:
-	.string "THE BEST RECORD TO DATE…\p"
-	.string "No one seems to have taken the\n"
-	.string "challenge. There is no record…$"
+    .string "至今为止最好的纪录……\p还未出现挑战者。\n没有纪录……$"
 
 Route110_Text_ImagineSeeingYouHere:
-	.string "[Prof. Birch]: Oh, {PLAYER}{KUN}!\n"
-	.string "Imagine seeing you here!\p"
-	.string "And where might my {RIVAL} be?$"
+    .string "小田卷博士：哦，{PLAYER}{KUN}！\n没想到会在这儿遇见你！\p我家{RIVAL}呢？$"
 
 Route110_Text_HeardYouInstallMatchCall:
-	.string "Oh, I see!\n"
-	.string "You two are running separately.\l"
-	.string "Well, that's fine.\p"
-	.string "Oh, yes, I heard that your [PokéNav]\n"
-	.string "had the [Match Call] system installed.\p"
-	.string "Well, then, I should register you in\n"
-	.string "my [PokéNav] as well.\p"
-	.string "That way, even when we're apart,\n"
-	.string "I can rate your [Pokédex] anytime.\p"
-	.string "… … … … … …$"
+    .string "哦，原来如此！\n你们两个是分开行动的。\l嗯，这样也好。\p对了，听说你的宝可导航里\n装了对战寻呼系统，\p那么，我们也互相\n登记信息吧。\p这样一来，即使不在一起，\n我也能评估你的宝可梦图鉴进度了。\p…… …… ……$"
 
 Route110_Text_RegisteredBirchInPokenav:
-	.string "Registered [Prof. Birch]\n"
-	.string "in the [PokéNav].$"
+    .string "把小田卷博士\n登记到宝可导航里了。$"
 
 Route110_Text_KeepAnEyeOutForRival:
-	.string "[Prof. Birch]: {PLAYER}{KUN}…\p"
-	.string "Please keep an eye out for my {RIVAL}.\n"
-	.string "… … … … … …\p"
-	.string "Well, I had better get going.\n"
-	.string "See you again, {PLAYER}{KUN}!$"
+    .string "小田卷博士：{PLAYER}{KUN}……\p请替我多关照{RIVAL}！\n…… …… ……\p好了，我得先走啦！\n再见，{PLAYER}{KUN}！$"
+

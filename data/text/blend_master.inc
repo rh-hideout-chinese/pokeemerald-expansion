@@ -1,85 +1,44 @@
-BerryBlender_Text_BlendWithTheBlendMaster:
-	.string "[Blend Master]: Indeed I am!\n"
-	.string "The [Blend Master] am I!\p"
-	.string "Blend with me, and you shall witness\n"
-	.string "the mastery I bring to blending!$"
+BerryBlender_Text_BlendWithTheBlendMaster::
+    .string "混合名人：没错！\n我就是传说中的混合名人！\p与我共舞吧，你将亲眼见证\n我登峰造极的混合技艺！$"
 
-BerryBlender_Text_SeeMyMasteryInAction:
-	.string "[Blend Master]: Hmmm! So, you wish to\n"
-	.string "see my mastery in action?$"
+BerryBlender_Text_SeeMyMasteryInAction::
+    .string "混合名人：嗯！你想亲眼\n见识我的独门技艺？$"
 
-BerryBlender_Text_TooBusyNowIsee:
-	.string "Hmmm!\p"
-	.string "So, you are too busy now, I see!\p"
-	.string "But fear not!\n"
-	.string "I shall be here all day!\l"
-	.string "Hurry back from your errand!$"
+BerryBlender_Text_TooBusyNowIsee::
+    .string "嗯！\p看来你现在很忙啊！\p不过别担心！\n我会在这里待一整天！\l快去快回吧！$"
 
-BerryBlender_Text_BlendMasterNoBerries:
-	.string "Hmmm!\p"
-	.string "You haven't got a single [Berry]!\p"
-	.string "I shall be here all day!\n"
-	.string "Hurry back with some [Berries]!$"
+BerryBlender_Text_BlendMasterNoBerries::
+    .string "嗯！\p你连一颗树果都没有！\p我会在这里待一整天！\n快去摘些树果回来！$"
 
-BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks:
-	.string "Of course!\n"
-	.string "Of course!\p"
-	.string "Incidentally…\n"
-	.string "You do know how to blend {POKEBLOCK}S\l"
-	.string "from [Berries]?$"
+BerryBlender_Text_BlendMasterKnowHowToMakePokeblocks::
+    .string "当然！\n这还用说！\p顺便问一句……\n你知道怎么用树果制作\l宝可方块吧？$"
 
-BerryBlender_Text_BlendMasterExplainBerryBlending:
-	.string "Hmmm!\p"
-	.string "Ah, but it is a simple process!\p"
-	.string "When the [Blender]'s arrow comes to\n"
-	.string "your marker, just press the A Button.\p"
-	.string "That's all you have to do.\p"
-	.string "When you see how precisely I press\n"
-	.string "the A Button, you will understand.$"
+BerryBlender_Text_BlendMasterExplainBerryBlending::
+    .string "嗯！\p其实过程很简单！\p当混合器的箭头转到\n你的标记时，按下A键就行。\p就这么简单。\p等你见识到我精准按下A键的功力，\n就会明白其中奥妙了。$"
 
-BerryBlender_Text_BlendMasterLetsBerryBlender:
-	.string "Fine!\p"
-	.string "Let's get started, then!\p"
-	.string "All together with the [Blend Master],\n"
-	.string "let's [Berry Blender]!$"
+BerryBlender_Text_BlendMasterLetsBerryBlender::
+    .string "很好！\p那我们就开始吧！\p与混合名人一起，\n开始树果混合吧！$"
 
-BerryBlender_Text_BlendMasterNoPokeblockCase:
-	.string "Hmmm!\p"
-	.string "You don't appear to have gotten\n"
-	.string "the {POKEBLOCK} [Case]!\p"
-	.string "I shall be here all day!\n"
-	.string "Obtain the {POKEBLOCK} [Case] and hurry back!$"
+BerryBlender_Text_BlendMasterNoPokeblockCase::
+    .string "嗯！\p你好像还没拿到\n宝可方块盒啊！\p我会在这里待一整天！\n快去拿个宝可方块盒再回来！$"
 
-BerryBlender_Text_BlendMasterPokeblockCaseFull:
-	.string "Hmmm!\p"
-	.string "Your {POKEBLOCK} [Case] appears to be full!\p"
-	.string "I shall be here all day!\n"
-	.string "Use some {POKEBLOCK}S and hurry back!$"
+BerryBlender_Text_BlendMasterPokeblockCaseFull::
+    .string "嗯！\p你的宝可方块盒好像满了！\p我会在这里待一整天！\n先用掉些宝可方块再回来吧！$"
 
-BerryBlender_Text_WhoaAwesome:
-	.string "Whoa!\n"
-	.string "Awesome!$"
+BerryBlender_Text_WhoaAwesome::
+    .string "哇！\n太厉害了！"
 
-BerryBlender_Text_WickedlyFast:
-	.string "Wickedly fast!$"
+BerryBlender_Text_WickedlyFast::
+    .string "真是快得惊人！$"
 
-BerryBlender_Text_WhatAnExpert:
-	.string "What an expert!$"
+BerryBlender_Text_WhatAnExpert::
+    .string "真是专家啊！$"
 
-BerryBlender_Text_MadeAmazingPokeblocksWithMaster:
-	.string "When I blended with the [Master],\n"
-	.string "we made amazing {POKEBLOCK}S!$"
+BerryBlender_Text_MadeAmazingPokeblocksWithMaster::
+    .string "和名人一起混合，\n我们做出了超棒的宝可方块！$"
 
-BerryBlender_Text_QualitiesOfBlendMaster:
-	.string "Eyes that track the arrow with\n"
-	.string "machinelike intensity…\p"
-	.string "A hand that taps the A Button\n"
-	.string "with clockwork-like precision…\p"
-	.string "Possessing these qualities makes\n"
-	.string "the [Blend Master] truly great.$"
+BerryBlender_Text_QualitiesOfBlendMaster::
+    .string "如机器般精准追踪箭头的双眼……\p如钟表般精确按下A键的巧手……\p拥有这些特质，\n才成就了真正的混合名人。$"
 
-BerryBlender_Text_MasterWorksOnSkillsInMountains:
-	.string "The [Blend Master]'s supposed to work\n"
-	.string "on his skills deep in the mountains.\p"
-	.string "Sometimes, he comes to [Lilycove]\n"
-	.string "to blend [Berries] all day long.$"
+BerryBlender_Text_MasterWorksOnSkillsInMountains::
+    .string "据说混合名人常年在深山中\n磨练他的技艺。\p有时他会来到水静市，\n混合树果一整天。$"

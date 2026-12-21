@@ -59,25 +59,11 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
-	.string "Ahahaha!\p"
-	.string "I'm [Phoebe] of the [Elite Four].\n"
-	.string "I did my training on [Mt. Pyre].\p"
-	.string "While I trained, I gained the ability\n"
-	.string "to commune with [Ghost]-type [Pokémon].\p"
-	.string "Yes, the bond I developed with [Pokémon]\n"
-	.string "is extremely tight.\p"
-	.string "So, come on, just try and see if you can\n"
-	.string "even inflict damage on my [Pokémon]!$"
+    .string "啊哈哈哈！\p我是四天王中的芙蓉。\n我在送神山进行修行。\p在修行过程中，我得到了能与\n幽灵宝可梦亲密交流的能力。\p没错，我和宝可梦之间的\n牵绊非常地深。\p那么，来试试看你有没有能力\n伤到我的宝可梦吧！$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "Oh, darn.\n"
-	.string "I've gone and lost.$"
+    .string "哦，天呀。\n我输了。$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "There's a definite bond between you\n"
-	.string "and your [Pokémon], too.\p"
-	.string "I didn't recognize it, so it's only\n"
-	.string "natural that I lost.\p"
-	.string "Yup, I'd like to see how far your bond\n"
-	.string "will carry you.\p"
-	.string "Go ahead, move on to the next room.$"
+    .string "你和你的宝可梦也有着\n不容置疑的牵绊啊。\p我竟然没看出来这一点，\n也难怪是我输了。\p嗯，我想看看到你们的牵绊\n能带你们到多远。\p前进吧，继续去下一个房间。$"
+

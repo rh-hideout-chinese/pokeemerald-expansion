@@ -244,56 +244,29 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "[Steven]: Hi, {PLAYER}{KUN}!\p"
-	.string "It's me, [Steven]!\n"
-	.string "We met in the cave near [Dewford].\p"
-	.string "Have you met many kinds of [Pokémon]\n"
-	.string "since I last saw you?\p"
-	.string "There are many, many kinds of [Pokémon]\n"
-	.string "in this wide world of ours.\p"
-	.string "If you wanted to raise only your\n"
-	.string "favorites, that's fine.\p"
-	.string "Perhaps you find it more fun to raise\n"
-	.string "all sorts of [Pokémon].\p"
-	.string "As a [Trainer] of [Pokémon],\n"
-	.string "what do you think?\p"
-	.string "Of course, it's not any of my business.\p"
-	.string "It would be nice if we were to meet\n"
-	.string "again somewhere.$"
+    .string "大吾：嗨，{PLAYER}{KUN}！\p是我，大吾！\n我们在武斗镇的洞窟里见过。\p这段时间你又遇到了\n多少宝可梦呢？\p在这广阔的世界中\n栖息着多种多样的宝可梦，\p专注于培养自己喜欢的\n几种也不错，\p不过尝试培养各种不同的\n宝可梦也许会更有趣呢。\p作为训练家，\n你是怎么想的呢？\p当然，\n这只是我的一己之见。\p希望我们还能再见。$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
-	.string "Hmm!\n"
-	.string "A [Good Rod] is really good!\p"
-	.string "Wouldn't you agree?$"
+    .string "嗯！\n好钓竿非常好用！\p你也这么想吧？$"
 
 Route118_Text_IdenticalMindsTakeThis:
-	.string "Hmm!\n"
-	.string "We're of identical minds!\p"
-	.string "Hmm!\n"
-	.string "Take this [Good Rod]!$"
+    .string "嗯！\n我们想法一样！\p嗯！\n这个好钓竿给你！$"
 
 Route118_Text_TryYourLuckFishing:
-	.string "Wherever there's water, try your luck\n"
-	.string "at fishing.$"
+    .string "有水的地方\n就可以钓鱼。$"
 
 Route118_Text_DontYouLikeToFish:
-	.string "Don't you like to fish?$"
+    .string "你喜欢钓鱼吗？$"
 
 Route118_Text_TryCatchingMonWithGoodRod:
-	.string "Try catching all sorts of [Pokémon]\n"
-	.string "with your [Good Rod].$"
+    .string "努力用好钓竿钓到\n所有的宝可梦吧。$"
 
 Route118_Text_CanCrossRiversWithSurf:
-	.string "Even if there isn't a boat, you can\n"
-	.string "cross rivers and the sea if you have\l"
-	.string "a [Pokémon] that knows [Surf].\p"
-	.string "[Pokémon] can be counted on to do so\n"
-	.string "much!$"
+    .string "就算没有船，\n也可以用学会了\l冲浪的宝可梦渡海。\p你可以依靠宝可梦\n做很多事情！$"
 
 Route118_Text_RouteSignMauville:
-	.string "[Route 118]\n"
-	.string "{LEFT_ARROW} [Mauville City]$"
+    .string "118号道路\n{LEFT_ARROW}紫堇市$"
 
 Route118_Text_RouteSign119:
-	.string "[Route 118]\n"
-	.string "{UP_ARROW} [Route 119]$"
+    .string "118号道路\n{UP_ARROW}119号道路$"
+

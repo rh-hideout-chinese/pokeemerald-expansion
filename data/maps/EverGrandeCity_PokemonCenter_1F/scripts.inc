@@ -74,25 +74,11 @@ EverGrandeCity_PokemonCenter_1F_Movement_ScottExit:
 	step_end
 
 EverGrandeCity_PokemonCenter_1F_Text_LeagueAfterVictoryRoad:
-	.string "The [Pokémon League] is only a short\n"
-	.string "distance after the [Victory Road].\p"
-	.string "If you've come this far, what choice\n"
-	.string "do you have but to keep going?$"
+    .string "穿过冠军之路，\n宝可梦联盟就在眼前。\p已经走了这么远，\n到底是什么让你坚持到现在？$"
 
 EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon:
-	.string "The long and harrowing [Victory Road]…\p"
-	.string "It's like reliving the path one has\n"
-	.string "traveled in life…\p"
-	.string "Believe in your [Pokémon] and give it\n"
-	.string "your very best!$"
+    .string "漫长而艰苦的冠军之路……\p它就像是你人生中\n所经历的小路……\p相信自己的宝可梦并且\n给予它你的信心！$"
 
 EverGrandeCity_PokemonCenter_1F_Text_ScottHappyForYou:
-	.string "[Scott]: {PLAYER}{KUN}, you've clawed your\n"
-	.string "way up to face the [Pokémon League]!\p"
-	.string "I'm happy for you!\n"
-	.string "You made my cheering worthwhile!\p"
-	.string "{PLAYER}{KUN}, if you were to become\n"
-	.string "the [Pokémon League Champion]…\p"
-	.string "I'll get in touch with you then.\p"
-	.string "Okay, {PLAYER}{KUN}.\n"
-	.string "Go for greatness!$"
+    .string "亚希达：{PLAYER}{KUN}，\n你终于来挑战宝可梦联盟了！\p我真为你感到高兴！\n我的支持没有白费！\p{PLAYER}{KUN}，\n要是你成为了联盟冠军……\p那到时我会联系你的。\p好了，{PLAYER}{KUN}。\n去攀登巅峰吧！$"
+

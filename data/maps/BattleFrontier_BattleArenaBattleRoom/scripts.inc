@@ -20,8 +20,8 @@ BattleFrontier_BattleArenaBattleRoom_OnTransition:
 
 BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfx::
 	checkplayergender
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxMale
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxFemale
+	goto_if_eq VAR_RESULT, MALE, BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxMale
+	goto_if_eq VAR_RESULT, FEMALE, BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxFemale
 	return
 
 BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxMale::
@@ -484,146 +484,100 @@ BattleFrontier_BattleArenaBattleRoom_Movement_GretaWalkBackToCenter:
 	step_end
 
 BattleFrontier_BattleArenaBattleRoom_Text_PlayerStepForward:
-	.string "[Referee]: [Trainer] {PLAYER}!\n"
-	.string "Step forward, please!$"
+    .string "裁判：训练家{PLAYER}！\n请上前一步！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_OpponentStepForward:
-	.string "[Referee]: [Trainer] {STR_VAR_1}!\n"
-	.string "Step forward, please!$"
+    .string "裁判：训练家{STR_VAR_1}！\n请上前一步！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SetKOTourneyBegin:
-	.string "[Referee]: Set KO Tourney!\n"
-	.string "Begin!$"
+    .string "裁判：三回合定胜负锦标赛！\n开始！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsPlayer:
-	.string "[Referee]: The winner is {PLAYER}!$"
+    .string "裁判：胜者是{PLAYER}！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WinnerIsOpponent:
-	.string "[Referee]: The winner is {STR_VAR_1}!$"
+    .string "裁判：胜者是{STR_VAR_1}！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MonsWillBeRestored:
-	.string "Your [Pokémon] will be restored to\n"
-	.string "full health.$"
+    .string "我来帮您的宝可梦\n回复体力。$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "Next up, your second opponent!\n"
-	.string "Are you ready to move on?$"
+    .string "接下来是您的第2个对手！\n准备好开始了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "Next up, your third opponent!\n"
-	.string "Are you ready to move on?$"
+    .string "接下来是您的第3个对手！\n准备好开始了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor4thOpponent:
-	.string "Next up, your fourth opponent!\n"
-	.string "Are you ready to move on?$"
+    .string "接下来是您的第4个对手！\n准备好开始了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor5thOpponent:
-	.string "Next up, your fifth opponent!\n"
-	.string "Are you ready to move on?$"
+    .string "接下来是您的第5个对手！\n准备好开始了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor6thOpponent:
-	.string "Next up, your sixth opponent!\n"
-	.string "Are you ready to move on?$"
+    .string "接下来是您的第6个对手！\n准备好开始了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReadyFor7thOpponent:
-	.string "Next up, your seventh opponent!\n"
-	.string "Are you ready to move on?$"
+    .string "接下来是您的第7个对手！\n准备好开始了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SaveAndShutDown:
-	.string "Would you like to save the game and\n"
-	.string "shut down now?$"
+    .string "要写入记录\n并且暂停吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RetireFromChallenge:
-	.string "Would you like to retire from your\n"
-	.string "Set KO Tourney challenge?$"
+    .string "要结束三回合定胜负\n锦标赛的挑战吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SavingPleaseWait:
-	.string "I am saving your game data.\n"
-	.string "Please wait.$"
+    .string "正在写入记录……\n请稍等。$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_RecordLastBattle:
-	.string "Would you like to record your last\n"
-	.string "battle on your [Frontier Pass]?$"
+    .string "您要把您上次的对战记录在您的\n开拓通行证吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_NowFaceTycoon:
-	.string "My dear challenger!\p"
-	.string "Your skill level is truly astounding!\p"
-	.string "We now would like you to face our\n"
-	.string "leader, the [Arena Tycoon]!$"
+    .string "尊敬的挑战者！\p您的实力十分惊人！\p希望您能见见我们的大将，\n竞技场主将！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_PreparedForTycoon:
-	.string "A battle with the [Arena Tycoon]!\n"
-	.string "Are you prepared?$"
+    .string "同竞技场主将的对战！\n准备好了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_MakeWayForGreta:
-	.string "[Referee]: The [Arena Tycoon]!\n"
-	.string "Make way for [Greta]!$"
+    .string "裁判：竞技场主将！\n给黄瓜香让路！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureChallenger:
-	.string "[Greta]: Hey!\n"
-	.string "Howdy!\p"
-	.string "…Wait, are you the challenger?$"
+    .string "黄瓜香：嗨哟！\n你好！\p……等等，你就是挑战者？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IsThatRight:
-	.string "Is that right? Hmm…\n"
-	.string "Hmhm…$"
+    .string "没有搞错吗？哈……\n哈哈……$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_YouLookWeakTakeThingsEasy:
-	.string "I don't know how to say it, but…\n"
-	.string "To put it bluntly, you look pretty weak.\l"
-	.string "Are you sure you're up for me?\p"
-	.string "Hmm…\p"
-	.string "Well, all right!\n"
-	.string "We'll take things easy to start with!$"
+    .string "但该怎么说呢……\n老实说，我觉得你好像非常弱哎。\l你确定你招架得住吗？\p哈……\p那么，好吧！\n我们慢慢来！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IgniteMyPassionForBattle:
-	.string "Okay! Let's see you ignite my passion\n"
-	.string "for battle!$"
+    .string "好！看你能不能点燃\n我的斗志！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaYoureToughAfterAll:
-	.string "[Greta]: Ow, wait a second!\n"
-	.string "You are tough after all!\p"
-	.string "I like you!\n"
-	.string "Let's see your [Frontier Pass].$"
+    .string "哦，等一下！\n你还挺强的！\p我喜欢你！\n把你的开拓通行证给我吧！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_ReceivedGutsSymbol:
-	.string "The Guts Symbol was embossed on\n"
-	.string "the [Frontier Pass]!$"
+    .string "毅力象征被印在了\n开拓通行证上！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GoingToBeFunNextTime:
-	.string "Hmm…\p"
-	.string "It's going to be fun the next time!\n"
-	.string "I'm looking forward to it!$"
+    .string "哈……\p下次会更有趣！\n我很期待！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaLookingForwardToSeeingAgain:
-	.string "[Greta]: Hey! Howdy!\n"
-	.string "You finally won your way up to me!\p"
-	.string "I was getting worried waiting for you!\n"
-	.string "I was really looking forward to seeing\l"
-	.string "you again!$"
+    .string "黄瓜香：嗨哟！你好！\n你终于赢得了我对你的考验！\p你来得还真慢，让我好担心啊！\n我很期待能\l再见到你喔！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_SoAreYouReady:
-	.string "… … …\n"
-	.string "So, are you ready?$"
+    .string "…… ……\n那么，你准备好了吗？$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_WontAllowHalfheartedEffort:
-	.string "I won't allow a halfhearted effort!\n"
-	.string "Be ready for a thrashing!$"
+    .string "我决不允许三心二意！\n准备接招吧！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_LetsGetThisStarted:
-	.string "Come on, [Referee]!\n"
-	.string "Let's get this started!$"
+    .string "来吧，裁判！\n让我们开始吧！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GretaBlownAway:
-	.string "[Greta]: Gaaah! Blown away!\n"
-	.string "Let's see your [Frontier Pass]!$"
+    .string "黄瓜香：嘎啊！被击倒了！\n把你的开拓通行证给我吧！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_GutsSymbolTookGoldenShine:
-	.string "The Guts Symbol took on\n"
-	.string "a golden shine!$"
+    .string "毅力象征闪耀着\n金色的光芒！$"
 
 BattleFrontier_BattleArenaBattleRoom_Text_IfWeBattleAgainWontLose:
-	.string "Arrrgh!\n"
-	.string "This is so infuriating!\p"
-	.string "If we ever battle again, I won't lose!\n"
-	.string "Don't you forget it! Bye-bye!$"
+    .string "啊！好气啊！\n真不甘心！\p如果下次再交手，\n到时候我绝对不会输的！\l你要记好了！再见！$"

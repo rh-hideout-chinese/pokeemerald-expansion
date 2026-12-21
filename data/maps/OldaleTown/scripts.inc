@@ -255,8 +255,8 @@ OldaleTown_EventScript_RivalTrigger3::
 
 OldaleTown_EventScript_ShowRivalMessage::
 	checkplayergender
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, OldaleTown_EventScript_ShowMayMessage
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, OldaleTown_EventScript_ShowBrendanMessage
+	goto_if_eq VAR_RESULT, MALE, OldaleTown_EventScript_ShowMayMessage
+	goto_if_eq VAR_RESULT, FEMALE, OldaleTown_EventScript_ShowBrendanMessage
 	end
 
 OldaleTown_EventScript_ShowMayMessage::
@@ -340,57 +340,32 @@ OldaleTown_Movement_ReturnToOriginalPosition:
 	step_end
 
 OldaleTown_Text_SavingMyProgress:
-	.string "I want to take a rest, so I'm saving my\n"
-	.string "progress.$"
+    .string "我想休息一下，\n所以正在写下记录。$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
-	.string "Hi!\n"
-	.string "I work at a [Pokémon Mart].\p"
-	.string "Can I get you to come with me?$"
+    .string "嗨！\n我在友好商店工作，\p可以跟我来吗？$"
 
 OldaleTown_Text_ThisIsAPokemonMart:
-	.string "This is a [Pokémon Mart].\n"
-	.string "Just look for our blue roof.\p"
-	.string "We sell a variety of goods including\n"
-	.string "[Poké Balls] for catching [Pokémon].\p"
-	.string "Here, I'd like you to have this as\n"
-	.string "a promotional item.$"
+    .string "这里就是友好商店，\n蓝色的屋顶是我们的标志。\p我们这里出售很多东西，\n比如捕捉宝可梦的精灵球等等。\p这个给您，\n这是我们的宣传品。$"
 
 OldaleTown_Text_PotionExplanation:
-	.string "A [Potion] can be used anytime, so it's\n"
-	.string "even more useful than a [Pokémon Center]\l"
-	.string "in certain situations.$"
+    .string "您可以随时使用伤药，\n在某些情况下它比宝可梦中心\l更能派得上用场。$"
 
 OldaleTown_Text_WaitDontComeInHere:
-	.string "Aaaaah! Wait!\n"
-	.string "Please don't come in here.\p"
-	.string "I just discovered the footprints of\n"
-	.string "a rare [Pokémon]!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+    .string "啊啊啊啊！等等！\n别从这里走过去，\p这里有我刚刚发现的\n稀有宝可梦的足迹！\p等我描下它们来再说，\n好吗？$"
 
 OldaleTown_Text_DiscoveredFootprints:
-	.string "I just discovered the footprints of\n"
-	.string "a rare [Pokémon]!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+    .string "我刚刚发现了\n稀有宝可梦的足迹！\p等我描下它们来再说，\n好吗？$"
 
 OldaleTown_Text_FinishedSketchingFootprints:
-	.string "I finished sketching the footprints of\n"
-	.string "a rare [Pokémon].\p"
-	.string "But it turns out they were only my\n"
-	.string "own footprints…$"
+    .string "我描下了\n稀有宝可梦的足迹，\p但怎么看都是\n我自己的脚印……$"
 
 OldaleTown_Text_MayLetsGoBack:
-	.string "[May]: {PLAYER}{KUN}!\n"
-	.string "Over here!\l"
-	.string "Let's hurry home!$"
+    .string "小遥：{PLAYER}{KUN}！\n来这边！\l我们快回去吧！$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "[Brendan]: I'm heading back to my dad's\n"
-	.string "[Lab] now.\l"
-	.string "{PLAYER}, you should hustle back, too.$"
+    .string "小悠：我要先回爸爸的\n研究所了，\l{PLAYER}，你也快点来吧！$"
 
 OldaleTown_Text_TownSign:
-	.string "[Oldale Town]\n"
-	.string "“Where things start off scarce.”$"
+    .string "这里是古玫镇。\n“积微成著之地。”$"
+

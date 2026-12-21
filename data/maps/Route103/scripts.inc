@@ -20,8 +20,8 @@ Route103_EventScript_OpenAlteringCave::
 Route103_EventScript_Rival::
 	lockall
 	checkplayergender
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_MALE, Route103_EventScript_RivalMay
-	goto_if_eq VAR_RESULT, TRAINER_GENDER_FEMALE, Route103_EventScript_RivalBrendan
+	goto_if_eq VAR_RESULT, MALE, Route103_EventScript_RivalMay
+	goto_if_eq VAR_RESULT, FEMALE, Route103_EventScript_RivalBrendan
 	end
 
 Route103_EventScript_RivalMay::
@@ -287,66 +287,35 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "[May]: Let's see… The [Pokémon] found\n"
-	.string "on [Route 103] include…$"
+    .string "小遥：我看看……在103号道路\n发现的宝可梦有……$"
 
 Route103_Text_MayLetsBattle:
-	.string "Oh, hi, {PLAYER}{KUN}!\p"
-	.string "…Oh, I see, my dad gave you\n"
-	.string "a [Pokémon] as a gift.\p"
-	.string "Since we're here, let's have a quick\n"
-	.string "battle!\p"
-	.string "I'll give you a taste of what being\n"
-	.string "a [Trainer] is like.$"
+    .string "啊，你好，{PLAYER}{KUN}！\p……哦，原来爸爸送你了\n一只宝可梦。\p机会难得，\n我们来一场对战吧！\p让我教你怎样当\n一位训练家！$"
 
 Route103_Text_MayDefeated:
-	.string "Wow! That's great!\n"
-	.string "{PLAYER}{KUN}, you're pretty good!$"
+    .string "哇！好厉害！\n{PLAYER}{KUN}，你真棒！$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "[May]: I think I know why my dad has\n"
-	.string "an eye out for you now.\p"
-	.string "I mean, you just got that [Pokémon],\n"
-	.string "but it already likes you.\p"
-	.string "You might be able to befriend any\n"
-	.string "kind of [Pokémon] easily.\p"
-	.string "Well, it's time to head back to\n"
-	.string "the [Lab].$"
+    .string "小遥：现在我明白爸爸\n为什么会对你青睐有加了。\p你刚获得的宝可梦\n就已经这么亲近你了。\p你一定能和任何宝可梦\n成为朋友！\p好了，\n我们回研究所去吧！$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "[Brendan]: Okay, so it's this one and\n"
-	.string "that one that live on [Route 103]…$"
+    .string "小悠：好，原来103号道路上\n的宝可梦有这个和这个……$"
 
 Route103_Text_BrendanLetsBattle:
-	.string "Hey, it's {PLAYER}!\p"
-	.string "…Oh, yeah, Dad gave you a [Pokémon].\p"
-	.string "Since we're here, how about a little\n"
-	.string "battle?\p"
-	.string "I'll teach you what being a [Trainer]'s\n"
-	.string "about!$"
+    .string "嗨，{PLAYER}！\p……这样啊，\n爸爸给你了一只宝可梦吗？\p这样正好，\n我们来一场对战吧？\p我来教你如何\n成为一位训练家！$"
 
 Route103_Text_BrendanDefeated:
-	.string "Huh, {PLAYER}, you're not too shabby.$"
+    .string "呵，{PLAYER}，你还挺厉害的嘛。$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "[Brendan]: I think I get it.\n"
-	.string "I think I know why my dad has his eye\l"
-	.string "out for you now.\p"
-	.string "Look, your [Pokémon] already likes you,\n"
-	.string "even though you just got it.\p"
-	.string "{PLAYER}, I get the feeling that you\n"
-	.string "could befriend any [Pokémon] with ease.\p"
-	.string "We should head back to the [Lab].$"
+    .string "小悠：我明白了……\n难怪爸爸会对你青睐有加。\p看，你刚拿到的宝可梦\n就已经这么亲近你了。\p{PLAYER}，我想你说不定能和\n任何宝可梦都成为朋友呢！\p我们先回研究所吧！$"
 
 Route103_Text_ShouldHaveBroughtPotion:
-	.string "My [Pokémon] is staggeringly tired…\n"
-	.string "I should have brought a [Potion]…$"
+    .string "我的宝可梦已经很累了……\n我本该买点伤药的……$"
 
 Route103_Text_ShortcutToOldale:
-	.string "If you cross the sea from here,\n"
-	.string "it'll be a shortcut to [Oldale Town].\p"
-	.string "Fufufu, that's useful, isn't it?$"
+    .string "如果从这儿渡海，\n就能到达古玫镇。\p呵呵呵，这条捷径会派上不少用场的。$"
 
 Route103_Text_RouteSign:
-	.string "[Route 103]\n"
-	.string "{DOWN_ARROW} [Oldale Town]$"
+    .string "103号道路\n{DOWN_ARROW}古玫镇$"
+

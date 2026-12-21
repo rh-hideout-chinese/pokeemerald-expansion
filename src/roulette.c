@@ -416,18 +416,18 @@ static void SetBallStuck(struct Sprite *);
 static void SpriteCB_Shroomish(struct Sprite *);
 static void SpriteCB_Taillow(struct Sprite *);
 
-static const u8 Roulette_Text_PlayMinimumWagerIsX[] = _("The minimum wager at this table\nis {STR_VAR_1}. Do you want to play?");
-static const u8 Roulette_Text_NotEnoughCoins[] = _("You don't have enough [Coins].");
-static const u8 Roulette_Text_SpecialRateTable[] = _("Special rate table right now!");
-static const u8 Roulette_Text_ControlsInstruction[] = _("Place your wager with the + Control\nPad, then press the A Button.");
-static const u8 Roulette_Text_ItsAHit[] = _("It's a hit!");
-static const u8 Roulette_Text_Jackpot[] = _("Jackpot!");
-static const u8 Roulette_Text_NothingDoing[] = _("Nothing doing!");
-static const u8 Roulette_Text_YouveWonXCoins[] = _("You've won {STR_VAR_1} COINS!");
-static const u8 Roulette_Text_NoCoinsLeft[] = _("No [Coins] left…");
-static const u8 Roulette_Text_KeepPlaying[] = _("Keep playing?");
-static const u8 Roulette_Text_BoardWillBeCleared[] = _("The [Roulette] board will be cleared.");
-static const u8 Roulette_Text_CoinCaseIsFull[] = _("Your [Coin Case] is full!\n[Coins] can be exchanged for prizes.");
+static const u8 Roulette_Text_PlayMinimumWagerIsX[] = _("这里是倍率为{STR_VAR_1}倍的轮盘台。\n要在这里玩轮盘吗？");
+static const u8 Roulette_Text_NotEnoughCoins[] = _("代币不足……$");
+static const u8 Roulette_Text_SpecialRateTable[] = _("现在是特别倍率期间！$");
+static const u8 Roulette_Text_ControlsInstruction[] = _("用十字键选择要下注的网格，\n按A键决定。");
+static const u8 Roulette_Text_ItsAHit[] = _("中了！");
+static const u8 Roulette_Text_Jackpot[] = _("中大奖了！");
+static const u8 Roulette_Text_NothingDoing[] = _("没中——");
+static const u8 Roulette_Text_YouveWonXCoins[] = _("恭喜中奖！\n获得了{STR_VAR_1}枚硬币！");
+static const u8 Roulette_Text_NoCoinsLeft[] = _("代币用光了……");
+static const u8 Roulette_Text_KeepPlaying[] = _("要继续玩吗？");
+static const u8 Roulette_Text_BoardWillBeCleared[] = _("清除现在\n台面上的钢珠。");
+static const u8 Roulette_Text_CoinCaseIsFull[] = _("代币盒满了！\n请去兑换奖品！");
 
 static const u16 sWheel_Pal[] = INCGFX_U16("graphics/roulette/wheel.png", ".gbapal"); // also palette for grid
 static const u32 sGrid_Tilemap[] = INCGFX_U32("graphics/roulette/grid.bin", ".smolTM");

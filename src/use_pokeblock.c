@@ -156,11 +156,11 @@ static void SpriteCB_SelectionIconCancel(struct Sprite *);
 static void SpriteCB_MonPic(struct Sprite *);
 static void SpriteCB_Condition(struct Sprite *);
 
-static const u8 sText_GetsAPokeBlockQuestion[] = _(" gets a {POKEBLOCK}?");
-static const u8 sText_WasEnhanced[] = _("was enhanced!");
-static const u8 sText_NothingChanged[] = _("Nothing changed!");
-static const u8 sText_WontEatAnymore[] = _("It won't eat anymore…");
-static const u8 sText_NatureSlash[] = _("[Nature]/");
+static const u8 sText_GetsAPokeBlockQuestion[] = _("吃宝可方块吗？");
+static const u8 sText_WasEnhanced[] = _("磨练了");
+static const u8 sText_NothingChanged[] = _("没有任何变化！");
+static const u8 sText_WontEatAnymore[] = _("似乎已经吃不下了……");
+static const u8 sText_NatureSlash[] = _("性格/");
 
 extern const u16 gConditionGraphData_Pal[];
 extern const u16 gConditionText_Pal[];
@@ -867,9 +867,11 @@ static void CloseUsePokeblockMenu(void)
 static void AskUsePokeblock(void)
 {
     u8 stringBuffer[0x40];
-
-    GetMonData(&gParties[B_TRAINER_PLAYER][GetPartyIdFromSelectionId(sMenu->info.curSelection)], MON_DATA_NICKNAME, stringBuffer);
-    StringGet_Nickname(stringBuffer);
+    u8 stringBuffer2[0x40];
+    StringCopy(stringBuffer, COMPOUND_STRING("要给"));
+    GetMonData(&gParties[B_TRAINER_PLAYER][GetPartyIdFromSelectionId(sMenu->info.curSelection)], MON_DATA_NICKNAME, stringBuffer2);
+    StringGet_Nickname(stringBuffer2);
+    StringAppend(stringBuffer, stringBuffer2);
     StringAppend(stringBuffer, sText_GetsAPokeBlockQuestion);
     StringCopy(gStringVar4, stringBuffer);
     FillWindowPixelBuffer(WIN_TEXT, 17);

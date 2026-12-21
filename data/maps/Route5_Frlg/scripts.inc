@@ -6,5 +6,6 @@ Route5_EventScript_UndergroundPathSign::
 	end
 
 Route5_Text_UndergroundPathSign::
-	.string "[Underground Path]\n"
-	.string "[Cerulean City] - [Vermilion City]$"
+    .string "地下通道\n"
+    .string "华蓝市-枯叶市$"
+

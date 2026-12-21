@@ -634,204 +634,139 @@ BattleFrontier_BattlePikeRoomNormal_Movement_CameraPanDown:
 	step_end
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreToFullHealth:
-	.string "Welcome…\n"
-	.string "You must be commended for your luck…\p"
-	.string "Your [Pokémon] shall be restored\n"
-	.string "to full health…$"
+    .string "欢迎……\n您的运气值得赞扬……\p我来帮您的宝可梦回复体力……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge:
-	.string "I urge you to enjoy the rest of your\n"
-	.string "Battle Choice challenge…$"
+    .string "愿您享受接下来的\n选择式对战的挑战……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreOneMon:
-	.string "Ah, you're a lucky one.\n"
-	.string "I'm in somewhat-good spirits now.\p"
-	.string "I will restore one of your [Pokémon]\n"
-	.string "to full health.$"
+    .string "哦，您是个幸运的人。\n我现在心情还不错。\p我会帮您的1只宝可梦\n回复体力。$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell:
-	.string "The best of luck to you.\n"
-	.string "Farewell.$"
+    .string "祝您好运。\n再见。$"
 
 @ Seems there was a planned room type where the player could choose to battle and would be healed if they won
 @ Possibly replaced/superseded by the hard battle room, which is the same but the battle isnt optional
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_CareForBattleWillRestoreMons:
-	.string "Excuse me…\p"
-	.string "Would you care for a battle?\n"
-	.string "I'll restore your [Pokémon] if you win.$"
+    .string "不好意思……\p要不要来场对战？\n如果你赢了就帮你治疗宝可梦。$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_NowShallWe:
-	.string "Very well…\n"
-	.string "Now, shall we?$"
+    .string "好……\n现在，可以吗？$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_HowUnsportingOfYou:
-	.string "I see…\n"
-	.string "How unsporting of you…$"
+    .string "我知道了……\n你好卑鄙……$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreMonsAsPromised:
-	.string "Magnificent…\p"
-	.string "As promised, I shall restore your\n"
-	.string "[Pokémon] to full health.$"
+    .string "太漂亮了……\p就像承诺好的，\n我来让你的宝可梦恢复健康。$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_BestOfLuckFarewell2:
-	.string "The best of luck to you.\n"
-	.string "Farewell.$"
+    .string "祝你好运。\n再会。$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WatchOut:
-	.string "Oh, my!\p"
-	.string "Watch out!$"
+    .string "哦，天哪！\n小心！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaStop:
-	.string "Now, now!\n"
-	.string "[Kirlia], stop that!$"
+    .string "奇鲁莉安！\n不得无礼！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsStop:
-	.string "Now, now!\n"
-	.string "[Dusclops], stop that!$"
+    .string "彷徨夜灵！\n快停下来！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedToxic:
-	.string "[Kirlia] used [Toxic]!$"
+    .string "奇鲁莉安使出了剧毒！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedHypnosis:
-	.string "[Kirlia] used [Hypnosis]!$"
+    .string "奇鲁莉安使出了催眠术！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedThunderWave:
-	.string "[Kirlia] used [Thunder Wave]!$"
+    .string "奇鲁莉安使出了电磁波！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_KirliaUsedWillOWisp:
-	.string "[Kirlia] used [Will-O-Wisp]!$"
+    .string "奇鲁莉安使出了磷火！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedWillOWisp:
-	.string "[Dusclops] used [Will-O-Wisp]!$"
+    .string "彷徨夜灵使出了磷火！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_DusclopsUsedIceBeam:
-	.string "[Dusclops] used [Ice Beam]!$"
+    .string "彷徨夜灵使出了冰冻光束！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ThatsEnough:
-	.string "Look here!\n"
-	.string "That's quite enough!$"
+    .string "适可而止吧！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForKirlia:
-	.string "I must apologize to you…\p"
-	.string "My [Kirlia] has a [Timid] nature…$"
+    .string "我必须向您道歉……\n我的奇鲁莉安性格胆小……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeForDusclops:
-	.string "I must apologize to you…\p"
-	.string "My [Dusclops] has a [Timid] nature…$"
+    .string "我必须向您道歉……\n我的彷徨夜灵性格胆小……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AttacksWhenStartled:
-	.string "It attacks without warning if it is\n"
-	.string "startled by another person…\p"
-	.string "Are you and your [Pokémon] all right?$"
+    .string "一旦受到了惊吓就会\n无视警告胡乱攻击……\p您和您的宝可梦还好吗？$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ApologizeHopeMonsAreFine:
-	.string "I do apologize for what happened…\n"
-	.string "I do hope your [Pokémon] are fine.$"
+    .string "我为所发生的一切道歉……\n我希望您的宝可梦没事。$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_Silence:
-	.string "… … … … … …\n"
-	.string "… … … … … …$"
+    .string "…… …… ……\n…… …… ……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_BattleSomewhatToughTrainer:
-	.string "Welcome…\p"
-	.string "Here, we will have you battle\n"
-	.string "a somewhat-tough [Trainer]…$"
+    .string "欢迎……\p在此您将会迎战一名\n颇具实力的训练家……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_RestoreToFullHealth:
-	.string "How wonderful…\p"
-	.string "To honor your victory, your [Pokémon]\n"
-	.string "shall be restored to full health…$"
+    .string "精彩绝伦……\p为了表彰您的胜利，\n我将为您的宝可梦回复体力…………$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_EnjoyRestOfChallenge2:
-	.string "I urge you to enjoy the rest of your\n"
-	.string "Battle Choice challenge…$"
+    .string "愿您享受接下来的\n选择式对战的挑战……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ImThePikeQueen:
-	.string "I am [Lucy]…\n"
-	.string "I am the law here…\l"
-	.string "For I am the [Pike Queen]…\p"
-	.string "You already know it, but to advance,\n"
-	.string "you must defeat me…\p"
-	.string "…I'm not one for idle chatter.\n"
-	.string "Hurry. Come on…$"
+    .string "我叫小蓟……\n我就是这里的法则……\l因为我就是管道皇后……\p你已经知道了吧，想要前进，\n你必须击败我……\p……我可不是个喜欢闲聊的人。\n快点，来吧……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_HopeYouDidntUseUpLuck:
-	.string "Your luck…\n"
-	.string "I hope you didn't use it all up here…$"
+    .string "你的运气……\n我希望你没有在这里把它用尽……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyShowMeFrontierPass:
-	.string "[Lucy]: … … … … … …\n"
-	.string "Show me your [Frontier Pass]…$"
+    .string "小蓟：…… …… ……\n让我看看你的开拓通行证……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ReceivedLuckSymbol:
-	.string "The Luck Symbol was embossed on\n"
-	.string "the [Frontier Pass]!$"
+    .string "运气象征被印在了\n开拓通行证上！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_AllThereIsDisappear:
-	.string "…That's all there is…\n"
-	.string "Disappear already…$"
+    .string "……仅此而已……\n快消失吧……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyYouAgain:
-	.string "[Lucy]: …You again…\p"
-	.string "… … … … … …\p"
-	.string "…I've trampled flowers and braved\n"
-	.string "storms to get to where I am…\p"
-	.string "I don't feel any compulsion to keep\n"
-	.string "losing to the same opponent…\p"
-	.string "… … … … … …\n"
-	.string "Fine… I'll do it…$"
+    .string "小蓟：……你又一次……\p…… …… ……\p……我脚踏花朵，\n历经暴雨才抵达了我现在的位置……\p我对我再次输给同样的对手\n可没什么特殊兴致……\p…… …… ……\n好……我来吧……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_NowComeOn:
-	.string "Now!\n"
-	.string "Come on!$"
+    .string "那么！\n来吧！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LucyFrontierPass:
-	.string "[Lucy]: … … … … … …\p"
-	.string "…[Frontier Pass]…$"
+    .string "小蓟：…… …… ……\p……开拓通行证……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_LuckSymbolTookGoldenShine:
-	.string "The Luck Symbol took on\n"
-	.string "a golden shine!$"
+    .string "运气象征闪耀着\n金色的光芒！$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_IWontForget:
-	.string "…You, I won't forget…\n"
-	.string "…Ever…$"
+    .string "……你，我不会忘记的……\n……永远……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomNoHeal:
-	.string "I welcome you…\p"
-	.string "Giggle…\n"
-	.string "You seem to be bereft of luck…\p"
-	.string "If only you hadn't chosen this room,\n"
-	.string "your [Pokémon] could have been healed…$"
+    .string "欢迎您……\p咯咯……\n看来您运气不佳……\p如果您没有选择这个房间，\n您的宝可梦本可以得到回复……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealOne:
-	.string "I welcome you…\p"
-	.string "Since you have chosen this room, I will\n"
-	.string "restore one [Pokémon] to full health…$"
+    .string "欢迎您……\p既然您选择了这个房间，\n我会帮您的1只宝可梦回复体力……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ChoseRoomHealTwo:
-	.string "I welcome you…\p"
-	.string "Since you have chosen this room, I will\n"
-	.string "restore two [Pokémon] to full health…$"
+    .string "欢迎您……\p既然您选择了这个房间，\n我会帮您的2只宝可梦回复体力……$"
 
 @ Unused
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreAllMons:
-	.string "I welcome you…\p"
-	.string "Giggle…\n"
-	.string "You should thank your lucky stars…\p"
-	.string "Since you have chosen this room,\n"
-	.string "all your [Pokémon] will be restored…$"
+    .string "欢迎您……\p呵呵……\n您应该感谢您的幸运星……\p因为您抽中了这间房间\n您的宝可梦将会接收治疗……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_ShallFetchOurMaster:
-	.string "I shall go fetch our master…$"
+    .string "我这就去请我们的主人……$"
 
 BattleFrontier_BattlePikeRoomNormal_Text_WillRestoreTwoMons:
-	.string "Ah, you're a lucky one!\n"
-	.string "I'm in good spirits now.\p"
-	.string "I will restore two of your [Pokémon]\n"
-	.string "to full health!$"
+    .string "哦，您是一个幸运的人！\n我现在心情不错。\p我会帮您的2只宝可梦\n回复体力。$"
+

@@ -29,9 +29,10 @@ DesertUnderpass_EventScript_GiveRootFossil::
 	end
 
 @ Unused
-DesertUnderpass_Text_FoundRootFossil::
-	.string "{PLAYER} found the [Root Fossil].$"
+DesertUnderpass_Text_FoundRootFossil:
+    .string "{PLAYER}找到了根状化石。$"
 
 @ Unused
-DesertUnderpass_Text_FoundClawFossil::
-	.string "{PLAYER} found the [Claw Fossil].$"
+DesertUnderpass_Text_FoundClawFossil:
+    .string "{PLAYER}找到了爪子化石。$"
+

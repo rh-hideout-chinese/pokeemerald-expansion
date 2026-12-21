@@ -87,63 +87,63 @@ MauvilleCity_PokemonCenter_1F_EventScript_TeachWord::
 
 @ Trader
 MauvilleCity_PokemonCenter_1F_Text_WantToTradeDecor:
-	.string "Hi, I'm the [Trader].\n"
-	.string "Want to trade decorations with me?$"
+	.string "我是装饰物品交换大叔。\n"
+	.string "要跟我交换装饰物品吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_TraderFeelingTheBlues:
-	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "是吗……\n"
+	.string "真是遗憾啊……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WeveAlreadyTraded:
-	.string "But we've traded decorations already,\n"
-	.string "you and I.$"
+	.string "不过，我们之前\n"
+	.string "有交换过装饰物品哦。$"
 
 MauvilleCity_PokemonCenter_1F_Text_PickADecorItem:
-	.string "If you see any decorative item that\n"
-	.string "you want of mine, speak up.$"
+	.string "如果你看到我这里有什么\n"
+	.string "你想要的装饰物品，就直说吧。$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything:
-	.string "You don't want anything?\n"
-	.string "I feel unwanted…$"
+	.string "没有想要的吗？\n"
+	.string "真遗憾……$"
 
 MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt:
-	.string "That decorative item once belonged\n"
-	.string "to {STR_VAR_1}.\p"
-	.string "Do you want it?$"
+	.string "这个可是{STR_VAR_1}\n"
+	.string "用过的装饰物品。\p"
+	.string "要交换吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor:
-	.string "Uh… Wait a second. You don't have a\n"
-	.string "single piece of decoration!$"
+	.string "嗯……等一下，你这家伙，\n"
+	.string "一件装饰物品也没有嘛！$"
 
 MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade:
-	.string "Okay, pick the decoration that you'll\n"
-	.string "trade to me.$"
+	.string "那么，选择你要用来\n"
+	.string "跟我交换的装饰物品吧。$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade:
-	.string "You won't trade with me?\n"
-	.string "I feel unwanted…$"
+	.string "你不想跟我换？\n"
+	.string "真遗憾……$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis:
-	.string "You've got all the {STR_VAR_2}S that can\n"
-	.string "be stored. You've no room for this.$"
+	.string "你有太多{STR_VAR_2}了。\n"
+	.string "已经放不下了。$"
 
 MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor:
-	.string "Okay, so we'll trade my {STR_VAR_3}\n"
-	.string "for your {STR_VAR_2}?$"
+	.string "那么，开始用我的{STR_VAR_3}\n"
+	.string "和你的{STR_VAR_2}交换吧？$"
 
 MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse:
-	.string "That piece of decoration is in use.\n"
-	.string "You can't trade it.$"
+	.string "这件装饰物品在使用中。\n"
+	.string "不能交换。$"
 
 MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC:
-	.string "Then we'll trade!\n"
-	.string "I'll send my decoration to your PC.$"
+	.string "那么开始交换！\n"
+	.string "我把我的装饰物品发送到你的电脑。$"
 
 MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne:
-	.string "Oops! Sorry! That's a really rare\n"
-	.string "piece of decoration.\l"
-	.string "I can't trade that one away!\p"
-	.string "Can I interest you in something else?$"
+	.string "啊！抱歉！\n"
+	.string "这件装饰物品太珍贵了。\l"
+	.string "不能交换这个！\n"
+	.string "有其他想要的吗？$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_Trader::
 	lock
@@ -231,560 +231,560 @@ MauvilleCity_PokemonCenter_1F_EventScript_NoRoomForDecor::
 
 @ Storyteller
 MauvilleCity_PokemonCenter_1F_Text_WillYouHearMyTale:
-	.string "I'm the [Storyteller].\n"
-	.string "I'll tell you tales of legendary\l"
-	.string "[Trainers].\p"
-	.string "Will you hear my tale?$"
+	.string "我是吟游诗人。\n"
+	.string "我可以告诉你传说中的\l"
+	.string "训练家的故事。\p"
+	.string "想听我的故事吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_StorytellerFeelingTheBlues:
-	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "这样啊……\n"
+	.string "真遗憾……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell:
-	.string "I know of these legends.\n"
-	.string "Which tale will you have me tell?$"
+	.string "我知道这些传说。\n"
+	.string "你想听哪个？$"
 
 MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales:
-	.string "But, I know of no legendary [Trainers].\n"
-	.string "Hence, I know no tales.\p"
-	.string "Where does one find a [Trainer] worthy\n"
-	.string "of a legendary tale?$"
+	.string "不过，我不知道什么传说中的训练家。\n"
+	.string "所以，也就不知道有什么故事。\p"
+	.string "这世上存在能称为\n"
+	.string "传说中的训练家的人吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDidStatXTimes:
-	.string "What's that?!\n"
-	.string "You… You…\p"
+	.string "啊？！\n"
+	.string "你……你……\p"
 	.string "{STR_VAR_2}\n"
-	.string "{STR_VAR_1} time(s)?!\p"
-	.string "That is indeed magnificent!\n"
-	.string "It's the birth of a new legend!$"
+	.string "{STR_VAR_1}次？！\p"
+	.string "太强了！\n"
+	.string "这是新传说的诞生啊！$"
 
 MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends:
-	.string "It gets me thinking, could there be\n"
-	.string "other [Trainers] with more impressive\l"
-	.string "legends awaiting discovery?$"
+	.string "我开始想，是否还有其他\n"
+	.string "训练家有着更感人的故事\l"
+	.string "等待着人们的发现呢？$"
 
 MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales:
-	.string "Are you a [Trainer]?\p"
-	.string "Then tell me, have you any tales that\n"
-	.string "are even remotely legendary?$"
+	.string "你是训练家吗？\p"
+	.string "那么告诉我吧，\n"
+	.string "你听说过更遥远的传说吗？$"
 
 @ Unused
 MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale:
-	.string "Incidentally… Would you care to hear\n"
-	.string "another legendary tale?$"
+	.string "顺带一提……你要听另一个\n"
+	.string "传说吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend:
-	.string "Hmm…\n"
-	.string "I'm not satisfied…\p"
-	.string "I wish you would bring me news worthy\n"
-	.string "of being called a legend.$"
+	.string "嗯……\n"
+	.string "我不满意啊……\p"
+	.string "希望你能让我听到\n"
+	.string "值得成为传说的故事啊。$"
 
 MauvilleCity_PokemonCenter_1F_Text_IWishMorePeopleWereInterested:
-	.string "I wish more people would be interested\n"
-	.string "in hearing my epic tales of legendary\l"
-	.string "[Trainers].$"
+	.string "真希望能有更多的人来听\n"
+	.string "我这些关于传说中的训练家们\l"
+	.string "的史诗般的故事。$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle::
-	.string "The Save-Happy [Trainer]$"
+	.string "谨慎的训练家$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameAction::
-	.string "Saved the game$"
+	.string "写入记录$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] saved the game\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "A more cautious [Trainer] than\n"
-	.string "{STR_VAR_3} one will never find!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他在游戏中记录了\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "没有比{STR_VAR_3}更小心的\n"
+	.string "人了！$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedTitle::
-	.string "The Trendsetter [Trainer]$"
+	.string "先驱者$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedAction::
-	.string "Started trends$"
+	.string "引领新潮$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] started new trends\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is setting trends for all\n"
-	.string "the [Hoenn] region!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他至少站在流行前沿\n"
+	.string "{STR_VAR_1}次了！\p"
+	.string "{STR_VAR_3}引领整个\n"
+	.string "丰缘地区的潮流！$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedTitle::
-	.string "The [Berry]-Planting [Trainer]$"
+	.string "植树学家$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedAction::
-	.string "Planted [Berries]$"
+	.string "种植树果$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] planted [Berries]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a legendary lover of\n"
-	.string "[Berries]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他至少种了{STR_VAR_1}\n"
+	.string "棵树！\p"
+	.string "{STR_VAR_3}是个举世闻名的果树\n"
+	.string "爱好者！$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle::
-	.string "The [Bike]-Loving [Trainer]$"
+	.string "单车发烧友$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction::
-	.string "Traded [Bikes]$"
+	.string "单车交换$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] swapped [Bikes]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love [Bikes] deeply\n"
-	.string "and passionately!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他已经换了{STR_VAR_1}辆\n"
+	.string "车了！\p"
+	.string "{STR_VAR_3}对自行车的热情犹如滔滔\n"
+	.string "江水，连绵不绝！$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsTitle::
-	.string "The Interviewed [Trainer]$"
+	.string "明星$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsAction::
-	.string "Got interviewed$"
+	.string "接受采访$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] got interviewed\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a [Trainer] who's\n"
-	.string "attracting much attention!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他曾经受到了{STR_VAR_1}次\n"
+	.string "采访！\p"
+	.string "我相信{STR_VAR_3}一定能成为\n"
+	.string "备受瞩目的训练家！$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesTitle::
-	.string "The Battle-Happy [Trainer]$"
+	.string "对战狂$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesAction::
-	.string "Battled$"
+	.string "对战$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] battled {STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a [Trainer] who can\n"
-	.string "never refuse a chance to battle!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他参加了{STR_VAR_1}次对战！\p"
+	.string "{STR_VAR_3}不会错过任何\n"
+	.string "对战的机会！$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtTitle::
-	.string "The [Pokémon]-Catching [Trainer]$"
+	.string "捕捉专家$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtAction::
-	.string "Caught [Pokémon]$"
+	.string "捕捉宝可梦$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] caught\n"
-	.string "{STR_VAR_1} [Pokémon]!\p"
-	.string "{STR_VAR_3} is a legendary catcher of\n"
-	.string "wild [Pokémon]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "据不完全统计，共捕捉了\n"
+	.string "{STR_VAR_1}只宝可梦！\p"
+	.string "{STR_VAR_3}——传说中的\n"
+	.string "宝可梦捕捉专家！$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtTitle::
-	.string "The Fishing [Trainer]$"
+	.string "钓圣$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtAction::
-	.string "Caught [Pokémon] with a [Rod]$"
+	.string "用钓竿钓宝可梦$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] caught\n"
-	.string "{STR_VAR_1} [Pokémon] while fishing!\p"
-	.string "{STR_VAR_3} is a legendary fishing\n"
-	.string "expert!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他在钓鱼时\n"
+	.string "钓到{STR_VAR_1}只宝可梦！\p"
+	.string "{STR_VAR_3}——传说中的\n"
+	.string "钓圣！$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedTitle::
-	.string "The [Egg]-Warming [Trainer]$"
+	.string "孵化专家$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedAction::
-	.string "Hatched [Eggs]$"
+	.string "孵蛋$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] hatched {STR_VAR_1} [Pokémon]\n"
-	.string "from [Eggs]!\p"
-	.string "{STR_VAR_3} is a legendary warmer\n"
-	.string "of [Eggs]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他曾在{STR_VAR_1}只蛋中孵\n"
+	.string "出了宝可梦！\p"
+	.string "{STR_VAR_3}是名副其实的\n"
+	.string "孵化专家！$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle::
-	.string "The Evolver [Trainer]$"
+	.string "进化专家$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction::
-	.string "Evolved [Pokémon]$"
+	.string "宝可梦进化$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] made {STR_VAR_1} [Pokémon]\n"
-	.string "evolve!\p"
-	.string "{STR_VAR_3} is the ultimate evolver\n"
-	.string "of [Pokémon]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他已使{STR_VAR_1}只宝可梦\n"
+	.string "进化！\p"
+	.string "{STR_VAR_3}是最强的\n"
+	.string "宝可梦进化专家！$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle::
-	.string "The [Pokémon Center]-Loving [Trainer]$"
+	.string "爱心使者$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction::
-	.string "Used [Pokémon Centers]$"
+	.string "使用宝可梦中心$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] healed [Pokémon]\n"
-	.string "{STR_VAR_1} times at [Pokémon Centers]!\p"
-	.string "There could be no greater lover of\n"
-	.string "[Pokémon Centers] than {STR_VAR_3}!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他在宝可梦中心共治疗宝可梦\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "在宝可梦中心没有比{STR_VAR_3}更有\n"
+	.string "爱心的人了！$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeTitle::
-	.string "The Homebody [Trainer]$"
+	.string "宝可梦保姆$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeAction::
-	.string "Rested [Pokémon] at home$"
+	.string "在家照顾宝可梦$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] healed [Pokémon]\n"
-	.string "{STR_VAR_1} times at home!\p"
-	.string "There could be no more of a homebody\n"
-	.string "than {STR_VAR_3}!$"
+	.string "关于{STR_VAR_3}是这样\n"
+	.string "流传的。\p"
+	.string "他在家中治愈过{STR_VAR_1}次\n"
+	.string "宝可梦！\p"
+	.string "找不到比{STR_VAR_3}更守家的\n"
+	.string "人了！$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesTitle::
-	.string "The [Safari]-Loving [Trainer]$"
+	.string "旅游爱好者$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesAction::
-	.string "Entered the [Safari Zone]$"
+	.string "参加旅行团$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] went into the [Safari Zone]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a [Trainer] whose wild side\n"
-	.string "must come out in the [Safari Zone]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他已经参加了{STR_VAR_1}\n"
+	.string "个旅行团！\p"
+	.string "{STR_VAR_3}是一个狂热的\n"
+	.string "旅游粉丝！$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutTitle::
-	.string "The [Cut]-Frenzy [Trainer]$"
+	.string "斩剑狂$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutAction::
-	.string "Used [Cut]$"
+	.string "用居合劈$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] used [Cut]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a [Trainer] who just must\n"
-	.string "love to [Cut]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "此人使用居合劈高达\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "{STR_VAR_3}十分喜欢\n"
+	.string "居合劈！$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashTitle::
-	.string "The [Rock-Smashing Trainer]$"
+	.string "碎岩大师$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashAction::
-	.string "Smashed rocks$"
+	.string "打碎岩石$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] used [Rock Smash]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a [Trainer] who\n"
-	.string "can't leave a stone unsmashed!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "此人使用碎岩有\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "碎岩早已是{STR_VAR_3}生活\n"
+	.string "的一部分！$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesTitle::
-	.string "The Move-Loving [Trainer]$"
+	.string "神秘人$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesAction::
-	.string "Moved the [Secret Base]$"
+	.string "转移秘密基地$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] moved the [Secret Base]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a [Trainer] who loves\n"
-	.string "to move houses often!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他换过{STR_VAR_1}次秘密\n"
+	.string "基地！\p"
+	.string "{STR_VAR_3}真是喜欢搬家\n"
+	.string "啊！$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashTitle::
-	.string "The [Splash]-Happy [Trainer]$"
+	.string "弹跳达人$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashAction::
-	.string "Used [Splash]$"
+	.string "使用弹跳$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] used [Splash]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a [Trainer] who must love\n"
-	.string "[Splashing] around!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他曾使用{STR_VAR_1}次\n"
+	.string "弹跳！\p"
+	.string "{STR_VAR_3}大概喜欢四处\n"
+	.string "乱跳吧！$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle::
-	.string "The Tenacious [Trainer]$"
+	.string "顽强的训练家$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleAction::
-	.string "Resorted to using [Struggle]$"
+	.string "采取绝境反击战术$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] had to rely on [Struggle]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a tenacious [Trainer]\n"
-	.string "who never gives in to adversity!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他依靠绝境反击获胜\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "{STR_VAR_3}在绝境中总能表现出\n"
+	.string "惊人的实力！$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle::
-	.string "The [Slot] Champ$"
+	.string "赌神$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsAction::
-	.string "Won the jackpot on the [Slots]$"
+	.string "赢筹码$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] won the jackpot on\n"
-	.string "the [Slots] {STR_VAR_1} times.\p"
-	.string "{STR_VAR_3} is a [Trainer] who was lucky\n"
-	.string "on the [Slots]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他赢取筹码已经\n"
+	.string "有{STR_VAR_1}次了。\p"
+	.string "{STR_VAR_3}在赌桌上真是常受幸运女神\n"
+	.string "的关照啊！$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsTitle::
-	.string "The [Roulette] Champ$"
+	.string "轮盘王$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsAction::
-	.string "Had consecutive [Roulette] wins of$"
+	.string "赌轮盘连胜$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] won in [Roulette]\n"
-	.string "{STR_VAR_1} times in a row.\p"
-	.string "{STR_VAR_3} was lucky when the ball\n"
-	.string "bounced in [Roulette]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他的轮盘纪录是\n"
+	.string "{STR_VAR_1}连胜。\p"
+	.string "滚珠在轮盘中转动时{STR_VAR_3}\n"
+	.string "是最幸运的！$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesTitle::
-	.string "The [Battle Tower] Challenger$"
+	.string "对战塔挑战王$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesAction::
-	.string "Took the [Battle Tower] challenge$"
+	.string "挑战对战塔$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] took the [Battle Tower]\n"
-	.string "challenge {STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} is a [Trainer] who aspires\n"
-	.string "for excellence in the [Battle Tower]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他向对战塔\n"
+	.string "挑战了{STR_VAR_1}次！\p"
+	.string "{STR_VAR_3}立志成为\n"
+	.string "对战塔中优秀的训练家！$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksTitle::
-	.string "The Blend-Loving [Trainer]$"
+	.string "树果有爱混合师$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksAction::
-	.string "Made {POKEBLOCK}S$"
+	.string "做宝可方块$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] made {POKEBLOCK}S\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "There is none better at using a [Berry]\n"
-	.string "[Blender] than {STR_VAR_3}!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他做出了树果\n"
+	.string "有{STR_VAR_1}次！\p"
+	.string "没有人比{STR_VAR_3}更精通\n"
+	.string "树果混合器了！$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsTitle::
-	.string "The [Contest]-Loving [Trainer]$"
+	.string "华丽大赛大师$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsAction::
-	.string "Entered [Contests]$"
+	.string "参加华丽大赛$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] entered [Contests]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love showing off\n"
-	.string "[Pokémon] to others!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "至今为止他已参加{STR_VAR_1}次\n"
+	.string "华丽大赛！\p"
+	.string "{STR_VAR_3}喜欢向他人炫耀\n"
+	.string "自己的宝可梦！$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsTitle::
-	.string "The [Contest] Master$"
+	.string "华丽大赛专家$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsAction::
-	.string "Won [Contests]$"
+	.string "获得华丽大赛冠军$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] won [Contests]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be an incredible\n"
-	.string "[Contest] master!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他已获得了{STR_VAR_1}次\n"
+	.string "华丽大赛冠军！\p"
+	.string "{STR_VAR_3}是个令人难以置信的\n"
+	.string "华丽大赛大师！$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedTitle::
-	.string "The Happy Shopper$"
+	.string "购物爱好者$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedAction::
-	.string "Shopped$"
+	.string "购物$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] bought items in shops\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be one of those\n"
-	.string "people who are born to shop.$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他在商店购买道具有\n"
+	.string "{STR_VAR_1}次了！\p"
+	.string "{STR_VAR_3}可能是在商店\n"
+	.string "里出生的吧。$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderTitle::
-	.string "The Item-Finding [Trainer]$"
+	.string "搜索专家$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderAction::
-	.string "Used an [Itemfinder]$"
+	.string "使用探宝器$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] used an [Itemfinder]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must enjoy scouring the\n"
-	.string "ground for hidden items!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他用探宝器找出道具\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "{STR_VAR_3}一定想找出\n"
+	.string "所有隐藏道具！$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedTitle::
-	.string "The Rain-Soaked [Trainer]$"
+	.string "被雨淋湿的训练家$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedAction::
-	.string "Got rained on$"
+	.string "淋雨$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] got soaked by rain\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3}'s charisma must even\n"
-	.string "attract rain!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他被淋湿过\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "{STR_VAR_3}对雨有着超凡的\n"
+	.string "吸引力！$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexTitle::
-	.string "The Avid [Pokédex] Reader$"
+	.string "宝可梦图鉴研究者$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexAction::
-	.string "Checked a [Pokédex]$"
+	.string "校对图鉴数据$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] checked a [Pokédex]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love inspecting\n"
-	.string "[Pokémon] in a [Pokédex]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他校对宝可梦图鉴有\n"
+	.string "{STR_VAR_1}次了！\p"
+	.string "{STR_VAR_3}喜欢在宝可梦图鉴中查看\n"
+	.string "宝可梦的数据！$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsTitle::
-	.string "The [Ribbon] Collector$"
+	.string "奖章收藏家$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsAction::
-	.string "Received [Ribbons]$"
+	.string "收藏奖章$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] received [Ribbons]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a [Trainer] who\n"
-	.string "loves to collect [Ribbons]!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他一共收藏了奖章\n"
+	.string "{STR_VAR_1}条！\p"
+	.string "{STR_VAR_3}一定很喜欢\n"
+	.string "收藏奖章！$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedTitle::
-	.string "The Ledge-Jumping [Trainer]$"
+	.string "蹦极狂热爱好者$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedAction::
-	.string "Jumped down ledges$"
+	.string "跳下岩礁$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] jumped down ledges\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "If there's a ledge to be jumped,\n"
-	.string "{STR_VAR_3} can't ignore it!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他几经跳过\n"
+	.string "{STR_VAR_1}次了！\p"
+	.string "如果有适合跳跃的岩礁，\n"
+	.string "{STR_VAR_3}一定会去跳的！$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle::
-	.string "The Legendary TV Viewer$"
+	.string "电视迷$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedAction::
-	.string "Watched TV$"
+	.string "看电视$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] watched TV\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must love watching TV!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他看电视超过了\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "{STR_VAR_3}一定对电视情有独钟！$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockTitle::
-	.string "The Time-Conscious [Trainer]$"
+	.string "时间魔术师$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockAction::
-	.string "Checked the time$"
+	.string "调表$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] checked the time\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a punctual [Trainer]\n"
-	.string "who's conscious of the time.$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他总共调过\n"
+	.string "{STR_VAR_1}次表！\p"
+	.string "{STR_VAR_3}一定是个自觉\n"
+	.string "遵守时间的训练家。$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryTitle::
-	.string "The [Pokémon Lottery] Wizard$"
+	.string "中奖奇才$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryAction::
-	.string "Won [Pokémon Lotteries]$"
+	.string "赢得宝可梦彩票$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] won [Pokémon Lotteries]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must have many friends\n"
-	.string "to trade [Pokémon] with!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他中过的宝可梦彩票有{STR_VAR_1}次\n"
+	.string "之多！\p"
+	.string "{STR_VAR_3}一定有很多交换\n"
+	.string "宝可梦的朋友！$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareTitle::
-	.string "The [Day Care]-Using Trainer$"
+	.string "在培育屋工作的训练家$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareAction::
-	.string "Left [Pokémon] at the [Day Care]$"
+	.string "在培育屋照顾宝可梦$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] left [Pokémon] with the\n"
-	.string "[Day Care] {STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a real go-getter\n"
-	.string "who raises [Pokémon] aggressively!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他在培育屋照顾的宝可梦\n"
+	.string "有{STR_VAR_1}只！\p"
+	.string "{STR_VAR_3}一定是一个培育\n"
+	.string "宝可梦的老手了！$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle::
-	.string "The [Cable Car]-Loving [Trainer]$"
+	.string "缆车王$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction::
-	.string "Rode the [Cable Car]$"
+	.string "乘缆车$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] rode the [Cable Car]\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a busy [Trainer]\n"
-	.string "who's up and down all the time!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他乘坐缆车已经有\n"
+	.string "{STR_VAR_1}次了！\p"
+	.string "{STR_VAR_3}始终都在上上下下\n"
+	.string "一定很忙吧！$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsTitle::
-	.string "The Hot Spring-Loving [Trainer]$"
+	.string "温泉爱好者$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsAction::
-	.string "Bathed in hot springs$"
+	.string "洗温泉$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsStory::
-	.string "This is a tale of a [Trainer]\n"
-	.string "named {STR_VAR_3}.\p"
-	.string "This [Trainer] bathed in hot springs\n"
-	.string "{STR_VAR_1} times!\p"
-	.string "{STR_VAR_3} must be a [Trainer] with\n"
-	.string "baby-smooth skin!$"
+	.string "关于{STR_VAR_3}是这样流传\n"
+	.string "的。\p"
+	.string "他在温泉中洗过\n"
+	.string "{STR_VAR_1}次！\p"
+	.string "{STR_VAR_3}会有着婴儿般\n"
+	.string "细嫩的皮肤吧！$"
 
 
 MauvilleCity_PokemonCenter_1F_EventScript_Storyteller::
@@ -853,21 +853,21 @@ MauvilleCity_PokemonCenter_1F_EventScript_StorytellerEnd::
 
 @ Giddy
 MauvilleCity_PokemonCenter_1F_Text_HearMyStory:
-	.string "I'm [Giddy]!\n"
-	.string "I have a scintillating story for you!\p"
-	.string "Would you like to hear my story?$"
+	.string "我是格蒂！\n"
+	.string "我给你准备了一个非常炫的故事！\p"
+	.string "想听听吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_GiddyFeelingTheBlues:
-	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "哎……\n"
+	.string "你真是给我泼了一盆冷水……$"
 
 MauvilleCity_PokemonCenter_1F_Text_AlsoIWasThinking:
-	.string "Also, I was thinking…$"
+	.string "我也一直在想……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WeShouldChatAgain:
-	.string "That's about it, I think…\p"
-	.string "We should chat again!\n"
-	.string "Bye-bye!$"
+	.string "就是这样了，我想……\p"
+	.string "我们下次再聊吧！\n"
+	.string "再见！$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_Giddy::
 	lock
@@ -916,58 +916,58 @@ MauvilleCity_PokemonCenter_1F_EventScript_ToldEnoughTales::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToHearMySong:
-	.string "Hi, I'm the [Bard].\n"
-	.string "Would you like to hear my song?$"
+	.string "嘿，我是巴德。\n"
+	.string "想听听我的歌吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues1:
-	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "哎……\n"
+	.string "你真是给我泼了一盆冷水……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WishICouldPlaySongForOthers:
-	.string "Oh, what a moving song…\n"
-	.string "I wish I could play it for others…$"
+	.string "啊，多么动感的音乐……\n"
+	.string "我真希望能演奏给别人听……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToWriteSomeLyrics:
-	.string "So?\n"
-	.string "How do you like my song?\p"
-	.string "But I'm none too happy about\n"
-	.string "the lyrics.\p"
-	.string "How would you like to write some\n"
-	.string "new lyrics for me?$"
+	.string "是这样吗？\n"
+	.string "你有多喜欢我的歌？\p"
+	.string "但是我对歌词\n"
+	.string "一点都不满意。\p"
+	.string "能为我写一篇新\n"
+	.string "歌词吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues2:
-	.string "Oh…\n"
-	.string "You've left me feeling the blues…$"
+	.string "哎……\n"
+	.string "你真是给我泼了一盆冷水……$"
 
 MauvilleCity_PokemonCenter_1F_Text_LetMeSingItForYou:
-	.string "Thank you kindly!\n"
-	.string "Let me sing it for you.$"
+	.string "太感谢你了！\n"
+	.string "让我为你尽情的唱吧。$"
 
 MauvilleCity_PokemonCenter_1F_Text_ThatHowYouWantedSongToGo:
-	.string "Was that how you wanted your song\n"
-	.string "to go?$"
+	.string "这就是你想让你的歌达到的\n"
+	.string "效果吗？$"
 
 MauvilleCity_PokemonCenter_1F_Text_IllSingThisSongForAWhile:
-	.string "Okay! That's it, then.\n"
-	.string "I'll sing this song for a while.$"
+	.string "好极了！就是这样。\n"
+	.string "我马上就唱这首歌。$"
 
 MauvilleCity_PokemonCenter_1F_Text_TeachWhatsHipAndHappening:
-	.string "Hey, yo! They call me the [Hipster].\n"
-	.string "I'll teach you what's hip and happening.$"
+	.string "嘿，你！别人都叫我时髦青年。\n"
+	.string "我会教给你如何走在时代的最前端。$"
 
 MauvilleCity_PokemonCenter_1F_Text_IAlreadyTaughtYou:
-	.string "But, hey, I taught you what's hip and\n"
-	.string "happening already.\p"
-	.string "I'd like to spread the good word to\n"
-	.string "other folks.$"
+	.string "但是，嘿，我已经教了你很多\n"
+	.string "潮流的东西了。\p"
+	.string "我还想和别人分享这么\n"
+	.string "美妙的话语。$"
 
 MauvilleCity_PokemonCenter_1F_Text_IveGotNothingNewToTeach:
-	.string "But, hey, you already know a lot about\n"
-	.string "what's hip and happening.\p"
-	.string "I've got nothing new to teach you!$"
+	.string "但是，嘿，你已经能抓住\n"
+	.string "最新潮流的去向了。\p"
+	.string "我没什么新东西可以交给你了！$"
 
 MauvilleCity_PokemonCenter_1F_Text_HaveYouHeardOfWord:
-	.string "Hey, have you heard about\n"
-	.string "“{STR_VAR_1}”?\p"
-	.string "What's it mean? Well…\n"
-	.string "Ask your daddy or mommy, okay?$"
+	.string "嘿，你听过\n"
+	.string "“{STR_VAR_1}”吗？\p"
+	.string "那是什么意思？好的……\n"
+	.string "去问你的爸爸妈妈，明白吗？$"

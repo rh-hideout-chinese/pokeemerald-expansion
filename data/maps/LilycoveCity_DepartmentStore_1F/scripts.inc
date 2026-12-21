@@ -139,44 +139,28 @@ LilycoveCity_DepartmentStore_1F_EventScript_FloorNamesSign::
 	end
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "Welcome to [Lilycove Department Store].$"
+    .string "欢迎来到水静百货。$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "Whenever I come to the [Department]\n"
-	.string "[Store], I always end up buying all sorts\l"
-	.string "of things because it's so fun.$"
+    .string "每次来百货，\n我都会买大包小包一大堆东西回家，\l这是我的快乐。$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "Today, my mom is going to buy me some\n"
-	.string "nice furniture.$"
+    .string "今天妈妈要给我\n买些漂亮的家具。$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
-	.string "I'm buying something for my [Azumarill]\n"
-	.string "as a reward for winning a [Contest].$"
+    .string "我要给我赢了华丽大赛的露力丽\n买些东西奖励它。$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
-	.string "[Azumarill]: Maririroo!$"
+    .string "露力丽：玛丽露丽露丽！$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "1F: [Service Counter]\n"
-	.string "    [Lottery Corner]\p"
-	.string "2F: [Trainer's Zone]\p"
-	.string "3F: [Battle Collection]\p"
-	.string "4F: [TM Corner]\p"
-	.string "5F: [Poké Doll Floor]\p"
-	.string "[Rooftop]: [Rooftop Plaza]$"
+    .string "1F： 服务前台\n     彩票中心\p2F： 训练家地带\p3F： 战斗收藏\p4F： 招式学习器中心\p5F： 宝可梦玩偶世界\p天台： 屋顶广场$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "Wireless Communication is a\n"
-	.string "lot of fun, isn't it?\p"
-	.string "I think it lets you do things that\n"
-	.string "weren't possible before.\p"
-	.string "For instance, you can now trade\n"
-	.string "with people you couldn't before.\p"
-	.string "I think it's going to be exciting!$"
+    .string "无线连接很有趣\n不是吗？\p我认为它把以前很多的不可能\n变成了可能。\p例如，你现在可以和不同的人\n进行交换。\p我认为它太有趣了！$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "I want to spread the word about how\n"
-	.string "fun Wireless Communication can be.$"
+    .string "我想把无线连接的乐趣\n传播出去。$"
+

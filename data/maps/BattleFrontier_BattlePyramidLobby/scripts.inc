@@ -526,378 +526,202 @@ BattleFrontier_BattlePyramidLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattlePyramidLobby_Text_WelcomeToBattlePyramid:
-	.string "Where the courage of [Trainers]\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the [Battle Pyramid]!\p"
-	.string "I am your guide to\n"
-	.string "the Battle Quest.$"
+    .string "训练家的勇气\n将在此接受考验！\p欢迎来到\n对战金字塔！\p我是您的探索式对战向导。$"
 
 BattleFrontier_BattlePyramidLobby_Text_EmbarkOnChallenge:
-	.string "Have you the courage to embark on\n"
-	.string "the Battle Quest challenge?$"
+    .string "有勇气挑战探索式对战吗？$"
 
 BattleFrontier_BattlePyramidLobby_Text_AwaitFutureChallenge:
-	.string "We await your challenge in the future!$"
+    .string "我们期待您未来的挑战！$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBattlePyramid:
-	.string "The Battle Quest is a battling\n"
-	.string "event in which you must explore\l"
-	.string "the [Pyramid] and try to reach the top.\p"
-	.string "In the [Pyramid] are seven floors of\n"
-	.string "mazes, all of them filled with not only\l"
-	.string "skilled [Trainers] but also wild [Pokémon].\p"
-	.string "You must enter with three [Pokémon],\n"
-	.string "none of them holding an item.\p"
-	.string "On your ascent, you will be provided\n"
-	.string "with a [Battle Bag] for items.\p"
-	.string "If you fail in your challenge, any item\n"
-	.string "placed in the [Battle Bag] disappears.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, you must select “[Rest]”\l"
-	.string "and save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+    .string "在探索式对战中，\n您需要探索金字塔内部，\l并努力抵达顶层。\p金字塔中有7层迷宫，\n每层不仅有强大的训练家，\l还有野生宝可梦。\p您需要带3只宝可梦进入，\n并且它们不能携带道具。\p登顶的过程中，\n您会获得一个战斗包包\l用于存放道具，\p如果挑战失败，战斗包包中的所有\n道具都会消失。\p如果您在中途想要暂停的话，\n请选择“休息”并写入记录，\p请确保在退出前完好地写下了记录。\n否则我们将视挑战为无效。$"
 
 BattleFrontier_BattlePyramidLobby_Text_WhichLevelMode:
-	.string "The [Pyramid] offers two courses,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which will you enter?$"
+    .string "金字塔挑战有2种等级，\nLv. 50级和自由等级，\l要参加哪一种？$"
 
 BattleFrontier_BattlePyramidLobby_Text_SelectThreeMons:
-	.string "Very good. Now, please select the three\n"
-	.string "[Pokémon] you wish to accompany you.$"
+    .string "好的，请选择要参加挑战的\n3只宝可梦。$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "[Pokémon] qualified for the challenge.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your [Pokémon].\p"
-	.string "[Eggs]{STR_VAR_1}.$"
+    .string "探险家啊，有点小问题！\p您能够参加对战的\n宝可梦不满3只。\p您需要准备3只\n不同种类的宝可梦，\p并且记得要取下它们携带的道具\n才可参加对战。\p此外，蛋{STR_VAR_1}！$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsLv50:
-	.string "A slight problem, adventurer!\p"
-	.string "You seem to not have the three\n"
-	.string "[Pokémon] qualified for the challenge.\p"
-	.string "The three [Pokémon] must be different\n"
-	.string "and each no higher than Level 50.\p"
-	.string "Please also remember to take all\n"
-	.string "items from your [Pokémon].\p"
-	.string "[Eggs]{STR_VAR_1}.$"
+    .string "探险家啊，有点小问题！\p您能够参加对战的\n宝可梦不满3只。\p您需要准备3只等级50以内的\n不同种类的宝可梦，\p并且记得要取下它们携带的道具\n才可参加对战。\p此外，蛋{STR_VAR_1}！$"
 
 BattleFrontier_BattlePyramidLobby_Text_NotEnoughValidMonsEnd:
-	.string "When you are ready, please have\n"
-	.string "a word with me.$"
+    .string "准备就绪后，\n请告诉我一声。$"
 
 BattleFrontier_BattlePyramidLobby_Text_OkayToSaveBeforeChallenge:
-	.string "Before you enter the [Battle Pyramid],\n"
-	.string "the game must be saved. Is that okay?$"
+    .string "进入对战金字塔之前\n要先写入记录，可以吗？$"
 
 BattleFrontier_BattlePyramidLobby_Text_ShowYouIntoPyramid:
-	.string "Very good. I will now show you into\n"
-	.string "the [Battle Pyramid].$"
+    .string "好的，现在我将带您进入\n对战金字塔。$"
 
 BattleFrontier_BattlePyramidLobby_Text_WeWillHoldBagForSafekeeping:
-	.string "We will hold your [Bag] for safekeeping,\n"
-	.string "{PLAYER}, while you are exploring.$"
+    .string "{PLAYER}，在探索期间，\n我们会暂时替您保管包包。$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakePreviousBattleBag:
-	.string "In exchange, please take this [Battle]\n"
-	.string "[Bag], the one you used previously.$"
+    .string "作为交换，\n请带上您之前用过的这个战斗包包。$"
 
 BattleFrontier_BattlePyramidLobby_Text_PleaseTakeThisBattleBag:
-	.string "In exchange, please take this\n"
-	.string "[Battle Bag].$"
+    .string "作为交换，\n请带上这个战斗包包。$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExchangedBagForBattleBag:
-	.string "{PLAYER} exchanged the [Bag] for\n"
-	.string "the [Battle Bag].$"
+    .string "{PLAYER}把包包换成了\n战斗包包。$"
 
 BattleFrontier_BattlePyramidLobby_Text_StepOnFloorPanel:
-	.string "When you step on this floor panel,\n"
-	.string "you will be transported to a higher\l"
-	.string "floor in the [Pyramid].\p"
-	.string "I hope for your sake that your\n"
-	.string "quest goes safely!$"
+    .string "每当您踩上这样的地板，\n就会被传送到金字塔更高层，\p祝您的探索一路顺风！$"
 
 BattleFrontier_BattlePyramidLobby_Text_DidntSaveBeforeQuittingTakeBag:
-	.string "A major problem, explorer!\p"
-	.string "You did not save before ending\n"
-	.string "your challenge the last time.\p"
-	.string "Consequently, your challenge has\n"
-	.string "been disqualified, I'm sorry to say.\p"
-	.string "Here is the [Bag] we've been holding\n"
-	.string "for you.\p"
-	.string "{PLAYER} got the [Bag] back.$"
+    .string "探险家啊，有个大问题！\p您在上次结束时\n没有写入记录。\p遗憾地告诉您，没有写入记录的\n挑战我们将视其为无效。\p这是您寄放在我们\n这里的包包。\p{PLAYER}拿回了包包。$"
 
 BattleFrontier_BattlePyramidLobby_Text_YouveConqueredPyramid:
-	.string "Excellent to see you back!\p"
-	.string "You've conquered the [Pyramid]!\n"
-	.string "How splendid!$"
+    .string "欢迎回来！\p您征服了金字塔！\n太了不起了！$"
 
 BattleFrontier_BattlePyramidLobby_Text_MonHoldingItemCannotTake:
-	.string "Ah, a slight problem.\p"
-	.string "At least one [Pokémon] is holding\n"
-	.string "an item.\p"
-	.string "I'm sorry to say, items obtained in\n"
-	.string "the [Pyramid] cannot be taken away.$"
+    .string "啊，有点小问题。\p有的宝可梦\n携带了道具。\p抱歉，您不能带走金字塔中\n得到的道具。$"
 
 BattleFrontier_BattlePyramidLobby_Text_HeldItemsMovedToBag:
-	.string "All items held by your [Pokémon] will be\n"
-	.string "moved to your [Battle Bag], {PLAYER}.$"
+    .string "您的宝可梦携带的所有道具\n都会放回到战斗包包中，{PLAYER}。$"
 
 BattleFrontier_BattlePyramidLobby_Text_BagCannotHoldPickItemsToKeep:
-	.string "The [Battle Bag] cannot hold all your\n"
-	.string "items, I'm sorry to say.\p"
-	.string "Please pick the items you'll keep in the\n"
-	.string "[Battle Bag], and with your [Pokémon].$"
+    .string "很抱歉，战斗包包装不下\n所有的道具，\p请选择您需要保留在\n战斗包包中的道具。$"
 
 BattleFrontier_BattlePyramidLobby_Text_LeastOneMonHoldingItem:
-	.string "At least one [Pokémon] is still\n"
-	.string "holding an item.$"
+    .string "仍有宝可梦在\n携带着道具。$"
 
 BattleFrontier_BattlePyramidLobby_Text_PickItemsToKeep:
-	.string "Please pick the items you'll keep in the\n"
-	.string "[Battle Bag], and with your [Pokémon].$"
+    .string "请选择您需要保留在\n战斗包包中的道具。$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReturnedEverythingMonsHeld:
-	.string "{PLAYER} returned everything that\n"
-	.string "the [Pokémon] held.$"
+    .string "{PLAYER}留下了宝可梦\n携带的道具。$"
 
 BattleFrontier_BattlePyramidLobby_Text_UsedBattleBagWillBeKept:
-	.string "The [Battle Bag] you used will be kept\n"
-	.string "in readiness for your next challenge.\p"
-	.string "{PLAYER} turned the [Battle Bag] over\n"
-	.string "for the [Bag]'s return.$"
+    .string "我们会寄存您所使用的战斗包包\n以便您进行下一次挑战。\p{PLAYER}取下战斗包包，\n换回了包包。$"
 
 BattleFrontier_BattlePyramidLobby_Text_RecordResultsWait:
-	.string "I must record your results.\n"
-	.string "Please wait.$"
+    .string "正在记录您的成绩，\n请稍等。$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ForConqueringPyramidTakeThis:
-	.string "As a memento for conquering\n"
-	.string "the [Battle Pyramid], please take this.$"
+    .string "作为攻克对战金字塔\n的纪念品，请收下这个。$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+    .string "{PLAYER}获得了奖品\n{STR_VAR_1}。$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_BagIsFull:
-	.string "…Ah…\n"
-	.string "Your [Bag] appears to be filled.\p"
-	.string "Please return after you've organized\n"
-	.string "your [Bag]'s contents.$"
+    .string "……啊……\n您的包包已经满了。\p请整理好包包\n以后再来。$"
 
 BattleFrontier_BattlePyramidLobby_Text_DisappointingHereIsBag:
-	.string "How disappointing for you…\p"
-	.string "Here is the [Bag] we've been holding\n"
-	.string "for you.\p"
-	.string "{PLAYER} got the [Bag] back.$"
+    .string "真遗憾……\p这是我们为您\n保管的包包。\p{PLAYER}取回了包包。$"
 
 BattleFrontier_BattlePyramidLobby_Text_LookForwardToNextChallenge:
-	.string "We look forward to your\n"
-	.string "next challenge!$"
+    .string "随时恭候您再次挑战！$"
 
 @ Unused
 BattleFrontier_BattlePyramidLobby_Text_HereIsPrize:
-	.string "We have been looking forward to\n"
-	.string "your arrival!\p"
-	.string "Here is your prize for conquering\n"
-	.string "the [Pyramid].$"
+    .string "我们恭候\n您的到来！\p这是征服金字塔\n的奖品。$"
 
 BattleFrontier_BattlePyramidLobby_Text_TellYouWhatMisfortunesAwait:
-	.string "Welcome…\p"
-	.string "I shall be pleased to tell you what\n"
-	.string "misfortunes await in the [Pyramid]…$"
+    .string "欢迎……\p我会告诉你金字塔中\n有什么不幸在等待着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_Aah:
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "… … … … … …\n"
-	.string "Aah!$"
+    .string "…… …… ……\n…… …… ……\p…… …… ……\n啊啊！$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintParalysis:
-	.string "I see a shower of sparks…\p"
-	.string "…And in it, I see your [Pokémon]\n"
-	.string "struggling with paralysis…$"
+    .string "我看到了大片的电火花……\p……你被麻痹的宝可梦\n正在其中挣扎……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPoison:
-	.string "I see poison…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from the effects of poison…$"
+    .string "我看到了毒……\p……你的宝可梦\n正忍受着中毒的苦……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBurn:
-	.string "I see bright red flames…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from burns…$"
+    .string "我看到了闪亮的火焰……\p……你的宝可梦\n正在被烧灼着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPPWaste:
-	.string "I sense the tremendous pressure of\n"
-	.string "unrequited anger…\p"
-	.string "It is a curse…\p"
-	.string "…And, I see your [Pokémon] drained of\n"
-	.string "Power Points and having no recourse\l"
-	.string "but to use [Struggle]…$"
+    .string "我感受到了无尽的怒火\n产生出的庞大的压力……\p是诅咒……\p……你的宝可梦没有了\n招式点数，\l只有无助地挣扎……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintLevitate:
-	.string "I see [Pokémon] loftily airborne…\p"
-	.string "…And, I see your [Pokémon] frustrated\n"
-	.string "by powerless [Ground]-type moves…$"
+    .string "我看到了天空中翱翔的宝可梦……\p……你擅长地面属性招式的\n宝可梦被完全挫败……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintTrapAbility:
-	.string "I sense terrific energy rising from\n"
-	.string "the ground below…\p"
-	.string "…And, I see your [Pokémon] unable to\n"
-	.string "escape the power's clutches…$"
+    .string "我感觉到地底升起\n恐怖的力量……\p……你的宝可梦根本\n无法摆脱这力量的威胁……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintIce:
-	.string "I see [Ice]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] fighting\n"
-	.string "the freezing effects of ice…$"
+    .string "我看到了冰属性的宝可梦……\p……你的宝可梦正在\n坚冰中与寒冷对抗着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintExplosion:
-	.string "I see a flurry of moves that imperil\n"
-	.string "the user…\p"
-	.string "…And, I see your [Pokémon] falling\n"
-	.string "to them…$"
+    .string "我看到了很多会使自己\n受伤的招式……\p……你的宝可梦\n正败在此处……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintPsychic:
-	.string "I see [Psychic]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] in torment\n"
-	.string "from [Psychic] moves…$"
+    .string "我看到了超能力属性的宝可梦……\p……你的宝可梦正在被\n超能力招式折磨着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintRock:
-	.string "I see [Rock]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from [Rock] moves…$"
+    .string "我看到了岩石属性的宝可梦……\p……你的宝可梦正在\n遭受岩石招式的打击……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFighting:
-	.string "I see [Fighting]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] pummeled\n"
-	.string "by [Fighting] moves…$"
+    .string "我看到了格斗属性的宝可梦……\p……你的宝可梦正在\n被格斗招式不断攻击……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWeather:
-	.string "[Rain Dance]… [Sunny Day]…\n"
-	.string "[Sandstorm]… [Hail]…\p"
-	.string "I see [Pokémon] that become stronger\n"
-	.string "with the weather…\p"
-	.string "…And, I see your [Pokémon] confounded\n"
-	.string "by different types of moves…$"
+    .string "求雨……大晴天……\n沙暴……冰雹……\p我看到了在这些天气下\n变得更强的宝可梦……\p……你的宝可梦正在各种各样的\n招式影响下不知所措……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintBug:
-	.string "I see [Bug]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from different kinds of attacks…$"
+    .string "我看到了虫属性的宝可梦……\p……你的宝可梦正在\n忍受各种各样的攻击……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintDark:
-	.string "I see [Dark]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from [Dark]-type moves…$"
+    .string "我看到了恶属性的宝可梦……\p……你的宝可梦正在被\n恶属性招式攻击着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintWater:
-	.string "I see [Water]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from [Water]-type moves…$"
+    .string "我看到了水属性的宝可梦……\p……你的宝可梦正在被\n水属性招式攻击着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintGhost:
-	.string "I see [Ghost]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from [Ghost]-type moves…$"
+    .string "我看到了幽灵属性的宝可梦……\p……你的宝可梦正在被\n幽灵属性招式攻击着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintSteel:
-	.string "I see [Steel]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from enormously powerful moves…$"
+    .string "我看到了钢属性的宝可梦……\p……你的宝可梦正在苦苦\n抵挡着强力的攻击……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintFlyingDragon:
-	.string "I see flying [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from enormously powerful moves…$"
+    .string "我看到了飞在天上的宝可梦……\p……你的宝可梦正在被\n强力的招式攻击着……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintStoneEvolve:
-	.string "I see those that have evolved from\n"
-	.string "the power of stones…\p"
-	.string "I also sense fire, water,\n"
-	.string "and electricity…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from those three powers…$"
+    .string "我看到了得到石头的力量\n而得以进化的宝可梦们……\p我感受到了火、水\n还有电……\p……你的宝可梦正在忍受\n这3种力量的攻击……$"
 
 BattleFrontier_BattlePyramidLobby_Text_HintNormal:
-	.string "I see [Normal]-type [Pokémon]…\p"
-	.string "…And, I see your [Pokémon] suffering\n"
-	.string "from enormously powerful moves…$"
+    .string "我看到了一般属性的宝可梦……\p……你的宝可梦正在苦苦\n抵挡着强力的攻击……$"
 
 BattleFrontier_BattlePyramidLobby_Text_BelieveMyFortunesOrNot:
-	.string "Whether you believe my fortunes\n"
-	.string "or not, the choice is yours…\p"
-	.string "The future can be changed anytime…\n"
-	.string "I wish you safe passage…$"
+    .string "无论是否相信我的预言，\n选择权依然在你的手中……\p未来随时都可能被改变……\n愿你能平安通过这里……$"
 
 BattleFrontier_BattlePyramidLobby_Text_TrainersNoticeRunning:
-	.string "Did you know?\p"
-	.string "If you run fast, [Trainers] may notice\n"
-	.string "and come after you for a battle.\p"
-	.string "So, if you want to avoid [Trainers],\n"
-	.string "don't catch their eyes, but sneak\l"
-	.string "cautiously and quietly past them.$"
+    .string "知道吗？\p如果你跑得太快，训练家就会\n注意到你，然后追上来向你挑战。\p所以要躲过训练家的话，\n不要让他们看到你，\l要偷偷摸摸地绕过他们。$"
 
 BattleFrontier_BattlePyramidLobby_Text_LostLotOfItems:
-	.string "Awaaaaaaarrrrgh!\p"
-	.string "I had a whole lot of items, but I lost\n"
-	.string "them all when I lost!\p"
-	.string "Awaaaaaaarrrrgh!$"
+    .string "哇啊啊啊啊啊啊！\p我已经攒了那么多道具，却一不小心\n失败了，现在道具全没了！\p哇啊啊啊啊啊啊！$"
 
 BattleFrontier_BattlePyramidLobby_Text_YouveDefeatedPyramidKing:
-	.string "Welcome back!\n"
-	.string "You've done the unthinkable!\p"
-	.string "You've defeated the [Pyramid King]\n"
-	.string "and conquered the [Battle Pyramid]!$"
+    .string "欢迎回来！\n您完成了不可思议的壮举！\p您打败了金字塔法老，\n并征服了对战金字塔！$"
 
 BattleFrontier_BattlePyramidLobby_Text_GiveYouTheseBattlePoints:
-	.string "Young explorer!\n"
-	.string "In commendation of your courage,\l"
-	.string "we give you these Battle Point(s)!$"
+    .string "年轻的探险家啊！\n为了表彰您的勇气，\l我们将向您呈上对战点数！$"
 
 BattleFrontier_BattlePyramidLobby_Text_RulesAreListed:
-	.string "The Battle Quest rules are listed.$"
+    .string "上面列出了探索式对战的规则。$"
 
 BattleFrontier_BattlePyramidLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+    .string "要读哪一部分的说明？$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainMonRules:
-	.string "When the [Pyramid] is conquered,\n"
-	.string "the wild [Pokémon] that appear in it\l"
-	.string "are replaced by different kinds.\p"
-	.string "Explore, observe, and learn what kinds\n"
-	.string "of wild [Pokémon] you may encounter.$"
+    .string "当征服金字塔后，\n里面的野生宝可梦会\l替换成其他的种类，\p仔细探索，仔细观察，尽量去了解\n您可能遇到什么样的宝可梦。$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainTrainerRules:
-	.string "[Trainers] are lying in wait for you\n"
-	.string "inside the [Pyramid].\p"
-	.string "On each floor, there are up to\n"
-	.string "eight [Trainers].\p"
-	.string "When you defeat a [Trainer], you will\n"
-	.string "get a helpful hint for your adventure.$"
+    .string "在金字塔内会有训练家\n等着向您挑战。\p每层最多会有\n8个训练家。\p您每打败1个训练家，就会得到1条\n对探索有用的提示。$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainMazeRules:
-	.string "The mazes in the [Pyramid] rearrange\n"
-	.string "themselves every time you enter it.\p"
-	.string "The mazes are poorly lit.\n"
-	.string "You must advance with caution.\p"
-	.string "The light grows brighter whenever you\n"
-	.string "defeat a wild [Pokémon] or a [Trainer].$"
+    .string "每次进入金字塔后迷宫\n都会重新组合，\p迷宫里很暗，\n必须小心探索。\p每打败1个训练家或是1只野生宝可梦，\n里面都会稍微变亮一些。$"
 
 BattleFrontier_BattlePyramidLobby_Text_ExplainBagRules:
-	.string "The [Battle Bag] serves as your [Bag]\n"
-	.string "while in the [Pyramid].\p"
-	.string "There are two separate [Battle Bags]--\n"
-	.string "one each for the Level 50 and\l"
-	.string "Open Level adventures.\p"
-	.string "They each can hold up to 99 pieces\n"
-	.string "of ten kinds of items.\p"
-	.string "The contents of the [Battle Bag] are\n"
-	.string "lost if you fail in your quest.$"
+    .string "在金字塔中，您可以像使用\n您的包包一样使用战斗包包。\p有2种不同的战斗包包——\n分别是为Lv. 50级和\l自由等级的冒险而准备的。\p2种包包都可以携带10种道具，\n每种道具99个。\p如果在探索中失败的话，\n战斗包包里的东西都会丢失。$"
+

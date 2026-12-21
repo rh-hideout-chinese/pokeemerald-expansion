@@ -95,63 +95,29 @@ Route104_MrBrineysHouse_EventScript_Peeko::
 	end
 
 Route104_MrBrineysHouse_Text_WaitUpPeeko:
-	.string "[Mr. Briney]: Hold on, lass!\n"
-	.string "Wait up, [Peeko]!$"
+    .string "哈奇：稍等，孩子！\n等等我，小皮！$"
 
 Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
-	.string "Hm? You're {PLAYER}{KUN}!\n"
-	.string "You saved my darling [Peeko]!\l"
-	.string "We owe so much to you!\p"
-	.string "What's that?\n"
-	.string "You want to sail with me?\p"
-	.string "Hmhm…\p"
-	.string "You have a [Letter] bound for [Dewford]\n"
-	.string "and a package for [Slateport], then?\p"
-	.string "Quite the busy life you must lead!\p"
-	.string "But, certainly, what you're asking is\n"
-	.string "no problem at all.\p"
-	.string "You've come to the right man!\n"
-	.string "We'll set sail for [Dewford].$"
+    .string "嗯？你是{PLAYER}{KUN}！\n是你救了我心爱的小皮！\l我们欠你的人情！\p什么？\n你想要坐我的船？\p嗯……\p你要去武斗镇送信，\n还要去凯那市送包裹？\p你的生活还真是忙碌啊！\p不过这点小事\n包在我身上！\p你找对人了！\n我们这就启航去武斗镇。$"
 
 Route104_MrBrineysHouse_Text_SetSailForDewford:
-	.string "[Mr. Briney]: [Dewford] it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "[Peeko], we're setting sail, my darling!$"
+    .string "哈奇：目标武斗镇！\p起锚咯！\n小皮，亲爱的，我们出海了！$"
 
 Route104_MrBrineysHouse_Text_DeclineDeliverySail:
-	.string "[Mr. Briney]: Is that so?\n"
-	.string "Your deliveries can wait?\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+    .string "哈奇：这样吗？\n你的包裹不急吗？\p想出海随时叫我！$"
 
 Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford:
-	.string "[Mr. Briney]: Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a [Letter] to [Dewford]\n"
-	.string "and a package to [Slateport].\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for [Dewford].$"
+    .string "哈奇：喂！\n我明白你的意思！\p你想要去武斗镇送信，\n还要去凯那市送包裹。\p这点小事\n包在我身上！\p你找对人了！\n我们这就启航去武斗镇。$"
 
 Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
-	.string "[Mr. Briney]: Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a package to\n"
-	.string "[Capt. Stern] in [Slateport].\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for [Dewford].$"
+    .string "哈奇：喂！\n我明白你的意思！\p你要送包裹给\n凯那市的楠木。\p这点小事\n包在我身上！\p你找对人了！\n我们这就启航去武斗镇。$"
 
 Route104_MrBrineysHouse_Text_WhereAreWeBound:
-	.string "[Mr. Briney]: Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+    .string "哈奇：喂！\n为了你我随时都能出海！\p说吧朋友，\n这次想去哪儿？$"
 
 Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
-	.string "[Mr. Briney]: Is that so?\n"
-	.string "Well, [Peeko] owes her life to you.\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+    .string "哈奇：这样吗？\n你可是小皮的救命恩人。\p想出海随时叫我！$"
 
 Route104_MrBrineysHouse_Text_Peeko:
-	.string "[Peeko]: Pii piihyoro!$"
+    .string "小皮：皮皮呦咯！$"
+

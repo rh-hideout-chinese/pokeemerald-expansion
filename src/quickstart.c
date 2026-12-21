@@ -58,35 +58,35 @@ static const struct SpritePalette sSpritePalette_QuickstartHud = {
     .tag = TAG_SKIP_INTRO
 };
 
-static inline enum TrainerGender SetQuickstartPlayerGender()
+static inline enum Gender SetQuickstartPlayerGender()
 {
     switch (QUICKSTART_GENDER)
     {
         case GENDER_MALE:
-            return TRAINER_GENDER_MALE;
+            return MALE;
         case GENDER_FEMALE:
-            return TRAINER_GENDER_FEMALE;
+            return FEMALE;
         case GENDER_RANDOM:
         default:
-            return RandomPercentage(RNG_NONE, 50) ? TRAINER_GENDER_FEMALE : TRAINER_GENDER_MALE;
+            return RandomPercentage(RNG_NONE, 50) ? FEMALE : MALE;
     }
 }
 
 static void CB2_SkipToNewGame(void)
 {
 #if IS_FRLG
-    static const u8 sText_PlayerMale[] = _("[Red]");
-    static const u8 sText_PlayerFemale[] = _("[Leaf]");
-    static const u8 sText_Rival[] = _("[Blue]");
+    static const u8 sText_PlayerMale[] = _("赤红");
+    static const u8 sText_PlayerFemale[] = _("叶子");
+    static const u8 sText_Rival[] = _("青绿");
 #else
-    static const u8 sText_PlayerMale[] = _("[Brendan]");
-    static const u8 sText_PlayerFemale[] = _("[May]");
+    static const u8 sText_PlayerMale[] = _("小悠");
+    static const u8 sText_PlayerFemale[] = _("小遥");
 #endif  // IS_FRLG
 
     if (!UpdatePaletteFade())
     {
         gSaveBlock2Ptr->playerGender = SetQuickstartPlayerGender();
-        const u8* textPtr = gSaveBlock2Ptr->playerGender == TRAINER_GENDER_FEMALE ? sText_PlayerFemale : sText_PlayerMale;
+        const u8* textPtr = gSaveBlock2Ptr->playerGender == FEMALE ? sText_PlayerFemale : sText_PlayerMale;
         StringCopy_PlayerName(gSaveBlock2Ptr->playerName, textPtr);
 
 #if IS_FRLG

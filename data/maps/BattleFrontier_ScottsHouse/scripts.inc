@@ -210,137 +210,53 @@ BattleFrontier_ScottsHouse_EventScript_ScottFaceAwayWest::
 	return
 
 BattleFrontier_ScottsHouse_Text_WelcomeToBattleFrontier:
-	.string "[Scott]: Well, hello and welcome!\n"
-	.string "Heheh… Sorry about the cramped space.\p"
-	.string "Anyway, {PLAYER}{KUN}, let me formally\n"
-	.string "welcome you to the [Battle Frontier].\p"
-	.string "This is my dream come true.\n"
-	.string "It took me years and years, but I've\l"
-	.string "finally given shape to my dream.$"
+    .string "亚希达：欢迎欢迎！\n嘿嘿……抱歉空间有点狭窄。\p总之，{PLAYER}{KUN}，\n请让我正式欢迎你来到对战开拓区。\p这是我毕生梦想的实现，\n经过漫长的岁月终于得以成型。$"
 
 BattleFrontier_ScottsHouse_Text_HowMuchEffortItTookToMakeReal:
-	.string "On reflection, it was a terribly long\n"
-	.string "journey…\p"
-	.string "I left home alone on a quest to find\n"
-	.string "strong [Trainers].\p"
-	.string "No one can imagine how much effort\n"
-	.string "or time it took to make this real.$"
+    .string "回想起来，这一路还真是\n走了很久很久……\p独自离家踏上寻找\n强大训练家的旅程……\p其中所付出的时间与\n努力真是难以想象。$"
 
 BattleFrontier_ScottsHouse_Text_HaveThisAsMementoOfOurPathsCrossing:
-	.string "But that's all in the past.\n"
-	.string "No point dwelling on that!\p"
-	.string "All I want for you is to enjoy battling\n"
-	.string "to your heart's content here.\p"
-	.string "{PLAYER}{KUN}, I want you to have this\n"
-	.string "as a memento for all the time our\l"
-	.string "paths crossed on our journeys.$"
+    .string "不说这些陈年往事了！\p我只希望你能在这里\n尽情享受对战！\p{PLAYER}{KUN}，请收下这个纪念我们\n旅途中屡次相遇的礼物。$"
 
 BattleFrontier_ScottsHouse_Text_ObtainedXBattlePoints:
-	.string "{PLAYER} obtained\n"
-	.string "{STR_VAR_1} Battle Point(s).$"
+    .string "{PLAYER}获得了\n{STR_VAR_1}BP的对战点数。$"
 
 BattleFrontier_ScottsHouse_Text_ExplainBattlePoints:
-	.string "[Scott]: You can check your Battle\n"
-	.string "Points on your [Frontier Pass].\p"
-	.string "The more success you have here at\n"
-	.string "the [Battle Frontier], the more Battle\l"
-	.string "Points you will collect.\p"
-	.string "Use your Battle Points the way you\n"
-	.string "see fit, like trading them for items.$"
+    .string "亚希达：你可以在开拓通行证上\n查看你对战点数的数量。\p你在对战开拓区获得的胜利越多，\n收集的对战点数就越多。\p这些对战点数随你所用，\n比如用来兑换道具什么的。$"
 
 BattleFrontier_ScottsHouse_Text_ExpectingGreatThings:
-	.string "I'm expecting great things from you!$"
+    .string "期待你的精彩表现！$"
 
 BattleFrontier_ScottsHouse_Text_WhyIGoSeekingTrainers:
-	.string "[Scott]: Every [Trainer] is an individual.\n"
-	.string "They all lead lives of their own.\p"
-	.string "But when they're in a battle,\n"
-	.string "it doesn't matter who they are.\p"
-	.string "They're all the same!\p"
-	.string "I love the purity of battle,\n"
-	.string "where everyone is equal.\p"
-	.string "That's why I go everywhere seeking\n"
-	.string "[Trainers] who are serious about\l"
-	.string "battling, and invite them here.$"
+    .string "亚希达：每个训练家都是一个独特的人，\n他们都过着自己的生活。\p但当他们进行对战的时候，\n他们是谁并不重要。\p他们都是一样的！\p我喜欢这样纯粹的对战，\n大家都是平等的。\p因此我环游各地，\n寻找重视对战的训练家，\l邀请他们来到这个地方。$"
 
 BattleFrontier_ScottsHouse_Text_HaveYouMetFrontierBrain:
-	.string "[Scott]: Have you met any of\n"
-	.string "the [Frontier Brains]?\p"
-	.string "Better yet, have you obtained any\n"
-	.string "symbols from them?\p"
-	.string "I handpicked the [Frontier Brains]\n"
-	.string "as the toughest [Trainers] anywhere.\p"
-	.string "But I'm sure that seeing how tough\n"
-	.string "you are will startle even them!$"
+    .string "亚希达：你与开拓之脑\n交过手了吗？\p还是说，你已经得到\n他们的象征了？\p开拓之脑是我从世界各地\n精挑细选出来的最强训练家，\p但我能肯定他们看到你的能力，\n也会大吃一惊！$"
 
 BattleFrontier_ScottsHouse_Text_MayFindWildMonsInFrontier:
-	.string "[Scott]: You don't just train for battle,\n"
-	.string "right?\p"
-	.string "I think I remember you working on\n"
-	.string "a [Pokédex] as well.\p"
-	.string "Well, guess what?\p"
-	.string "You may run into wild [Pokémon] in\n"
-	.string "the [Battle Frontier] somewhere…\l"
-	.string "Fufufu!$"
+    .string "亚希达：你的目标不只是对战吧？\n对吗？\p我好像还记得你也在\n收集宝可梦图鉴。\p猜猜怎么着？\p在对战开拓区的某些地方\n你也能遇到野生宝可梦……\l呼呼呼！$"
 
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllSilverSymbols:
-	.string "[Scott]: Are you enjoying things in\n"
-	.string "the [Battle Frontier]?\p"
-	.string "…Wait a second…\n"
-	.string "Oh!\p"
-	.string "Your [Frontier Pass]!\n"
-	.string "You've collected the full set\l"
-	.string "of silver symbols!\p"
-	.string "That's more than impressive!\n"
-	.string "You are tough, just as I suspected!\p"
-	.string "Normally, I wouldn't do something\n"
-	.string "like this, but this is a special time!\p"
-	.string "I want you to have this.\n"
-	.string "I'm sure you can put it to proper use.$"
+    .string "亚希达：在对战开拓区\n玩得开心吗？\p……等等……\n啊！\p你的开拓通行证！\n你已经收集到了\l所有的银色象征！\p简直超乎想象！\n如我所料，你真的强大无比！\p虽说通常我不会这样，\n不过这次就让我破例一回！\p相信你一定\n能妥善使用。$"
 
 BattleFrontier_ScottsHouse_Text_YouveCollectedAllGoldSymbols:
-	.string "[Scott]: I hope you're enjoying\n"
-	.string "everything in the [Battle Frontier].\p"
-	.string "…Wait a second…\n"
-	.string "Oh, my disbelieving eyes!\p"
-	.string "Your [Frontier Pass]!\n"
-	.string "You've gathered up the full set\l"
-	.string "of gold symbols!\p"
-	.string "That's more than stupendous!\n"
-	.string "You're incredible, just as I suspected!\p"
-	.string "… … … … … …\p"
-	.string "{PLAYER}, you've got to accept this!\p"
-	.string "I think you will be able to\n"
-	.string "appreciate the value of my gift!$"
+    .string "亚希达：希望你享受\n对战开拓区的一切。\p……等等……\n难以置信！\p你的开拓通行证！\n你已经收集到了\l所有的金色象征！\p简直神乎其技！\n如我所料，你真的无与伦比！\p…… …… ……\p{PLAYER}，请务必收下这个！\p相信你一定能理解\n这份礼物的价值！$"
 
 BattleFrontier_ScottsHouse_Text_SoGladIBroughtYouHere:
-	.string "I must say I have the gift of knowing\n"
-	.string "a good [Trainer] when I see one.\p"
-	.string "I'm so glad I had the foresight to\n"
-	.string "bring you here!$"
+    .string "不得不说我有着与生俱来的\n鉴别优秀训练家的眼光。\p我当初能邀请你来\n真是有先见之明！$"
 
 BattleFrontier_ScottsHouse_Text_BerryPocketStuffed:
-	.string "Your [Berry Pocket] seems to\n"
-	.string "be stuffed.$"
+    .string "你的树果口袋好像\n已经塞满了。$"
 
 BattleFrontier_ScottsHouse_Text_Beat50TrainersInARow:
-	.string "[Scott]: Oh, I heard about you!\n"
-	.string "How you ruled the [Battle Tower]!\l"
-	.string "You beat over 50 [Trainers] in a row?\p"
-	.string "That's fantastic!\n"
-	.string "I want you to have this!$"
+    .string "亚希达：啊，我听说过你的战绩了！\n称霸对战塔，取得50连胜？\p太精彩了！\n把这个拿去吧！$"
 
 BattleFrontier_ScottsHouse_Text_Beat100TrainersInARow:
-	.string "[Scott]: Oh, my! I heard about you!\n"
-	.string "How you overwhelmed the [Battle Tower]!\l"
-	.string "You beat over 100 [Trainers] in a row?\p"
-	.string "That's ridiculously spectacular!\n"
-	.string "You've got to have this!$"
+    .string "亚希达：啊天哪，我听说你的战绩了！\n横扫对战塔，取得100连胜？\p简直精彩绝伦！\n这是属于你的！$"
 
 BattleFrontier_ScottsHouse_Text_ExpectingToHearEvenGreaterThings:
-	.string "I'll be expecting to hear even greater\n"
-	.string "things about you now!$"
+    .string "我期待以后听到你\n更加精彩的表现！$"
 
 BattleFrontier_ScottsHouse_Text_ComeBackForThisLater:
-	.string "Oops, well, if you have too much\n"
-	.string "stuff, come back for this later.$"
+    .string "哦，你装的东西太多了，\n收拾收拾再来吧。$"
+

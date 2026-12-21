@@ -253,147 +253,68 @@ SlateportCity_PokemonFanClub_EventScript_Azumarill::
 	end
 
 SlateportCity_PokemonFanClub_Text_MeetChairman:
-	.string "Er-hem! I am the [Chairman] of the\n"
-	.string "[Pokémon Fan Club]!\p"
-	.string "Being the [Chairman], I am naturally\n"
-	.string "the most important!\p"
-	.string "No one can best me when it comes\n"
-	.string "to raising [Pokémon]. No one!\p"
-	.string "Well, let me tell you about\n"
-	.string "[Pokémon Contests].\p"
-	.string "They're events where one can show off\n"
-	.string "[Pokémon] for the world to see!\p"
-	.string "However, they're held in far-off towns,\n"
-	.string "so I cannot participate often enough.\p"
-	.string "That is why we gather here to show\n"
-	.string "off our [Pokémon], and have others\l"
-	.string "show us theirs.$"
+    .string "咳咳！我是宝可梦发烧友俱乐部的\n会长！\p当然，作为会长，\n我是这里最重要的人！\p说到培育宝可梦，\n没人能做得比我更好，\l一个也没有！\p我告诉你一些关于\n宝可梦华丽大赛的事吧。\p这是向全世界展示自己的\n宝可梦魅力的盛大比赛！\p可惜比赛都在很远的城镇举行，\n我没法经常参加。\p正因如此，我们才会聚集到这里\n互相展示我们的宝可梦。$"
 
 SlateportCity_PokemonFanClub_Text_LikeToSeeEnteredContestPokemon:
-	.string "The [Pokémon] of a [Trainer] who has\n"
-	.string "entered a [Pokémon Contest]…\l"
-	.string "That, I would like to see.$"
+    .string "参加了宝可梦华丽大赛的\n训练家培育的宝可梦……\l真想亲眼看看啊。$"
 
 SlateportCity_PokemonFanClub_Text_AllowMeToExamineYourPokemon:
-	.string "Er-hem! I see you've participated in\n"
-	.string "a [Pokémon Contest]!\p"
-	.string "Please! Allow me to examine how you\n"
-	.string "have raised your [Pokémon].\p"
-	.string "It delights me no end to see [Pokémon]\n"
-	.string "raised by other [Trainers].\p"
-	.string "The happy expressions of [Pokémon]\n"
-	.string "raised with proper care…\p"
-	.string "The kindly eyes of the [Trainer] that\n"
-	.string "nurtured and raised the [Pokémon]…\p"
-	.string "The very thought fills my heart to\n"
-	.string "overwhelming with joy.\p"
-	.string "Oh! I do beg your pardon!\n"
-	.string "Forgive me for prattling on so!\p"
-	.string "Please! Allow me to examine how much\n"
-	.string "your [Pokémon] has grown!$"
+    .string "咳咳！看来你参加过\n宝可梦华丽大赛！\p请务必让我看看\n你的培育成果！\p看到其他训练家培育的宝可梦\n总让我欣喜若狂！\p被悉心照顾的宝可梦\n那幸福的表情……\p培育宝可梦的训练家\n那温柔的眼神……\p光是想象就让我\n心潮澎湃！\p啊！抱歉！\n请原谅我的喋喋不休！\p请让我看看你的\n培育成果吧！$"
 
 SlateportCity_PokemonFanClub_Text_HowIsYourPokemonGrowing:
-	.string "How is your [Pokémon] growing?\n"
-	.string "Allow me to examine it.$"
+    .string "你的宝可梦培育得如何？\n让我看看吧。$"
 
 SlateportCity_PokemonFanClub_Text_HmHmISee:
-	.string "Hm, hm…\n"
-	.string "I see…$"
+    .string "唔，嗯……\n看来……$"
 
 SlateportCity_PokemonFanClub_Text_GiveMonMorePokeblocks:
-	.string "Hmmm… It's not bad, but it's not\n"
-	.string "good, either…\p"
-	.string "You, the [Trainer], must put more\n"
-	.string "effort into raising this [Pokémon]!\p"
-	.string "For instance, may I suggest that\n"
-	.string "you give it more {POKEBLOCK}S?$"
+    .string "唔……不算差……\n但也不算好……\p作为训练家，你必须更用心地培育\n这只宝可梦！\p比如，我建议你可以再\n喂它一些宝可方块。$"
 
 SlateportCity_PokemonFanClub_Text_NoSpaceForReward:
-	.string "Oh, my…\p"
-	.string "Your [Pokémon] is growing quite well,\n"
-	.string "so you deserve a reward.\p"
-	.string "Unfortunately, you have no space for\n"
-	.string "this in your [Bag].$"
+    .string "哎呀呀……\p你的宝可梦培育得很不错，\n本该给你奖励的。\p但很遗憾，你的包包\n已经满了。$"
 
 SlateportCity_PokemonFanClub_Text_MonMostImpressiveGiveItThis:
-	.string "Your {STR_VAR_1}, it is growing in\n"
-	.string "a most impressive manner!\l"
-	.string "It is one fine specimen!\p"
-	.string "But! If you were to give it this,\n"
-	.string "it would grow even better! Indeed!$"
+    .string "你的{STR_VAR_1}\n培育得相当出色！\l堪称模范！\p但如果戴上这个，\n它还能变得更好！真的！$"
 
 SlateportCity_PokemonFanClub_Text_ExplainRedScarf:
-	.string "Let a [Pokémon] hold that [Red Scarf].\p"
-	.string "Everyone will recognize the coolness\n"
-	.string "of that [Pokémon]!$"
+    .string "给宝可梦戴上\n这红色头巾，\p大家都会认可它的帅气！$"
 
 SlateportCity_PokemonFanClub_Text_ExplainBlueScarf:
-	.string "Let a [Pokémon] hold that [Blue Scarf].\p"
-	.string "Its beauty will be accentuated much\n"
-	.string "more than now!$"
+    .string "给宝可梦戴上\n这蓝色头巾，\p能更好地衬托它的美丽！$"
 
 SlateportCity_PokemonFanClub_Text_ExplainPinkScarf:
-	.string "Let a [Pokémon] hold that [Pink Scarf].\p"
-	.string "It will draw out the cuteness of\n"
-	.string "the [Pokémon] some more!$"
+    .string "给宝可梦戴上\n这粉红头巾，\p会更加凸显它的可爱！$"
 
 SlateportCity_PokemonFanClub_Text_ExplainGreenScarf:
-	.string "Let a [Pokémon] hold that [Green Scarf].\p"
-	.string "That will enhance the\n"
-	.string "smartness of [Pokémon]!$"
+    .string "给宝可梦戴上\n这绿色头巾，\p能增强它的聪明气质！$"
 
 SlateportCity_PokemonFanClub_Text_ExplainYellowScarf:
-	.string "Let a [Pokémon] hold that [Yellow Scarf].\p"
-	.string "It will bolster your [Pokémon]'s\n"
-	.string "toughness so much more!$"
+    .string "给宝可梦戴上\n这黄色头巾，\p会让它看起来更加强壮！$"
 
 SlateportCity_PokemonFanClub_Text_NothingElseToGiveYou:
-	.string "I'm sorry, but I've nothing else to\n"
-	.string "give you! None at all!\p"
-	.string "After all, you're blessed with the gift\n"
-	.string "of raising [Pokémon] without resorting\l"
-	.string "to any items!$"
+    .string "很遗憾，我已经没有可以\n给你的东西了！没有了！\p不过，你有那种不依靠任何道具\n就能培育出非常优秀的\l宝可梦的天赋！$"
 
 SlateportCity_PokemonFanClub_Text_ShowMePokemonThatLoveYou:
-	.string "I love seeing [Pokémon] that love\n"
-	.string "their [Trainers].\p"
-	.string "[Pokémon] are very sensitive to\n"
-	.string "the feelings of their [Trainers].\p"
-	.string "If you treat your [Pokémon] with love\n"
-	.string "and care, they'll love you back.\p"
-	.string "When your [Pokémon] grow to love you,\n"
-	.string "please come show me.$"
+    .string "我喜欢看到爱它们的\n训练家的宝可梦。\p宝可梦对训练家的\n感情非常敏感，\p如果你用爱与细心照料你的宝可梦，\n它们也会回报你的爱。\p当你的宝可梦开始喜欢你了，\n就来给我看看吧。$"
 
 SlateportCity_PokemonFanClub_Text_PokemonAdoresYou:
-	.string "Your [Pokémon] really adores you.\p"
-	.string "For you, a most compassionate\n"
-	.string "[Trainer], a gift from the [Fan Club]!$"
+    .string "你的宝可梦真的\n很喜欢你。\p这是发烧友俱乐部送给你这样\n充满爱心的训练家的礼物！$"
 
 SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove:
-	.string "[Pokémon] are very sensitive to\n"
-	.string "the feelings of their [Trainers].\p"
-	.string "If you treat your [Pokémon] with love\n"
-	.string "and care, they'll love you back.$"
+    .string "宝可梦对训练家的\n感情非常敏感，\p如果你用爱与细心照料你的宝可梦，\n它们也会回报你的爱。$"
 
 SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:
-	.string "If you keep letting a [Pokémon] faint\n"
-	.string "in battle, it'll come to resent it.\p"
-	.string "Soon, it will become less trusting\n"
-	.string "of the [Trainer].\p"
-	.string "In other words, it certainly won't\n"
-	.string "like you very much.$"
+    .string "如果宝可梦总是在战斗中昏厥，\n它会感到不满，\p慢慢开始不信任\n它的训练家。\p换句话说，\n它们当然不会很喜欢你。$"
 
 SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein:
-	.string "Do [Pokémon] enjoy having items used\n"
-	.string "on them?\p"
-	.string "Mine acted really happy when I gave\n"
-	.string "it some [Protein].$"
+    .string "宝可梦喜欢训练家对它们\n使用道具吗？\p我把攻击增强剂给我的宝可梦时，\n它显得相当开心。$"
 
 SlateportCity_PokemonFanClub_Text_Skitty:
-	.string "[Skitty]: Fffnyaaaah…$"
+    .string "向尾喵：喵呀呀呀……$"
 
 SlateportCity_PokemonFanClub_Text_Zigzagoon:
-	.string "[Zigzagoon]: Kyuuu…$"
+    .string "蛇纹熊：卡哟哟哟……$"
 
 SlateportCity_PokemonFanClub_Text_Azumarill:
-	.string "[Azumarill]: Marimari?$"
+    .string "露力丽：玛丽玛利？$"
+

@@ -432,129 +432,81 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_RetireChallenge::
 	end
 
 BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth:
-	.string "We will restore your [Pokémon] to\n"
-	.string "full health.$"
+    .string "我来帮您的宝可梦\n回复体力。$"
 
 @ Unused
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent:
-	.string "You will be facing opponent no. {STR_VAR_1}.\n"
-	.string "Are you ready?$"
+    .string "接下来是第{STR_VAR_1}位对手，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "You will be facing opponent no. 2.\n"
-	.string "Are you ready?$"
+    .string "接下来是第2位对手，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "You will be facing opponent no. 3.\n"
-	.string "Are you ready?$"
+    .string "接下来是第3位对手，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent:
-	.string "You will be facing opponent no. 4.\n"
-	.string "Are you ready?$"
+    .string "接下来是第4位对手，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor5thOpponent:
-	.string "You will be facing opponent no. 5.\n"
-	.string "Are you ready?$"
+    .string "接下来是第5位对手，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor6thOpponent:
-	.string "You will be facing opponent no. 6.\n"
-	.string "Are you ready?$"
+    .string "接下来是第6位对手，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent:
-	.string "You will be facing opponent no. 7.\n"
-	.string "Are you ready?$"
+    .string "接下来是第7位对手，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle:
-	.string "Record your battle on your\n"
-	.string "[Frontier Pass]?$"
+    .string "要将您的对战记录到\n开拓通行证上吗？$"
 
 BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass:
-	.string "{PLAYER}'s battle was recorded\n"
-	.string "on the [Frontier Pass].$"
+    .string "{PLAYER}的对战已被记录到\n开拓通行证上。$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and\n"
-	.string "quit the game?$"
+    .string "要写入记录\n并且暂停吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait:
-	.string "Saving your battle data.\n"
-	.string "Please wait.$"
+    .string "正在写入记录……\n请稍等。$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge:
-	.string "Would you like to cancel your [Battle]\n"
-	.string "[Room] challenge?$"
+    .string "要结束对战间的挑战吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
-	.string "There was an error of some sort.\n"
-	.string "Your record could not be saved.$"
+    .string "发生了某些错误，\n记录无法保存。$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay:
-	.string "Excuse me, but…\p"
-	.string "Our leader, the [Salon Maiden], is on\n"
-	.string "her way here in hopes of battling you.\p"
-	.string "She should be arriving very shortly.$"
+    .string "打扰了……\p我们的领袖，对战塔大君，\n正为与您对战而亲自前来。\p她应该很快便会抵达。$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden:
-	.string "You will be facing the [Salon Maiden].\n"
-	.string "Are you prepared?$"
+    .string "对战塔大君在等着您，\n准备好了吗？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel:
-	.string "Greetings…\n"
-	.string "My name is [Anabel].\p"
-	.string "I am the [Salon Maiden], and I am in\n"
-	.string "charge of running the [Battle Tower]…\p"
-	.string "I have heard several rumors\n"
-	.string "about you…\p"
-	.string "In all honesty, what I have heard does\n"
-	.string "not seem attractive in any way…\p"
-	.string "The reason I've come to see you…\n"
-	.string "Well, there is but one reason…$"
+    .string "你好……\n我的名字叫莉拉，\p人称对战塔大君，\n也是这个对战塔的管理者……\p我听说过关于\n你的传言……\p坦率而言，\n这些传言并不吸引人……\p我来找你的原因……\n有且只有一个……$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent:
-	.string "Let me see your talent in\n"
-	.string "its entirety…$"
+    .string "让我见识你的\n全部才能吧……$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized:
-	.string "[Anabel]: Fufufu, nicely done…\p"
-	.string "Your [Frontier Pass], please…\n"
-	.string "Your talent shall be recognized.$"
+    .string "莉拉：呵呵呵，干得好……\p拿来你的开拓通行证吧……\n我认可你的才能了。$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol:
-	.string "The Ability Symbol was embossed on\n"
-	.string "the [Frontier Pass]!$"
+    .string "能力象征被印在了\n开拓通行证上！$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime:
-	.string "… … … … … …\p"
-	.string "You have confidence in your [Pokémon]\n"
-	.string "battling talent, don't you?\p"
-	.string "I urge you to keep battling and\n"
-	.string "keep on winning.\p"
-	.string "I will be waiting for you.\n"
-	.string "Until the next time we meet…$"
+    .string "…… …… ……\p你对自己在宝可梦对战方面的\n才能充满自信，对吗？\p那就继续战斗，\n继续取胜吧。\p我在这里等着你，\n等着下一次见面……$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack:
-	.string "[Anabel]: You really did come back to\n"
-	.string "see me…\p"
-	.string "… … … … … …\p"
-	.string "You've won straight matches to see me…\n"
-	.string "I won't have to hold back against you…\p"
-	.string "It's been too long now…\p"
-	.string "Too long since I've been able to battle\n"
-	.string "without thinking about anything…$"
+    .string "莉拉：你果然回来\n见我了……\p…… …… ……\p不断连续取得胜利来到我面前……\n与你对战我不必手下留情……\p已经太久了……\p太久不曾有人能让我\n心无旁骛地对战了……$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe:
-	.string "Let's begin, shall we?$"
+    .string "让我们开始吧？$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease:
-	.string "[Anabel]: Fufu, congratulations…\n"
-	.string "Your [Frontier Pass], please…$"
+    .string "莉拉：呵呵，恭喜你……\n你的开拓通行证……$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine:
-	.string "The Ability Symbol took on\n"
-	.string "a golden shine!$"
+    .string "能力象征闪耀着\n金色的光芒！$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain:
-	.string "That was fun…\p"
-	.string "I have never had a [Pokémon] battle\n"
-	.string "so enjoyable before…\p"
-	.string "I wish I could battle with you again…$"
+    .string "真是令人愉悦啊……\p以前从来没有\n这么酣畅淋漓地对战过……\p希望以后还能和你对战……$"
+

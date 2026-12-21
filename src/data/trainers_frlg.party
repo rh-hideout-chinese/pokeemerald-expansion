@@ -1,5 +1,5 @@
 === TRAINER_NONE ===
-Name: [Ph]
+Name: PH
 Class: Pkmn Trainer 1
 Pic: Hiker Frlg
 Gender: Male
@@ -7,7 +7,7 @@ Music: Serious
 Double Battle: No
 
 === TRAINER_YOUNGSTER_BEN ===
-Name: [Ben]
+Name: BEN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -24,7 +24,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_CALVIN ===
-Name: [Calvin]
+Name: CALVIN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -37,7 +37,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_JOSH ===
-Name: [Josh]
+Name: JOSH
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -58,7 +58,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_TIMMY ===
-Name: [Timmy]
+Name: TIMMY
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -75,7 +75,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_JOEY ===
-Name: [Joey]
+Name: JOEY
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -92,7 +92,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_DAN ===
-Name: [Dan]
+Name: DAN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -105,7 +105,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_CHAD ===
-Name: [Chad]
+Name: CHAD
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -122,7 +122,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_TYLER ===
-Name: [Tyler]
+Name: TYLER
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -135,7 +135,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_EDDIE ===
-Name: [Eddie]
+Name: EDDIE
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -148,7 +148,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_DILLON ===
-Name: [Dillon]
+Name: DILLON
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -165,7 +165,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_YASU ===
-Name: [Yasu]
+Name: YASU
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -186,7 +186,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_DAVE ===
-Name: [Dave]
+Name: DAVE
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -203,7 +203,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_BEN_2 ===
-Name: [Ben]
+Name: BEN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -220,7 +220,7 @@ Level: 17
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_BUG_CATCHER_RICK ===
-Name: [Rick]
+Name: RICK
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -237,7 +237,7 @@ Level: 6
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_DOUG ===
-Name: [Doug]
+Name: DOUG
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -258,7 +258,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_SAMMY ===
-Name: [Sammy]
+Name: SAMMY
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -271,7 +271,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_COLTON ===
-Name: [Colton]
+Name: COLTON
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -292,7 +292,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_GREG ===
-Name: [Greg]
+Name: GREG
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -317,7 +317,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_JAMES ===
-Name: [James]
+Name: JAMES
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -334,7 +334,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_KENT ===
-Name: [Kent]
+Name: KENT
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -351,7 +351,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_ROBBY ===
-Name: [Robby]
+Name: ROBBY
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -372,7 +372,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_CALE ===
-Name: [Cale]
+Name: CALE
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -397,7 +397,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_KEIGO ===
-Name: [Keigo]
+Name: KEIGO
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -418,7 +418,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_ELIJAH ===
-Name: [Elijah]
+Name: ELIJAH
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -431,7 +431,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_BRENT ===
-Name: [Brent]
+Name: BRENT
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -448,7 +448,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_CONNER ===
-Name: [Conner]
+Name: CONNER
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -469,7 +469,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_JANICE ===
-Name: [Janice]
+Name: JANICE
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -486,7 +486,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_SALLY ===
-Name: [Sally]
+Name: SALLY
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -503,7 +503,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_ROBIN ===
-Name: [Robin]
+Name: ROBIN
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -516,7 +516,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_CRISSY ===
-Name: [Crissy]
+Name: CRISSY
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -537,7 +537,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_MIRIAM ===
-Name: [Miriam]
+Name: MIRIAM
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -554,7 +554,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_IRIS ===
-Name: [Iris]
+Name: IRIS
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -567,7 +567,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_RELI ===
-Name: [Reli]
+Name: RELI
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -584,7 +584,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_ALI ===
-Name: [Ali]
+Name: ALI
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -605,7 +605,7 @@ Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_HALEY ===
-Name: [Haley]
+Name: HALEY
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -626,7 +626,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_ANN ===
-Name: [Ann]
+Name: ANN
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -643,7 +643,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_DAWN ===
-Name: [Dawn]
+Name: DAWN
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -660,7 +660,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_PAIGE ===
-Name: [Paige]
+Name: PAIGE
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -677,7 +677,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_ANDREA ===
-Name: [Andrea]
+Name: ANDREA
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -698,7 +698,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_MEGAN ===
-Name: [Megan]
+Name: MEGAN
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -727,7 +727,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_JULIA ===
-Name: [Julia]
+Name: JULIA
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -744,7 +744,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_KAY ===
-Name: [Kay]
+Name: KAY
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -761,7 +761,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_LISA ===
-Name: [Lisa]
+Name: LISA
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -778,7 +778,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_EDMOND ===
-Name: [Edmond]
+Name: EDMOND
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -795,7 +795,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_TREVOR ===
-Name: [Trevor]
+Name: TREVOR
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -812,7 +812,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_LEONARD ===
-Name: [Leonard]
+Name: LEONARD
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -825,7 +825,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_DUNCAN ===
-Name: [Duncan]
+Name: DUNCAN
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -846,7 +846,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_HUEY ===
-Name: [Huey]
+Name: HUEY
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -863,7 +863,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_DYLAN ===
-Name: [Dylan]
+Name: DYLAN
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -884,7 +884,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_PHILLIP ===
-Name: [Phillip]
+Name: PHILLIP
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -897,7 +897,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SAILOR_DWAYNE ===
-Name: [Dwayne]
+Name: DWAYNE
 Class: Sailor Frlg
 Pic: Sailor Frlg
 Gender: Male
@@ -914,7 +914,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_LIAM ===
-Name: [Liam]
+Name: LIAM
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -936,7 +936,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sand Attack
 
 === TRAINER_CAMPER_SHANE ===
-Name: [Shane]
+Name: SHANE
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -953,7 +953,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_ETHAN ===
-Name: [Ethan]
+Name: ETHAN
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -966,7 +966,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_RICKY ===
-Name: [Ricky]
+Name: RICKY
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -979,7 +979,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_JEFF ===
-Name: [Jeff]
+Name: JEFF
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -996,7 +996,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_CHRIS ===
-Name: [Chris]
+Name: CHRIS
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -1013,7 +1013,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_DREW ===
-Name: [Drew]
+Name: DREW
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -1038,7 +1038,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_DIANA ===
-Name: [Diana]
+Name: DIANA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1051,7 +1051,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_NANCY ===
-Name: [Nancy]
+Name: NANCY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1068,7 +1068,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_ISABELLE ===
-Name: [Isabelle]
+Name: ISABELLE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1089,7 +1089,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_KELSEY ===
-Name: [Kelsey]
+Name: KELSEY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1106,7 +1106,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_ALICIA ===
-Name: [Alicia]
+Name: ALICIA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1131,7 +1131,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_CAITLIN ===
-Name: [Caitlin]
+Name: CAITLIN
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1144,7 +1144,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_HEIDI ===
-Name: [Heidi]
+Name: HEIDI
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1161,7 +1161,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_CAROL ===
-Name: [Carol]
+Name: CAROL
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1178,7 +1178,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_SOFIA ===
-Name: [Sofia]
+Name: SOFIA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1199,7 +1199,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_MARTHA ===
-Name: [Martha]
+Name: MARTHA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1216,7 +1216,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_TINA ===
-Name: [Tina]
+Name: TINA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1233,7 +1233,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_HANNAH ===
-Name: [Hannah]
+Name: HANNAH
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -1262,7 +1262,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_POKEMANIAC_MARK ===
-Name: [Mark]
+Name: MARK
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -1279,7 +1279,7 @@ Level: 29
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_POKEMANIAC_HERMAN ===
-Name: [Herman]
+Name: HERMAN
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -1296,7 +1296,7 @@ Level: 20
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_POKEMANIAC_COOPER ===
-Name: [Cooper]
+Name: COOPER
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -1317,7 +1317,7 @@ Level: 20
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_POKEMANIAC_STEVE ===
-Name: [Steve]
+Name: STEVE
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -1334,7 +1334,7 @@ Level: 22
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_POKEMANIAC_WINSTON ===
-Name: [Winston]
+Name: WINSTON
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -1347,7 +1347,7 @@ Level: 25
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_POKEMANIAC_DAWSON ===
-Name: [Dawson]
+Name: DAWSON
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -1368,7 +1368,7 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_POKEMANIAC_ASHTON ===
-Name: [Ashton]
+Name: ASHTON
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -1385,7 +1385,7 @@ Level: 23
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_SUPER_NERD_JOVAN ===
-Name: [Jovan]
+Name: JOVAN
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1402,7 +1402,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SUPER_NERD_MIGUEL ===
-Name: [Miguel]
+Name: MIGUEL
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1423,7 +1423,7 @@ Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SUPER_NERD_AIDAN ===
-Name: [Aidan]
+Name: AIDAN
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1464,7 +1464,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_SUPER_NERD_GLENN ===
-Name: [Glenn]
+Name: GLENN
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1485,7 +1485,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SUPER_NERD_LESLIE ===
-Name: [Leslie]
+Name: LESLIE
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1502,7 +1502,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Self Destruct
 
 === TRAINER_SUPER_NERD_ERIK ===
-Name: [Erik]
+Name: ERIK
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1523,7 +1523,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SUPER_NERD_AVERY ===
-Name: [Avery]
+Name: AVERY
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1548,7 +1548,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SUPER_NERD_DEREK ===
-Name: [Derek]
+Name: DEREK
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1561,7 +1561,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SUPER_NERD_ZAC ===
-Name: [Zac]
+Name: ZAC
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -1578,7 +1578,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_MARCOS ===
-Name: [Marcos]
+Name: MARCOS
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1599,7 +1599,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_FRANKLIN ===
-Name: [Franklin]
+Name: FRANKLIN
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1616,7 +1616,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_NOB ===
-Name: [Nob]
+Name: NOB
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1641,7 +1641,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_WAYNE ===
-Name: [Wayne]
+Name: WAYNE
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1654,7 +1654,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_ALAN ===
-Name: [Alan]
+Name: ALAN
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1679,7 +1679,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Screech
 
 === TRAINER_HIKER_BRICE ===
-Name: [Brice]
+Name: BRICE
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1700,7 +1700,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_CLARK ===
-Name: [Clark]
+Name: CLARK
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1725,7 +1725,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Screech
 
 === TRAINER_HIKER_TRENT ===
-Name: [Trent]
+Name: TRENT
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1742,7 +1742,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_DUDLEY ===
-Name: [Dudley]
+Name: DUDLEY
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1775,7 +1775,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Defense Curl
 
 === TRAINER_HIKER_ALLEN ===
-Name: [Allen]
+Name: ALLEN
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1792,7 +1792,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Defense Curl
 
 === TRAINER_HIKER_ERIC ===
-Name: [Eric]
+Name: ERIC
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1809,7 +1809,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_LENNY ===
-Name: [Lenny]
+Name: LENNY
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1834,7 +1834,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_OLIVER ===
-Name: [Oliver]
+Name: OLIVER
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1855,7 +1855,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_LUCAS ===
-Name: [Lucas]
+Name: LUCAS
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -1880,7 +1880,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Defense Curl
 
 === TRAINER_BIKER_JARED ===
-Name: [Jared]
+Name: JARED
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -1913,7 +1913,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_MALIK ===
-Name: [Malik]
+Name: MALIK
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -1938,7 +1938,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Disable
 
 === TRAINER_BIKER_ERNEST ===
-Name: [Ernest]
+Name: ERNEST
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -1987,7 +1987,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Pound
 
 === TRAINER_BIKER_ALEX ===
-Name: [Alex]
+Name: ALEX
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2020,7 +2020,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_LAO ===
-Name: [Lao]
+Name: LAO
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2045,7 +2045,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_HIDEO ===
-Name: [Hideo]
+Name: HIDEO
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2058,7 +2058,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIKER_RUBEN ===
-Name: [Ruben]
+Name: RUBEN
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2091,7 +2091,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_BILLY ===
-Name: [Billy]
+Name: BILLY
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2104,7 +2104,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIKER_NIKOLAS ===
-Name: [Nikolas]
+Name: NIKOLAS
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2129,7 +2129,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Charge
 
 === TRAINER_BIKER_JAXON ===
-Name: [Jaxon]
+Name: JAXON
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2154,7 +2154,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Disable
 
 === TRAINER_BIKER_WILLIAM ===
-Name: [William]
+Name: WILLIAM
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2203,7 +2203,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_LUKAS ===
-Name: [Lukas]
+Name: LUKAS
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2244,7 +2244,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_ISAAC ===
-Name: [Isaac]
+Name: ISAAC
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2277,7 +2277,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_GERALD ===
-Name: [Gerald]
+Name: GERALD
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -2302,7 +2302,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Disable
 
 === TRAINER_BURGLAR_QUINN ===
-Name: [Quinn]
+Name: QUINN
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -2323,7 +2323,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BURGLAR_RAMON ===
-Name: [Ramon]
+Name: RAMON
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -2336,7 +2336,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BURGLAR_DUSTY ===
-Name: [Dusty]
+Name: DUSTY
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -2353,7 +2353,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BURGLAR_ARNIE ===
-Name: [Arnie]
+Name: ARNIE
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -2370,7 +2370,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BURGLAR_SIMON ===
-Name: [Simon]
+Name: SIMON
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -2383,7 +2383,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BURGLAR_LEWIS ===
-Name: [Lewis]
+Name: LEWIS
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -2400,7 +2400,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ENGINEER_BAILY ===
-Name: [Baily]
+Name: BAILY
 Class: Engineer Frlg
 Pic: Engineer Frlg
 Gender: Male
@@ -2417,7 +2417,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ENGINEER_BRAXTON ===
-Name: [Braxton]
+Name: BRAXTON
 Class: Engineer Frlg
 Pic: Engineer Frlg
 Gender: Male
@@ -2430,7 +2430,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ENGINEER_BERNIE ===
-Name: [Bernie]
+Name: BERNIE
 Class: Engineer Frlg
 Pic: Engineer Frlg
 Gender: Male
@@ -2451,7 +2451,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_DALE ===
-Name: [Dale]
+Name: DALE
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2472,7 +2472,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_BARNY ===
-Name: [Barny]
+Name: BARNY
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2493,7 +2493,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_NED ===
-Name: [Ned]
+Name: NED
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2514,7 +2514,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_CHIP ===
-Name: [Chip]
+Name: CHIP
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2531,7 +2531,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_HANK ===
-Name: [Hank]
+Name: HANK
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2544,7 +2544,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_ELLIOT ===
-Name: [Elliot]
+Name: ELLIOT
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2569,7 +2569,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_RONALD ===
-Name: [Ronald]
+Name: RONALD
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2594,7 +2594,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_CLAUDE ===
-Name: [Claude]
+Name: CLAUDE
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2611,7 +2611,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_WADE ===
-Name: [Wade]
+Name: WADE
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2644,7 +2644,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_NOLAN ===
-Name: [Nolan]
+Name: NOLAN
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2661,7 +2661,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_ANDREW ===
-Name: [Andrew]
+Name: ANDREW
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -2678,7 +2678,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_LUIS ===
-Name: [Luis]
+Name: LUIS
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2695,7 +2695,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_RICHARD ===
-Name: [Richard]
+Name: RICHARD
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2712,7 +2712,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_REECE ===
-Name: [Reece]
+Name: REECE
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2733,7 +2733,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_MATTHEW ===
-Name: [Matthew]
+Name: MATTHEW
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2750,7 +2750,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_DOUGLAS ===
-Name: [Douglas]
+Name: DOUGLAS
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2775,7 +2775,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_DAVID ===
-Name: [David]
+Name: DAVID
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2796,7 +2796,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_TONY ===
-Name: [Tony]
+Name: TONY
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2813,7 +2813,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_AXLE ===
-Name: [Axle]
+Name: AXLE
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2842,7 +2842,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_BARRY ===
-Name: [Barry]
+Name: BARRY
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2859,7 +2859,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_DEAN ===
-Name: [Dean]
+Name: DEAN
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2872,7 +2872,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_DARRIN ===
-Name: [Darrin]
+Name: DARRIN
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2897,7 +2897,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_SPENCER ===
-Name: [Spencer]
+Name: SPENCER
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2914,7 +2914,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_JACK ===
-Name: [Jack]
+Name: JACK
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2927,7 +2927,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_JEROME ===
-Name: [Jerome]
+Name: JEROME
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2944,7 +2944,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_ROLAND ===
-Name: [Roland]
+Name: ROLAND
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2965,7 +2965,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_KOJI ===
-Name: [Koji]
+Name: KOJI
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -2986,7 +2986,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_LUKE ===
-Name: [Luke]
+Name: LUKE
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3003,7 +3003,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_CAMRON ===
-Name: [Camron]
+Name: CAMRON
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3020,7 +3020,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_RAUL ===
-Name: [Raul]
+Name: RAUL
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3037,7 +3037,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_ISAIAH ===
-Name: [Isaiah]
+Name: ISAIAH
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3054,7 +3054,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_ZEEK ===
-Name: [Zeek]
+Name: ZEEK
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3067,7 +3067,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_JAMAL ===
-Name: [Jamal]
+Name: JAMAL
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3092,7 +3092,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_COREY ===
-Name: [Corey]
+Name: COREY
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3109,7 +3109,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CUE_BALL_CHASE ===
-Name: [Chase]
+Name: CHASE
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -3130,7 +3130,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GAMER_HUGO ===
-Name: [Hugo]
+Name: HUGO
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -3147,7 +3147,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GAMER_JASPER ===
-Name: [Jasper]
+Name: JASPER
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -3164,7 +3164,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GAMER_DIRK ===
-Name: [Dirk]
+Name: DIRK
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -3181,7 +3181,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GAMER_DARIAN ===
-Name: [Darian]
+Name: DARIAN
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -3198,7 +3198,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GAMER_STAN ===
-Name: [Stan]
+Name: STAN
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -3219,7 +3219,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GAMER_RICH ===
-Name: [Rich]
+Name: RICH
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -3236,7 +3236,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_BRIDGET ===
-Name: [Bridget]
+Name: BRIDGET
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -3261,7 +3261,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_TAMIA ===
-Name: [Tamia]
+Name: TAMIA
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -3278,7 +3278,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_LORI ===
-Name: [Lori]
+Name: LORI
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -3291,7 +3291,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_LOLA ===
-Name: [Lola]
+Name: LOLA
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -3312,7 +3312,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_SHEILA ===
-Name: [Sheila]
+Name: SHEILA
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -3329,7 +3329,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_TIFFANY ===
-Name: [Tiffany]
+Name: TIFFANY
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3342,7 +3342,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_NORA ===
-Name: [Nora]
+Name: NORA
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3363,7 +3363,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_MELISSA ===
-Name: [Melissa]
+Name: MELISSA
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3380,7 +3380,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_GRACE ===
-Name: [Grace]
+Name: GRACE
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -3397,7 +3397,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_OLIVIA ===
-Name: [Olivia]
+Name: OLIVIA
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -3414,7 +3414,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEAUTY_LAUREN ===
-Name: [Lauren]
+Name: LAUREN
 Class: Beauty Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3435,7 +3435,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_ANYA ===
-Name: [Anya]
+Name: ANYA
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3464,7 +3464,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_ALICE ===
-Name: [Alice]
+Name: ALICE
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3481,7 +3481,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_CONNIE ===
-Name: [Connie]
+Name: CONNIE
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3502,7 +3502,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_SHIRLEY ===
-Name: [Shirley]
+Name: SHIRLEY
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -3523,7 +3523,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PSYCHIC_JOHAN ===
-Name: [Johan]
+Name: JOHAN
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -3548,7 +3548,7 @@ Level: 31
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_PSYCHIC_TYRON ===
-Name: [Tyron]
+Name: TYRON
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -3565,7 +3565,7 @@ Level: 34
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_PSYCHIC_CAMERON ===
-Name: [Cameron]
+Name: CAMERON
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -3586,7 +3586,7 @@ Level: 33
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_PSYCHIC_PRESTON ===
-Name: [Preston]
+Name: PRESTON
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -3599,7 +3599,7 @@ Level: 38
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_ROCKER_RANDALL ===
-Name: [Randall]
+Name: RANDALL
 Class: Rocker Frlg
 Pic: Rocker Frlg
 Gender: Male
@@ -3620,7 +3620,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROCKER_LUCA ===
-Name: [Luca]
+Name: LUCA
 Class: Rocker Frlg
 Pic: Rocker Frlg
 Gender: Male
@@ -3637,7 +3637,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUGGLER_DALTON ===
-Name: [Dalton]
+Name: DALTON
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3654,7 +3654,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUGGLER_NELSON ===
-Name: [Nelson]
+Name: NELSON
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3679,7 +3679,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUGGLER_KIRK ===
-Name: [Kirk]
+Name: KIRK
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3704,7 +3704,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUGGLER_SHAWN ===
-Name: [Shawn]
+Name: SHAWN
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3721,7 +3721,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUGGLER_GREGORY ===
-Name: [Gregory]
+Name: GREGORY
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3738,7 +3738,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Encore
 
 === TRAINER_JUGGLER_EDWARD ===
-Name: [Edward]
+Name: EDWARD
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3779,7 +3779,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Encore
 
 === TRAINER_JUGGLER_KAYDEN ===
-Name: [Kayden]
+Name: KAYDEN
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3792,7 +3792,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUGGLER_NATE ===
-Name: [Nate]
+Name: NATE
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -3809,7 +3809,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TAMER_PHIL ===
-Name: [Phil]
+Name: PHIL
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -3826,7 +3826,7 @@ Level: 34
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TAMER_EDGAR ===
-Name: [Edgar]
+Name: EDGAR
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -3847,7 +3847,7 @@ Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TAMER_JASON ===
-Name: [Jason]
+Name: JASON
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -3860,7 +3860,7 @@ Level: 43
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TAMER_COLE ===
-Name: [Cole]
+Name: COLE
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -3877,7 +3877,7 @@ Level: 39
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TAMER_VINCENT ===
-Name: [Vincent]
+Name: VINCENT
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -3894,7 +3894,7 @@ Level: 44
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TAMER_JOHN ===
-Name: [John]
+Name: JOHN
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -3919,7 +3919,7 @@ Level: 42
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_BIRD_KEEPER_SEBASTIAN ===
-Name: [Sebastian]
+Name: SEBASTIAN
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -3936,7 +3936,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_PERRY ===
-Name: [Perry]
+Name: PERRY
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -3965,7 +3965,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_ROBERT ===
-Name: [Robert]
+Name: ROBERT
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -3990,7 +3990,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_DONALD ===
-Name: [Donald]
+Name: DONALD
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4003,7 +4003,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_BENNY ===
-Name: [Benny]
+Name: BENNY
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4020,7 +4020,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_EDWIN ===
-Name: [Edwin]
+Name: EDWIN
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4045,7 +4045,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_CHESTER ===
-Name: [Chester]
+Name: CHESTER
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4066,7 +4066,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_WILTON ===
-Name: [Wilton]
+Name: WILTON
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4083,7 +4083,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_RAMIRO ===
-Name: [Ramiro]
+Name: RAMIRO
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4096,7 +4096,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_JACOB ===
-Name: [Jacob]
+Name: JACOB
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4121,7 +4121,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_ROGER ===
-Name: [Roger]
+Name: ROGER
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4142,7 +4142,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_REED ===
-Name: [Reed]
+Name: REED
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4167,7 +4167,7 @@ Level: 39
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_KEITH ===
-Name: [Keith]
+Name: KEITH
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4184,7 +4184,7 @@ Level: 39
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_CARTER ===
-Name: [Carter]
+Name: CARTER
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4205,7 +4205,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_MITCH ===
-Name: [Mitch]
+Name: MITCH
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4230,7 +4230,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_BECK ===
-Name: [Beck]
+Name: BECK
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4247,7 +4247,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_MARLON ===
-Name: [Marlon]
+Name: MARLON
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -4268,7 +4268,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BLACK_BELT_KOICHI ===
-Name: [Koichi]
+Name: KOICHI
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4285,7 +4285,7 @@ Level: 37
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_MIKE ===
-Name: [Mike]
+Name: MIKE
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4306,7 +4306,7 @@ Level: 31
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_HIDEKI ===
-Name: [Hideki]
+Name: HIDEKI
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4323,7 +4323,7 @@ Level: 32
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_AARON ===
-Name: [Aaron]
+Name: AARON
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4336,7 +4336,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_HITOSHI ===
-Name: [Hitoshi]
+Name: HITOSHI
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4357,7 +4357,7 @@ Level: 31
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_ATSUSHI ===
-Name: [Atsushi]
+Name: ATSUSHI
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4374,7 +4374,7 @@ Level: 40
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_KIYO ===
-Name: [Kiyo]
+Name: KIYO
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4387,7 +4387,7 @@ Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_TAKASHI ===
-Name: [Takashi]
+Name: TAKASHI
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4408,7 +4408,7 @@ Level: 38
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_DAISUKE ===
-Name: [Daisuke]
+Name: DAISUKE
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -4429,7 +4429,7 @@ Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RIVAL_OAKS_LAB_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4444,7 +4444,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tail Whip
 
 === TRAINER_RIVAL_OAKS_LAB_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4459,7 +4459,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Growl
 
 === TRAINER_RIVAL_OAKS_LAB_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4474,7 +4474,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Growl
 
 === TRAINER_RIVAL_ROUTE22_EARLY_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4495,7 +4495,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Tail Whip
 
 === TRAINER_RIVAL_ROUTE22_EARLY_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4516,7 +4516,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Growl
 
 === TRAINER_RIVAL_ROUTE22_EARLY_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4537,7 +4537,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Growl
 
 === TRAINER_RIVAL_CERULEAN_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4574,7 +4574,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Water Gun
 
 === TRAINER_RIVAL_CERULEAN_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4611,7 +4611,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leech Seed
 
 === TRAINER_RIVAL_CERULEAN_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Early Frlg
 Pic: Rival Early Frlg
 Gender: Male
@@ -4648,7 +4648,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Scratch
 
 === TRAINER_SCIENTIST_TED ===
-Name: [Ted]
+Name: TED
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4665,7 +4665,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCIENTIST_CONNOR ===
-Name: [Connor]
+Name: CONNOR
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4706,7 +4706,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_SCIENTIST_JERRY ===
-Name: [Jerry]
+Name: JERRY
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4727,7 +4727,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCIENTIST_JOSE ===
-Name: [Jose]
+Name: JOSE
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4752,7 +4752,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_SCIENTIST_RODNEY ===
-Name: [Rodney]
+Name: RODNEY
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4765,7 +4765,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCIENTIST_BEAU ===
-Name: [Beau]
+Name: BEAU
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4806,7 +4806,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Supersonic
 
 === TRAINER_SCIENTIST_TAYLOR ===
-Name: [Taylor]
+Name: TAYLOR
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4855,7 +4855,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Self Destruct
 
 === TRAINER_SCIENTIST_JOSHUA ===
-Name: [Joshua]
+Name: JOSHUA
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4872,7 +4872,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCIENTIST_PARKER ===
-Name: [Parker]
+Name: PARKER
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4889,7 +4889,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCIENTIST_ED ===
-Name: [Ed]
+Name: ED
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4922,7 +4922,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Supersonic
 
 === TRAINER_SCIENTIST_TRAVIS ===
-Name: [Travis]
+Name: TRAVIS
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4939,7 +4939,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCIENTIST_BRAYDON ===
-Name: [Braydon]
+Name: BRAYDON
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4960,7 +4960,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SCIENTIST_IVAN ===
-Name: [Ivan]
+Name: IVAN
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -4977,7 +4977,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BOSS_GIOVANNI ===
-Name: [Giovanni]
+Name: GIOVANNI
 Class: Boss Frlg
 Pic: Leader Giovanni Frlg
 Gender: Male
@@ -4998,7 +4998,7 @@ Level: 29
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_BOSS_GIOVANNI_2 ===
-Name: [Giovanni]
+Name: GIOVANNI
 Class: Boss Frlg
 Pic: Leader Giovanni Frlg
 Gender: Male
@@ -5023,7 +5023,7 @@ Level: 41
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_LEADER_GIOVANNI ===
-Name: [Giovanni]
+Name: GIOVANNI
 Class: Leader Frlg
 Pic: Leader Giovanni Frlg
 Gender: Male
@@ -5073,7 +5073,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Earthquake
 
 === TRAINER_TEAM_ROCKET_GRUNT ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5090,7 +5090,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_2 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5111,7 +5111,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_3 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5128,7 +5128,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_4 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5145,7 +5145,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_5 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5162,7 +5162,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_6 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5179,7 +5179,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_7 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5196,7 +5196,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_8 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5213,7 +5213,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_9 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5230,7 +5230,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_10 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5261,7 +5261,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Poison Gas
 
 === TRAINER_TEAM_ROCKET_GRUNT_11 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5286,7 +5286,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_12 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5311,7 +5311,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Poison Gas
 
 === TRAINER_TEAM_ROCKET_GRUNT_13 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5359,7 +5359,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_TEAM_ROCKET_GRUNT_14 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5380,7 +5380,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_15 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5397,7 +5397,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_16 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5418,7 +5418,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_17 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5439,7 +5439,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_18 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5456,7 +5456,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_19 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5477,7 +5477,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_20 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5494,7 +5494,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_21 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5519,7 +5519,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_22 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5536,7 +5536,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_23 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5553,7 +5553,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_24 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5582,7 +5582,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_25 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5603,7 +5603,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_26 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5620,7 +5620,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_27 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5641,7 +5641,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_28 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5654,7 +5654,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_29 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5667,7 +5667,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_30 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5684,7 +5684,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_31 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5705,7 +5705,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_32 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5746,7 +5746,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Supersonic
 
 === TRAINER_TEAM_ROCKET_GRUNT_33 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5763,7 +5763,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_34 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5780,7 +5780,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_35 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5805,7 +5805,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_36 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5826,7 +5826,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_37 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5847,7 +5847,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_38 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5868,7 +5868,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_39 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5881,7 +5881,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_40 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5910,7 +5910,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_41 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5931,7 +5931,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_COOLTRAINER_SAMUEL ===
-Name: [Samuel]
+Name: SAMUEL
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -5981,7 +5981,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Focus Energy
 
 === TRAINER_COOLTRAINER_GEORGE ===
-Name: [George]
+Name: GEORGE
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6031,7 +6031,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Take Down
 
 === TRAINER_COOLTRAINER_COLBY ===
-Name: [Colby]
+Name: COLBY
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6081,7 +6081,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Rain Dance
 
 === TRAINER_COOLTRAINER_PAUL ===
-Name: [Paul]
+Name: PAUL
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6131,7 +6131,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Disable
 
 === TRAINER_COOLTRAINER_ROLANDO ===
-Name: [Rolando]
+Name: ROLANDO
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6181,7 +6181,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Scary Face
 
 === TRAINER_COOLTRAINER_GILBERT ===
-Name: [Gilbert]
+Name: GILBERT
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6231,7 +6231,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tail Whip
 
 === TRAINER_COOLTRAINER_OWEN ===
-Name: [Owen]
+Name: OWEN
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6281,7 +6281,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tail Whip
 
 === TRAINER_COOLTRAINER_BERKE ===
-Name: [Berke]
+Name: BERKE
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6331,7 +6331,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Protect
 
 === TRAINER_COOLTRAINER_YUJI ===
-Name: [Yuji]
+Name: YUJI
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6381,7 +6381,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Growl
 
 === TRAINER_COOLTRAINER_WARREN ===
-Name: [Warren]
+Name: WARREN
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -6431,7 +6431,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Double Kick
 
 === TRAINER_COOLTRAINER_MARY ===
-Name: [Mary]
+Name: MARY
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6481,7 +6481,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leech Seed
 
 === TRAINER_COOLTRAINER_CAROLINE ===
-Name: [Caroline]
+Name: CAROLINE
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6531,7 +6531,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Poison Powder
 
 === TRAINER_COOLTRAINER_ALEXA ===
-Name: [Alexa]
+Name: ALEXA
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6581,7 +6581,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Minimize
 
 === TRAINER_COOLTRAINER_SHANNON ===
-Name: [Shannon]
+Name: SHANNON
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6631,7 +6631,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leech Life
 
 === TRAINER_COOLTRAINER_NAOMI ===
-Name: [Naomi]
+Name: NAOMI
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6681,7 +6681,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fire Spin
 
 === TRAINER_COOLTRAINER_BROOKE ===
-Name: [Brooke]
+Name: BROOKE
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6731,7 +6731,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Poison Powder
 
 === TRAINER_COOLTRAINER_AUSTINA ===
-Name: [Austina]
+Name: AUSTINA
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6781,7 +6781,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Peck
 
 === TRAINER_COOLTRAINER_JULIE ===
-Name: [Julie]
+Name: JULIE
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -6831,7 +6831,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Double Team
 
 === TRAINER_ELITE_FOUR_LORELEI ===
-Name: [Lorelei]
+Name: LORELEI
 Class: Elite Four Frlg
 Pic: Elite Four Lorelei Frlg
 Gender: Male
@@ -6882,7 +6882,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Body Slam
 
 === TRAINER_ELITE_FOUR_BRUNO ===
-Name: [Bruno]
+Name: BRUNO
 Class: Elite Four Frlg
 Pic: Elite Four Bruno Frlg
 Gender: Male
@@ -6933,7 +6933,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Rock Tomb
 
 === TRAINER_ELITE_FOUR_AGATHA ===
-Name: [Agatha]
+Name: AGATHA
 Class: Elite Four Frlg
 Pic: Elite Four Agatha Frlg
 Gender: Male
@@ -6984,7 +6984,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Nightmare
 
 === TRAINER_ELITE_FOUR_LANCE ===
-Name: [Lance]
+Name: LANCE
 Class: Elite Four Frlg
 Pic: Elite Four Lance Frlg
 Gender: Male
@@ -7035,7 +7035,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Wing Attack
 
 === TRAINER_LEADER_BROCK ===
-Name: [Brock]
+Name: BROCK
 Class: Leader Frlg
 Pic: Leader Brock Frlg
 Gender: Male
@@ -7057,7 +7057,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rock Tomb
 
 === TRAINER_LEADER_MISTY ===
-Name: [Misty]
+Name: MISTY
 Class: Leader Frlg
 Pic: Leader Misty Frlg
 Gender: Male
@@ -7083,7 +7083,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Water Pulse
 
 === TRAINER_LEADER_LT_SURGE ===
-Name: [Lt. Surge]
+Name: LT. SURGE
 Class: Leader Frlg
 Pic: Leader Lt Surge Frlg
 Gender: Male
@@ -7117,7 +7117,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Shock Wave
 
 === TRAINER_LEADER_ERIKA ===
-Name: [Erika]
+Name: ERIKA
 Class: Leader Frlg
 Pic: Leader Erika Frlg
 Gender: Male
@@ -7151,7 +7151,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Giga Drain
 
 === TRAINER_LEADER_KOGA ===
-Name: [Koga]
+Name: KOGA
 Class: Leader Frlg
 Pic: Leader Koga Frlg
 Gender: Male
@@ -7193,7 +7193,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Toxic
 
 === TRAINER_LEADER_BLAINE ===
-Name: [Blaine]
+Name: BLAINE
 Class: Leader Frlg
 Pic: Leader Blaine Frlg
 Gender: Male
@@ -7235,7 +7235,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Fire Blast
 
 === TRAINER_LEADER_SABRINA ===
-Name: [Sabrina]
+Name: SABRINA
 Class: Leader Frlg
 Pic: Leader Sabrina Frlg
 Gender: Male
@@ -7277,7 +7277,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Calm Mind
 
 === TRAINER_GENTLEMAN_THOMAS ===
-Name: [Thomas]
+Name: THOMAS
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -7294,7 +7294,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GENTLEMAN_ARTHUR ===
-Name: [Arthur]
+Name: ARTHUR
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -7311,7 +7311,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GENTLEMAN_TUCKER ===
-Name: [Tucker]
+Name: TUCKER
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -7324,7 +7324,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GENTLEMAN_NORTON ===
-Name: [Norton]
+Name: NORTON
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -7337,7 +7337,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GENTLEMAN_WALTER ===
-Name: [Walter]
+Name: WALTER
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -7354,7 +7354,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RIVAL_SS_ANNE_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7379,7 +7379,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RIVAL_SS_ANNE_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7404,7 +7404,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RIVAL_SS_ANNE_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7429,7 +7429,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7458,7 +7458,7 @@ Level: 25
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7487,7 +7487,7 @@ Level: 25
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7516,7 +7516,7 @@ Level: 25
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RIVAL_SILPH_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7545,7 +7545,7 @@ Level: 40
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_RIVAL_SILPH_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7574,7 +7574,7 @@ Level: 40
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_RIVAL_SILPH_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7603,7 +7603,7 @@ Level: 40
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_RIVAL_ROUTE22_LATE_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7660,7 +7660,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Rapid Spin
 
 === TRAINER_RIVAL_ROUTE22_LATE_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7717,7 +7717,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Synthesis
 
 === TRAINER_RIVAL_ROUTE22_LATE_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Rival Late Frlg
 Pic: Rival Late Frlg
 Gender: Male
@@ -7774,7 +7774,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Scary Face
 
 === TRAINER_CHAMPION_FIRST_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Champion Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -7833,7 +7833,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
 
 === TRAINER_CHAMPION_FIRST_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Champion Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -7892,7 +7892,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Growth
 
 === TRAINER_CHAMPION_FIRST_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Champion Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -7951,7 +7951,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Spin
 
 === TRAINER_CHANNELER_PATRICIA ===
-Name: [Patricia]
+Name: PATRICIA
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -7964,7 +7964,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_CARLY ===
-Name: [Carly]
+Name: CARLY
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -7977,7 +7977,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_HOPE ===
-Name: [Hope]
+Name: HOPE
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -7990,7 +7990,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_PAULA ===
-Name: [Paula]
+Name: PAULA
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8003,7 +8003,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_LAUREL ===
-Name: [Laurel]
+Name: LAUREL
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8020,7 +8020,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_JODY ===
-Name: [Jody]
+Name: JODY
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8033,7 +8033,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_TAMMY ===
-Name: [Tammy]
+Name: TAMMY
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8046,7 +8046,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_RUTH ===
-Name: [Ruth]
+Name: RUTH
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8059,7 +8059,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_KARINA ===
-Name: [Karina]
+Name: KARINA
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8072,7 +8072,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_JANAE ===
-Name: [Janae]
+Name: JANAE
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8085,7 +8085,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_ANGELICA ===
-Name: [Angelica]
+Name: ANGELICA
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8106,7 +8106,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_EMILIA ===
-Name: [Emilia]
+Name: EMILIA
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8119,7 +8119,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_JENNIFER ===
-Name: [Jennifer]
+Name: JENNIFER
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8132,7 +8132,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_AMANDA ===
-Name: [Amanda]
+Name: AMANDA
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8149,7 +8149,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_STACY ===
-Name: [Stacy]
+Name: STACY
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8162,7 +8162,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANNELER_TASHA ===
-Name: [Tasha]
+Name: TASHA
 Class: Channeler Frlg
 Pic: Channeler Frlg
 Gender: Male
@@ -8183,7 +8183,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_JEREMY ===
-Name: [Jeremy]
+Name: JEREMY
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -8200,7 +8200,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_ALMA ===
-Name: [Alma]
+Name: ALMA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8221,7 +8221,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_SUSIE ===
-Name: [Susie]
+Name: SUSIE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8250,7 +8250,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_VALERIE ===
-Name: [Valerie]
+Name: VALERIE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8267,7 +8267,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_GWEN ===
-Name: [Gwen]
+Name: GWEN
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8292,7 +8292,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIKER_VIRGIL ===
-Name: [Virgil]
+Name: VIRGIL
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -8325,7 +8325,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_CAMPER_FLINT ===
-Name: [Flint]
+Name: FLINT
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -8342,7 +8342,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_MISSY ===
-Name: [Missy]
+Name: MISSY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8359,7 +8359,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_IRENE ===
-Name: [Irene]
+Name: IRENE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8380,7 +8380,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_DANA ===
-Name: [Dana]
+Name: DANA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8401,7 +8401,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_ARIANA ===
-Name: [Ariana]
+Name: ARIANA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8426,7 +8426,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_LEAH ===
-Name: [Leah]
+Name: LEAH
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8443,7 +8443,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_JUSTIN ===
-Name: [Justin]
+Name: JUSTIN
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -8460,7 +8460,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_YAZMIN ===
-Name: [Yazmin]
+Name: YAZMIN
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8481,7 +8481,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_KINDRA ===
-Name: [Kindra]
+Name: KINDRA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8502,7 +8502,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_BECKY ===
-Name: [Becky]
+Name: BECKY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8519,7 +8519,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_CELIA ===
-Name: [Celia]
+Name: CELIA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -8532,7 +8532,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GENTLEMAN_BROOKS ===
-Name: [Brooks]
+Name: BROOKS
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -8545,7 +8545,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GENTLEMAN_LAMAR ===
-Name: [Lamar]
+Name: LAMAR
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -8562,7 +8562,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TWINS_ELI_ANNE ===
-Name: [Eli & Anne]
+Name: ELI & ANNE
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -8579,7 +8579,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_COOL_COUPLE_RAY_TYRA ===
-Name: [Ray & Tyra]
+Name: RAY & TYRA
 Class: Cool Couple Frlg
 Pic: Cool Couple Frlg
 Gender: Male
@@ -8604,7 +8604,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Poison Sting
 
 === TRAINER_YOUNG_COUPLE_GIA_JES ===
-Name: [Gia & Jes]
+Name: GIA & JES
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -8621,7 +8621,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TWINS_KIRI_JAN ===
-Name: [Kiri & Jan]
+Name: KIRI & JAN
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -8638,7 +8638,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CRUSH_KIN_RON_MYA ===
-Name: [Ron & Mya]
+Name: RON & MYA
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -8655,7 +8655,7 @@ Level: 29
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_YOUNG_COUPLE_LEA_JED ===
-Name: [Lea & Jed]
+Name: LEA & JED
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -8672,7 +8672,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SIS_AND_BRO_LIA_LUC ===
-Name: [Lia & Luc]
+Name: LIA & LUC
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -8689,7 +8689,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SIS_AND_BRO_LIL_IAN ===
-Name: [Lil & Ian]
+Name: LIL & IAN
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -8706,7 +8706,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_BEN_3 ===
-Name: [Ben]
+Name: BEN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8723,7 +8723,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_YOUNGSTER_BEN_4 ===
-Name: [Ben]
+Name: BEN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8740,7 +8740,7 @@ Level: 48
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_YOUNGSTER_CHAD_2 ===
-Name: [Chad]
+Name: CHAD
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8757,7 +8757,7 @@ Level: 20
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_LASS_RELI_2 ===
-Name: [Reli]
+Name: RELI
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -8774,7 +8774,7 @@ Level: 20
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_LASS_RELI_3 ===
-Name: [Reli]
+Name: RELI
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -8791,7 +8791,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_YOUNGSTER_TIMMY_2 ===
-Name: [Timmy]
+Name: TIMMY
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8812,7 +8812,7 @@ Level: 19
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_YOUNGSTER_TIMMY_3 ===
-Name: [Timmy]
+Name: TIMMY
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8833,7 +8833,7 @@ Level: 27
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_YOUNGSTER_TIMMY_4 ===
-Name: [Timmy]
+Name: TIMMY
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8854,7 +8854,7 @@ Level: 52
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_YOUNGSTER_CHAD_3 ===
-Name: [Chad]
+Name: CHAD
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8871,7 +8871,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_LASS_JANICE_2 ===
-Name: [Janice]
+Name: JANICE
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -8888,7 +8888,7 @@ Level: 20
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_LASS_JANICE_3 ===
-Name: [Janice]
+Name: JANICE
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -8905,7 +8905,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_YOUNGSTER_CHAD_4 ===
-Name: [Chad]
+Name: CHAD
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -8922,7 +8922,7 @@ Level: 48
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_HIKER_FRANKLIN_2 ===
-Name: [Franklin]
+Name: FRANKLIN
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -8939,7 +8939,7 @@ Level: 25
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_PKMN_PROF_PROF_OAK ===
-Name: [Prof. Oak]
+Name: PROF. OAK
 Class: Pkmn Prof Frlg
 Pic: Professor Oak Frlg
 Gender: Male
@@ -8952,7 +8952,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_42 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Male
@@ -8969,7 +8969,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PSYCHIC_JACLYN ===
-Name: [Jaclyn]
+Name: JACLYN
 Class: Psychic Frlg
 Pic: Psychic F Frlg
 Gender: Male
@@ -9002,7 +9002,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Reflect
 
 === TRAINER_CRUSH_GIRL_SHARON ===
-Name: [Sharon]
+Name: SHARON
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -9019,7 +9019,7 @@ Level: 37
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_TUBER_AMIRA ===
-Name: [Amira]
+Name: AMIRA
 Class: Tuber Frlg
 Pic: Tuber F Frlg
 Gender: Male
@@ -9040,7 +9040,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PKMN_BREEDER_ALIZE ===
-Name: [Alize]
+Name: ALIZE
 Class: Pkmn Breeder Frlg
 Pic: Pokemon Breeder Frlg
 Gender: Male
@@ -9061,7 +9061,7 @@ Level: 48
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_PKMN_RANGER_NICOLAS ===
-Name: [Nicolas]
+Name: NICOLAS
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger M Frlg
 Gender: Male
@@ -9087,7 +9087,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Stun Spore
 
 === TRAINER_PKMN_RANGER_MADELINE ===
-Name: [Madeline]
+Name: MADELINE
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger F Frlg
 Gender: Male
@@ -9113,7 +9113,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Stun Spore
 
 === TRAINER_AROMA_LADY_NIKKI ===
-Name: [Nikki]
+Name: NIKKI
 Class: Aroma Lady Frlg
 Pic: Aroma Lady Frlg
 Gender: Male
@@ -9130,7 +9130,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RUIN_MANIAC_STANLY ===
-Name: [Stanly]
+Name: STANLY
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -9151,7 +9151,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LADY_JACKI ===
-Name: [Jacki]
+Name: JACKI
 Class: Lady Frlg
 Pic: Lady Frlg
 Gender: Male
@@ -9169,7 +9169,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PAINTER_DAISY ===
-Name: [Daisy]
+Name: DAISY
 Class: Painter Frlg
 Pic: Painter Frlg
 Gender: Male
@@ -9186,7 +9186,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Mega Punch
 
 === TRAINER_BIKER_GOON ===
-Name: [Goon]
+Name: GOON
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -9211,7 +9211,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sludge
 
 === TRAINER_BIKER_GOON_2 ===
-Name: [Goon]
+Name: GOON
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -9228,7 +9228,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_BIKER_GOON_3 ===
-Name: [Goon]
+Name: GOON
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -9241,7 +9241,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_ANTHONY ===
-Name: [Anthony]
+Name: ANTHONY
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -9258,7 +9258,7 @@ Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_CHARLIE ===
-Name: [Charlie]
+Name: CHARLIE
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -9279,7 +9279,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TWINS_ELI_ANNE_2 ===
-Name: [Eli & Anne]
+Name: ELI & ANNE
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -9296,7 +9296,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_YOUNGSTER_JOHNSON ===
-Name: [Johnson]
+Name: JOHNSON
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -9317,7 +9317,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIKER_RICARDO ===
-Name: [Ricardo]
+Name: RICARDO
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -9350,7 +9350,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Pound
 
 === TRAINER_BIKER_JAREN ===
-Name: [Jaren]
+Name: JAREN
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -9367,7 +9367,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_43 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -9384,7 +9384,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_44 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -9409,7 +9409,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_45 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -9430,7 +9430,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_46 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -9451,7 +9451,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_47 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -9472,7 +9472,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_48 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -9489,7 +9489,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_ADMIN ===
-Name: [Admin]
+Name: ADMIN
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Male
@@ -9523,7 +9523,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Stun Spore
 
 === TRAINER_TEAM_ROCKET_ADMIN_2 ===
-Name: [Admin]
+Name: ADMIN
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -9557,7 +9557,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Shadow Ball
 
 === TRAINER_SCIENTIST_GIDEON ===
-Name: [Gideon]
+Name: GIDEON
 Class: Scientist Frlg
 Pic: Scientist Frlg
 Gender: Male
@@ -9606,7 +9606,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Psybeam
 
 === TRAINER_SWIMMER_FEMALE_AMARA ===
-Name: [Amara]
+Name: AMARA
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -9627,7 +9627,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_MARIA ===
-Name: [Maria]
+Name: MARIA
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -9644,7 +9644,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_ABIGAIL ===
-Name: [Abigail]
+Name: ABIGAIL
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -9665,7 +9665,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_FINN ===
-Name: [Finn]
+Name: FINN
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -9678,7 +9678,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_GARRETT ===
-Name: [Garrett]
+Name: GARRETT
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -9699,7 +9699,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_TOMMY ===
-Name: [Tommy]
+Name: TOMMY
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -9728,7 +9728,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CRUSH_GIRL_TANYA ===
-Name: [Tanya]
+Name: TANYA
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -9745,7 +9745,7 @@ Level: 38
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_BLACK_BELT_SHEA ===
-Name: [Shea]
+Name: SHEA
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -9762,7 +9762,7 @@ Level: 38
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLACK_BELT_HUGH ===
-Name: [Hugh]
+Name: HUGH
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -9779,7 +9779,7 @@ Level: 37
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CAMPER_BRYCE ===
-Name: [Bryce]
+Name: BRYCE
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -9800,7 +9800,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_CLAIRE ===
-Name: [Claire]
+Name: CLAIRE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -9825,7 +9825,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CRUSH_KIN_MIK_KIA ===
-Name: [Mik & Kia]
+Name: MIK & KIA
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -9842,7 +9842,7 @@ Level: 39
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_AROMA_LADY_VIOLET ===
-Name: [Violet]
+Name: VIOLET
 Class: Aroma Lady Frlg
 Pic: Aroma Lady Frlg
 Gender: Male
@@ -9863,7 +9863,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TUBER_ALEXIS ===
-Name: [Alexis]
+Name: ALEXIS
 Class: Tuber Frlg
 Pic: Tuber F Frlg
 Gender: Male
@@ -9888,7 +9888,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TWINS_JOY_MEG ===
-Name: [Joy & Meg]
+Name: JOY & MEG
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -9905,7 +9905,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_TISHA ===
-Name: [Tisha]
+Name: TISHA
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -9918,7 +9918,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PAINTER_CELINA ===
-Name: [Celina]
+Name: CELINA
 Class: Painter Frlg
 Pic: Painter Frlg
 Gender: Male
@@ -9935,7 +9935,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Bounce
 
 === TRAINER_PAINTER_RAYNA ===
-Name: [Rayna]
+Name: RAYNA
 Class: Painter Frlg
 Pic: Painter Frlg
 Gender: Male
@@ -9952,7 +9952,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Self Destruct
 
 === TRAINER_LADY_GILLIAN ===
-Name: [Gillian]
+Name: GILLIAN
 Class: Lady Frlg
 Pic: Lady Frlg
 Gender: Male
@@ -9974,7 +9974,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_DESTIN ===
-Name: [Destin]
+Name: DESTIN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -9991,7 +9991,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_TOBY ===
-Name: [Toby]
+Name: TOBY
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -10012,7 +10012,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_49 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -10033,7 +10033,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_50 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -10058,7 +10058,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Self Destruct
 
 === TRAINER_TEAM_ROCKET_GRUNT_51 ===
-Name: [Grunt]
+Name: GRUNT
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Male
@@ -10079,7 +10079,7 @@ Level: 48
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_BIRD_KEEPER_MILO ===
-Name: [Milo]
+Name: MILO
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -10096,7 +10096,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_CHAZ ===
-Name: [Chaz]
+Name: CHAZ
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -10113,7 +10113,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_HAROLD ===
-Name: [Harold]
+Name: HAROLD
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -10130,7 +10130,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FISHERMAN_TYLOR ===
-Name: [Tylor]
+Name: TYLOR
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -10147,7 +10147,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_MYMO ===
-Name: [Mymo]
+Name: MYMO
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -10164,7 +10164,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_NICOLE ===
-Name: [Nicole]
+Name: NICOLE
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -10177,7 +10177,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SIS_AND_BRO_AVA_GEB ===
-Name: [Ava & Geb]
+Name: AVA & GEB
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -10194,7 +10194,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_AROMA_LADY_ROSE ===
-Name: [Rose]
+Name: ROSE
 Class: Aroma Lady Frlg
 Pic: Aroma Lady Frlg
 Gender: Male
@@ -10211,7 +10211,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_MALE_SAMIR ===
-Name: [Samir]
+Name: SAMIR
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -10224,7 +10224,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SWIMMER_FEMALE_DENISE ===
-Name: [Denise]
+Name: DENISE
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -10241,7 +10241,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TWINS_MIU_MIA ===
-Name: [Miu & Mia]
+Name: MIU & MIA
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -10258,7 +10258,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_EARL ===
-Name: [Earl]
+Name: EARL
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -10275,7 +10275,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RUIN_MANIAC_FOSTER ===
-Name: [Foster]
+Name: FOSTER
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -10288,7 +10288,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RUIN_MANIAC_LARRY ===
-Name: [Larry]
+Name: LARRY
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -10305,7 +10305,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HIKER_DARYL ===
-Name: [Daryl]
+Name: DARYL
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -10318,7 +10318,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_POKEMANIAC_HECTOR ===
-Name: [Hector]
+Name: HECTOR
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -10335,7 +10335,7 @@ Level: 49
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_PSYCHIC_DARIO ===
-Name: [Dario]
+Name: DARIO
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -10352,7 +10352,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Agility
 
 === TRAINER_PSYCHIC_RODETTE ===
-Name: [Rodette]
+Name: RODETTE
 Class: Psychic Frlg
 Pic: Psychic F Frlg
 Gender: Male
@@ -10385,7 +10385,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Future Sight
 
 === TRAINER_AROMA_LADY_MIAH ===
-Name: [Miah]
+Name: MIAH
 Class: Aroma Lady Frlg
 Pic: Aroma Lady Frlg
 Gender: Male
@@ -10402,7 +10402,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNG_COUPLE_EVE_JON ===
-Name: [Eve & Jon]
+Name: EVE & JON
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -10419,7 +10419,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUGGLER_MASON ===
-Name: [Mason]
+Name: MASON
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -10460,7 +10460,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Explosion
 
 === TRAINER_CRUSH_GIRL_CYNDY ===
-Name: [Cyndy]
+Name: CYNDY
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -10481,7 +10481,7 @@ Level: 48
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_CRUSH_GIRL_JOCELYN ===
-Name: [Jocelyn]
+Name: JOCELYN
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -10498,7 +10498,7 @@ Level: 38
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_TAMER_EVAN ===
-Name: [Evan]
+Name: EVAN
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -10519,7 +10519,7 @@ Level: 49
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_POKEMANIAC_MARK_2 ===
-Name: [Mark]
+Name: MARK
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -10536,7 +10536,7 @@ Level: 33
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_PKMN_RANGER_LOGAN ===
-Name: [Logan]
+Name: LOGAN
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger M Frlg
 Gender: Male
@@ -10562,7 +10562,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Hypnosis
 
 === TRAINER_PKMN_RANGER_JACKSON ===
-Name: [Jackson]
+Name: JACKSON
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger M Frlg
 Gender: Male
@@ -10596,7 +10596,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Stomp
 
 === TRAINER_PKMN_RANGER_BETH ===
-Name: [Beth]
+Name: BETH
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger F Frlg
 Gender: Male
@@ -10618,7 +10618,7 @@ Level: 38
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_PKMN_RANGER_KATELYN ===
-Name: [Katelyn]
+Name: KATELYN
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger F Frlg
 Gender: Male
@@ -10636,7 +10636,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Soft Boiled
 
 === TRAINER_COOLTRAINER_LEROY ===
-Name: [Leroy]
+Name: LEROY
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -10686,7 +10686,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Rest
 
 === TRAINER_COOLTRAINER_MICHELLE ===
-Name: [Michelle]
+Name: MICHELLE
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -10736,7 +10736,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Odor Sleuth
 
 === TRAINER_COOL_COUPLE_LEX_NYA ===
-Name: [Lex & Nya]
+Name: LEX & NYA
 Class: Cool Couple Frlg
 Pic: Cool Couple Frlg
 Gender: Male
@@ -10762,7 +10762,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Swagger
 
 === TRAINER_RUIN_MANIAC_BRANDON ===
-Name: [Brandon]
+Name: BRANDON
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -10775,7 +10775,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RUIN_MANIAC_BENJAMIN ===
-Name: [Benjamin]
+Name: BENJAMIN
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -10808,7 +10808,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Self Destruct
 
 === TRAINER_PAINTER_EDNA ===
-Name: [Edna]
+Name: EDNA
 Class: Painter Frlg
 Pic: Painter Frlg
 Gender: Male
@@ -10825,7 +10825,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Quick Attack
 
 === TRAINER_GENTLEMAN_CLIFFORD ===
-Name: [Clifford]
+Name: CLIFFORD
 Class: Gentleman Frlg
 Pic: Gentleman Frlg
 Gender: Male
@@ -10842,7 +10842,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LADY_SELPHY ===
-Name: [Selphy]
+Name: SELPHY
 Class: Lady Frlg
 Pic: Lady Frlg
 Gender: Male
@@ -10868,7 +10868,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Taunt
 
 === TRAINER_RUIN_MANIAC_LAWSON ===
-Name: [Lawson]
+Name: LAWSON
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -10889,7 +10889,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PSYCHIC_LAURA ===
-Name: [Laura]
+Name: LAURA
 Class: Psychic Frlg
 Pic: Psychic F Frlg
 Gender: Male
@@ -10910,7 +10910,7 @@ Level: 49
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_PKMN_BREEDER_BETHANY ===
-Name: [Bethany]
+Name: BETHANY
 Class: Pkmn Breeder Frlg
 Pic: Pokemon Breeder Frlg
 Gender: Male
@@ -10923,7 +10923,7 @@ Level: 50
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_PKMN_BREEDER_ALLISON ===
-Name: [Allison]
+Name: ALLISON
 Class: Pkmn Breeder Frlg
 Pic: Pokemon Breeder Frlg
 Gender: Male
@@ -10944,7 +10944,7 @@ Level: 48
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BUG_CATCHER_GARRET ===
-Name: [Garret]
+Name: GARRET
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -10957,7 +10957,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_JONAH ===
-Name: [Jonah]
+Name: JONAH
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -10982,7 +10982,7 @@ Level: 47
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BUG_CATCHER_VANCE ===
-Name: [Vance]
+Name: VANCE
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -10999,7 +10999,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_NASH ===
-Name: [Nash]
+Name: NASH
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -11020,7 +11020,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YOUNGSTER_CORDELL ===
-Name: [Cordell]
+Name: CORDELL
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -11037,7 +11037,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_DALIA ===
-Name: [Dalia]
+Name: DALIA
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -11062,7 +11062,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LASS_JOANA ===
-Name: [Joana]
+Name: JOANA
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -11075,7 +11075,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMPER_RILEY ===
-Name: [Riley]
+Name: RILEY
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11092,7 +11092,7 @@ Level: 50
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_MARCY ===
-Name: [Marcy]
+Name: MARCY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11113,7 +11113,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RUIN_MANIAC_LAYTON ===
-Name: [Layton]
+Name: LAYTON
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -11134,7 +11134,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PICNICKER_KELSEY_2 ===
-Name: [Kelsey]
+Name: KELSEY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11151,7 +11151,7 @@ Level: 21
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_PICNICKER_KELSEY_3 ===
-Name: [Kelsey]
+Name: KELSEY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11168,7 +11168,7 @@ Level: 29
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_PICNICKER_KELSEY_4 ===
-Name: [Kelsey]
+Name: KELSEY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11185,7 +11185,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CAMPER_RICKY_2 ===
-Name: [Ricky]
+Name: RICKY
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11198,7 +11198,7 @@ Level: 22
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_CAMPER_RICKY_3 ===
-Name: [Ricky]
+Name: RICKY
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11211,7 +11211,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_CAMPER_RICKY_4 ===
-Name: [Ricky]
+Name: RICKY
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11224,7 +11224,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_CAMPER_JEFF_2 ===
-Name: [Jeff]
+Name: JEFF
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11241,7 +11241,7 @@ Level: 21
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_CAMPER_JEFF_3 ===
-Name: [Jeff]
+Name: JEFF
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11258,7 +11258,7 @@ Level: 29
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_CAMPER_JEFF_4 ===
-Name: [Jeff]
+Name: JEFF
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11275,7 +11275,7 @@ Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_PICNICKER_ISABELLE_2 ===
-Name: [Isabelle]
+Name: ISABELLE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11296,7 +11296,7 @@ Level: 18
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_PICNICKER_ISABELLE_3 ===
-Name: [Isabelle]
+Name: ISABELLE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11317,7 +11317,7 @@ Level: 26
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_PICNICKER_ISABELLE_4 ===
-Name: [Isabelle]
+Name: ISABELLE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11338,7 +11338,7 @@ Level: 50
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_YOUNGSTER_YASU_2 ===
-Name: [Yasu]
+Name: YASU
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -11359,7 +11359,7 @@ Level: 22
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_YOUNGSTER_YASU_3 ===
-Name: [Yasu]
+Name: YASU
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -11380,7 +11380,7 @@ Level: 47
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_ENGINEER_BERNIE_2 ===
-Name: [Bernie]
+Name: BERNIE
 Class: Engineer Frlg
 Pic: Engineer Frlg
 Gender: Male
@@ -11401,7 +11401,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_GAMER_DARIAN_2 ===
-Name: [Darian]
+Name: DARIAN
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -11418,7 +11418,7 @@ Level: 29
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_CAMPER_CHRIS_2 ===
-Name: [Chris]
+Name: CHRIS
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11435,7 +11435,7 @@ Level: 24
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_CAMPER_CHRIS_3 ===
-Name: [Chris]
+Name: CHRIS
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11452,7 +11452,7 @@ Level: 29
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_CAMPER_CHRIS_4 ===
-Name: [Chris]
+Name: CHRIS
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -11469,7 +11469,7 @@ Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_PICNICKER_ALICIA_2 ===
-Name: [Alicia]
+Name: ALICIA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11482,7 +11482,7 @@ Level: 25
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_PICNICKER_ALICIA_3 ===
-Name: [Alicia]
+Name: ALICIA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11495,7 +11495,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_PICNICKER_ALICIA_4 ===
-Name: [Alicia]
+Name: ALICIA
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11508,7 +11508,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_HIKER_JEREMY_2 ===
-Name: [Jeremy]
+Name: JEREMY
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -11525,7 +11525,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_POKEMANIAC_MARK_3 ===
-Name: [Mark]
+Name: MARK
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -11542,7 +11542,7 @@ Level: 54
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_POKEMANIAC_HERMAN_2 ===
-Name: [Herman]
+Name: HERMAN
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -11559,7 +11559,7 @@ Level: 29
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_POKEMANIAC_HERMAN_3 ===
-Name: [Herman]
+Name: HERMAN
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -11576,7 +11576,7 @@ Level: 54
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_HIKER_TRENT_2 ===
-Name: [Trent]
+Name: TRENT
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -11593,7 +11593,7 @@ Level: 31
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_LASS_MEGAN_2 ===
-Name: [Megan]
+Name: MEGAN
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -11622,7 +11622,7 @@ Level: 22
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_LASS_MEGAN_3 ===
-Name: [Megan]
+Name: MEGAN
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -11651,7 +11651,7 @@ Level: 48
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SUPER_NERD_GLENN_2 ===
-Name: [Glenn]
+Name: GLENN
 Class: Super Nerd Frlg
 Pic: Super Nerd Frlg
 Gender: Male
@@ -11672,7 +11672,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_GAMER_RICH_2 ===
-Name: [Rich]
+Name: RICH
 Class: Gamer Frlg
 Pic: Gamer Frlg
 Gender: Male
@@ -11689,7 +11689,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BIKER_JAREN_2 ===
-Name: [Jaren]
+Name: JAREN
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -11706,7 +11706,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_FISHERMAN_ELLIOT_2 ===
-Name: [Elliot]
+Name: ELLIOT
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -11731,7 +11731,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_ROCKER_LUCA_2 ===
-Name: [Luca]
+Name: LUCA
 Class: Rocker Frlg
 Pic: Rocker Frlg
 Gender: Male
@@ -11748,7 +11748,7 @@ Level: 33
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BEAUTY_SHEILA_2 ===
-Name: [Sheila]
+Name: SHEILA
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -11765,7 +11765,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_BIRD_KEEPER_ROBERT_2 ===
-Name: [Robert]
+Name: ROBERT
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -11790,7 +11790,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BIRD_KEEPER_ROBERT_3 ===
-Name: [Robert]
+Name: ROBERT
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -11815,7 +11815,7 @@ Level: 47
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_PICNICKER_SUSIE_2 ===
-Name: [Susie]
+Name: SUSIE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11844,7 +11844,7 @@ Level: 27
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_PICNICKER_SUSIE_3 ===
-Name: [Susie]
+Name: SUSIE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11873,7 +11873,7 @@ Level: 47
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_PICNICKER_SUSIE_4 ===
-Name: [Susie]
+Name: SUSIE
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -11902,7 +11902,7 @@ Level: 52
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_BIKER_LUKAS_2 ===
-Name: [Lukas]
+Name: LUKAS
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -11927,7 +11927,7 @@ Level: 47
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_BIRD_KEEPER_BENNY_2 ===
-Name: [Benny]
+Name: BENNY
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -11944,7 +11944,7 @@ Level: 32
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BIRD_KEEPER_BENNY_3 ===
-Name: [Benny]
+Name: BENNY
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -11961,7 +11961,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_BIRD_KEEPER_MARLON_2 ===
-Name: [Marlon]
+Name: MARLON
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -11982,7 +11982,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BIRD_KEEPER_MARLON_3 ===
-Name: [Marlon]
+Name: MARLON
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12003,7 +12003,7 @@ Level: 48
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_BEAUTY_GRACE_2 ===
-Name: [Grace]
+Name: GRACE
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Male
@@ -12020,7 +12020,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_BIRD_KEEPER_CHESTER_2 ===
-Name: [Chester]
+Name: CHESTER
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12041,7 +12041,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BIRD_KEEPER_CHESTER_3 ===
-Name: [Chester]
+Name: CHESTER
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12062,7 +12062,7 @@ Level: 48
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_PICNICKER_BECKY_2 ===
-Name: [Becky]
+Name: BECKY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -12079,7 +12079,7 @@ Level: 32
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_PICNICKER_BECKY_3 ===
-Name: [Becky]
+Name: BECKY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -12096,7 +12096,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_PICNICKER_BECKY_4 ===
-Name: [Becky]
+Name: BECKY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -12113,7 +12113,7 @@ Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_CRUSH_KIN_RON_MYA_2 ===
-Name: [Ron & Mya]
+Name: RON & MYA
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -12130,7 +12130,7 @@ Level: 33
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_CRUSH_KIN_RON_MYA_3 ===
-Name: [Ron & Mya]
+Name: RON & MYA
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -12147,7 +12147,7 @@ Level: 51
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_CRUSH_KIN_RON_MYA_4 ===
-Name: [Ron & Mya]
+Name: RON & MYA
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -12164,7 +12164,7 @@ Level: 56
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BIKER_RUBEN_2 ===
-Name: [Ruben]
+Name: RUBEN
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -12185,7 +12185,7 @@ Level: 48
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CUE_BALL_CAMRON_2 ===
-Name: [Camron]
+Name: CAMRON
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -12202,7 +12202,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_BIKER_JAXON_2 ===
-Name: [Jaxon]
+Name: JAXON
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -12219,7 +12219,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CUE_BALL_ISAIAH_2 ===
-Name: [Isaiah]
+Name: ISAIAH
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -12236,7 +12236,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CUE_BALL_COREY_2 ===
-Name: [Corey]
+Name: COREY
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male
@@ -12253,7 +12253,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_BIRD_KEEPER_JACOB_2 ===
-Name: [Jacob]
+Name: JACOB
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12278,7 +12278,7 @@ Level: 28
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BIRD_KEEPER_JACOB_3 ===
-Name: [Jacob]
+Name: JACOB
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12303,7 +12303,7 @@ Level: 47
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SWIMMER_FEMALE_ALICE_2 ===
-Name: [Alice]
+Name: ALICE
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -12320,7 +12320,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SWIMMER_MALE_DARRIN_2 ===
-Name: [Darrin]
+Name: DARRIN
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -12345,7 +12345,7 @@ Level: 52
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_PICNICKER_MISSY_2 ===
-Name: [Missy]
+Name: MISSY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -12362,7 +12362,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_PICNICKER_MISSY_3 ===
-Name: [Missy]
+Name: MISSY
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -12379,7 +12379,7 @@ Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_FISHERMAN_WADE_2 ===
-Name: [Wade]
+Name: WADE
 Class: Fisherman Frlg
 Pic: Fisherman Frlg
 Gender: Male
@@ -12412,7 +12412,7 @@ Level: 47
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SWIMMER_MALE_JACK_2 ===
-Name: [Jack]
+Name: JACK
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -12425,7 +12425,7 @@ Level: 50
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SIS_AND_BRO_LIL_IAN_2 ===
-Name: [Lil & Ian]
+Name: LIL & IAN
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -12442,7 +12442,7 @@ Level: 50
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SIS_AND_BRO_LIL_IAN_3 ===
-Name: [Lil & Ian]
+Name: LIL & IAN
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -12459,7 +12459,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_SWIMMER_MALE_FINN_2 ===
-Name: [Finn]
+Name: FINN
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -12472,7 +12472,7 @@ Level: 50
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CRUSH_GIRL_SHARON_2 ===
-Name: [Sharon]
+Name: SHARON
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -12489,7 +12489,7 @@ Level: 50
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_CRUSH_GIRL_SHARON_3 ===
-Name: [Sharon]
+Name: SHARON
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -12506,7 +12506,7 @@ Level: 55
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_CRUSH_GIRL_TANYA_2 ===
-Name: [Tanya]
+Name: TANYA
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -12523,7 +12523,7 @@ Level: 50
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_CRUSH_GIRL_TANYA_3 ===
-Name: [Tanya]
+Name: TANYA
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -12540,7 +12540,7 @@ Level: 55
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BLACK_BELT_SHEA_2 ===
-Name: [Shea]
+Name: SHEA
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -12557,7 +12557,7 @@ Level: 50
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 
 === TRAINER_BLACK_BELT_SHEA_3 ===
-Name: [Shea]
+Name: SHEA
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -12574,7 +12574,7 @@ Level: 55
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
 === TRAINER_BLACK_BELT_HUGH_2 ===
-Name: [Hugh]
+Name: HUGH
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -12591,7 +12591,7 @@ Level: 50
 IVs: 21 HP / 21 Atk / 21 Def / 21 SpA / 21 SpD / 21 Spe
 
 === TRAINER_BLACK_BELT_HUGH_3 ===
-Name: [Hugh]
+Name: HUGH
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -12608,7 +12608,7 @@ Level: 55
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
 === TRAINER_CRUSH_KIN_MIK_KIA_2 ===
-Name: [Mik & Kia]
+Name: MIK & KIA
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -12625,7 +12625,7 @@ Level: 51
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_CRUSH_KIN_MIK_KIA_3 ===
-Name: [Mik & Kia]
+Name: MIK & KIA
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -12642,7 +12642,7 @@ Level: 56
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_TUBER_AMIRA_2 ===
-Name: [Amira]
+Name: AMIRA
 Class: Tuber Frlg
 Pic: Tuber F Frlg
 Gender: Male
@@ -12663,7 +12663,7 @@ Level: 47
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_TWINS_JOY_MEG_2 ===
-Name: [Joy & Meg]
+Name: JOY & MEG
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -12680,7 +12680,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_PAINTER_RAYNA_2 ===
-Name: [Rayna]
+Name: RAYNA
 Class: Painter Frlg
 Pic: Painter Frlg
 Gender: Male
@@ -12697,7 +12697,7 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Self Destruct
 
 === TRAINER_YOUNGSTER_DESTIN_2 ===
-Name: [Destin]
+Name: DESTIN
 Class: Youngster Frlg
 Pic: Youngster Frlg
 Gender: Male
@@ -12714,7 +12714,7 @@ Level: 53
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_PKMN_BREEDER_ALIZE_2 ===
-Name: [Alize]
+Name: ALIZE
 Class: Pkmn Breeder Frlg
 Pic: Pokemon Breeder Frlg
 Gender: Male
@@ -12735,7 +12735,7 @@ Level: 53
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_YOUNG_COUPLE_GIA_JES_2 ===
-Name: [Gia & Jes]
+Name: GIA & JES
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -12752,7 +12752,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_YOUNG_COUPLE_GIA_JES_3 ===
-Name: [Gia & Jes]
+Name: GIA & JES
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -12769,7 +12769,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_BIRD_KEEPER_MILO_2 ===
-Name: [Milo]
+Name: MILO
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12786,7 +12786,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_BIRD_KEEPER_CHAZ_2 ===
-Name: [Chaz]
+Name: CHAZ
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12803,7 +12803,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_BIRD_KEEPER_HAROLD_2 ===
-Name: [Harold]
+Name: HAROLD
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -12820,7 +12820,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_SWIMMER_FEMALE_NICOLE_2 ===
-Name: [Nicole]
+Name: NICOLE
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -12833,7 +12833,7 @@ Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_PSYCHIC_JACLYN_2 ===
-Name: [Jaclyn]
+Name: JACLYN
 Class: Psychic Frlg
 Pic: Psychic F Frlg
 Gender: Male
@@ -12866,7 +12866,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Reflect
 
 === TRAINER_SWIMMER_MALE_SAMIR_2 ===
-Name: [Samir]
+Name: SAMIR
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -12879,7 +12879,7 @@ Level: 55
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_HIKER_EARL_2 ===
-Name: [Earl]
+Name: EARL
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -12896,7 +12896,7 @@ Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_RUIN_MANIAC_LARRY_2 ===
-Name: [Larry]
+Name: LARRY
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -12913,7 +12913,7 @@ Level: 54
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_POKEMANIAC_HECTOR_2 ===
-Name: [Hector]
+Name: HECTOR
 Class: Pokemaniac Frlg
 Pic: Pokemaniac Frlg
 Gender: Male
@@ -12930,7 +12930,7 @@ Level: 55
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_PSYCHIC_DARIO_2 ===
-Name: [Dario]
+Name: DARIO
 Class: Psychic Frlg
 Pic: Psychic M Frlg
 Gender: Male
@@ -12947,7 +12947,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Agility
 
 === TRAINER_PSYCHIC_RODETTE_2 ===
-Name: [Rodette]
+Name: RODETTE
 Class: Psychic Frlg
 Pic: Psychic F Frlg
 Gender: Male
@@ -12980,7 +12980,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Future Sight
 
 === TRAINER_JUGGLER_MASON_2 ===
-Name: [Mason]
+Name: MASON
 Class: Juggler Frlg
 Pic: Juggler Frlg
 Gender: Male
@@ -13005,7 +13005,7 @@ Level: 52
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_PKMN_RANGER_NICOLAS_2 ===
-Name: [Nicolas]
+Name: NICOLAS
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger M Frlg
 Gender: Male
@@ -13031,7 +13031,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Slam
 
 === TRAINER_PKMN_RANGER_MADELINE_2 ===
-Name: [Madeline]
+Name: MADELINE
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger F Frlg
 Gender: Male
@@ -13057,7 +13057,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Stun Spore
 
 === TRAINER_CRUSH_GIRL_CYNDY_2 ===
-Name: [Cyndy]
+Name: CYNDY
 Class: Crush Girl Frlg
 Pic: Crush Girl Frlg
 Gender: Male
@@ -13078,7 +13078,7 @@ Level: 54
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_TAMER_EVAN_2 ===
-Name: [Evan]
+Name: EVAN
 Class: Tamer Frlg
 Pic: Tamer Frlg
 Gender: Male
@@ -13099,7 +13099,7 @@ Level: 55
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 
 === TRAINER_PKMN_RANGER_JACKSON_2 ===
-Name: [Jackson]
+Name: JACKSON
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger M Frlg
 Gender: Male
@@ -13133,7 +13133,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Stomp
 
 === TRAINER_PKMN_RANGER_KATELYN_2 ===
-Name: [Katelyn]
+Name: KATELYN
 Class: Pkmn Ranger Frlg
 Pic: Pokemon Ranger F Frlg
 Gender: Male
@@ -13151,7 +13151,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Soft Boiled
 
 === TRAINER_COOLTRAINER_LEROY_2 ===
-Name: [Leroy]
+Name: LEROY
 Class: Cooltrainer Frlg
 Pic: Cooltrainer M Frlg
 Gender: Male
@@ -13201,7 +13201,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Rest
 
 === TRAINER_COOLTRAINER_MICHELLE_2 ===
-Name: [Michelle]
+Name: MICHELLE
 Class: Cooltrainer Frlg
 Pic: Cooltrainer F Frlg
 Gender: Male
@@ -13251,7 +13251,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Odor Sleuth
 
 === TRAINER_COOL_COUPLE_LEX_NYA_2 ===
-Name: [Lex & Nya]
+Name: LEX & NYA
 Class: Cool Couple Frlg
 Pic: Cool Couple Frlg
 Gender: Male
@@ -13277,7 +13277,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Swagger
 
 === TRAINER_BUG_CATCHER_COLTON_2 ===
-Name: [Colton]
+Name: COLTON
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -13298,7 +13298,7 @@ Level: 19
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_BUG_CATCHER_COLTON_3 ===
-Name: [Colton]
+Name: COLTON
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -13319,7 +13319,7 @@ Level: 27
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_BUG_CATCHER_COLTON_4 ===
-Name: [Colton]
+Name: COLTON
 Class: Bug Catcher Frlg
 Pic: Bug Catcher Frlg
 Gender: Male
@@ -13340,7 +13340,7 @@ Level: 51
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_SWIMMER_MALE_MATTHEW_2 ===
-Name: [Matthew]
+Name: MATTHEW
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -13357,7 +13357,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SWIMMER_MALE_TONY_2 ===
-Name: [Tony]
+Name: TONY
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -13374,7 +13374,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_SWIMMER_FEMALE_MELISSA_2 ===
-Name: [Melissa]
+Name: MELISSA
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Male
@@ -13391,7 +13391,7 @@ Level: 49
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_ELITE_FOUR_LORELEI_2 ===
-Name: [Lorelei]
+Name: LORELEI
 Class: Elite Four Frlg
 Pic: Elite Four Lorelei Frlg
 Gender: Male
@@ -13442,7 +13442,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder
 
 === TRAINER_ELITE_FOUR_BRUNO_2 ===
-Name: [Bruno]
+Name: BRUNO
 Class: Elite Four Frlg
 Pic: Elite Four Bruno Frlg
 Gender: Male
@@ -13493,7 +13493,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_ELITE_FOUR_AGATHA_2 ===
-Name: [Agatha]
+Name: AGATHA
 Class: Elite Four Frlg
 Pic: Elite Four Agatha Frlg
 Gender: Male
@@ -13544,7 +13544,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sludge Bomb
 
 === TRAINER_ELITE_FOUR_LANCE_2 ===
-Name: [Lance]
+Name: LANCE
 Class: Elite Four Frlg
 Pic: Elite Four Lance Frlg
 Gender: Male
@@ -13595,7 +13595,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 
 === TRAINER_CHAMPION_REMATCH_SQUIRTLE ===
-Name: [Terry]
+Name: TERRY
 Class: Champion Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -13654,7 +13654,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rain Dance
 
 === TRAINER_CHAMPION_REMATCH_BULBASAUR ===
-Name: [Terry]
+Name: TERRY
 Class: Champion Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -13713,7 +13713,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sunny Day
 
 === TRAINER_CHAMPION_REMATCH_CHARMANDER ===
-Name: [Terry]
+Name: TERRY
 Class: Champion Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -13772,7 +13772,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_CUE_BALL_PAXTON ===
-Name: [Paxton]
+Name: PAXTON
 Class: Cue Ball Frlg
 Pic: Cue Ball Frlg
 Gender: Male

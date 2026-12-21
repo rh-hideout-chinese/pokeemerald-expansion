@@ -565,7 +565,7 @@ static const struct WindowTemplate sSummaryTemplate[] =
         .bg = 0,
         .tilemapLeft = 18,
         .tilemapTop = 2,
-        .width = 11,
+        .width = 13,
         .height = 2,
         .paletteNum = 15,
         .baseBlock = 800,
@@ -756,7 +756,7 @@ static const TaskFunc sTextPrinterTasks[] =
     [PSS_PAGE_CONTEST_MOVES] = Task_PrintContestMoves
 };
 
-static const u8 sText_Relearn[] = _("{START_BUTTON} RELEARN");
+static const u8 sText_Relearn[] = _("{START_BUTTON}回忆"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
 
 static const u8 sMemoNatureTextColor[] = _("{COLOR LIGHT_RED}{SHADOW GREEN}");
 static const u8 sMemoMiscTextColor[] = _("{COLOR WHITE}{SHADOW DARK_GRAY}"); // This is also affected by palettes, apparently
@@ -3849,7 +3849,7 @@ static void PrintHeldItemName(void)
     }
     else if (sMonSummaryScreen->summary.item == ITEM_NONE)
     {
-        StringCopy(gStringVar1, COMPOUND_STRING("NONE"));
+        StringCopy(gStringVar1, COMPOUND_STRING("无"));
 
         if (!BXPY_SummaryScreen_ShouldShowFullItem(sMonSummaryScreen->mode))
             StringCopy(gStringVar1, BXPY_ReturnItemText(ITEM_NONE));
@@ -4903,11 +4903,11 @@ static inline bool32 ShouldShowIvEvPrompt(void)
 
 static inline void ShowUtilityPrompt(s16 mode)
 {
-    const u8 *promptText = NULL;
-    const u8 *gText_SkillPageIvs = COMPOUND_STRING("IVs");
-    const u8 *gText_SkillPageEvs = COMPOUND_STRING("EVs");
-    const u8 *gText_SkillPageStats = COMPOUND_STRING("[Stats]");
-    const u8 *gText_Rename = COMPOUND_STRING("[Rename]");
+    const u8* promptText = NULL;
+    const u8* gText_SkillPageIvs = COMPOUND_STRING("个体值");
+    const u8* gText_SkillPageEvs = COMPOUND_STRING("努力值");
+    const u8* gText_SkillPageStats = COMPOUND_STRING("能力值");
+    const u8* gText_Rename = COMPOUND_STRING("更改昵称");
 
     if (sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
     {
@@ -4977,7 +4977,7 @@ static void UpdateRelearnPrompt(void)
     const u8 *relearnText;
     relearnText = sText_Relearn;
 
-    s32 relearnTextXPos = GetStringRightAlignXOffset(FONT_SMALL, relearnText, TILE_WIDTH * sSummaryTemplate[PSS_LABEL_WINDOW_PROMPT_RELEARN].width);
+    s32 relearnTextXPos = GetStringRightAlignXOffset(FONT_SMALL, relearnText, TILE_WIDTH * sSummaryTemplate[PSS_LABEL_WINDOW_PROMPT_RELEARN].width) - 10;
     PrintTextOnWindowWithFont(PSS_LABEL_WINDOW_PROMPT_RELEARN, relearnText, relearnTextXPos, 4, 0, 0, FONT_SMALL);
 }
 

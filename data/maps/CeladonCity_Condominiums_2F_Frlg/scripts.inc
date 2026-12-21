@@ -6,4 +6,5 @@ CeladonCity_Condominiums_2F_EventScript_MeetingRoomSign::
 	end
 
 CeladonCity_Condominiums_2F_Text_GameFreakMeetingRoom::
-	.string "[Game Freak] Meeting Room$"
+    .string "GAME FREAK会议室$"
+

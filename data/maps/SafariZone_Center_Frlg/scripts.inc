@@ -19,12 +19,13 @@ SafariZone_Center_EventScript_AreaSign::
 	end
 
 SafariZone_Center_Text_RestHouse::
-	.string "[Rest House]$"
+    .string "休息屋$"
 
 SafariZone_Center_Text_PressStartToCheckTime::
-	.string "[Trainer Tips]\p"
-	.string "Press [Start] to check\n"
-	.string "remaining time.$"
+    .string "训练家贴士\p"
+    .string "按开始检查\n"
+    .string "剩下的时间。$"
 
 SafariZone_Center_Text_CenterArea::
-	.string "[Center Area]$"
+    .string "中部栖息地$"
+

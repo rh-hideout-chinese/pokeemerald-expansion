@@ -1,128 +1,128 @@
 gOtherText_NewName::
-	.string "[New Name]$"
+	.string "NEW NAME$"
 
 gNameChoice_Green::
-	.string "[Green]$"
+	.string "GREEN$"
 
 gNameChoice_Red::
-	.string "[Red]$"
+	.string "RED$"
 
 gNameChoice_Leaf::
-	.string "[Leaf]$"
+	.string "LEAF$"
 
 gNameChoice_Fire::
-	.string "[Fire]$"
+	.string "FIRE$"
 
 gNameChoice_Gary::
-	.string "[Gary]$"
+	.string "GARY$"
 
 gNameChoice_Kaz::
-	.string "[Kaz]$"
+	.string "KAZ$"
 
 gNameChoice_Toru::
-	.string "[Toru]$"
+	.string "TORU$"
 
 gNameChoice_Ash::
-	.string "[Ash]$"
+	.string "ASH$"
 
 gNameChoice_Kene::
-	.string "[Kene]$"
+	.string "KENE$"
 
 gNameChoice_Geki::
-	.string "[Geki]$"
+	.string "GEKI$"
 
 gNameChoice_Jak::
-	.string "[Jak]$"
+	.string "JAK$"
 
 gNameChoice_Janne::
-	.string "[Janne]$"
+	.string "JANNE$"
 
 gNameChoice_Jonn::
-	.string "[Jonn]$"
+	.string "JONN$"
 
 gNameChoice_Kamon::
-	.string "[Kamon]$"
+	.string "KAMON$"
 
 gNameChoice_Karl::
-	.string "[Karl]$"
+	.string "KARL$"
 
 gNameChoice_Taylor::
-	.string "[Taylor]$"
+	.string "TAYLOR$"
 
 gNameChoice_Oscar::
-	.string "[Oscar]$"
+	.string "OSCAR$"
 
 gNameChoice_Hiro::
-	.string "[Hiro]$"
+	.string "HIRO$"
 
 gNameChoice_Max::
-	.string "[Max]$"
+	.string "MAX$"
 
 gNameChoice_Jon::
-	.string "[Jon]$"
+	.string "JON$"
 
 gNameChoice_Ralph::
-	.string "[Ralph]$"
+	.string "RALPH$"
 
 gNameChoice_Kay::
-	.string "[Kay]$"
+	.string "KAY$"
 
 gNameChoice_Tosh::
-	.string "[Tosh]$"
+	.string "TOSH$"
 
 gNameChoice_Roak::
-	.string "[Roak]$"
+	.string "ROAK$"
 
 gNameChoice_Omi::
-	.string "[Omi]$"
+	.string "OMI$"
 
 gNameChoice_Jodi::
-	.string "[Jodi]$"
+	.string "JODI$"
 
 gNameChoice_Amanda::
-	.string "[Amanda]$"
+	.string "AMANDA$"
 
 gNameChoice_Hillary::
-	.string "[Hillary]$"
+	.string "HILLARY$"
 
 gNameChoice_Makey::
-	.string "[Makey]$"
+	.string "MAKEY$"
 
 gNameChoice_Michi::
-	.string "[Michi]$"
+	.string "MICHI$"
 
 gNameChoice_Paula::
-	.string "[Paula]$"
+	.string "PAULA$"
 
 gNameChoice_June::
-	.string "[June]$"
+	.string "JUNE$"
 
 gNameChoice_Cassie::
-	.string "[Cassie]$"
+	.string "CASSIE$"
 
 gNameChoice_Rey::
-	.string "[Rey]$"
+	.string "REY$"
 
 gNameChoice_Seda::
-	.string "[Seda]$"
+	.string "SEDA$"
 
 gNameChoice_Kiko::
-	.string "[Kiko]$"
+	.string "KIKO$"
 
 gNameChoice_Mina::
-	.string "[Mina]$"
+	.string "MINA$"
 
 gNameChoice_Norie::
-	.string "[Norie]$"
+	.string "NORIE$"
 
 gNameChoice_Sai::
-	.string "[Sai]$"
+	.string "SAI$"
 
 gNameChoice_Momo::
-	.string "[Momo]$"
+	.string "MOMO$"
 
 gNameChoice_Suzi::
-	.string "[Suzi]$"
+	.string "SUZI$"
 
 gControlsGuide_Text_Intro::
 	.string "The various buttons will be explained in\n"
@@ -143,7 +143,7 @@ gControlsGuide_Text_BButton::
 
 gControlsGuide_Text_StartButton::
 	.string "Press this button to open the\n"
-	.string "[Menu].$"
+	.string "MENU.$"
 
 gControlsGuide_Text_SelectButton::
 	.string "Used to shift items and to use\n"
@@ -189,23 +189,23 @@ gPikachuIntro_Text_Page3::
 gOakSpeech_Text_WelcomeToTheWorld::
 	.string "Hello, there!\n"
 	.string "Glad to meet you!\p"
-	.string "Welcome to the world of [Pokémon]!\p"
-	.string "My name is [Oak].\p"
+	.string "Welcome to the world of POKéMON!\p"
+	.string "My name is OAK.\p"
 	.string "People affectionately refer to me\n"
-	.string "as the [Pokémon Professor].\p$"
+	.string "as the POKéMON PROFESSOR.\p$"
 
 gOakSpeech_Text_ThisWorld::
 	.string "This world…$"
 
 gOakSpeech_Text_IsInhabitedFarAndWide::
 	.string "…is inhabited far and wide by\n"
-	.string "creatures called [Pokémon].\p$"
+	.string "creatures called POKéMON.\p$"
 
 gOakSpeech_Text_IStudyPokemon::
-	.string "For some people, [Pokémon] are pets.\n"
+	.string "For some people, POKéMON are pets.\n"
 	.string "Others use them for battling.\p"
 	.string "As for myself…\p"
-	.string "I study [Pokémon] as a profession.\p$"
+	.string "I study POKéMON as a profession.\p$"
 
 gOakSpeech_Text_TellMeALittleAboutYourself::
 	.string "But first, tell me a little about\n"
@@ -237,7 +237,7 @@ gOakSpeech_Text_RememberRivalsName::
 
 gOakSpeech_Text_LetsGo::
 	.string "{PLAYER}!\p"
-	.string "Your very own [Pokémon] legend is\n"
+	.string "Your very own POKéMON legend is\n"
 	.string "about to unfold!\p"
 	.string "A world of dreams and adventures\n"
-	.string "with [Pokémon] awaits! Let's go!$"
+	.string "with POKéMON awaits! Let's go!$"

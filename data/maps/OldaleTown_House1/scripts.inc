@@ -6,9 +6,5 @@ OldaleTown_House1_EventScript_Woman::
 	end
 
 OldaleTown_House1_Text_LeftPokemonGoesOutFirst:
-	.string "When a [Pokémon] battle starts, the one\n"
-	.string "at the left of the list goes out first.\p"
-	.string "So, when you get more [Pokémon] in your\n"
-	.string "party, try switching around the order\l"
-	.string "of your [Pokémon].\p"
-	.string "It could give you an advantage.$"
+    .string "当宝可梦对战开始时，\n列表左边的那只会先出战。\p所以当你有好几只宝可梦时，\n调整好你的宝可梦的排列顺序。\p这样你的对战就可能占优势。$"
+

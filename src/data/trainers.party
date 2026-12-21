@@ -84,7 +84,7 @@ Music: Male
 Double Battle: No
 
 === TRAINER_SAWYER_1 ===
-Name: [Sawyer]
+Name: 雅彦
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -97,7 +97,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -110,7 +110,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -127,7 +127,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_3 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -140,7 +140,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_4 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -153,7 +153,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -166,7 +166,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -179,7 +179,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_3 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -192,7 +192,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GABRIELLE_1 ===
-Name: [Gabrielle]
+Name: 福美
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -225,7 +225,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_PETALBURG_WOODS ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -238,7 +238,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MARCEL ===
-Name: [Marcel]
+Name: 节夫
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -256,7 +256,7 @@ Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ALBERTO ===
-Name: [Alberto]
+Name: 洋介
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -273,7 +273,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ED ===
-Name: [Ed]
+Name: 杰
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -290,7 +290,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_4 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -303,7 +303,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DECLAN ===
-Name: [Declan]
+Name: 一平
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -316,7 +316,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -329,7 +329,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -346,7 +346,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -363,7 +363,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_3 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -384,7 +384,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MUSEUM_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -397,7 +397,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MUSEUM_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -414,7 +414,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -427,7 +427,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -440,7 +440,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -453,7 +453,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_3 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -470,7 +470,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_4 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -483,7 +483,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_5 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -496,7 +496,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_6 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -509,7 +509,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FREDRICK ===
-Name: [Fredrick]
+Name: 寿茂
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -526,7 +526,7 @@ Level: 30
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MATT ===
-Name: [Matt]
+Name: 阿潮
 Class: Aqua Admin
 Pic: Aqua Admin M
 Gender: Male
@@ -544,7 +544,7 @@ Level: 34
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_ZANDER ===
-Name: [Zander]
+Name: 良治
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -557,7 +557,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHELLY_WEATHER_INSTITUTE ===
-Name: [Shelly]
+Name: 阿泉
 Class: Aqua Admin
 Pic: Aqua Admin F
 Gender: Female
@@ -574,7 +574,7 @@ Level: 28
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_SHELLY_SEAFLOOR_CAVERN ===
-Name: [Shelly]
+Name: 阿泉
 Class: Aqua Admin
 Pic: Aqua Admin F
 Gender: Female
@@ -591,7 +591,7 @@ Level: 37
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ARCHIE ===
-Name: [Archie]
+Name: 水梧桐
 Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
@@ -613,7 +613,7 @@ Level: 43
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_LEAH ===
-Name: [Leah]
+Name: 绘美
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -626,7 +626,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAISY ===
-Name: [Daisy]
+Name: 美鸟
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -643,7 +643,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROSE_1 ===
-Name: [Rose]
+Name: 弥生
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -664,7 +664,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FELIX ===
-Name: [Felix]
+Name: 幸次郎
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -685,7 +685,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Earthquake
 
 === TRAINER_VIOLET ===
-Name: [Violet]
+Name: 千鹤
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -702,7 +702,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROSE_2 ===
-Name: [Rose]
+Name: 弥生
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -719,7 +719,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ROSE_3 ===
-Name: [Rose]
+Name: 弥生
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -740,7 +740,7 @@ Level: 28
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ROSE_4 ===
-Name: [Rose]
+Name: 弥生
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -761,7 +761,7 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ROSE_5 ===
-Name: [Rose]
+Name: 弥生
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -782,7 +782,7 @@ Level: 34
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DUSTY_1 ===
-Name: [Dusty]
+Name: 伸夫
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -799,7 +799,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Poison Sting
 
 === TRAINER_CHIP ===
-Name: [Chip]
+Name: 圭一
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -832,7 +832,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Poison Sting
 
 === TRAINER_FOSTER ===
-Name: [Foster]
+Name: 秋人
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -857,7 +857,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Poison Sting
 
 === TRAINER_DUSTY_2 ===
-Name: [Dusty]
+Name: 伸夫
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -874,7 +874,7 @@ IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 - Poison Sting
 
 === TRAINER_DUSTY_3 ===
-Name: [Dusty]
+Name: 伸夫
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -891,7 +891,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 - Poison Sting
 
 === TRAINER_DUSTY_4 ===
-Name: [Dusty]
+Name: 伸夫
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -908,7 +908,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 - Poison Sting
 
 === TRAINER_DUSTY_5 ===
-Name: [Dusty]
+Name: 伸夫
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -925,7 +925,7 @@ IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 - Poison Sting
 
 === TRAINER_GABBY_AND_TY_1 ===
-Name: [Gabby & Ty]
+Name: 玛莉和达伊
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -942,7 +942,7 @@ Level: 17
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_GABBY_AND_TY_2 ===
-Name: [Gabby & Ty]
+Name: 玛莉和达伊
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -959,7 +959,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GABBY_AND_TY_3 ===
-Name: [Gabby & Ty]
+Name: 玛莉和达伊
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -976,7 +976,7 @@ Level: 30
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_GABBY_AND_TY_4 ===
-Name: [Gabby & Ty]
+Name: 玛莉和达伊
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -993,7 +993,7 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_GABBY_AND_TY_5 ===
-Name: [Gabby & Ty]
+Name: 玛莉和达伊
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -1010,7 +1010,7 @@ Level: 36
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_GABBY_AND_TY_6 ===
-Name: [Gabby & Ty]
+Name: 玛莉和达伊
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -1035,7 +1035,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Hyper Voice
 
 === TRAINER_LOLA_1 ===
-Name: [Lola]
+Name: 亚由美
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -1052,7 +1052,7 @@ Level: 12
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_AUSTINA ===
-Name: [Austina]
+Name: 博美
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -1065,7 +1065,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GWEN ===
-Name: [Gwen]
+Name: 小望
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -1078,7 +1078,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LOLA_2 ===
-Name: [Lola]
+Name: 亚由美
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -1095,7 +1095,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_LOLA_3 ===
-Name: [Lola]
+Name: 亚由美
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -1112,7 +1112,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_LOLA_4 ===
-Name: [Lola]
+Name: 亚由美
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -1129,7 +1129,7 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_LOLA_5 ===
-Name: [Lola]
+Name: 亚由美
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -1146,7 +1146,7 @@ Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_RICKY_1 ===
-Name: [Ricky]
+Name: 裕太
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -1163,7 +1163,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Surf
 
 === TRAINER_SIMON ===
-Name: [Simon]
+Name: 安信
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -1180,7 +1180,7 @@ Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHARLIE ===
-Name: [Charlie]
+Name: 学武
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -1193,7 +1193,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RICKY_2 ===
-Name: [Ricky]
+Name: 裕太
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -1210,7 +1210,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Surf
 
 === TRAINER_RICKY_3 ===
-Name: [Ricky]
+Name: 裕太
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -1227,7 +1227,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 - Surf
 
 === TRAINER_RICKY_4 ===
-Name: [Ricky]
+Name: 裕太
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -1244,7 +1244,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Surf
 
 === TRAINER_RICKY_5 ===
-Name: [Ricky]
+Name: 裕太
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -1261,7 +1261,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Surf
 
 === TRAINER_RANDALL ===
-Name: [Randall]
+Name: 俊树
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1278,7 +1278,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Wing Attack
 
 === TRAINER_PARKER ===
-Name: [Parker]
+Name: 秀树
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1295,7 +1295,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Focus Punch
 
 === TRAINER_GEORGE ===
-Name: [George]
+Name: 数马
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1312,7 +1312,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_BERKE ===
-Name: [Berke]
+Name: 直树
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1328,7 +1328,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Slash
 
 === TRAINER_BRAXTON ===
-Name: [Braxton]
+Name: 义雄
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1378,7 +1378,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Swagger
 
 === TRAINER_VINCENT ===
-Name: [Vincent]
+Name: 祐翔
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1400,7 +1400,7 @@ Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_LEROY ===
-Name: [Leroy]
+Name: 诚
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1418,7 +1418,7 @@ Level: 46
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WILTON_1 ===
-Name: [Wilton]
+Name: 裕介
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1440,7 +1440,7 @@ Level: 17
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_EDGAR ===
-Name: [Edgar]
+Name: 光辉
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1458,7 +1458,7 @@ Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ALBERT ===
-Name: [Albert]
+Name: 胜
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1476,7 +1476,7 @@ Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SAMUEL ===
-Name: [Samuel]
+Name: 拓也
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1498,7 +1498,7 @@ Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_VITO ===
-Name: [Vito]
+Name: 良平
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1524,7 +1524,7 @@ Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_OWEN ===
-Name: [Owen]
+Name: 翔
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1546,7 +1546,7 @@ Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WILTON_2 ===
-Name: [Wilton]
+Name: 裕介
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1568,7 +1568,7 @@ Level: 26
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_WILTON_3 ===
-Name: [Wilton]
+Name: 裕介
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1590,7 +1590,7 @@ Level: 29
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_WILTON_4 ===
-Name: [Wilton]
+Name: 裕介
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1612,7 +1612,7 @@ Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_WILTON_5 ===
-Name: [Wilton]
+Name: 裕介
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1634,7 +1634,7 @@ Level: 35
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_WARREN ===
-Name: [Warren]
+Name: 礼司
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -1652,7 +1652,7 @@ Level: 33
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MARY ===
-Name: [Mary]
+Name: 绫香
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1668,7 +1668,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shock Wave
 
 === TRAINER_ALEXIA ===
-Name: [Alexia]
+Name: 海晴
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1685,7 +1685,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_JODY ===
-Name: [Jody]
+Name: 沙织
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1701,7 +1701,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Slash
 
 === TRAINER_WENDY ===
-Name: [Wendy]
+Name: 刹那
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1735,7 +1735,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Protect
 
 === TRAINER_KEIRA ===
-Name: [Keira]
+Name: 安娜
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1753,7 +1753,7 @@ Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BROOKE_1 ===
-Name: [Brooke]
+Name: 真理亚
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1775,7 +1775,7 @@ Level: 17
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JENNIFER ===
-Name: [Jennifer]
+Name: 弥生子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1789,7 +1789,7 @@ Level: 30
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_HOPE ===
-Name: [Hope]
+Name: 爱理
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1803,7 +1803,7 @@ Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SHANNON ===
-Name: [Shannon]
+Name: 绘理子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1817,7 +1817,7 @@ Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MICHELLE ===
-Name: [Michelle]
+Name: 和美
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1839,7 +1839,7 @@ Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CAROLINE ===
-Name: [Caroline]
+Name: 绯月
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1857,7 +1857,7 @@ Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JULIE ===
-Name: [Julie]
+Name: 琴美
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1879,7 +1879,7 @@ Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BROOKE_2 ===
-Name: [Brooke]
+Name: 真理亚
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1901,7 +1901,7 @@ Level: 26
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_BROOKE_3 ===
-Name: [Brooke]
+Name: 真理亚
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1923,7 +1923,7 @@ Level: 29
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_BROOKE_4 ===
-Name: [Brooke]
+Name: 真理亚
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1945,7 +1945,7 @@ Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_BROOKE_5 ===
-Name: [Brooke]
+Name: 真理亚
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -1967,7 +1967,7 @@ Level: 34
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_PATRICIA ===
-Name: [Patricia]
+Name: 采音
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -1984,7 +1984,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KINDRA ===
-Name: [Kindra]
+Name: 祥子
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2001,7 +2001,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TAMMY ===
-Name: [Tammy]
+Name: 命
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2018,7 +2018,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VALERIE_1 ===
-Name: [Valerie]
+Name: 穗乃佳
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2031,7 +2031,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TASHA ===
-Name: [Tasha]
+Name: 穗多琉
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2044,7 +2044,7 @@ Level: 32
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_VALERIE_2 ===
-Name: [Valerie]
+Name: 穗乃佳
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2061,7 +2061,7 @@ Level: 31
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_VALERIE_3 ===
-Name: [Valerie]
+Name: 穗乃佳
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2078,7 +2078,7 @@ Level: 35
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_VALERIE_4 ===
-Name: [Valerie]
+Name: 穗乃佳
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2095,7 +2095,7 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_VALERIE_5 ===
-Name: [Valerie]
+Name: 穗乃佳
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -2116,7 +2116,7 @@ Level: 42
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_CINDY_1 ===
-Name: [Cindy]
+Name: 丽华
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2130,7 +2130,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAPHNE ===
-Name: [Daphne]
+Name: 咏歌
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2156,7 +2156,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Water Pulse
 
 === TRAINER_GRUNT_SPACE_CENTER_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -2177,7 +2177,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CINDY_2 ===
-Name: [Cindy]
+Name: 丽华
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2193,7 +2193,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tail Whip
 
 === TRAINER_BRIANNA ===
-Name: [Brianna]
+Name: 诗织
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2207,7 +2207,7 @@ Level: 40
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_NAOMI ===
-Name: [Naomi]
+Name: 小百合
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2221,7 +2221,7 @@ Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CINDY_3 ===
-Name: [Cindy]
+Name: 丽华
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2235,7 +2235,7 @@ Level: 27
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CINDY_4 ===
-Name: [Cindy]
+Name: 丽华
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2249,7 +2249,7 @@ Level: 30
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_CINDY_5 ===
-Name: [Cindy]
+Name: 丽华
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2263,7 +2263,7 @@ Level: 33
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CINDY_6 ===
-Name: [Cindy]
+Name: 丽华
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -2281,7 +2281,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Sand Attack
 
 === TRAINER_MELISSA ===
-Name: [Melissa]
+Name: 惠美
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2294,7 +2294,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHEILA ===
-Name: [Sheila]
+Name: 国美
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2307,7 +2307,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHIRLEY ===
-Name: [Shirley]
+Name: 朝美
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2320,7 +2320,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JESSICA_1 ===
-Name: [Jessica]
+Name: 依子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2345,7 +2345,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Crunch
 
 === TRAINER_CONNIE ===
-Name: [Connie]
+Name: 眉子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2358,7 +2358,7 @@ Level: 40
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRIDGET ===
-Name: [Bridget]
+Name: 清子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2371,7 +2371,7 @@ Level: 40
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_OLIVIA ===
-Name: [Olivia]
+Name: 直子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2403,7 +2403,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Water Pulse
 
 === TRAINER_TIFFANY ===
-Name: [Tiffany]
+Name: 春子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2420,7 +2420,7 @@ Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JESSICA_2 ===
-Name: [Jessica]
+Name: 依子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2445,7 +2445,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Crunch
 
 === TRAINER_JESSICA_3 ===
-Name: [Jessica]
+Name: 依子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2470,7 +2470,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 - Crunch
 
 === TRAINER_JESSICA_4 ===
-Name: [Jessica]
+Name: 依子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2495,7 +2495,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Crunch
 
 === TRAINER_JESSICA_5 ===
-Name: [Jessica]
+Name: 依子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2520,7 +2520,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Crunch
 
 === TRAINER_WINSTON_1 ===
-Name: [Winston]
+Name: 小贡
 Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
@@ -2534,7 +2534,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MOLLIE ===
-Name: [Mollie]
+Name: 奈江
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -2551,7 +2551,7 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_GARRET ===
-Name: [Garret]
+Name: 祥一
 Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
@@ -2565,7 +2565,7 @@ Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WINSTON_2 ===
-Name: [Winston]
+Name: 小贡
 Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
@@ -2579,7 +2579,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WINSTON_3 ===
-Name: [Winston]
+Name: 小贡
 Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
@@ -2593,7 +2593,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WINSTON_4 ===
-Name: [Winston]
+Name: 小贡
 Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
@@ -2607,7 +2607,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WINSTON_5 ===
-Name: [Winston]
+Name: 小贡
 Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
@@ -2625,7 +2625,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sand Attack
 
 === TRAINER_STEVE_1 ===
-Name: [Steve]
+Name: 俊夫
 Class: Pokemaniac
 Pic: Pokemaniac
 Gender: Male
@@ -2638,7 +2638,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_THALIA_1 ===
-Name: [Thalia]
+Name: 睫
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2655,7 +2655,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MARK ===
-Name: [Mark]
+Name: 基文
 Class: Pokemaniac
 Pic: Pokemaniac
 Gender: Male
@@ -2668,7 +2668,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_CHIMNEY_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -2681,7 +2681,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_STEVE_2 ===
-Name: [Steve]
+Name: 俊夫
 Class: Pokemaniac
 Pic: Pokemaniac
 Gender: Male
@@ -2694,7 +2694,7 @@ Level: 27
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_STEVE_3 ===
-Name: [Steve]
+Name: 俊夫
 Class: Pokemaniac
 Pic: Pokemaniac
 Gender: Male
@@ -2711,7 +2711,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_STEVE_4 ===
-Name: [Steve]
+Name: 俊夫
 Class: Pokemaniac
 Pic: Pokemaniac
 Gender: Male
@@ -2728,7 +2728,7 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_STEVE_5 ===
-Name: [Steve]
+Name: 俊夫
 Class: Pokemaniac
 Pic: Pokemaniac
 Gender: Male
@@ -2745,7 +2745,7 @@ Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_LUIS ===
-Name: [Luis]
+Name: 洋平
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2758,7 +2758,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DOMINIK ===
-Name: [Dominik]
+Name: 弘道
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2771,7 +2771,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DOUGLAS ===
-Name: [Douglas]
+Name: 辰夫
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2788,7 +2788,7 @@ Level: 24
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_DARRIN ===
-Name: [Darrin]
+Name: 照幸
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2809,7 +2809,7 @@ Level: 24
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_TONY_1 ===
-Name: [Tony]
+Name: 英一
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2822,7 +2822,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JEROME ===
-Name: [Jerome]
+Name: 森男
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2835,7 +2835,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MATTHEW ===
-Name: [Matthew]
+Name: 国彦
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2848,7 +2848,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAVID ===
-Name: [David]
+Name: 健一
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2865,7 +2865,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SPENCER ===
-Name: [Spencer]
+Name: 稔洋
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2882,7 +2882,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROLAND ===
-Name: [Roland]
+Name: 正稔
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2895,7 +2895,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NOLEN ===
-Name: [Nolen]
+Name: 信夫
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2908,7 +2908,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_STAN ===
-Name: [Stan]
+Name: 圭史
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2921,7 +2921,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BARRY ===
-Name: [Barry]
+Name: 学人
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2934,7 +2934,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DEAN ===
-Name: [Dean]
+Name: 烈日
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2955,7 +2955,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RODNEY ===
-Name: [Rodney]
+Name: 正洋
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2968,7 +2968,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RICHARD ===
-Name: [Richard]
+Name: 春树
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2981,7 +2981,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HERMAN ===
-Name: [Herman]
+Name: 大辅
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2998,7 +2998,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SANTIAGO ===
-Name: [Santiago]
+Name: 慎二
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3015,7 +3015,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GILBERT ===
-Name: [Gilbert]
+Name: 豪
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3028,7 +3028,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FRANKLIN ===
-Name: [Franklin]
+Name: 茂雄
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3041,7 +3041,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KEVIN ===
-Name: [Kevin]
+Name: 勉
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3054,7 +3054,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JACK ===
-Name: [Jack]
+Name: 秀典
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3067,7 +3067,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DUDLEY ===
-Name: [Dudley]
+Name: 德雄
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3088,7 +3088,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHAD ===
-Name: [Chad]
+Name: 克之
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3105,7 +3105,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TONY_2 ===
-Name: [Tony]
+Name: 英一
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3118,7 +3118,7 @@ Level: 30
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_TONY_3 ===
-Name: [Tony]
+Name: 英一
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3131,7 +3131,7 @@ Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_TONY_4 ===
-Name: [Tony]
+Name: 英一
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3148,7 +3148,7 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_TONY_5 ===
-Name: [Tony]
+Name: 英一
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -3165,7 +3165,7 @@ Level: 39
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TAKAO ===
-Name: [Takao]
+Name: 大庆
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3178,7 +3178,7 @@ Level: 13
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_HITOSHI ===
-Name: [Hitoshi]
+Name: 岩冈
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3195,7 +3195,7 @@ Level: 32
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_KIYO ===
-Name: [Kiyo]
+Name: 拓马
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3208,7 +3208,7 @@ Level: 34
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KOICHI ===
-Name: [Koichi]
+Name: 武德
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3225,7 +3225,7 @@ Level: 28
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_NOB_1 ===
-Name: [Nob]
+Name: 吾郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3238,7 +3238,7 @@ Level: 19
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_NOB_2 ===
-Name: [Nob]
+Name: 吾郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3251,7 +3251,7 @@ Level: 27
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_NOB_3 ===
-Name: [Nob]
+Name: 吾郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3268,7 +3268,7 @@ Level: 29
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_NOB_4 ===
-Name: [Nob]
+Name: 吾郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3289,7 +3289,7 @@ Level: 31
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_NOB_5 ===
-Name: [Nob]
+Name: 吾郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3314,7 +3314,7 @@ Level: 33
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_YUJI ===
-Name: [Yuji]
+Name: 和嗣
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3331,7 +3331,7 @@ Level: 26
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_DAISUKE ===
-Name: [Daisuke]
+Name: 正
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3344,7 +3344,7 @@ Level: 19
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ATSUSHI ===
-Name: [Atsushi]
+Name: 哲久
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -3357,7 +3357,7 @@ Level: 32
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KIRK ===
-Name: [Kirk]
+Name: 乔治
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3381,7 +3381,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Screech
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_7 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -3398,7 +3398,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_8 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -3411,7 +3411,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHAWN ===
-Name: [Shawn]
+Name: 麦克
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3428,7 +3428,7 @@ Level: 17
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_FERNANDO_1 ===
-Name: [Fernando]
+Name: 乔
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3445,7 +3445,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DALTON_1 ===
-Name: [Dalton]
+Name: 泰瑞
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3462,7 +3462,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DALTON_2 ===
-Name: [Dalton]
+Name: 泰瑞
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3483,7 +3483,7 @@ Level: 25
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_DALTON_3 ===
-Name: [Dalton]
+Name: 泰瑞
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3504,7 +3504,7 @@ Level: 28
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_DALTON_4 ===
-Name: [Dalton]
+Name: 泰瑞
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3525,7 +3525,7 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DALTON_5 ===
-Name: [Dalton]
+Name: 泰瑞
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -3546,7 +3546,7 @@ Level: 34
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_COLE ===
-Name: [Cole]
+Name: 小明
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3559,7 +3559,7 @@ Level: 23
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JEFF ===
-Name: [Jeff]
+Name: 光太
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3576,7 +3576,7 @@ Level: 22
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_AXLE ===
-Name: [Axle]
+Name: 阿保
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3589,7 +3589,7 @@ Level: 23
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JACE ===
-Name: [Jace]
+Name: 顺次
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3602,7 +3602,7 @@ Level: 23
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KEEGAN ===
-Name: [Keegan]
+Name: 晴隆
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3615,7 +3615,7 @@ Level: 23
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_BERNIE_1 ===
-Name: [Bernie]
+Name: 信彦
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3632,7 +3632,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BERNIE_2 ===
-Name: [Bernie]
+Name: 信彦
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3649,7 +3649,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_BERNIE_3 ===
-Name: [Bernie]
+Name: 信彦
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3666,7 +3666,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_BERNIE_4 ===
-Name: [Bernie]
+Name: 信彦
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3683,7 +3683,7 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BERNIE_5 ===
-Name: [Bernie]
+Name: 信彦
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -3700,7 +3700,7 @@ Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DREW ===
-Name: [Drew]
+Name: 典弘
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3717,7 +3717,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Slash
 
 === TRAINER_BEAU ===
-Name: [Beau]
+Name: 和之
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3750,7 +3750,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rock Tomb
 
 === TRAINER_LARRY ===
-Name: [Larry]
+Name: 清文
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3763,7 +3763,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHANE ===
-Name: [Shane]
+Name: 智弘
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3780,7 +3780,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JUSTIN ===
-Name: [Justin]
+Name: 正道
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3793,7 +3793,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ETHAN_1 ===
-Name: [Ethan]
+Name: 义晴
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3810,7 +3810,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_AUTUMN ===
-Name: [Autumn]
+Name: 奈津子
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -3823,7 +3823,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TRAVIS ===
-Name: [Travis]
+Name: 良也
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3836,7 +3836,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ETHAN_2 ===
-Name: [Ethan]
+Name: 义晴
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3853,7 +3853,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ETHAN_3 ===
-Name: [Ethan]
+Name: 义晴
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3870,7 +3870,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ETHAN_4 ===
-Name: [Ethan]
+Name: 义晴
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3891,7 +3891,7 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ETHAN_5 ===
-Name: [Ethan]
+Name: 义晴
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -3912,7 +3912,7 @@ Level: 34
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_BRENT ===
-Name: [Brent]
+Name: 洋一
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -3925,7 +3925,7 @@ Level: 26
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_DONALD ===
-Name: [Donald]
+Name: 苍介
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -3946,7 +3946,7 @@ Level: 24
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_TAYLOR ===
-Name: [Taylor]
+Name: 生海
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -3967,7 +3967,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JEFFREY_1 ===
-Name: [Jeffrey]
+Name: 干雄
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -3988,7 +3988,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DEREK ===
-Name: [Derek]
+Name: 良明
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -4005,7 +4005,7 @@ Level: 16
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_JEFFREY_2 ===
-Name: [Jeffrey]
+Name: 干雄
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -4026,7 +4026,7 @@ Level: 31
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_JEFFREY_3 ===
-Name: [Jeffrey]
+Name: 干雄
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -4047,7 +4047,7 @@ Level: 34
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_JEFFREY_4 ===
-Name: [Jeffrey]
+Name: 干雄
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -4072,7 +4072,7 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JEFFREY_5 ===
-Name: [Jeffrey]
+Name: 干雄
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -4101,7 +4101,7 @@ Level: 38
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_EDWARD ===
-Name: [Edward]
+Name: 明人
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4115,7 +4115,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Hidden Power
 
 === TRAINER_PRESTON ===
-Name: [Preston]
+Name: 宏
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4128,7 +4128,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_VIRGIL ===
-Name: [Virgil]
+Name: 祐也
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4141,7 +4141,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLAKE ===
-Name: [Blake]
+Name: 聪
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4154,7 +4154,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WILLIAM ===
-Name: [William]
+Name: 彻也
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4175,7 +4175,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSHUA ===
-Name: [Joshua]
+Name: 修一
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4192,7 +4192,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMERON_1 ===
-Name: [Cameron]
+Name: 薰
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4205,7 +4205,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMERON_2 ===
-Name: [Cameron]
+Name: 薰
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4222,7 +4222,7 @@ Level: 33
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CAMERON_3 ===
-Name: [Cameron]
+Name: 薰
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4239,7 +4239,7 @@ Level: 38
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_CAMERON_4 ===
-Name: [Cameron]
+Name: 薰
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4256,7 +4256,7 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CAMERON_5 ===
-Name: [Cameron]
+Name: 薰
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -4273,7 +4273,7 @@ Level: 45
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_JACLYN ===
-Name: [Jaclyn]
+Name: 玛俐可
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4287,7 +4287,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Hidden Power
 
 === TRAINER_HANNAH ===
-Name: [Hannah]
+Name: 飞鸟
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4300,7 +4300,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SAMANTHA ===
-Name: [Samantha]
+Name: 未来
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4313,7 +4313,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAURA ===
-Name: [Maura]
+Name: 光
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4326,7 +4326,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KAYLA ===
-Name: [Kayla]
+Name: 织江
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4347,7 +4347,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALEXIS ===
-Name: [Alexis]
+Name: 奈奈子
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4364,7 +4364,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JACKI_1 ===
-Name: [Jacki]
+Name: 志保美
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4381,7 +4381,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JACKI_2 ===
-Name: [Jacki]
+Name: 志保美
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4398,7 +4398,7 @@ Level: 34
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_JACKI_3 ===
-Name: [Jacki]
+Name: 志保美
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4415,7 +4415,7 @@ Level: 37
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_JACKI_4 ===
-Name: [Jacki]
+Name: 志保美
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4432,7 +4432,7 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JACKI_5 ===
-Name: [Jacki]
+Name: 志保美
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -4449,7 +4449,7 @@ Level: 43
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_WALTER_1 ===
-Name: [Walter]
+Name: 罗伯特
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -4462,7 +4462,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MICAH ===
-Name: [Micah]
+Name: 奥尔森
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -4479,7 +4479,7 @@ Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_THOMAS ===
-Name: [Thomas]
+Name: 史考特
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -4492,7 +4492,7 @@ Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALTER_2 ===
-Name: [Walter]
+Name: 罗伯特
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -4505,7 +4505,7 @@ Level: 34
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_WALTER_3 ===
-Name: [Walter]
+Name: 罗伯特
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -4530,7 +4530,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 - Roar
 
 === TRAINER_WALTER_4 ===
-Name: [Walter]
+Name: 罗伯特
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -4554,7 +4554,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Odor Sleuth
 
 === TRAINER_WALTER_5 ===
-Name: [Walter]
+Name: 罗伯特
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -4587,7 +4587,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Roar
 
 === TRAINER_SIDNEY ===
-Name: [Sidney]
+Name: 花月
 Class: Elite Four
 Pic: Elite Four Sidney
 Gender: Male
@@ -4638,7 +4638,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Slash
 
 === TRAINER_PHOEBE ===
-Name: [Phoebe]
+Name: 芙蓉
 Class: Elite Four
 Pic: Elite Four Phoebe
 Gender: Female
@@ -4689,7 +4689,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_GLACIA ===
-Name: [Glacia]
+Name: 波妮
 Class: Elite Four
 Pic: Elite Four Glacia
 Gender: Female
@@ -4740,7 +4740,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sheer Cold
 
 === TRAINER_DRAKE ===
-Name: [Drake]
+Name: 源治
 Class: Elite Four
 Pic: Elite Four Drake
 Gender: Male
@@ -4791,7 +4791,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 
 === TRAINER_ROXANNE_1 ===
-Name: [Roxanne]
+Name: 杜娟
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -4825,7 +4825,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rock Tomb
 
 === TRAINER_BRAWLY_1 ===
-Name: [Brawly]
+Name: 藤树
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -4859,7 +4859,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Bulk Up
 
 === TRAINER_WATTSON_1 ===
-Name: [Wattson]
+Name: 铁旋
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -4901,7 +4901,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Howl
 
 === TRAINER_FLANNERY_1 ===
-Name: [Flannery]
+Name: 亚莎
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -4943,7 +4943,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Attract
 
 === TRAINER_NORMAN_1 ===
-Name: [Norman]
+Name: 千里
 Class: Leader
 Pic: Leader Norman
 Gender: Male
@@ -4985,7 +4985,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Feint Attack
 
 === TRAINER_WINONA_1 ===
-Name: [Winona]
+Name: 娜琪
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -5035,7 +5035,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aerial Ace
 
 === TRAINER_TATE_AND_LIZA_1 ===
-Name: [Tate&Liza]
+Name: 小枫与小南
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -5077,7 +5077,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Flamethrower
 
 === TRAINER_JUAN_1 ===
-Name: [Juan]
+Name: 亚当
 Class: Leader
 Pic: Leader Juan
 Gender: Male
@@ -5127,7 +5127,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Rest
 
 === TRAINER_JERRY_1 ===
-Name: [Jerry]
+Name: 秀夫
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -5140,7 +5140,7 @@ Level: 9
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_TED ===
-Name: [Ted]
+Name: 信久
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -5153,7 +5153,7 @@ Level: 17
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_PAUL ===
-Name: [Paul]
+Name: 胜俊
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -5174,7 +5174,7 @@ Level: 15
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_JERRY_2 ===
-Name: [Jerry]
+Name: 秀夫
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -5191,7 +5191,7 @@ Level: 26
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_JERRY_3 ===
-Name: [Jerry]
+Name: 秀夫
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -5208,7 +5208,7 @@ Level: 29
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JERRY_4 ===
-Name: [Jerry]
+Name: 秀夫
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -5225,7 +5225,7 @@ Level: 32
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_JERRY_5 ===
-Name: [Jerry]
+Name: 秀夫
 Class: School Kid
 Pic: School Kid M
 Gender: Male
@@ -5246,7 +5246,7 @@ Level: 34
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_KAREN_1 ===
-Name: [Karen]
+Name: 初音
 Class: School Kid
 Pic: School Kid F
 Gender: Female
@@ -5259,7 +5259,7 @@ Level: 9
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_GEORGIA ===
-Name: [Georgia]
+Name: 美贵江
 Class: School Kid
 Pic: School Kid F
 Gender: Female
@@ -5276,7 +5276,7 @@ Level: 16
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_KAREN_2 ===
-Name: [Karen]
+Name: 初音
 Class: School Kid
 Pic: School Kid F
 Gender: Female
@@ -5293,7 +5293,7 @@ Level: 26
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_KAREN_3 ===
-Name: [Karen]
+Name: 初音
 Class: School Kid
 Pic: School Kid F
 Gender: Female
@@ -5310,7 +5310,7 @@ Level: 29
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KAREN_4 ===
-Name: [Karen]
+Name: 初音
 Class: School Kid
 Pic: School Kid F
 Gender: Female
@@ -5327,7 +5327,7 @@ Level: 32
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_KAREN_5 ===
-Name: [Karen]
+Name: 初音
 Class: School Kid
 Pic: School Kid F
 Gender: Female
@@ -5344,7 +5344,7 @@ Level: 35
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_KATE_AND_JOY ===
-Name: [Kate & Joy]
+Name: 真奈和由依
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5369,7 +5369,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Feint Attack
 
 === TRAINER_ANNA_AND_MEG_1 ===
-Name: [Anna & Meg]
+Name: 美穗和里子
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5393,7 +5393,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Arm Thrust
 
 === TRAINER_ANNA_AND_MEG_2 ===
-Name: [Anna & Meg]
+Name: 美穗和里子
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5417,7 +5417,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Arm Thrust
 
 === TRAINER_ANNA_AND_MEG_3 ===
-Name: [Anna & Meg]
+Name: 美穗和里子
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5441,7 +5441,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 - Arm Thrust
 
 === TRAINER_ANNA_AND_MEG_4 ===
-Name: [Anna & Meg]
+Name: 美穗和里子
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5465,7 +5465,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Arm Thrust
 
 === TRAINER_ANNA_AND_MEG_5 ===
-Name: [Anna & Meg]
+Name: 美穗和里子
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5489,7 +5489,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Arm Thrust
 
 === TRAINER_VICTOR ===
-Name: [Victor]
+Name: 晴彦
 Class: Winstrate
 Pic: Pokefan M
 Gender: Male
@@ -5506,7 +5506,7 @@ Level: 16
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_MIGUEL_1 ===
-Name: [Miguel]
+Name: 光晴
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -5519,7 +5519,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_COLTON ===
-Name: [Colton]
+Name: 尚志
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -5576,7 +5576,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Heal Bell
 
 === TRAINER_MIGUEL_2 ===
-Name: [Miguel]
+Name: 光晴
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -5589,7 +5589,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MIGUEL_3 ===
-Name: [Miguel]
+Name: 光晴
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -5602,7 +5602,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MIGUEL_4 ===
-Name: [Miguel]
+Name: 光晴
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -5615,7 +5615,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MIGUEL_5 ===
-Name: [Miguel]
+Name: 光晴
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -5628,7 +5628,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VICTORIA ===
-Name: [Victoria]
+Name: 安江
 Class: Winstrate
 Pic: Pokefan F
 Gender: Female
@@ -5641,7 +5641,7 @@ Level: 17
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_VANESSA ===
-Name: [Vanessa]
+Name: 今朝子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -5654,7 +5654,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BETHANY ===
-Name: [Bethany]
+Name: 汀子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -5675,7 +5675,7 @@ Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ISABEL_1 ===
-Name: [Isabel]
+Name: 雅子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -5692,7 +5692,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ISABEL_2 ===
-Name: [Isabel]
+Name: 雅子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -5709,7 +5709,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ISABEL_3 ===
-Name: [Isabel]
+Name: 雅子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -5726,7 +5726,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ISABEL_4 ===
-Name: [Isabel]
+Name: 雅子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -5743,7 +5743,7 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ISABEL_5 ===
-Name: [Isabel]
+Name: 雅子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -5760,7 +5760,7 @@ Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_TIMOTHY_1 ===
-Name: [Timothy]
+Name: 文翔
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -5773,7 +5773,7 @@ Level: 27
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_TIMOTHY_2 ===
-Name: [Timothy]
+Name: 文翔
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -5790,7 +5790,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Dig
 
 === TRAINER_TIMOTHY_3 ===
-Name: [Timothy]
+Name: 文翔
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -5807,7 +5807,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Dig
 
 === TRAINER_TIMOTHY_4 ===
-Name: [Timothy]
+Name: 文翔
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -5824,7 +5824,7 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Dig
 
 === TRAINER_TIMOTHY_5 ===
-Name: [Timothy]
+Name: 文翔
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -5841,7 +5841,7 @@ IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 - Dig
 
 === TRAINER_VICKY ===
-Name: [Vicky]
+Name: 光代
 Class: Winstrate
 Pic: Expert F
 Gender: Female
@@ -5858,7 +5858,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Detect
 
 === TRAINER_SHELBY_1 ===
-Name: [Shelby]
+Name: 宫子
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -5875,7 +5875,7 @@ Level: 21
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_SHELBY_2 ===
-Name: [Shelby]
+Name: 宫子
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -5892,7 +5892,7 @@ Level: 30
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SHELBY_3 ===
-Name: [Shelby]
+Name: 宫子
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -5909,7 +5909,7 @@ Level: 33
 IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 
 === TRAINER_SHELBY_4 ===
-Name: [Shelby]
+Name: 宫子
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -5926,7 +5926,7 @@ Level: 36
 IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 
 === TRAINER_SHELBY_5 ===
-Name: [Shelby]
+Name: 宫子
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -5943,7 +5943,7 @@ Level: 39
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
 === TRAINER_CALVIN_1 ===
-Name: [Calvin]
+Name: 和树
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -5956,7 +5956,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BILLY ===
-Name: [Billy]
+Name: 庆太
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -5973,7 +5973,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSH ===
-Name: [Josh]
+Name: 太郎
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -5987,7 +5987,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Tackle
 
 === TRAINER_TOMMY ===
-Name: [Tommy]
+Name: 克雄
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6004,7 +6004,7 @@ Level: 8
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_JOEY ===
-Name: [Joey]
+Name: 武雄
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6017,7 +6017,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BEN ===
-Name: [Ben]
+Name: 弘人
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6042,7 +6042,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Pound
 
 === TRAINER_QUINCY ===
-Name: [Quincy]
+Name: 忠俊
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -6068,7 +6068,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Toxic
 
 === TRAINER_KATELYNN ===
-Name: [Katelynn]
+Name: 铃香
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -6094,7 +6094,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Brick Break
 
 === TRAINER_JAYLEN ===
-Name: [Jaylen]
+Name: 雅之
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6107,7 +6107,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DILLON ===
-Name: [Dillon]
+Name: 义人
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6120,7 +6120,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CALVIN_2 ===
-Name: [Calvin]
+Name: 和树
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6133,7 +6133,7 @@ Level: 27
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CALVIN_3 ===
-Name: [Calvin]
+Name: 和树
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6150,7 +6150,7 @@ Level: 30
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_CALVIN_4 ===
-Name: [Calvin]
+Name: 和树
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6171,7 +6171,7 @@ Level: 33
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CALVIN_5 ===
-Name: [Calvin]
+Name: 和树
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6192,7 +6192,7 @@ Level: 36
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_EDDIE ===
-Name: [Eddie]
+Name: 康幸
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6209,7 +6209,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALLEN ===
-Name: [Allen]
+Name: 勇
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6226,7 +6226,7 @@ Level: 3
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TIMMY ===
-Name: [Timmy]
+Name: 真悟
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6243,7 +6243,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALLACE ===
-Name: [Wallace]
+Name: 米可利
 Class: Champion
 Pic: Champion Wallace
 Gender: Male
@@ -6302,7 +6302,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Toxic
 
 === TRAINER_ANDREW ===
-Name: [Andrew]
+Name: 胜典
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6323,7 +6323,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_IVAN ===
-Name: [Ivan]
+Name: 佳孝
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6344,7 +6344,7 @@ Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CLAUDE ===
-Name: [Claude]
+Name: 秀之
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6365,7 +6365,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ELLIOT_1 ===
-Name: [Elliot]
+Name: 明彦
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6386,7 +6386,7 @@ Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NED ===
-Name: [Ned]
+Name: 友和
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6399,7 +6399,7 @@ Level: 11
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_DALE ===
-Name: [Dale]
+Name: 贵文
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6424,7 +6424,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NOLAN ===
-Name: [Nolan]
+Name: 孝则
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6437,7 +6437,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BARNY ===
-Name: [Barny]
+Name: 和彦
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6454,7 +6454,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WADE ===
-Name: [Wade]
+Name: 绩
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6467,7 +6467,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CARTER ===
-Name: [Carter]
+Name: 高弘
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6484,7 +6484,7 @@ Level: 25
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ELLIOT_2 ===
-Name: [Elliot]
+Name: 明彦
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6505,7 +6505,7 @@ Level: 27
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ELLIOT_3 ===
-Name: [Elliot]
+Name: 明彦
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6530,7 +6530,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ELLIOT_4 ===
-Name: [Elliot]
+Name: 明彦
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6555,7 +6555,7 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ELLIOT_5 ===
-Name: [Elliot]
+Name: 明彦
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6580,7 +6580,7 @@ Level: 35
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_RONALD ===
-Name: [Ronald]
+Name: 和雄
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -6613,7 +6613,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JACOB ===
-Name: [Jacob]
+Name: 进
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -6634,7 +6634,7 @@ Level: 14
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_ANTHONY ===
-Name: [Anthony]
+Name: 俊介
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -6651,7 +6651,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BENJAMIN_1 ===
-Name: [Benjamin]
+Name: 英明
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -6664,7 +6664,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BENJAMIN_2 ===
-Name: [Benjamin]
+Name: 英明
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -6677,7 +6677,7 @@ Level: 30
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_BENJAMIN_3 ===
-Name: [Benjamin]
+Name: 英明
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -6690,7 +6690,7 @@ Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_BENJAMIN_4 ===
-Name: [Benjamin]
+Name: 英明
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -6703,7 +6703,7 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_BENJAMIN_5 ===
-Name: [Benjamin]
+Name: 英明
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -6716,7 +6716,7 @@ Level: 39
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_ABIGAIL_1 ===
-Name: [Abigail]
+Name: 翔子
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -6729,7 +6729,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JASMINE ===
-Name: [Jasmine]
+Name: 秀美
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -6750,7 +6750,7 @@ Level: 6
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ABIGAIL_2 ===
-Name: [Abigail]
+Name: 翔子
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -6763,7 +6763,7 @@ Level: 28
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ABIGAIL_3 ===
-Name: [Abigail]
+Name: 翔子
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -6776,7 +6776,7 @@ Level: 31
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ABIGAIL_4 ===
-Name: [Abigail]
+Name: 翔子
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -6789,7 +6789,7 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ABIGAIL_5 ===
-Name: [Abigail]
+Name: 翔子
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -6802,7 +6802,7 @@ Level: 37
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DYLAN_1 ===
-Name: [Dylan]
+Name: 阿毅
 Class: Triathlete
 Pic: Running Triathlete M
 Gender: Male
@@ -6815,7 +6815,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DYLAN_2 ===
-Name: [Dylan]
+Name: 阿毅
 Class: Triathlete
 Pic: Running Triathlete M
 Gender: Male
@@ -6828,7 +6828,7 @@ Level: 28
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_DYLAN_3 ===
-Name: [Dylan]
+Name: 阿毅
 Class: Triathlete
 Pic: Running Triathlete M
 Gender: Male
@@ -6841,7 +6841,7 @@ Level: 31
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_DYLAN_4 ===
-Name: [Dylan]
+Name: 阿毅
 Class: Triathlete
 Pic: Running Triathlete M
 Gender: Male
@@ -6854,7 +6854,7 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DYLAN_5 ===
-Name: [Dylan]
+Name: 阿毅
 Class: Triathlete
 Pic: Running Triathlete M
 Gender: Male
@@ -6867,7 +6867,7 @@ Level: 37
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_MARIA_1 ===
-Name: [Maria]
+Name: 佐枝子
 Class: Triathlete
 Pic: Running Triathlete F
 Gender: Female
@@ -6880,7 +6880,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MARIA_2 ===
-Name: [Maria]
+Name: 佐枝子
 Class: Triathlete
 Pic: Running Triathlete F
 Gender: Female
@@ -6893,7 +6893,7 @@ Level: 28
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_MARIA_3 ===
-Name: [Maria]
+Name: 佐枝子
 Class: Triathlete
 Pic: Running Triathlete F
 Gender: Female
@@ -6906,7 +6906,7 @@ Level: 31
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_MARIA_4 ===
-Name: [Maria]
+Name: 佐枝子
 Class: Triathlete
 Pic: Running Triathlete F
 Gender: Female
@@ -6919,7 +6919,7 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_MARIA_5 ===
-Name: [Maria]
+Name: 佐枝子
 Class: Triathlete
 Pic: Running Triathlete F
 Gender: Female
@@ -6932,7 +6932,7 @@ Level: 37
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_CAMDEN ===
-Name: [Camden]
+Name: 茂治
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -6949,7 +6949,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DEMETRIUS ===
-Name: [Demetrius]
+Name: 文武
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -6966,7 +6966,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ISAIAH_1 ===
-Name: [Isaiah]
+Name: 英辅
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -6979,7 +6979,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PABLO_1 ===
-Name: [Pablo]
+Name: 靖宏
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -6996,7 +6996,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHASE ===
-Name: [Chase]
+Name: 正吾
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -7013,7 +7013,7 @@ Level: 34
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_ISAIAH_2 ===
-Name: [Isaiah]
+Name: 英辅
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -7026,7 +7026,7 @@ Level: 39
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ISAIAH_3 ===
-Name: [Isaiah]
+Name: 英辅
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -7039,7 +7039,7 @@ Level: 42
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ISAIAH_4 ===
-Name: [Isaiah]
+Name: 英辅
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -7052,7 +7052,7 @@ Level: 45
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ISAIAH_5 ===
-Name: [Isaiah]
+Name: 英辅
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -7065,7 +7065,7 @@ Level: 48
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_ISOBEL ===
-Name: [Isobel]
+Name: 绢江
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7078,7 +7078,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DONNY ===
-Name: [Donny]
+Name: 由鹤
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7095,7 +7095,7 @@ Level: 34
 IVs: 19 HP / 19 Atk / 19 Def / 19 SpA / 19 SpD / 19 Spe
 
 === TRAINER_TALIA ===
-Name: [Talia]
+Name: 美佳子
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7108,7 +7108,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KATELYN_1 ===
-Name: [Katelyn]
+Name: 夏美
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7121,7 +7121,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALLISON ===
-Name: [Allison]
+Name: 千慧
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7138,7 +7138,7 @@ Level: 33
 IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 
 === TRAINER_KATELYN_2 ===
-Name: [Katelyn]
+Name: 夏美
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7151,7 +7151,7 @@ Level: 39
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_KATELYN_3 ===
-Name: [Katelyn]
+Name: 夏美
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7164,7 +7164,7 @@ Level: 42
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_KATELYN_4 ===
-Name: [Katelyn]
+Name: 夏美
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7177,7 +7177,7 @@ Level: 45
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KATELYN_5 ===
-Name: [Katelyn]
+Name: 夏美
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -7190,7 +7190,7 @@ Level: 48
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_NICOLAS_1 ===
-Name: [Nicolas]
+Name: 武
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -7207,7 +7207,7 @@ Level: 37
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_NICOLAS_2 ===
-Name: [Nicolas]
+Name: 武
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -7224,7 +7224,7 @@ Level: 41
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_NICOLAS_3 ===
-Name: [Nicolas]
+Name: 武
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -7241,7 +7241,7 @@ Level: 44
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_NICOLAS_4 ===
-Name: [Nicolas]
+Name: 武
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -7262,7 +7262,7 @@ Level: 46
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_NICOLAS_5 ===
-Name: [Nicolas]
+Name: 武
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -7283,7 +7283,7 @@ Level: 49
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_AARON ===
-Name: [Aaron]
+Name: 龙马
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -7300,7 +7300,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ember
 
 === TRAINER_PERRY ===
-Name: [Perry]
+Name: 清彦
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7313,7 +7313,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HUGH ===
-Name: [Hugh]
+Name: 拓海
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7330,7 +7330,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PHIL ===
-Name: [Phil]
+Name: 骏平
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7343,7 +7343,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JARED ===
-Name: [Jared]
+Name: 英治
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7364,7 +7364,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_HUMBERTO ===
-Name: [Humberto]
+Name: 光明
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7377,7 +7377,7 @@ Level: 30
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_PRESLEY ===
-Name: [Presley]
+Name: 直宏
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7394,7 +7394,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWARDO ===
-Name: [Edwardo]
+Name: 上田
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7411,7 +7411,7 @@ Level: 29
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_COLIN ===
-Name: [Colin]
+Name: 森一
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7428,7 +7428,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROBERT_1 ===
-Name: [Robert]
+Name: 阿翼
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7441,7 +7441,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BENNY ===
-Name: [Benny]
+Name: 彰正
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7462,7 +7462,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHESTER ===
-Name: [Chester]
+Name: 大使
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7479,7 +7479,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROBERT_2 ===
-Name: [Robert]
+Name: 阿翼
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7496,7 +7496,7 @@ Level: 32
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ROBERT_3 ===
-Name: [Robert]
+Name: 阿翼
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7513,7 +7513,7 @@ Level: 35
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ROBERT_4 ===
-Name: [Robert]
+Name: 阿翼
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7530,7 +7530,7 @@ Level: 38
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ROBERT_5 ===
-Name: [Robert]
+Name: 阿翼
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7547,7 +7547,7 @@ Level: 41
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_ALEX ===
-Name: [Alex]
+Name: 正嗣
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7564,7 +7564,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_BECK ===
-Name: [Beck]
+Name: 俊明
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -7577,7 +7577,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_YASU ===
-Name: [Yasu]
+Name: 广宣
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7590,7 +7590,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TAKASHI ===
-Name: [Takashi]
+Name: 四郎
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7607,7 +7607,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DIANNE ===
-Name: [Dianne]
+Name: 心
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -7628,7 +7628,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Earthquake
 
 === TRAINER_JANI ===
-Name: [Jani]
+Name: 麻美
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -7640,7 +7640,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LAO_1 ===
-Name: [Lao]
+Name: 金次
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7672,7 +7672,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Self Destruct
 
 === TRAINER_LUNG ===
-Name: [Lung]
+Name: 村正
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7688,7 +7688,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LAO_2 ===
-Name: [Lao]
+Name: 金次
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7725,7 +7725,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sludge
 
 === TRAINER_LAO_3 ===
-Name: [Lao]
+Name: 金次
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7762,7 +7762,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 - Sludge
 
 === TRAINER_LAO_4 ===
-Name: [Lao]
+Name: 金次
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7797,7 +7797,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Sludge
 
 === TRAINER_LAO_5 ===
-Name: [Lao]
+Name: 金次
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -7834,7 +7834,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Sludge
 
 === TRAINER_JOCELYN ===
-Name: [Jocelyn]
+Name: 小忍
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7847,7 +7847,7 @@ Level: 13
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_LAURA ===
-Name: [Laura]
+Name: 美里
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7860,7 +7860,7 @@ Level: 13
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_CYNDY_1 ===
-Name: [Cyndy]
+Name: 由梨香
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7877,7 +7877,7 @@ Level: 18
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CORA ===
-Name: [Cora]
+Name: 风华
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7890,7 +7890,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_PAULA ===
-Name: [Paula]
+Name: 雏
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7903,7 +7903,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CYNDY_2 ===
-Name: [Cyndy]
+Name: 由梨香
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7920,7 +7920,7 @@ Level: 26
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_CYNDY_3 ===
-Name: [Cyndy]
+Name: 由梨香
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7937,7 +7937,7 @@ Level: 29
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_CYNDY_4 ===
-Name: [Cyndy]
+Name: 由梨香
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7954,7 +7954,7 @@ Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_CYNDY_5 ===
-Name: [Cyndy]
+Name: 由梨香
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -7971,7 +7971,7 @@ Level: 35
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_MADELINE_1 ===
-Name: [Madeline]
+Name: 圆香
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -7988,7 +7988,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sunny Day
 
 === TRAINER_CLARISSA ===
-Name: [Clarissa]
+Name: 美华
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -8005,7 +8005,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANGELICA ===
-Name: [Angelica]
+Name: 浮江
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -8022,7 +8022,7 @@ IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 - Water Pulse
 
 === TRAINER_MADELINE_2 ===
-Name: [Madeline]
+Name: 圆香
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -8039,7 +8039,7 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Sunny Day
 
 === TRAINER_MADELINE_3 ===
-Name: [Madeline]
+Name: 圆香
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -8056,7 +8056,7 @@ IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 - Sunny Day
 
 === TRAINER_MADELINE_4 ===
-Name: [Madeline]
+Name: 圆香
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -8081,7 +8081,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Sunny Day
 
 === TRAINER_MADELINE_5 ===
-Name: [Madeline]
+Name: 圆香
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -8106,7 +8106,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Sunny Day
 
 === TRAINER_BEVERLY ===
-Name: [Beverly]
+Name: 夏树
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8123,7 +8123,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_IMANI ===
-Name: [Imani]
+Name: 真由佳
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8136,7 +8136,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KYLA ===
-Name: [Kyla]
+Name: 水羽
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8149,7 +8149,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DENISE ===
-Name: [Denise]
+Name: 雅美
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8166,7 +8166,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BETH ===
-Name: [Beth]
+Name: 纪香
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8179,7 +8179,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TARA ===
-Name: [Tara]
+Name: 千寻
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8196,7 +8196,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MISSY ===
-Name: [Missy]
+Name: 久美子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8209,7 +8209,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALICE ===
-Name: [Alice]
+Name: 悦子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8230,7 +8230,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_1 ===
-Name: [Jenny]
+Name: 小渚
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8243,7 +8243,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRACE ===
-Name: [Grace]
+Name: 秋江
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8256,7 +8256,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TANYA ===
-Name: [Tanya]
+Name: 惠子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8269,7 +8269,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHARON ===
-Name: [Sharon]
+Name: 彩华
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8282,7 +8282,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NIKKI ===
-Name: [Nikki]
+Name: 静江
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8299,7 +8299,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDA ===
-Name: [Brenda]
+Name: 辉美
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8312,7 +8312,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KATIE ===
-Name: [Katie]
+Name: 富美江
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8329,7 +8329,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SUSIE ===
-Name: [Susie]
+Name: 美咲
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8342,7 +8342,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KARA ===
-Name: [Kara]
+Name: 鞠绘
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8355,7 +8355,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DANA ===
-Name: [Dana]
+Name: 美雪
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8368,7 +8368,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SIENNA ===
-Name: [Sienna]
+Name: 郁子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8385,7 +8385,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DEBRA ===
-Name: [Debra]
+Name: 里佳子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8398,7 +8398,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LINDA ===
-Name: [Linda]
+Name: 春美
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8415,7 +8415,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KAYLEE ===
-Name: [Kaylee]
+Name: 多可
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8432,7 +8432,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LAUREL ===
-Name: [Laurel]
+Name: 园子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8449,7 +8449,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CARLEE ===
-Name: [Carlee]
+Name: 国子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8462,7 +8462,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_2 ===
-Name: [Jenny]
+Name: 小渚
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8475,7 +8475,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_3 ===
-Name: [Jenny]
+Name: 小渚
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8488,7 +8488,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_4 ===
-Name: [Jenny]
+Name: 小渚
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8505,7 +8505,7 @@ Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JENNY_5 ===
-Name: [Jenny]
+Name: 小渚
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -8526,7 +8526,7 @@ Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HEIDI ===
-Name: [Heidi]
+Name: 千佳子
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8551,7 +8551,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rock Tomb
 
 === TRAINER_BECKY ===
-Name: [Becky]
+Name: 爱弥
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8576,7 +8576,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Defense Curl
 
 === TRAINER_CAROL ===
-Name: [Carol]
+Name: 裕子
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8593,7 +8593,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NANCY ===
-Name: [Nancy]
+Name: 皋月
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8610,7 +8610,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MARTHA ===
-Name: [Martha]
+Name: 朋子
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8627,7 +8627,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DIANA_1 ===
-Name: [Diana]
+Name: 梢
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8648,7 +8648,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CEDRIC ===
-Name: [Cedric]
+Name: 义清
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -8665,7 +8665,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Mirror Coat
 
 === TRAINER_IRENE ===
-Name: [Irene]
+Name: 水木
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8682,7 +8682,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DIANA_2 ===
-Name: [Diana]
+Name: 梢
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8703,7 +8703,7 @@ Level: 25
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_DIANA_3 ===
-Name: [Diana]
+Name: 梢
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8724,7 +8724,7 @@ Level: 28
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_DIANA_4 ===
-Name: [Diana]
+Name: 梢
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8745,7 +8745,7 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_DIANA_5 ===
-Name: [Diana]
+Name: 梢
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -8766,7 +8766,7 @@ Level: 40
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_AMY_AND_LIV_1 ===
-Name: [Amy & Liv]
+Name: 久美和留美
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8783,7 +8783,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_AMY_AND_LIV_2 ===
-Name: [Amy & Liv]
+Name: 久美和留美
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8800,7 +8800,7 @@ Level: 27
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_GINA_AND_MIA_1 ===
-Name: [Gina & Mia]
+Name: 奈绪和美绪
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8817,7 +8817,7 @@ Level: 6
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MIU_AND_YUKI ===
-Name: [Miu & Yuki]
+Name: 美雨和雪
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8834,7 +8834,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_AMY_AND_LIV_3 ===
-Name: [Amy & Liv]
+Name: 久美和留美
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8851,7 +8851,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GINA_AND_MIA_2 ===
-Name: [Gina & Mia]
+Name: 奈绪和美绪
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8872,7 +8872,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Leech Seed
 
 === TRAINER_AMY_AND_LIV_4 ===
-Name: [Amy & Liv]
+Name: 久美和留美
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8889,7 +8889,7 @@ Level: 30
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_AMY_AND_LIV_5 ===
-Name: [Amy & Liv]
+Name: 久美和留美
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8914,7 +8914,7 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 - Helping Hand
 
 === TRAINER_AMY_AND_LIV_6 ===
-Name: [Amy & Liv]
+Name: 久美和留美
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8939,7 +8939,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Helping Hand
 
 === TRAINER_HUEY ===
-Name: [Huey]
+Name: 达郎
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -8956,7 +8956,7 @@ Level: 12
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_EDMOND ===
-Name: [Edmond]
+Name: 克哉
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -8969,7 +8969,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ERNEST_1 ===
-Name: [Ernest]
+Name: 次郎
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -8986,7 +8986,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DWAYNE ===
-Name: [Dwayne]
+Name: 龙彦
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9007,7 +9007,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PHILLIP ===
-Name: [Phillip]
+Name: 勇作
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9024,7 +9024,7 @@ Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEONARD ===
-Name: [Leonard]
+Name: 大树
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9045,7 +9045,7 @@ Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DUNCAN ===
-Name: [Duncan]
+Name: 豪史
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9062,7 +9062,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ERNEST_2 ===
-Name: [Ernest]
+Name: 次郎
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9083,7 +9083,7 @@ Level: 36
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ERNEST_3 ===
-Name: [Ernest]
+Name: 次郎
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9104,7 +9104,7 @@ Level: 39
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ERNEST_4 ===
-Name: [Ernest]
+Name: 次郎
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9125,7 +9125,7 @@ Level: 42
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ERNEST_5 ===
-Name: [Ernest]
+Name: 次郎
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9146,7 +9146,7 @@ Level: 45
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_ELI ===
-Name: [Eli]
+Name: 辉义
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -9159,7 +9159,7 @@ Level: 23
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ANNIKA ===
-Name: [Annika]
+Name: 峰子
 Class: Pokefan
 Pic: Pokefan F
 Gender: Female
@@ -9184,7 +9184,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Attract
 
 === TRAINER_JAZMYN ===
-Name: [Jazmyn]
+Name: 美羽
 Class: Cooltrainer 2
 Pic: Cooltrainer F
 Gender: Female
@@ -9198,7 +9198,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JONAS ===
-Name: [Jonas]
+Name: 伸介
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -9215,7 +9215,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sludge Bomb
 
 === TRAINER_KAYLEY ===
-Name: [Kayley]
+Name: 薰子
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -9232,7 +9232,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Solar Beam
 
 === TRAINER_AURON ===
-Name: [Auron]
+Name: 一圭
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -9249,7 +9249,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KELVIN ===
-Name: [Kelvin]
+Name: 直也
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9266,7 +9266,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MARLEY ===
-Name: [Marley]
+Name: 律子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -9284,7 +9284,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunderbolt
 
 === TRAINER_REYNA ===
-Name: [Reyna]
+Name: 珠希
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -9301,7 +9301,7 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_HUDSON ===
-Name: [Hudson]
+Name: 纯也
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -9314,7 +9314,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CONOR ===
-Name: [Conor]
+Name: 茂良
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -9331,7 +9331,7 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_EDWIN_1 ===
-Name: [Edwin]
+Name: 元树
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -9348,7 +9348,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HECTOR ===
-Name: [Hector]
+Name: 俊宣
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -9365,7 +9365,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MOSSDEEP ===
-Name: [Tabitha]
+Name: 火村
 Class: Magma Admin
 Pic: Magma Admin
 Gender: Male
@@ -9387,7 +9387,7 @@ Level: 40
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_EDWIN_2 ===
-Name: [Edwin]
+Name: 元树
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -9404,7 +9404,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWIN_3 ===
-Name: [Edwin]
+Name: 元树
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -9421,7 +9421,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWIN_4 ===
-Name: [Edwin]
+Name: 元树
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -9438,7 +9438,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWIN_5 ===
-Name: [Edwin]
+Name: 元树
 Class: Collector
 Pic: Collector
 Gender: Male
@@ -9455,7 +9455,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALLY_VR_1 ===
-Name: [Wally]
+Name: 满充
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -9505,7 +9505,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Future Sight
 
 === TRAINER_BRENDAN_ROUTE_103_MUDKIP ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9518,7 +9518,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9539,7 +9539,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9560,7 +9560,7 @@ Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_BRENDAN_ROUTE_103_TREECKO ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9573,7 +9573,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_ROUTE_110_TREECKO ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9594,7 +9594,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_TREECKO ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9615,7 +9615,7 @@ Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_BRENDAN_ROUTE_103_TORCHIC ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9628,7 +9628,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9649,7 +9649,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9670,7 +9670,7 @@ Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAY_ROUTE_103_MUDKIP ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9683,7 +9683,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_ROUTE_110_MUDKIP ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9704,7 +9704,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_ROUTE_119_MUDKIP ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9725,7 +9725,7 @@ Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAY_ROUTE_103_TREECKO ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9738,7 +9738,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_ROUTE_110_TREECKO ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9759,7 +9759,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_ROUTE_119_TREECKO ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9780,7 +9780,7 @@ Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAY_ROUTE_103_TORCHIC ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9793,7 +9793,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_ROUTE_110_TORCHIC ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9814,7 +9814,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_ROUTE_119_TORCHIC ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -9835,7 +9835,7 @@ Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_ISAAC_1 ===
-Name: [Isaac]
+Name: 诚儿
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
@@ -9868,7 +9868,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAVIS ===
-Name: [Davis]
+Name: 喜朗
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -9881,7 +9881,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MITCHELL ===
-Name: [Mitchell]
+Name: 铁平
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -9906,7 +9906,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Shadow Ball
 
 === TRAINER_ISAAC_2 ===
-Name: [Isaac]
+Name: 诚儿
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
@@ -9939,7 +9939,7 @@ Level: 22
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ISAAC_3 ===
-Name: [Isaac]
+Name: 诚儿
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
@@ -9972,7 +9972,7 @@ Level: 25
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ISAAC_4 ===
-Name: [Isaac]
+Name: 诚儿
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
@@ -10005,7 +10005,7 @@ Level: 28
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ISAAC_5 ===
-Name: [Isaac]
+Name: 诚儿
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
@@ -10038,7 +10038,7 @@ Level: 31
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_LYDIA_1 ===
-Name: [Lydia]
+Name: 郁惠
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -10071,7 +10071,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HALLE ===
-Name: [Halle]
+Name: 广惠
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -10089,7 +10089,7 @@ Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GARRISON ===
-Name: [Garrison]
+Name: 恒安
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -10102,7 +10102,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LYDIA_2 ===
-Name: [Lydia]
+Name: 郁惠
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -10135,7 +10135,7 @@ Level: 22
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_LYDIA_3 ===
-Name: [Lydia]
+Name: 郁惠
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -10168,7 +10168,7 @@ Level: 25
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_LYDIA_4 ===
-Name: [Lydia]
+Name: 郁惠
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -10201,7 +10201,7 @@ Level: 28
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_LYDIA_5 ===
-Name: [Lydia]
+Name: 郁惠
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -10234,7 +10234,7 @@ Level: 31
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_JACKSON_1 ===
-Name: [Jackson]
+Name: 阿守
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -10248,7 +10248,7 @@ Level: 27
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_LORENZO ===
-Name: [Lorenzo]
+Name: 淳一
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -10270,7 +10270,7 @@ Level: 28
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_SEBASTIAN ===
-Name: [Sebastian]
+Name: 圭介
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -10284,7 +10284,7 @@ Level: 39
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_JACKSON_2 ===
-Name: [Jackson]
+Name: 阿守
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -10298,7 +10298,7 @@ Level: 31
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_JACKSON_3 ===
-Name: [Jackson]
+Name: 阿守
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -10312,7 +10312,7 @@ Level: 34
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 === TRAINER_JACKSON_4 ===
-Name: [Jackson]
+Name: 阿守
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -10326,7 +10326,7 @@ Level: 37
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_JACKSON_5 ===
-Name: [Jackson]
+Name: 阿守
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -10344,7 +10344,7 @@ Level: 39
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_CATHERINE_1 ===
-Name: [Catherine]
+Name: 真奈美
 Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
@@ -10362,7 +10362,7 @@ Level: 26
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_JENNA ===
-Name: [Jenna]
+Name: 芹奈
 Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
@@ -10384,7 +10384,7 @@ Level: 28
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_SOPHIA ===
-Name: [Sophia]
+Name: 千秋
 Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
@@ -10402,7 +10402,7 @@ Level: 38
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_CATHERINE_2 ===
-Name: [Catherine]
+Name: 真奈美
 Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
@@ -10420,7 +10420,7 @@ Level: 30
 IVs: 7 HP / 7 Atk / 7 Def / 7 SpA / 7 SpD / 7 Spe
 
 === TRAINER_CATHERINE_3 ===
-Name: [Catherine]
+Name: 真奈美
 Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
@@ -10438,7 +10438,7 @@ Level: 33
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
 === TRAINER_CATHERINE_4 ===
-Name: [Catherine]
+Name: 真奈美
 Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
@@ -10456,7 +10456,7 @@ Level: 36
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_CATHERINE_5 ===
-Name: [Catherine]
+Name: 真奈美
 Class: Pkmn Ranger
 Pic: Pokemon Ranger F
 Gender: Female
@@ -10474,7 +10474,7 @@ Level: 39
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_JULIO ===
-Name: [Julio]
+Name: 光雄
 Class: Triathlete
 Pic: Cycling Triathlete M
 Gender: Male
@@ -10487,7 +10487,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_5 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -10504,7 +10504,7 @@ Level: 35
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_GRUNT_UNUSED ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Aqua Grunt F
 Gender: Female
@@ -10521,7 +10521,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -10538,7 +10538,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_JAGGED_PASS ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10555,7 +10555,7 @@ Level: 22
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MARC ===
-Name: [Marc]
+Name: 宗太郎
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -10572,7 +10572,7 @@ Level: 8
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 === TRAINER_BRENDEN ===
-Name: [Brenden]
+Name: 和正
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -10585,7 +10585,7 @@ Level: 13
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_LILITH ===
-Name: [Lilith]
+Name: 安昙
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -10598,7 +10598,7 @@ Level: 13
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_CRISTIAN ===
-Name: [Cristian]
+Name: 俊英
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -10611,7 +10611,7 @@ Level: 13
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_SYLVIA ===
-Name: [Sylvia]
+Name: 朝代
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -10624,7 +10624,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_LEONARDO ===
-Name: [Leonardo]
+Name: 和成
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -10637,7 +10637,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ATHENA ===
-Name: [Athena]
+Name: 江美里
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -10660,7 +10660,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Thief
 
 === TRAINER_HARRISON ===
-Name: [Harrison]
+Name: 正明
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -10673,7 +10673,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_CHIMNEY_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10686,7 +10686,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CLARENCE ===
-Name: [Clarence]
+Name: 义文
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -10699,7 +10699,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TERRY ===
-Name: [Terry]
+Name: 无名氏
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -10712,7 +10712,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NATE ===
-Name: [Nate]
+Name: 东尼
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -10725,7 +10725,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KATHLEEN ===
-Name: [Kathleen]
+Name: 幸代
 Class: Hex Maniac
 Pic: Hex Maniac
 Gender: Female
@@ -10738,7 +10738,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CLIFFORD ===
-Name: [Clifford]
+Name: 史蒂夫
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -10751,7 +10751,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NICHOLAS ===
-Name: [Nicholas]
+Name: 行世
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -10764,7 +10764,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_3 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -10781,7 +10781,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_4 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10794,7 +10794,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_5 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10807,7 +10807,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_6 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10820,7 +10820,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_7 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10833,7 +10833,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MACEY ===
-Name: [Macey]
+Name: 总子
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -10846,7 +10846,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_RUSTBORO_TREECKO ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -10863,7 +10863,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_BRENDAN_RUSTBORO_MUDKIP ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -10880,7 +10880,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_PAXTON ===
-Name: [Paxton]
+Name: 刚藏
 Class: Expert
 Pic: Expert M
 Gender: Male
@@ -10897,7 +10897,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ISABELLA ===
-Name: [Isabella]
+Name: 和晴
 Class: Triathlete
 Pic: Swimming Triathlete F
 Gender: Female
@@ -10910,7 +10910,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_5 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -10927,7 +10927,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MT_CHIMNEY ===
-Name: [Tabitha]
+Name: 火村
 Class: Magma Admin
 Pic: Magma Admin
 Gender: Male
@@ -10952,7 +10952,7 @@ Level: 22
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_JONATHAN ===
-Name: [Jonathan]
+Name: 凉介
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -10970,7 +10970,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_RUSTBORO_TORCHIC ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -10987,7 +10987,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAY_RUSTBORO_MUDKIP ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -11004,7 +11004,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
-Name: [Maxie]
+Name: 赤焰松
 Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
@@ -11026,7 +11026,7 @@ Level: 39
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAXIE_MT_CHIMNEY ===
-Name: [Maxie]
+Name: 赤焰松
 Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
@@ -11048,7 +11048,7 @@ Level: 25
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_TIANA ===
-Name: [Tiana]
+Name: 千佳
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11065,7 +11065,7 @@ Level: 4
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HALEY_1 ===
-Name: [Haley]
+Name: 真希
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11082,7 +11082,7 @@ Level: 6
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JANICE ===
-Name: [Janice]
+Name: 真理
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11095,7 +11095,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VIVI ===
-Name: [Vivi]
+Name: 小秋
 Class: Winstrate
 Pic: Lass
 Gender: Female
@@ -11116,7 +11116,7 @@ Level: 15
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_HALEY_2 ===
-Name: [Haley]
+Name: 真希
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11133,7 +11133,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_HALEY_3 ===
-Name: [Haley]
+Name: 真希
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11150,7 +11150,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_HALEY_4 ===
-Name: [Haley]
+Name: 真希
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11167,7 +11167,7 @@ Level: 32
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_HALEY_5 ===
-Name: [Haley]
+Name: 真希
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11188,7 +11188,7 @@ Level: 34
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_SALLY ===
-Name: [Sally]
+Name: 美奈
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11201,7 +11201,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROBIN ===
-Name: [Robin]
+Name: 诗帆
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11222,7 +11222,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANDREA ===
-Name: [Andrea]
+Name: 美纪
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11235,7 +11235,7 @@ Level: 40
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CRISSY ===
-Name: [Crissy]
+Name: 梅
 Class: Lass
 Pic: Lass
 Gender: Female
@@ -11252,7 +11252,7 @@ Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RICK ===
-Name: [Rick]
+Name: 真一
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11269,7 +11269,7 @@ Level: 4
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LYLE ===
-Name: [Lyle]
+Name: 不二雄
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11294,7 +11294,7 @@ Level: 3
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSE ===
-Name: [Jose]
+Name: 智德
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11311,7 +11311,7 @@ Level: 8
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_DOUG ===
-Name: [Doug]
+Name: 修
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11328,7 +11328,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GREG ===
-Name: [Greg]
+Name: 浩之
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11345,7 +11345,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KENT ===
-Name: [Kent]
+Name: 友道
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11358,7 +11358,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JAMES_1 ===
-Name: [James]
+Name: 三树也
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11375,7 +11375,7 @@ Level: 6
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JAMES_2 ===
-Name: [James]
+Name: 三树也
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11388,7 +11388,7 @@ Level: 27
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_JAMES_3 ===
-Name: [James]
+Name: 三树也
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11405,7 +11405,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_JAMES_4 ===
-Name: [James]
+Name: 三树也
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11426,7 +11426,7 @@ Level: 31
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_JAMES_5 ===
-Name: [James]
+Name: 三树也
 Class: Bug Catcher
 Pic: Bug Catcher
 Gender: Male
@@ -11451,7 +11451,7 @@ Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_BRICE ===
-Name: [Brice]
+Name: 晴信
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11468,7 +11468,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TRENT_1 ===
-Name: [Trent]
+Name: 健作
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11489,7 +11489,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LENNY ===
-Name: [Lenny]
+Name: 胜人
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11506,7 +11506,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LUCAS_1 ===
-Name: [Lucas]
+Name: 三郎
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11523,7 +11523,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALAN ===
-Name: [Alan]
+Name: 正典
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11544,7 +11544,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CLARK ===
-Name: [Clark]
+Name: 和德
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11557,7 +11557,7 @@ Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ERIC ===
-Name: [Eric]
+Name: 大地
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11574,7 +11574,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LUCAS_2 ===
-Name: [Lucas]
+Name: 三郎
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11589,7 +11589,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Water Gun
 
 === TRAINER_MIKE_1 ===
-Name: [Mike]
+Name: 登
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11610,7 +11610,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Scary Face
 
 === TRAINER_MIKE_2 ===
-Name: [Mike]
+Name: 登
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11631,7 +11631,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TRENT_2 ===
-Name: [Trent]
+Name: 健作
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11656,7 +11656,7 @@ Level: 24
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_TRENT_3 ===
-Name: [Trent]
+Name: 健作
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11681,7 +11681,7 @@ Level: 27
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_TRENT_4 ===
-Name: [Trent]
+Name: 健作
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11706,7 +11706,7 @@ Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_TRENT_5 ===
-Name: [Trent]
+Name: 健作
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -11731,7 +11731,7 @@ Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DEZ_AND_LUKE ===
-Name: [Dez & Luke]
+Name: 真子和辉
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11748,7 +11748,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEA_AND_JED ===
-Name: [Lea & Jed]
+Name: 佳穗和阿新
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11765,7 +11765,7 @@ Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIRA_AND_DAN_1 ===
-Name: [Kira & Dan]
+Name: 夏和文
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11782,7 +11782,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIRA_AND_DAN_2 ===
-Name: [Kira & Dan]
+Name: 夏和文
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11799,7 +11799,7 @@ Level: 30
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_KIRA_AND_DAN_3 ===
-Name: [Kira & Dan]
+Name: 夏和文
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11816,7 +11816,7 @@ Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_KIRA_AND_DAN_4 ===
-Name: [Kira & Dan]
+Name: 夏和文
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11833,7 +11833,7 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KIRA_AND_DAN_5 ===
-Name: [Kira & Dan]
+Name: 夏和文
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11850,7 +11850,7 @@ Level: 39
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_JOHANNA ===
-Name: [Johanna]
+Name: 敦子
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -11863,7 +11863,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GERALD ===
-Name: [Gerald]
+Name: 卓郎
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -11881,7 +11881,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Bind
 
 === TRAINER_VIVIAN ===
-Name: [Vivian]
+Name: 真琴
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -11906,7 +11906,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Meditate
 
 === TRAINER_DANIELLE ===
-Name: [Danielle]
+Name: 知美
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -11923,7 +11923,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Fire Punch
 
 === TRAINER_HIDEO ===
-Name: [Hideo]
+Name: 克治
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -11948,7 +11948,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Smokescreen
 
 === TRAINER_KEIGO ===
-Name: [Keigo]
+Name: 哲司
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -11973,7 +11973,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Swords Dance
 
 === TRAINER_RILEY ===
-Name: [Riley]
+Name: 忠弘
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -11998,7 +11998,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Smokescreen
 
 === TRAINER_FLINT ===
-Name: [Flint]
+Name: 辉夫
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -12015,7 +12015,7 @@ Level: 29
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_ASHLEY ===
-Name: [Ashley]
+Name: 耳子
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -12036,7 +12036,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WALLY_MAUVILLE ===
-Name: [Wally]
+Name: 满充
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -12049,7 +12049,7 @@ Level: 16
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_WALLY_VR_2 ===
-Name: [Wally]
+Name: 满充
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -12099,7 +12099,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Future Sight
 
 === TRAINER_WALLY_VR_3 ===
-Name: [Wally]
+Name: 满充
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -12149,7 +12149,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Future Sight
 
 === TRAINER_WALLY_VR_4 ===
-Name: [Wally]
+Name: 满充
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -12199,7 +12199,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Future Sight
 
 === TRAINER_WALLY_VR_5 ===
-Name: [Wally]
+Name: 满充
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -12249,7 +12249,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Future Sight
 
 === TRAINER_BRENDAN_LILYCOVE_MUDKIP ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -12274,7 +12274,7 @@ Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_BRENDAN_LILYCOVE_TREECKO ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -12299,7 +12299,7 @@ Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_BRENDAN_LILYCOVE_TORCHIC ===
-Name: [Brendan]
+Name: 小悠
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -12324,7 +12324,7 @@ Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_MAY_LILYCOVE_MUDKIP ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -12349,7 +12349,7 @@ Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_MAY_LILYCOVE_TREECKO ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -12374,7 +12374,7 @@ Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_MAY_LILYCOVE_TORCHIC ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -12399,7 +12399,7 @@ Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_JONAH ===
-Name: [Jonah]
+Name: 善德
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -12420,7 +12420,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HENRY ===
-Name: [Henry]
+Name: 健太郎
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -12437,7 +12437,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROGER ===
-Name: [Roger]
+Name: 智彦
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -12458,7 +12458,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALEXA ===
-Name: [Alexa]
+Name: 明香
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -12476,7 +12476,7 @@ Level: 34
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RUBEN ===
-Name: [Ruben]
+Name: 驯
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -12494,7 +12494,7 @@ Level: 34
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KOJI_1 ===
-Name: [Koji]
+Name: 铁郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -12507,7 +12507,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WAYNE ===
-Name: [Wayne]
+Name: 孝作
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -12528,7 +12528,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_AIDAN ===
-Name: [Aidan]
+Name: 郁夫
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -12545,7 +12545,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_REED ===
-Name: [Reed]
+Name: 明夫
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -12562,7 +12562,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TISHA ===
-Name: [Tisha]
+Name: 由佳理
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -12575,7 +12575,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TORI_AND_TIA ===
-Name: [Tori & Tia]
+Name: 奈奈和宁宁
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -12592,7 +12592,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIM_AND_IRIS ===
-Name: [Kim & Iris]
+Name: 真穗和奈穗
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -12617,7 +12617,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Earthquake
 
 === TRAINER_TYRA_AND_IVY ===
-Name: [Tyra & Ivy]
+Name: 佳代和依代
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -12642,7 +12642,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rock Throw
 
 === TRAINER_MEL_AND_PAUL ===
-Name: [Mel & Paul]
+Name: 志木和理树
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -12667,7 +12667,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Stun Spore
 
 === TRAINER_JOHN_AND_JAY_1 ===
-Name: [John & Jay]
+Name: 源和初
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12692,7 +12692,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_2 ===
-Name: [John & Jay]
+Name: 源和初
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12717,7 +12717,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_3 ===
-Name: [John & Jay]
+Name: 源和初
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12742,7 +12742,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_4 ===
-Name: [John & Jay]
+Name: 源和初
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12767,7 +12767,7 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_5 ===
-Name: [John & Jay]
+Name: 源和初
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12792,7 +12792,7 @@ IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 - Belly Drum
 
 === TRAINER_RELI_AND_IAN ===
-Name: [Reli & Ian]
+Name: 胜和亚美
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12809,7 +12809,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_1 ===
-Name: [Lila & Roy]
+Name: 小勇和佳子
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12826,7 +12826,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_2 ===
-Name: [Lila & Roy]
+Name: 小勇和佳子
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12843,7 +12843,7 @@ Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_3 ===
-Name: [Lila & Roy]
+Name: 小勇和佳子
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12860,7 +12860,7 @@ Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_4 ===
-Name: [Lila & Roy]
+Name: 小勇和佳子
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12877,7 +12877,7 @@ Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_5 ===
-Name: [Lila & Roy]
+Name: 小勇和佳子
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12894,7 +12894,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LISA_AND_RAY ===
-Name: [Lisa & Ray]
+Name: 真和由美
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12911,7 +12911,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHRIS ===
-Name: [Chris]
+Name: 正志
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -12936,7 +12936,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAWSON ===
-Name: [Dawson]
+Name: 希望
 Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
@@ -12953,7 +12953,7 @@ Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SARAH ===
-Name: [Sarah]
+Name: 樱子
 Class: Lady
 Pic: Lady
 Gender: Female
@@ -12971,7 +12971,7 @@ Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DARIAN ===
-Name: [Darian]
+Name: 健吉
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -12984,7 +12984,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HAILEY ===
-Name: [Hailey]
+Name: 小华
 Class: Tuber F
 Pic: Tuber F
 Gender: Female
@@ -12997,7 +12997,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANDLER ===
-Name: [Chandler]
+Name: 大辅
 Class: Tuber M
 Pic: Tuber M
 Gender: Male
@@ -13014,7 +13014,7 @@ Level: 12
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KALEB ===
-Name: [Kaleb]
+Name: 雅贵
 Class: Pokefan
 Pic: Pokefan M
 Gender: Male
@@ -13031,7 +13031,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOSEPH ===
-Name: [Joseph]
+Name: 保罗
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -13048,7 +13048,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALYSSA ===
-Name: [Alyssa]
+Name: 冴美
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -13061,7 +13061,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MARCOS ===
-Name: [Marcos]
+Name: 埃力克
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -13074,7 +13074,7 @@ Level: 15
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_RHETT ===
-Name: [Rhett]
+Name: 茂森
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -13087,7 +13087,7 @@ Level: 15
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_TYRON ===
-Name: [Tyron]
+Name: 俊文
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -13100,7 +13100,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CELINA ===
-Name: [Celina]
+Name: 和香子
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -13113,7 +13113,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIANCA ===
-Name: [Bianca]
+Name: 伊织
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -13126,7 +13126,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HAYDEN ===
-Name: [Hayden]
+Name: 国明
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -13139,7 +13139,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SOPHIE ===
-Name: [Sophie]
+Name: 长闲
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -13156,7 +13156,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_COBY ===
-Name: [Coby]
+Name: 和高
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -13173,7 +13173,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LAWRENCE ===
-Name: [Lawrence]
+Name: 勇吾
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -13190,7 +13190,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WYATT ===
-Name: [Wyatt]
+Name: 道夫
 Class: Pokemaniac
 Pic: Pokemaniac
 Gender: Male
@@ -13207,7 +13207,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANGELINA ===
-Name: [Angelina]
+Name: 茉莉
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -13224,7 +13224,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KAI ===
-Name: [Kai]
+Name: 宏光
 Class: Fisherman
 Pic: Fisherman
 Gender: Male
@@ -13237,7 +13237,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHARLOTTE ===
-Name: [Charlotte]
+Name: 美波
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -13250,7 +13250,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DEANDRE ===
-Name: [Deandre]
+Name: 雅也
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -13271,7 +13271,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_1 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13284,7 +13284,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13297,7 +13297,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13310,7 +13310,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13327,7 +13327,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13344,7 +13344,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13357,7 +13357,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13370,7 +13370,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_8 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13383,7 +13383,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13396,7 +13396,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13409,7 +13409,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13422,7 +13422,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13435,7 +13435,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -13448,7 +13448,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -13461,7 +13461,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -13474,7 +13474,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
-Name: [Grunt]
+Name: 手下
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -13487,7 +13487,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
-Name: [Tabitha]
+Name: 火村
 Class: Magma Admin
 Pic: Magma Admin
 Gender: Male
@@ -13512,7 +13512,7 @@ Level: 33
 IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 
 === TRAINER_DARCY ===
-Name: [Darcy]
+Name: 成美
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -13530,7 +13530,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAXIE_MOSSDEEP ===
-Name: [Maxie]
+Name: 赤焰松
 Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
@@ -13552,7 +13552,7 @@ Level: 44
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_PETE ===
-Name: [Pete]
+Name: 秀彦
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -13565,7 +13565,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ISABELLE ===
-Name: [Isabelle]
+Name: 由美子
 Class: Swimmer F
 Pic: Swimmer F
 Gender: Female
@@ -13578,7 +13578,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANDRES_1 ===
-Name: [Andres]
+Name: 大次郎
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -13595,7 +13595,7 @@ Level: 25
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_JOSUE ===
-Name: [Josue]
+Name: 康文
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -13612,7 +13612,7 @@ Level: 25
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_CAMRON ===
-Name: [Camron]
+Name: 国男
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -13625,7 +13625,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CORY_1 ===
-Name: [Cory]
+Name: 典孝
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -13646,7 +13646,7 @@ Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAROLINA ===
-Name: [Carolina]
+Name: 圣华
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -13668,7 +13668,7 @@ Level: 24
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_ELIJAH ===
-Name: [Elijah]
+Name: 俊隆
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -13685,7 +13685,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CELIA ===
-Name: [Celia]
+Name: 亚希子
 Class: Picnicker
 Pic: Picnicker
 Gender: Female
@@ -13702,7 +13702,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRYAN ===
-Name: [Bryan]
+Name: 博敏
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -13719,7 +13719,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRANDEN ===
-Name: [Branden]
+Name: 康范
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -13736,7 +13736,7 @@ Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRYANT ===
-Name: [Bryant]
+Name: 敦夫
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -13753,7 +13753,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHAYLA ===
-Name: [Shayla]
+Name: 妙子
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -13770,7 +13770,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KYRA ===
-Name: [Kyra]
+Name: 凛子
 Class: Triathlete
 Pic: Running Triathlete F
 Gender: Female
@@ -13787,7 +13787,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JAIDEN ===
-Name: [Jaiden]
+Name: 勇藏
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -13804,7 +13804,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALIX ===
-Name: [Alix]
+Name: 诗乃
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -13821,7 +13821,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HELENE ===
-Name: [Helene]
+Name: 千岁
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -13838,7 +13838,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MARLENE ===
-Name: [Marlene]
+Name: 璃音
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -13855,7 +13855,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DEVAN ===
-Name: [Devan]
+Name: 通泰
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -13872,7 +13872,7 @@ Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JOHNSON ===
-Name: [Johnson]
+Name: 有利
 Class: Youngster
 Pic: Youngster
 Gender: Male
@@ -13889,7 +13889,7 @@ Level: 8
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MELINA ===
-Name: [Melina]
+Name: 素子
 Class: Triathlete
 Pic: Running Triathlete F
 Gender: Female
@@ -13902,7 +13902,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRANDI ===
-Name: [Brandi]
+Name: 圣夏
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -13915,7 +13915,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_AISHA ===
-Name: [Aisha]
+Name: 诗茉
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -13928,7 +13928,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAKAYLA ===
-Name: [Makayla]
+Name: 铃
 Class: Expert
 Pic: Expert F
 Gender: Female
@@ -13946,7 +13946,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_FABIAN ===
-Name: [Fabian]
+Name: 吉米
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -13959,7 +13959,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAYTON ===
-Name: [Dayton]
+Name: 淳宏
 Class: Kindler
 Pic: Kindler
 Gender: Male
@@ -13976,7 +13976,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RACHEL ===
-Name: [Rachel]
+Name: 观月
 Class: Parasol Lady
 Pic: Parasol Lady
 Gender: Female
@@ -13989,7 +13989,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEONEL ===
-Name: [Leonel]
+Name: 和宏
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -14006,7 +14006,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Thunder Wave
 
 === TRAINER_CALLIE ===
-Name: [Callie]
+Name: 风子
 Class: Battle Girl
 Pic: Battle Girl
 Gender: Female
@@ -14023,7 +14023,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CALE ===
-Name: [Cale]
+Name: 健介
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -14040,7 +14040,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MYLES ===
-Name: [Myles]
+Name: 康夫
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
@@ -14074,7 +14074,7 @@ Level: 25
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_PAT ===
-Name: [Pat]
+Name: 春衣
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -14108,7 +14108,7 @@ Level: 25
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CRISTIN_1 ===
-Name: [Cristin]
+Name: 登纪子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -14126,7 +14126,7 @@ Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_RUSTBORO_TREECKO ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -14143,7 +14143,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAY_RUSTBORO_TORCHIC ===
-Name: [May]
+Name: 小遥
 Class: Rival
 Pic: May
 Gender: Female
@@ -14160,7 +14160,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_ROXANNE_2 ===
-Name: [Roxanne]
+Name: 杜娟
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -14202,7 +14202,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_ROXANNE_3 ===
-Name: [Roxanne]
+Name: 杜娟
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -14252,7 +14252,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_ROXANNE_4 ===
-Name: [Roxanne]
+Name: 杜娟
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -14302,7 +14302,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_ROXANNE_5 ===
-Name: [Roxanne]
+Name: 杜娟
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -14360,7 +14360,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rock Slide
 
 === TRAINER_BRAWLY_2 ===
-Name: [Brawly]
+Name: 藤树
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -14402,7 +14402,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_BRAWLY_3 ===
-Name: [Brawly]
+Name: 藤树
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -14444,7 +14444,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_BRAWLY_4 ===
-Name: [Brawly]
+Name: 藤树
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -14494,7 +14494,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_BRAWLY_5 ===
-Name: [Brawly]
+Name: 藤树
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -14552,7 +14552,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_WATTSON_2 ===
-Name: [Wattson]
+Name: 铁旋
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -14594,7 +14594,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_WATTSON_3 ===
-Name: [Wattson]
+Name: 铁旋
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -14644,7 +14644,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_WATTSON_4 ===
-Name: [Wattson]
+Name: 铁旋
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -14694,7 +14694,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_WATTSON_5 ===
-Name: [Wattson]
+Name: 铁旋
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -14752,7 +14752,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_FLANNERY_2 ===
-Name: [Flannery]
+Name: 亚莎
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14794,7 +14794,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Attract
 
 === TRAINER_FLANNERY_3 ===
-Name: [Flannery]
+Name: 亚莎
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14844,7 +14844,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Attract
 
 === TRAINER_FLANNERY_4 ===
-Name: [Flannery]
+Name: 亚莎
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14902,7 +14902,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Attract
 
 === TRAINER_FLANNERY_5 ===
-Name: [Flannery]
+Name: 亚莎
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14960,7 +14960,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Attract
 
 === TRAINER_NORMAN_2 ===
-Name: [Norman]
+Name: 千里
 Class: Leader
 Pic: Leader Norman
 Gender: Male
@@ -15002,7 +15002,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_NORMAN_3 ===
-Name: [Norman]
+Name: 千里
 Class: Leader
 Pic: Leader Norman
 Gender: Male
@@ -15052,7 +15052,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_NORMAN_4 ===
-Name: [Norman]
+Name: 千里
 Class: Leader
 Pic: Leader Norman
 Gender: Male
@@ -15102,7 +15102,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_NORMAN_5 ===
-Name: [Norman]
+Name: 千里
 Class: Leader
 Pic: Leader Norman
 Gender: Male
@@ -15160,7 +15160,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_WINONA_2 ===
-Name: [Winona]
+Name: 娜琪
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -15210,7 +15210,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_WINONA_3 ===
-Name: [Winona]
+Name: 娜琪
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -15268,7 +15268,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_WINONA_4 ===
-Name: [Winona]
+Name: 娜琪
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -15326,7 +15326,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_WINONA_5 ===
-Name: [Winona]
+Name: 娜琪
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -15384,7 +15384,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_TATE_AND_LIZA_2 ===
-Name: [Tate&Liza]
+Name: 小枫与小南
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -15434,7 +15434,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 
 === TRAINER_TATE_AND_LIZA_3 ===
-Name: [Tate&Liza]
+Name: 小枫与小南
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -15492,7 +15492,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 
 === TRAINER_TATE_AND_LIZA_4 ===
-Name: [Tate&Liza]
+Name: 小枫与小南
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -15550,7 +15550,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 
 === TRAINER_TATE_AND_LIZA_5 ===
-Name: [Tate&Liza]
+Name: 小枫与小南
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -15608,7 +15608,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flamethrower
 
 === TRAINER_JUAN_2 ===
-Name: [Juan]
+Name: 亚当
 Class: Leader
 Pic: Leader Juan
 Gender: Male
@@ -15658,7 +15658,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rest
 
 === TRAINER_JUAN_3 ===
-Name: [Juan]
+Name: 亚当
 Class: Leader
 Pic: Leader Juan
 Gender: Male
@@ -15708,7 +15708,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rest
 
 === TRAINER_JUAN_4 ===
-Name: [Juan]
+Name: 亚当
 Class: Leader
 Pic: Leader Juan
 Gender: Male
@@ -15766,7 +15766,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rest
 
 === TRAINER_JUAN_5 ===
-Name: [Juan]
+Name: 亚当
 Class: Leader
 Pic: Leader Juan
 Gender: Male
@@ -15824,7 +15824,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rest
 
 === TRAINER_ANGELO ===
-Name: [Angelo]
+Name: 基宏
 Class: Bug Maniac
 Pic: Bug Maniac
 Gender: Male
@@ -15847,7 +15847,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Confuse Ray
 
 === TRAINER_DARIUS ===
-Name: [Darius]
+Name: 诚一
 Class: Bird Keeper
 Pic: Bird Keeper
 Gender: Male
@@ -15860,7 +15860,7 @@ Level: 30
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_STEVEN ===
-Name: [Steven]
+Name: 大吾
 Class: Rival
 Pic: Steven
 Gender: Male
@@ -15918,7 +15918,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_ANABEL ===
-Name: [Anabel]
+Name: 莉拉
 Class: Salon Maiden
 Pic: Salon Maiden Anabel
 Gender: Female
@@ -15931,7 +15931,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TUCKER ===
-Name: [Tucker]
+Name: 石南
 Class: Dome Ace
 Pic: Dome Ace Tucker
 Gender: Male
@@ -15944,7 +15944,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SPENSER ===
-Name: [Spenser]
+Name: 郁金
 Class: Palace Maven
 Pic: Palace Maven Spenser
 Gender: Male
@@ -15957,7 +15957,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRETA ===
-Name: [Greta]
+Name: 黄瓜香
 Class: Arena Tycoon
 Pic: Arena Tycoon Greta
 Gender: Female
@@ -15970,7 +15970,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NOLAND ===
-Name: [Noland]
+Name: 达拉
 Class: Factory Head
 Pic: Factory Head Noland
 Gender: Male
@@ -15983,7 +15983,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LUCY ===
-Name: [Lucy]
+Name: 小蓟
 Class: Pike Queen
 Pic: Pike Queen Lucy
 Gender: Female
@@ -15996,7 +15996,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRANDON ===
-Name: [Brandon]
+Name: 神代
 Class: Pyramid King
 Pic: Pyramid King Brandon
 Gender: Male
@@ -16009,7 +16009,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANDRES_2 ===
-Name: [Andres]
+Name: 大次郎
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -16026,7 +16026,7 @@ Level: 31
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ANDRES_3 ===
-Name: [Andres]
+Name: 大次郎
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -16047,7 +16047,7 @@ Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ANDRES_4 ===
-Name: [Andres]
+Name: 大次郎
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -16068,7 +16068,7 @@ Level: 35
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ANDRES_5 ===
-Name: [Andres]
+Name: 大次郎
 Class: Ruin Maniac
 Pic: Ruin Maniac
 Gender: Male
@@ -16089,7 +16089,7 @@ Level: 37
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_CORY_2 ===
-Name: [Cory]
+Name: 典孝
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -16110,7 +16110,7 @@ Level: 30
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CORY_3 ===
-Name: [Cory]
+Name: 典孝
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -16131,7 +16131,7 @@ Level: 32
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_CORY_4 ===
-Name: [Cory]
+Name: 典孝
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -16152,7 +16152,7 @@ Level: 34
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_CORY_5 ===
-Name: [Cory]
+Name: 典孝
 Class: Sailor
 Pic: Sailor
 Gender: Male
@@ -16173,7 +16173,7 @@ Level: 36
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_PABLO_2 ===
-Name: [Pablo]
+Name: 靖宏
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -16190,7 +16190,7 @@ Level: 37
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_PABLO_3 ===
-Name: [Pablo]
+Name: 靖宏
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -16211,7 +16211,7 @@ Level: 39
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_PABLO_4 ===
-Name: [Pablo]
+Name: 靖宏
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -16232,7 +16232,7 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_PABLO_5 ===
-Name: [Pablo]
+Name: 靖宏
 Class: Triathlete
 Pic: Swimming Triathlete M
 Gender: Male
@@ -16253,7 +16253,7 @@ Level: 43
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_KOJI_2 ===
-Name: [Koji]
+Name: 铁郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -16270,7 +16270,7 @@ Level: 37
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_KOJI_3 ===
-Name: [Koji]
+Name: 铁郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -16291,7 +16291,7 @@ Level: 39
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_KOJI_4 ===
-Name: [Koji]
+Name: 铁郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -16312,7 +16312,7 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KOJI_5 ===
-Name: [Koji]
+Name: 铁郎
 Class: Black Belt
 Pic: Black Belt
 Gender: Male
@@ -16333,7 +16333,7 @@ Level: 43
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_CRISTIN_2 ===
-Name: [Cristin]
+Name: 登纪子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -16351,7 +16351,7 @@ Level: 35
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_CRISTIN_3 ===
-Name: [Cristin]
+Name: 登纪子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -16373,7 +16373,7 @@ Level: 37
 IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 
 === TRAINER_CRISTIN_4 ===
-Name: [Cristin]
+Name: 登纪子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -16395,7 +16395,7 @@ Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CRISTIN_5 ===
-Name: [Cristin]
+Name: 登纪子
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -16417,7 +16417,7 @@ Level: 41
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_FERNANDO_2 ===
-Name: [Fernando]
+Name: 乔
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -16438,7 +16438,7 @@ Level: 35
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_FERNANDO_3 ===
-Name: [Fernando]
+Name: 乔
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -16459,7 +16459,7 @@ Level: 37
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_FERNANDO_4 ===
-Name: [Fernando]
+Name: 乔
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -16480,7 +16480,7 @@ Level: 39
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_FERNANDO_5 ===
-Name: [Fernando]
+Name: 乔
 Class: Guitarist
 Pic: Guitarist
 Gender: Male
@@ -16501,7 +16501,7 @@ Level: 41
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_SAWYER_2 ===
-Name: [Sawyer]
+Name: 雅彦
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -16518,7 +16518,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_SAWYER_3 ===
-Name: [Sawyer]
+Name: 雅彦
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -16539,7 +16539,7 @@ Level: 28
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_SAWYER_4 ===
-Name: [Sawyer]
+Name: 雅彦
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -16560,7 +16560,7 @@ Level: 30
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_SAWYER_5 ===
-Name: [Sawyer]
+Name: 雅彦
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -16581,7 +16581,7 @@ Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_GABRIELLE_2 ===
-Name: [Gabrielle]
+Name: 福美
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -16614,7 +16614,7 @@ Level: 31
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_GABRIELLE_3 ===
-Name: [Gabrielle]
+Name: 福美
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -16647,7 +16647,7 @@ Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_GABRIELLE_4 ===
-Name: [Gabrielle]
+Name: 福美
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -16680,7 +16680,7 @@ Level: 35
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_GABRIELLE_5 ===
-Name: [Gabrielle]
+Name: 福美
 Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
@@ -16713,7 +16713,7 @@ Level: 37
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_THALIA_2 ===
-Name: [Thalia]
+Name: 睫
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -16730,7 +16730,7 @@ Level: 34
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_THALIA_3 ===
-Name: [Thalia]
+Name: 睫
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -16751,7 +16751,7 @@ Level: 36
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_THALIA_4 ===
-Name: [Thalia]
+Name: 睫
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -16772,7 +16772,7 @@ Level: 38
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_THALIA_5 ===
-Name: [Thalia]
+Name: 睫
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -16793,7 +16793,7 @@ Level: 40
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_MARIELA ===
-Name: [Mariela]
+Name: 未羽
 Class: Psychic
 Pic: Psychic F
 Gender: Female
@@ -16805,7 +16805,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ALVARO ===
-Name: [Alvaro]
+Name: 信也
 Class: Psychic
 Pic: Psychic M
 Gender: Male
@@ -16821,7 +16821,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EVERETT ===
-Name: [Everett]
+Name: 道格
 Class: Gentleman
 Pic: Gentleman
 Gender: Male
@@ -16833,7 +16833,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RED ===
-Name: [Red]
+Name: 赤红
 Class: Rival
 Pic: Red
 Gender: Male
@@ -16845,7 +16845,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEAF ===
-Name: [Leaf]
+Name: 叶子
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -16857,7 +16857,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_PLACEHOLDER ===
-Name: [Brendan]
+Name: 小悠
 Class: RS Protag
 Pic: RS Brendan
 Gender: Male
@@ -16869,7 +16869,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_PLACEHOLDER ===
-Name: [May]
+Name: 小遥
 Class: RS Protag
 Pic: RS May
 Gender: Female
