@@ -9449,7 +9449,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_SNOWBALL] =
     {
-        .name = ITEM_NAME("雪丸"),
+        .name = ITEM_NAME("雪球"),
     #if I_PRICE >= GEN_9
         .price = 5000,
     #elif I_PRICE >= GEN_7
@@ -9537,9 +9537,9 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
     #else
         .description = COMPOUND_STRING(
-			"携带后，能让同行\n"
-			"的所有宝可梦获得\n"
-			"经验值的装置。"),
+			"携带的宝可梦就算\n"
+			"不参与战斗也能得\n"
+			"到经验值的装置。"),
         .price = (I_PRICE == GEN_1) ? 1 : 3000,
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_HELD_ITEM,
