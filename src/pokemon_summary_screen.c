@@ -1703,9 +1703,11 @@ static void ChangeStatLabel(s16 mode)
         break;
     case SUMMARY_SKILLS_MODE_IVS:
         WriteToStatsTilemapBuffer(ivEvLength, ivsBlock, statsCoordX, statsCoordY);
+        WriteToStatsTilemapBuffer(1, statsBlock + 3, statsCoordX + 3, statsCoordY);
         break;
     case SUMMARY_SKILLS_MODE_EVS:
         WriteToStatsTilemapBuffer(ivEvLength, evsBlock, statsCoordX, statsCoordY);
+        WriteToStatsTilemapBuffer(1, statsBlock + 3, statsCoordX + 3, statsCoordY);
         break;
     }
     CopyBgTilemapBufferToVram(1);
