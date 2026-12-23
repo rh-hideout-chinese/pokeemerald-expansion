@@ -644,7 +644,7 @@ static const struct DebugMenuOption sDebugMenu_Actions_EditPokemon[] =
 {
     { COMPOUND_STRING("造成异常状态1"),    DebugAction_ExecuteScript, Debug_EventScript_InflictStatus1 },
     { COMPOUND_STRING("造成宝可梦昏厥"),      DebugAction_ExecuteScript, Debug_EventScript_KoPokemon },
-    { COMPOUND_STRING("设置隐藏特性"),  DebugAction_ExecuteScript, Debug_EventScript_SetHiddenNature },
+    { COMPOUND_STRING("设置隐藏性格"),  DebugAction_ExecuteScript, Debug_EventScript_SetHiddenNature },
     { COMPOUND_STRING("设置亲密度"),     DebugAction_ExecuteScript, Debug_EventScript_SetFriendship },
     { COMPOUND_STRING("设置特性"),        DebugAction_ExecuteScript, Debug_EventScript_SetAbility },
     { COMPOUND_STRING("获得所有奖章"),   DebugAction_Selection_Init, &sGiveAllRibbonsSelection },
