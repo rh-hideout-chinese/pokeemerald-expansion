@@ -49,6 +49,7 @@ AsmFile::AsmFile(AsmFile&& other) : m_filename(std::move(other.m_filename))
     m_size = other.m_size;
     m_lineNum = other.m_lineNum;
     m_lineStart = other.m_lineStart;
+    m_prevSection = other.m_prevSection;
 
     other.m_buffer = nullptr;
 }
@@ -169,7 +170,7 @@ Label AsmFile::GetLabel()
     long start = m_pos;
     long pos = m_pos;
 
-    if (IsIdentifierStartingChar(m_buffer[pos]))
+    if (IsAsmIdentifierStartingChar(m_buffer[pos]))
     {
         pos++;
 
@@ -203,27 +204,36 @@ std::string AsmFile::PeekSection()
 
     SkipWhitespace();
 
-    // TODO: Support 'pushsection', 'popsection', '.previous'.
+    // TODO: Support 'pushsection', 'popsection'.
     if (CheckForDirective(".bss"))
     {
+        m_prevSection = section;
         section = ".bss";
     }
     else if (CheckForDirective(".data"))
     {
+        m_prevSection = section;
         section = ".data";
     }
     else if (CheckForDirective(".rodata"))
     {
+        m_prevSection = section;
         section = ".rodata";
     }
     else if (CheckForDirective(".text"))
     {
+        m_prevSection = section;
         section = ".text";
     }
     else if (CheckForDirective(".section"))
     {
+        m_prevSection = section;
         SkipWhitespace();
-        section = ReadIdentifier();
+        section = ReadAsmIdentifier();
+    }
+    else if (CheckForDirective(".previous"))
+    {
+        section = m_prevSection;
     }
 
     m_pos = oldPos;
@@ -894,6 +904,20 @@ std::string AsmFile::ReadIdentifier()
 {
     long start = m_pos;
     if (!IsIdentifierStartingChar(m_buffer[m_pos]))
+        return std::string();
+
+    m_pos++;
+
+    while (IsIdentifierChar(m_buffer[m_pos]))
+        m_pos++;
+
+    return std::string(&m_buffer[start], m_pos - start);
+}
+
+std::string AsmFile::ReadAsmIdentifier()
+{
+    long start = m_pos;
+    if (!IsAsmIdentifierStartingChar(m_buffer[m_pos]))
         return std::string();
 
     m_pos++;

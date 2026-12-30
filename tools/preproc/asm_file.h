@@ -73,6 +73,7 @@ private:
     long m_lineNum;
     long m_lineStart;
     std::string m_filename;
+    std::string m_prevSection;
 
     bool ConsumeComma();
     int ReadPadLength();
@@ -88,6 +89,7 @@ private:
     int FindLastLineNumber(std::string& filename);
     int ParseLineSkipInEnum(void);
     std::string ReadIdentifier();
+    std::string ReadAsmIdentifier();
     long ReadInteger(std::string filename, long line);
 };
 
